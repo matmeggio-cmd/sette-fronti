@@ -1,313 +1,88 @@
-# Sette Fronti
+<p align="center"><a href="https://matmeggio-cmd.github.io/sette-fronti/"><img src="docs/immagini/copertina-it.jpg" alt="Sette Fronti. Sette nazioni, un solo tabellone." width="100%"></a></p>
 
-Gioco di strategia per iPhone e iPad: sette nazioni, ordini segreti, mappa del mondo dal 1942.
-Il gioco è HTML/JavaScript senza dipendenze a runtime (`www/`), dentro un guscio nativo Capacitor (`ios/`). Funziona offline.
+<h1 align="center">Sette Fronti</h1>
 
-## Aprirlo su iPhone
-Serve un Mac con Xcode 26 o successivo e Node 22.
-1. `npm install`
-2. `npm run ios` (copia `www/` e apre Xcode)
-3. In *Signing & Capabilities* scegli il tuo team e cambia `com.example.settefronti` con il tuo identificativo (anche in `capacitor.config.json`)
-4. Premi Run
+<p align="center"><b>Tutti scrivono gli ordini in segreto. Poi si svelano insieme, e la mappa cambia.</b></p>
 
-Sul computer: `npm run play` e apri l'indirizzo indicato.
+<h3 align="center"><a href="https://matmeggio-cmd.github.io/sette-fronti/">▶ Gioca subito nel browser</a></h3>
 
-## Metterlo sull'iPhone senza Xcode
-Versione web installabile, gratuita e senza scadenza.
-1. Metti il progetto in un repository GitHub pubblico, poi *Settings > Pages > Source: GitHub Actions*. `.github/workflows/pages.yml` esegue i test e mette online `www/` a ogni modifica del ramo `main`.
-2. Apri l'indirizzo in Safari, tocca Condividi, poi «Aggiungi alla schermata Home».
+<p align="center">Gratis, senza registrazione e senza pubblicità. Su telefono, tablet e computer.<br>Italiano, inglese, spagnolo · <a href="README.en.md">Read this in English</a></p>
 
-Il flusso usa `tools/sito.mjs`, che completa gli indirizzi dell'anteprima dei link e del contatto nella pagina `privacy.html`. Prova: `node test/sito.mjs`.
+---
 
-Dopo il primo avvio funziona senza internet. Dopo ogni modifica a `www/` esegui `npm run sw`: aggiorna l'elenco dei file e la versione (`npm test` fallisce se manca). La versione nuova subentra quando il gioco viene chiuso e riaperto. Prova automatica: `node test/offline.mjs`.
-Rispetto all'app nativa mancano la ricerca dei dispositivi vicini (si usano i codici) e il tabellone via AirPlay dal telefono (serve un secondo dispositivo).
+Sette Fronti è un gioco di strategia da tavolo. Scegli una nazione e il suo comandante, muovi fanteria, corazzati, aerei e flotte, lanci i dadi con il dito e leggi com'è andata sulla prima pagina del giornale.
 
-## Struttura
-| File | Contenuto |
+Nessuno aspetta il turno degli altri: si pianifica nello stesso momento, di nascosto, e fino all'ultimo non sai che cosa ha deciso chi ti siede accanto.
+
+<p align="center">
+<img src="docs/immagini/ordini-it.jpg" width="32%" alt="Gli ordini segreti dell'Inghilterra sulla mappa d'Europa">
+<img src="docs/immagini/dadi-it.jpg" width="32%" alt="Una battaglia nel deserto, con i dadi da lanciare con il dito">
+<img src="docs/immagini/giornale-it.jpg" width="32%" alt="La prima pagina del giornale annuncia un tradimento">
+</p>
+
+## Perché giocarci
+
+- **Ordini segreti.** I piani di tutti si svelano insieme. Indovinare le mosse altrui conta quanto fare bene le proprie.
+- **Patti e tradimenti.** Proponi una tregua segreta al nemico. Rispettala e guadagni una medaglia. Tradisci, e lo leggeranno tutti sul giornale.
+- **Carte nazionali.** Ogni nazione ha un mazzo segreto: 181 carte in tutto, da giocare coperte insieme agli ordini.
+- **Comandanti con un carattere.** Ognuno ha un'abilità, un modo di combattere e qualcosa da dire.
+- **Trofei a fine partita.** Premiano come hai giocato e come hai trattato gli altri.
+
+## Dieci scenari
+
+| Scenario | Di che si tratta |
 |---|---|
-| `www/js/engine.js` | Regole, senza interfaccia |
-| `www/js/data.js` | Nazioni, unità, posture, schieramento iniziale |
-| `www/js/ai.js` | Avversario artificiale, livelli di difficoltà |
-| `www/js/view.js`, `net.js` | Che cosa può vedere ogni schermo; collegamenti in locale |
-| `www/js/war.js`, `scene.js` | Mappa viva (fronti, fumo, convogli, meteo) e scena delle battaglie |
-| `www/js/chat.js` | Consultazioni tra alleati e risposte dell'IA |
-| `www/js/board.js`, `battleview.js`, `tv.js` | Tabellone per la TV |
-| `ios/App/App/Vicini.swift`, `TVBoard.swift`, `GameViewController.swift` | Dispositivi vicini e schermo esterno |
-| `www/js/mapview.js`, `ui.js` | Mappa touch e schermate |
-| `tools/mapdef.mjs`, `build-map.mjs` | Definizione e generazione della mappa (`npm run map`) |
-| `test/` | Regole (`npm test`), partite simulate (`npm run sim`), partita a tocco nel browser (`npm run ui`, richiede playwright), quattro schermi collegati (`node test/multi.mjs`), collegamento nativo simulato (`node test/native.mjs`) |
-
-## Sistema di gioco
-Sette fasi per round, ordini simultanei e segreti (9; 6 per Italia e Cina), offerta di petrolio, ferrovie, trasporti, stretti, convogli, bombardamento strategico, stress e zone di morale, medaglie, scambi con i neutrali, patti.
-Due combattimenti: **dadi con i numeri** (sei facce, attacco e difesa, più turni) e **dadi colorati** (dodici facce, posture, una battaglia per round).
-
-### Semplificazioni e adattamenti
-- I comandi non hanno gettoni numerati: un ordine sposta fino a 8 unità di una categoria.
-- I caccia imbarcati decollano da soli verso lo scontro utile più vicino.
-- Colpi neri e bianchi e perdite nel combattimento classico sono assegnati automaticamente.
-- Le riparazioni si pagano da sole, usando la risorsa più abbondante.
-- Quando il patto è attivo e altri sono presenti, l'URSS (o il Giappone) resta fuori dallo scontro.
-- Nel combattimento classico non ci sono unità antiaeree né cacciatorpediniere; i bombardieri strategici colpiscono le risorse.
-- Convogli solo costieri; Sahara e Himalaya non bloccano il passaggio.
-- **Mappa, risorse dei territori e schieramento iniziale sono originali**.
-
-## Equilibrio (40 partite IA contro IA per modalità)
-Misure storiche, precedenti alla difesa della capitale: i valori attuali sono in «Puntata iniziale ed equilibrio».
-
-| Combattimento | Vittoria | Asse | Alleati | Nessuno in 30 round |
-|---|---|---|---|---|
-| Dadi colorati | 9 città | 18 | 22 | 0 |
-| Classico | 9 città | 16 | 24 | 0 |
-| Dadi colorati | Capitali | 3 | 21 | 16 |
-| Classico | Capitali | 10 | 24 | 6 |
-| Dadi colorati | 6 round | 31 | 9 | 0 |
-
-Le modalità Capitali e 6 round vanno ancora bilanciate.
-
-
-## Scene di battaglia
-
-- `www/js/units.js`: le unità illustrate di lato (piani di colore ricavati dalla tinta della nazione, luce da sinistra). `pic(tipo, nazione)` dà l'SVG delle carte di produzione, `shapes` e `paint` servono alla scena.
-- `www/js/scene.js`: fondale per clima (campagna, neve, deserto, tropici, mare), città con monumento sull'orizzonte, tre file di unità, colpi, relitti e fumo. Fondale e figure sono dipinti una volta sola e poi copiati. La stessa scena, in bianco e nero, è la foto del giornale.
-
-Nella scelta del prossimo scontro ogni riga porta la mappa sulla regione, e toccare la regione seleziona la riga (`pickFight` in `www/js/ui.js`, prova: `test/scelta.mjs`). Il combattimento predefinito è quello con i dadi a sei facce.
-
-Le perdite non anticipano mai i dadi. Con i dadi numerati le due parti tirano insieme, ma si vede un tiro alla volta: chi attacca resta intero finché non è stata mostrata la risposta, e i difensori colpiti restano in campo, fumanti, finché non hanno risposto (`poi` negli eventi di `runBattle`, `M.r` nella vista). Regole e risultati sono invariati. Prova: `node test/scontro.mjs [cartella] [lingua]`.
-
-## Partite salvate e volti
-
-- **Atterraggio**: gli aerei tornano in un territorio amico entro 2 regioni (B-29: 3). Caccia e bombardieri tattici possono anche posarsi su una portaerei amica con posto (2 per nave, `PONTE` in `engine.js`; chi è a bordo sta in `g.imb`). Chi non trova posto è distrutto. `E.rientro` prevede il risultato degli ordini: l'avviso compare quando si dà l'ordine e di nuovo a «Conferma ordini». L'IA preferisce sempre la terra. Prove: `test/aerei.test.mjs`, `node test/aerei.mjs [cartella] [lingua]`.
-- **Carte svelate**: restano 6 secondi (`CARTA` in `ui.js`), a velocità Normale e Rapida, oppure fino a «Continua»; sulla TV 7,6.
-- **Salva e carica**: ≡ > Salva partita, e «Carica partita» nel menu principale. Sei posti (`www/js/salva.js`), ognuno copia l'ultimo salvataggio automatico. Prima di sostituire una partita in corso non salvata il gioco chiede. Prova: `node test/salva.mjs [cartella] [lingua]`.
-- **Volti**: `www/js/volti.js` disegna ogni comandante con ossatura, occhi, naso, bocca, rughe e capelli propri; `people.js` e `comandanti.js` aggiungono divise e cappelli.
-
-## Caccia ai difetti
-
-- `node test/stress.mjs [partite] [seme]`: mosse casuali ma lecite in tutti gli scenari e le combinazioni di regole, con controlli di coerenza a ogni passo.
-- `node test/scimmia.mjs [cartella] [seme] [secondi]`: tocchi casuali sull'interfaccia vera; segnala errori, testi rotti e schermate senza uscita.
-
-## Lingue
-
-Italiano, inglese e spagnolo, da scegliere nel menu o in «Situazione» durante la partita. Senza una scelta vale la lingua del dispositivo; se non è tra le tre, l'inglese.
-
-- Il gioco ragiona, salva e trasmette in italiano: `www/js/i18n.js` traduce solo ciò che appare. Così in una partita locale ognuno può usare la propria lingua.
-- I testi stanno in `tools/lingue/testi*.txt`, una riga per frase: italiano ¦ inglese ¦ spagnolo. Nomi di luoghi, nazioni e unità in `tools/lingue/{en,es}.js`. Dopo una modifica: `npm run sw`.
-- `test/lingue.test.mjs` fallisce se una frase vista in partita resta senza traduzione; `node test/lingua.mjs` prova il selettore; `LINGUA=es node test/scimmia.mjs` gioca a caso in quella lingua e segnala i testi scoperti.
-
-## Diritti
-Testi, grafica, musica, suoni, mappe e schieramenti sono originali. Il gioco è indipendente e non è collegato ad alcun editore. I meccanismi appartengono alla tradizione dei giochi di strategia da tavolo: prima di vendere l'app serve un parere legale, che esamini anche costi delle unità e tabelle di combattimento.
-Geografia: Natural Earth (pubblico dominio). Strumenti musicali campionati: banco MuseScore General (MIT, `www/audio/LICENZE.txt`). Codici QR: jsQR (Apache 2.0) e QR Code Generator (MIT), `www/js/qr/LICENZE.txt`. Caratteri: Barlow e Old Standard TT (SIL OFL, `www/fonts/OFL.txt`). Guscio iOS: Capacitor (MIT, `www/fonts/CAPACITOR-LICENSE.txt`).
-
-## Versione 2: scenari, unità e regole aggiuntive
-
-**Scenari** (`www/js/modes.js`): Primavera 1942, Settembre 1939, Fronte orientale, Guerra nel Pacifico, Guerra fredda 1946.
-**Moduli attivabili**: unità speciali, vantaggi nazionali, obiettivi nazionali, eventi e meteo, ricerca.
-
-Pedine, coccarde e rilievi sono disegnati da zero (`www/js/art.js`), i suoni sono sintetizzati (`www/js/sound.js`).
-
-### Equilibrio (40 partite IA contro IA)
-Misure storiche, precedenti alla difesa della capitale: i valori attuali sono in «Puntata iniziale ed equilibrio».
-
-| Scenario | Dadi colorati | Classico |
-|---|---|---|
-| 1942, 9 città | Asse 17, Alleati 22, nessuno 1 | Asse 16, Alleati 24 |
-| 1942 con tutti i moduli | Asse 24, Alleati 15, nessuno 1 | Asse 15, Alleati 25 |
-| 1939 | Asse 18, Alleati 22 | Asse 24, Alleati 16 |
-| Fronte orientale | Asse 13, Alleati 27 | Asse 22, Alleati 18 |
-| Pacifico | Asse 18, Alleati 22 | Asse 20, Alleati 20 |
-| 1946 | Est 14, Ovest 26 | Est 29, Ovest 11 |
-
-Le modalità «Capitali» e «6 round» del 1942 non sono state riequilibrate.
-
-## Carte nazionali
-Regola facoltativa `crt` (`carte.js` e `carte2.js` le regole, `mazzo.js` e `mazzo2.js` i disegni), per tutte le 30 nazioni dei cinque teatri: 181 carte. Ogni nazione ha un mazzo segreto di 6 carte (7 per l'URSS se c'è il Giappone): due in mano all'inizio, una pescata ogni due round. In pianificazione se ne gioca una coperta con gli ordini; alla fine tutte si scoprono in ordine di turno, su telefoni e TV, e valgono per quel round. Ogni carta si usa una volta.
-- Nello stesso teatro nessuna carta ha lo stesso testo di un'altra (`test/carte.test.mjs`). Resistenza: 3 fanterie in un territorio europeo liberato (`g.lib`), altrimenti sabotaggio. Lunga gittata: un sommergibile si sacrifica e affonda la nave migliore, corazzate escluse. Due spiagge, una notte: +2 dadi e un secondo sbarco senza difensori. Trattato di non aggressione: 4 fanterie se il Giappone attacca, altrimenti la carta torna in mano; decade se attacca prima l'URSS (`g.tra`). Vittorie dell'Asse prima e dopo la modifica, 240 partite per caso: Pacifico 50 e 48% con i dadi con i numeri, 45 e 50% con i dadi colorati.
-- Con le carte attive partigiani, discorso alla radio e inverno (o gli eventi equivalenti del teatro) escono dagli eventi comuni. Meteo, mercato e vantaggi nazionali restano.
-- Mano, mazzo e carta scelta li riceve solo chi comanda la nazione (`view.js`); l'ordine del mazzo non lascia mai chi ospita.
-- Se una carta toglie unità già impegnate in un ordine, partono quelle rimaste.
-- Senza la regola le partite simulate sono identiche a prima.
-- Vittorie dell'Asse con le carte e le regole predefinite, 110 partite per caso (tra parentesi senza carte). Dadi con i numeri: 1939 49% (58), 1942 44% (52), 1943 35% (41), 1946 49% (45), Pacifico 57% (65). Dadi colorati: 1939 54% (55), 1942 54% (44), 1943 41% (63), 1946 51% (49), Fronte orientale 65% (62), Pacifico 45% (55).
-- Altri teatri, vittorie della prima alleanza con le carte e le regole predefinite, 110 partite per caso (tra parentesi senza carte). Dadi con i numeri: 1914 55% (29), Corea 37% su 360 partite (35), Guerra fredda 58% (59), Vietnam 55% (50). Dadi colorati: 1914 42% (42), Corea 55% (56), Guerra fredda 44% (52), Vietnam 50% (69).
-- I rinforzi segnati `CR` in `guerre.js` valgono solo con le carte attive.
-
-Prove: `test/carte.test.mjs`, `node test/carte.mjs [cartella]`; `CARTE=1` le accende in `test/scimmia.mjs`.
-
-## Ricerca ed eventi
-- **Ricerca**: la nazione sceglie il progetto (`setProject`), paga 5 risorse e lancia un d6, un tentativo per round. Riesce con 6; ogni fallimento abbassa di 1 la soglia di quel progetto, fino a 2. I progressi restano anche cambiando progetto. L'IA sceglie in base alle unità che possiede, alle industrie e al petrolio.
-- **Eventi**: restano casuali, ma quello del round successivo (`g.nx`) è estratto e annunciato un round prima. I Partigiani non hanno effetto se nessun territorio è occupato. L'IA ne tiene conto dal livello Veterano: avvicina gli aerei prima della nebbia, dirada le incursioni durante la tempesta e le anticipa se è annunciata, offre più petrolio prima dell'oro nero e, nel classico, anticipa o rimanda gli attacchi in URSS in base all'inverno.
-  Effetto misurato, IA che usa gli eventi contro IA che li ignora: 52,4% (±2,6) nel classico, 1.377 partite; nessun vantaggio misurabile con i dadi colorati.
-
-## Difficoltà dell'IA
-`LEVELS` in `ai.js`. **Recluta** attacca con prudenza eccessiva, perde un terzo degli ordini e ignora eventi e ricerca. **Veterano** è l'IA su cui è tarato l'equilibrio. **Stratega** simula fino a sei piani per round contro la mossa più probabile degli altri e tiene il migliore: non legge gli ordini dei giocatori e non riceve risorse extra.
-Il livello vale per gli avversari dei giocatori umani; gli alleati dell'IA restano Veterani.
-Vittorie contro il Veterano sulle partite con un vincitore, 40 partite per lato, unità, vantaggi ed eventi:
-
-| | Recluta | Stratega |
-|---|---|---|
-| 1942, dadi colorati | 1% | 73% |
-| 1942, classico | 5% | 69% |
-| Fronte orientale, dadi colorati | 28% | 63% |
-
-## Giocare insieme in locale
-Un dispositivo ospita la partita ed esegue le regole; gli altri ricevono solo la propria vista e rispondono alle domande (ordini, posture, atterraggi, morale, produzione). Ordini e produzione si decidono tutti insieme. Nessun server, nessun dato fuori dalla rete locale.
-- **iPhone e iPad con l'app**: MultipeerConnectivity, cifrato. Trova i dispositivi vicini con Wi-Fi e Bluetooth, anche senza router. Al primo uso iOS chiede l'accesso alla rete locale.
-- **Qualsiasi browser sulla stessa rete** (PC, Mac, Android, iPhone, tablet, anche mescolati): WebRTC senza server STUN o TURN, con **due codici**, invito e risposta, uno scambio per ogni dispositivo. Ogni codice si può inquadrare come QR, mandare con un messaggio o copiare. Sul sito l'invito è un link che apre il gioco già pronto a entrare (il codice sta dopo `#`, quindi non raggiunge il server). `www/js/codici.js`: circa 105-120 caratteri, solo lettere e cifre perché le chat rovinano simboli come `~ _ *`, con byte di controllo contro le copie a metà; si riconosce anche dentro un messaggio o spezzato su più righe. `www/js/inquadra.js`: QR e fotocamera, tutto sul dispositivo. Un codice non riuscito viene sostituito da solo dopo 25 secondi. Alcune reti per ospiti bloccano i collegamenti tra dispositivi: in quel caso serve l'hotspot di un telefono.
-- **Firefox** si arrendeva se la risposta tardava più di pochi secondi: `insisti` in `net.js` lo tiene in attesa.
-- **Dove si invita**: «Invita gli amici» in Nuova partita e in Situazione. A partita iniziata il gioco riparte dall'ultimo salvataggio automatico passando dalla sala d'attesa, dove si assegnano le nazioni.
-- **Dentro la cornice di un altro sito** (`rtcOk` in `net.js`) WebRTC e fotocamera sono bloccati: al posto del QR compare una spiegazione. Prova: `node test/inviti.mjs [cartella] [lingua]`.
-- Prove: `node test/codici.mjs [cartella] [lingua]` (PC, Android, iPhone e tablet simulati in Chromium, fotocamera finta) e `FIREFOX=/cartella/bin node test/misto.mjs` (Chromium e Firefox veri nei tre abbinamenti). Safari e i telefoni veri non sono mai stati provati.
-- **Rientro**: chi si scollega ritrova la domanda in sospeso. Nel frattempo chi ospita può affidare la nazione all'IA o a un altro giocatore da «Collegamenti».
-- Chi ospita deve tenere l'app in primo piano: iOS sospende i collegamenti in secondo piano. La partita resta salvata e si può riprendere.
-
-`viewFor` costruisce la vista da un elenco di campi ammessi: un campo nuovo resta segreto finché non lo si aggiunge. Le risposte ricevute sono ricontrollate con le regole (`applyPlan`, `applyOps`). Chi ospita possiede lo stato completo: è un gioco tra amici, non una difesa contro chi altera l'app.
-
-### Serata tra amici
-- `www/js/trofei.js`: 31 trofei. Chi ospita tiene i conti in `g.sta` (mai inviato agli altri schermi, vedi `view.js`); `assegna` ne dà da 1 a 3 a giocatore, ognuno con un solo vincitore.
-- `www/js/gesti.js`: otto figurine da lanciare a tutti o a un giocatore. Ognuno può nasconderle.
-- Pronostici: chi non combatte sceglie chi vince; attesa massima 6 secondi, e chi li ignora due volte viene aspettato solo 2 secondi e mezzo.
-- «Tempo per decidere» in sala d'attesa: allo scadere valgono le scelte già fatte. Chi ospita aspetta altri 20 secondi, poi per quel round decide l'IA.
-- Rivincita: i collegamenti restano aperti. `Hub.azzera` libera le nazioni; `Hub.welcome` rimanda battaglia in corso e finale a chi rientra.
-- Prove: `node test/serata.mjs [cartella]` (tre telefoni e TV, circa 2 minuti), `node test/tv.mjs [cartella]` (tabellone in tre formati), `test/trofei.test.mjs`.
-- Prove di resistenza: `node test/tempesta.mjs [seme] [secondi]` (telefoni e TV che cadono, tacciono e rientrano a caso) e `node test/ostile.mjs` (risposte manomesse da un altro dispositivo).
-
-## Mappa viva
-Tre strati trasparenti sopra la carta; due si ridisegnano fino a 30 volte al secondo, meno se il dispositivo fatica, mai quando la mappa è coperta. Tutto viene dallo stato pubblico della partita: linee del fronte tra territori ostili (più accese con più truppe), incendi nelle regioni contese, ciminiere nere dopo un bombardamento, mercantili rossi se il convoglio è minacciato, bandiere a mezz'asta dalla zona arancione, neve, tempesta e nebbia secondo l'evento, conquiste che si allargano dal centro.
-Ordini anche trascinando: tieni premuto e vai alla destinazione. Viste: politica, minaccia, risorse, città. Si spegne da Situazione > «Mappa animata» e rispetta «Riduci movimento» di iOS. Prova automatica: `node test/live.mjs`.
-
-### Fabbriche
-La sagoma accanto alle pedine segna le industrie (`factory` in `mapview.js`), con il numero di unità in arrivo visibile solo a chi le ha ordinate. In produzione `map.prod` accende i territori dove si può costruire: una casella per ogni unità possibile, un’ancora sul mare di varo, che si cambia toccando un altro mare vicino.
-
-### Ferrovie
-`tools/rails.mjs` (`npm run rails`) cerca il percorso di ogni tratta sulla griglia dei territori e scrive `raildata.js`; `rail.js` disegna binari, treni e ordini in treno. Se una tratta è aperta lo decide `railReach` nel motore, quindi il disegno non può contraddire le regole. Croce rossa: bombe, partigiani o combattimento; con il morale basso la linea si spegne. Puntini: traghetto ferroviario.
-
-### Giornale e finale
-`paper.js` compone la prima pagina di inizio round, `replay.js` riavvolge la guerra a fine partita. Entrambi leggono `g.hist` (proprietari, città chiave e perdite a fine round), che è pubblico. Le partite salvate prima di questa versione non hanno la cronaca: niente replay e niente conquiste sul giornale. Titoli in Old Standard TT (SIL OFL).
-
-### Comandanti
-`www/js/people.js` contiene nome storico, grado e ritratto (disegnato in SVG per questo gioco, non ricavato da fotografie) di ogni nazione. I nomi scelti dal giocatore stanno in `g.cfg.names`, li tiene chi ospita e arrivano a tutti gli schermi, ripuliti da `tidy()`. Un invitato può cambiare solo quelli delle nazioni che comanda.
-
-### Dadi
-`www/js/dice.js` disegna dadi 3D su canvas. L'esito lo estrae il motore prima del lancio: il gesto decide solo direzione e forza, e il moto è calcolato in modo che ogni dado arrivi rotolando sulla faccia estratta. Tira chi comanda la nazione impegnata, anche da un altro dispositivo (domanda `roll`, 20 secondi poi parte da solo); gli altri rivedono lo stesso lancio. Il pulsante «Lancia» sostituisce il gesto. Prova: `node test/dadi.mjs`.
-
-### Prima battaglia, sfida, patti e prima pagina
-- **Prima battaglia** (`www/js/tutorial.js`): al primo avvio il benvenuto propone una lezione con le schermate vere. Parte da sola una volta sola (chiave `settefronti.tut`), si può saltare e resta nel menu. I dadi della lezione sono scelti perché la Libia cada. Non tocca la partita salvata.
-- **Sfida del giorno** (`sfide.js`): 15 situazioni storiche a rotazione, tre round, pochi ordini. La data del dispositivo decide situazione, varianti e dadi di partenza, quindi non serve un server. Punti: 500 obiettivo, fino a 200 rapidità (o nessuna zona contesa), fino a 300 efficienza; stelle a 700 e 800. Conta il primo tentativo.
-- **Comandanti** (`indole.js`): regola `cmd`. Un'abilità da 2 dadi, uno stile che l'IA segue, battute inventate. Il bilancio con ogni rivale è in `settefronti.rivali`.
-- **Patti segreti** (`patti.js`): regola `pat`, solo con più di due nazioni. Tregua di due round nota ai due firmatari; `view.js` non la manda agli altri schermi. Chi tradisce paga stress e medaglie e finisce sul giornale.
-- **Prima pagina** (`poster.js`, titolo in `paper.js`): immagine 1080×1350 creata sul dispositivo e condivisa con il menu di iOS.
-
-Prove: `node test/tutorial.mjs [cartella] [lingua]`, `node test/patti.mjs [cartella] [lingua]`, `test/novita.test.mjs`. Le altre prove nel browser saltano il benvenuto con `test/avvio.mjs`.
-
-### Musica e suoni
-Tutto l'audio nasce in `tools/audio` (Python con numpy e scipy, più `fluidsynth`, il pacchetto `musescore-general-soundfont` e `ffmpeg`).
-
-- **Musica** (`musica.py`): composizioni originali scritte nota per nota, suonate con strumenti campionati e messe in una sala simulata. Un tema in re minore torna in tutti i brani. Ogni guerra ha i suoi `calma`, `tensione` e `battaglia`: valzer con fisarmonica e violoncello per la Grande Guerra, flauto di bambù, cetra e chitarre per il Vietnam, tamburi in dodici ottavi e archi freddi per la Corea, basso sintetico e tromba in sordina per la Guerra fredda. Lo script controlla volume, accordi, chiusura dei cicli ed equilibrio dei canali.
-- **Effetti e ambienti** (`effetti.py`): sintetizzati. Tre banchi (`fx` interfaccia, `guerra` armi e mezzi, `squilli` orchestra) e nove luoghi da 24 secondi che si chiudono in cerchio. `piccolo()` rinforza i medi, perché gli altoparlanti di un telefono non riproducono i bassi di un cannone.
-- `npm run music` rifà tutto, `npm run suoni` solo effetti e ambienti. Entrambi scrivono `www/js/cues.js` con durate e posizioni. Gli MP3 hanno in testa un impulso che dice al gioco quanto ritardo aggiunge il decodificatore.
-
-`sound.js` è la regia. `calma` e `tensione` girano insieme e la seconda sale con `tension()` in `ui.js`. In battaglia `scene.js` passa a `colpi()` gli stessi spari che disegna: arma, lato, istante, bersaglio. Gli ambienti dipendono da cinque punti dello schermo e dallo zoom. Squilli, esplosioni e atomica abbassano la musica; mentre si scelgono le posture un filtro la allontana. Un limitatore evita la distorsione.
-Il suono usa solo dati visibili a tutti. Tra più dispositivi musica e ambienti suonano su uno solo: il tabellone separato, se c'è, altrimenti chi ospita; sugli altri telefoni gli spari sono più bassi. La musica delle quattro guerre aggiunte si scarica la prima volta che le si gioca; senza rete si ripiega su quella comune. Prova: `node test/audio.mjs`.
-
-## Durata, primi passi, agio e salvataggi
-### Quanto dura e «Serata breve»
-Nessuna partita tra persone è mai stata cronometrata. `node test/durata.mjs [partite] [vc|cap|sera] [scenari]` misura round e battaglie su partite IA contro IA e li moltiplica per un ritmo **ipotizzato** (`PASSO`: da 2 a 4 minuti per scrivere gli ordini, da 40 a 90 secondi per produrre, da 19 a 32 secondi per battaglia). Con l'obiettivo «Città»:
-
-| Scenario | Round mediani | Minuti, partita mediana | Minuti, una su dieci |
-|---|---|---|---|
-| 1942 | 8 | 59–107 | 139–255 |
-| 1943 | 9 | 63–116 | 93–170 |
-| 1939 | 10 | 63–116 | 66–121 |
-| Guerra fredda | 10 | 62–114 | 66–121 |
-| Pacifico | 12 | 60–113 | 61–115 |
-| Vietnam | 10 | 50–94 | 53–100 |
-| 1946 | 8 | 48–89 | 51–94 |
-| Corea | 10 | 47–90 | 50–94 |
-| 1914 | 4 | 30–54 | 69–126 |
-| Fronte orientale | 6 | 26–51 | 46–88 |
-
-Con «Capitali», 1942 e 1943 superano spesso le 3 ore. Il gioco ora cronometra le partite vere (`g.dur`, pause oltre i 15 minuti escluse): il tempo appare nel finale e la media sotto «Obiettivo».
-
-**Serata breve** (`cfg.victory='sera'`) è un obiettivo in più, valido in ogni scenario; gli altri restano identici. Dopo 4 round contano i territori conquistati e ancora in mano: valore strategico, +3 per una città chiave, +5 per una capitale (`E.punti`). A pari punti vince chi ha perso meno unità. Chi attacca per primo è avvantaggiato, quindi l'altra parte comincia con qualche punto: `SERA.h` in `modes.js`, un valore per scenario e dadi più una correzione per regola aggiuntiva, ricavati da 28.000 partite con `tools/serata.mjs` e `tools/serata.py`. A controllo il primo schieramento vince in genere tra il 40 e il 63% delle volte (estremi 35 e 70, su 110 partite per combinazione). Vale tra IA: tra persone non è misurato.
-
-### Regole un passo alla volta
-Solo per chi apre il gioco la prima volta (`www/js/percorso.js`): prima partita con le regole di base sul Fronte orientale, poi a ogni partita finita si aprono comandanti; unità e vantaggi; eventi e obiettivi; patti e carte; ricerca e alto comando; programma atomico. «Mostra subito tutte le regole» spegne il percorso. Chi ha già giocato non nota differenze.
-
-### Agio (`www/js/agio.js`)
-- **Testo**: tre misure. Nel CSS ogni grandezza in px è moltiplicata per `--tx`; `.gt` cambia disposizione dove lo spazio è contato.
-- **Colori facili da distinguere**: tinte calde e righe diagonali per uno schieramento, fredde per l'altro; segni sui dadi colorati (triangolo giallo, cerchio blu, quadrato verde, rombo rosso); altra scala per la vista Minaccia. Simulando i tre tipi di daltonismo, la distanza minima (ΔE) tra colori nemici passa da 14 a 51. Se la accende chi ospita, vale anche sul tabellone TV.
-- **Vibrazione**: su Android dal browser. Su iPhone solo nell'app nativa (metodo `tocco` in `Vicini.swift`, mai compilato né provato): Safari non la concede e lì l'interruttore non compare.
-
-### Salvataggi in un file (`www/js/salva.js`)
-Impostazioni > Salvataggi. «Esporta» scrive partita, carriera, trofei e preferenze in un file JSON con somma di controllo; non contiene l'identità del dispositivo. «Importa» mostra il confronto e chiede conferma. Il file è trattato come non fidato: solo voci note, niente HTML, e la partita deve reggere a un giro di regole; se non regge si importa il resto. Il file contiene anche la propria mano di carte: non va dato agli avversari a partita in corso.
-
-Prove: `node test/agio.mjs [cartella] [lingua]`, `test/agio.test.mjs`; `scimmia.mjs` accetta `SERA=1`, `TESTO=1.36`, `CB=1`.
-
-## Consultazioni tra alleati
-Messaggi a tutti gli alleati o a uno solo, richieste di attacco o difesa segnate sulla mappa, condivisione dei propri ordini come frecce blu. Un alleato dell'IA risponde e, se può, cambia davvero piano (`N.ask` in `ai.js`); a inizio round propone il suo attacco più grosso. Senza richieste i piani dell'IA sono identici a prima, quindi l'equilibrio non cambia; quanto aiutino le richieste non è stato misurato.
-Chi ospita controlla ogni messaggio (`clean`) e lo consegna solo a chi può leggerlo (`sees`); il tabellone non riceve nulla. Sullo stesso dispositivo la chat segue la nazione di turno. I messaggi passano in chiaro dal dispositivo che ospita: l'interfaccia non li mostra all'avversario, ma un'app modificata potrebbe leggerli.
-
-## Tabellone sulla TV
-Mostra mappa, ordine di turno, morale, eventi, battaglie e chi sta ancora decidendo. Non riceve mai ordini, offerte, posture prima dello scontro, risorse o produzione.
-- **AirPlay o cavo dall'iPhone**: «Duplica schermo» fa comparire il tabellone al posto dello schermo del telefono. Fino a iOS 26 la scena esterna si collega da sola; da iOS 27 va richiesta con `UISceneAccessory`, codice attivo solo compilando con l'SDK 27 (`SDK_IOS27` nel progetto).
-- **Computer**: finestra separata da trascinare sulla TV.
-- **Altro dispositivo**: «Unisciti a una partita», poi «Il tabellone».
-
-Stato delle verifiche: la parte web è provata con quattro schermi reali nel browser. Il codice Swift ha superato il controllo dei tipi con dichiarazioni sostitutive di UIKit, WebKit, MultipeerConnectivity e Capacitor, ma non è mai stato compilato con Xcode né provato su iPhone o TV.
-
-## Programma atomico
-
-| Regola | Valore |
-|---|---|
-| Laboratorio iniziale | USA, URSS, Germania; altri 7 risorse |
-| Ricerca | 1 risorsa, 10+ su d12, 4 successi, massimo 4 tentativi per round |
-| Laboratorio catturato | 2 tiri gratuiti per ogni fase del nemico |
-| Reattore | 6 risorse, 2 round; catturato: 2 tiri e metà scorte |
-| Acqua pesante | 4 risorse, 1 round; Norvegia e Ucraina |
-| Bomba | 2 risorse, 3 uranio, 3 acqua pesante, reattore integro |
-| Bersaglio | truppe (4d12, 1–8), fabbrica (6d6, danni divisi per 4) o un impianto |
-| Contaminazione | −1 a resa e capacità, permanente |
-| Limiti | niente truppe amiche; Alleati solo sulla madrepatria nemica |
-| B-29 | 6 risorse, raggio 3, attacco 5 e difesa 2; con «Ricerca» richiede Bombardieri pesanti, altrimenti dal round 3 |
-| Fine partita | chi ha miniera, impianto, reattore e ricerca completa conta una città in più (1939 e 1946) |
-| Giappone | programma proprio solo nello scenario Pacifico |
-
-Uranio anche in Asia Centrale e, nel Pacifico, sulla costa ovest; +4 stress al bersaglio; programma americano già a metà nel Pacifico; carichi affondati con 1–4 su d12.
-
-## Alto comando e scenario 1943
-Quartieri generali, truppe scelte (un solo tipo con limiti per nazione, senza nomi né simboli delle SS), cacciacarri, corvette di scorta, super corazzate, produzione avanzata, guerra totale, industria pesante, fabbriche sotterranee, branchi di lupi, difesa della patria, coscrizione sovietica, mobilitazione sovietica (1939), cantieri del Pacifico, vittoria economica (1942 e 1943).
-
-### Puntata iniziale ed equilibrio
-Rinforzi di partenza scelti per scenario, dadi e regole attive, mostrati nel menu. Definiti in `bid` dentro `modes.js`. Nel 1939 la produzione avanzata dell'Asse è ridotta.
-Vittorie dell'Asse sulle partite con un vincitore (nel 1946: del blocco orientale), IA contro IA, 50–200 partite per caso (margine circa 7–14 punti; ultima riga 240–480, margine 5–7). C = dadi colorati, 6 = classico a sei facce.
-
-| Regole attive | 1939 C | 1939 6 | 1942 C | 1942 6 | 1943 C | 1943 6 | 1946 C | 1946 6 | Oriente C | Oriente 6 | Pacifico C | Pacifico 6 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Nessuna | 48% | 60% | 47% | 51% | 43% | 53% | 52% | 56% | 53% | 46% | 59% | 51% |
-| Alto comando | 53% | 45% | 48% | 53% | 51% | 46% | 46% | 61% | 61% | 46% | 58% | 50% |
-| Unità e vantaggi | 60% | 57% | 43% | 55% | 45% | 45% | 47% | 51% | 53% | 60% | 57% | 58% |
-| Tutte tranne l'atomico | 46% | 52% | 56% | 53% | 56% | 47% | 41% | 52% | 43% | 43% | 52% | 47% |
-
-Non ritarati: programma atomico attivo e obiettivi «Capitali», «Economia» e «6 round».
-
-### Difesa della capitale (IA)
-`GUARD` in `ai.js`: ogni ordine terrestre in partenza dalla capitale lascia una riserva pari a metà della forza nemica che può raggiungerla (sfondamenti e aerei compresi); se la difesa è inferiore a quella forza, le regioni vicine accorrono prima di attaccare altrove.
-Mosca caduta entro il round 4, 1942 con unità speciali e vantaggi, 100 partite: da 81 a 3 con i dadi colorati, da 23 a 12 nel classico.
-
-Riparazione industrie: 9 ferro per togliere 1 bomba, una per round.
-
-## Menu, carriera e materiali per il negozio
-
-- `www/js/copertina.js` è la copertina: sette raggi, uno per nazione, e i sette comandanti. Lo stesso disegno serve per introduzione, menu, icona, avvio e App Store. Al centro c'è l'ultimo comandante scelto.
-- `www/js/casa.js` contiene introduzione, menu principale, comandanti, carriera, amici, impara, impostazioni e riconoscimenti.
-- `www/js/carriera.js` contiene i nove gradi, le diciotto onorificenze e i punti gloria. Tutto resta sul dispositivo.
-- `node tools/icons.mjs` ridisegna icone e schermata di avvio, `node tools/vetrina.mjs it` le schermate per l'App Store, `node tools/filmato.mjs it` il filmato (serve ffmpeg). I risultati stanno in `negozio/`, i testi pronti in `negozio/testi.md`.
-- `node test/casa.mjs` percorre tutte le schermate fuori dalla partita.
-
-## Teatri: Vietnam, Corea, Grande Guerra, Guerra fredda
-Ogni guerra ha mappa, nazioni, comandanti, insegne, unità, eventi, scoperte, obiettivi e regole proprie. Mappe, valori e testi sono originali.
-
-- `tools/teatri/*.mjs`: definizione delle mappe (dati geografici Natural Earth, pubblico dominio). `npm run mappe` le rigenera, poi `node tools/rails.mjs vn|kr|gg|gf` ricalcola le ferrovie.
-- `www/js/teatri.js`: nazioni, nomi delle unità, eventi, scoperte e vantaggi. `guerre.js`: scenari e obiettivi. `regole.js`: trincee, sentiero di Ho Chi Minh, volontari cinesi, allarme atomico. `comandanti.js`: comandanti e ritratti. `vesti.js`: figure e icone d'epoca.
-- `setScenario(id)` cambia teatro: gli elenchi `IDS`, `ORDER`, `VC` di `data.js` valgono sempre per la mappa in uso.
-- Prove: `test/teatri.test.mjs` (dati e regole) e `node test/teatri.mjs [cartella] [lingua]` (nel browser, tabellone compreso).
-- Note storiche dei comandanti reali; battute e abilità inventate.
+| **Grande Guerra 1914** | Trincee, gas e cavalleria, dal Belgio al Caucaso |
+| **Settembre 1939** | La Polonia è sola. URSS e Stati Uniti non sono ancora in guerra |
+| **Primavera 1942** | La guerra al culmine, in tutto il mondo |
+| **Inizio 1943** | La svolta: si combatte dentro Stalingrado |
+| **Fronte orientale** | Duello rapido tra Germania e Unione Sovietica |
+| **Guerra nel Pacifico** | Portaerei, isole e giungla |
+| **Guerra fredda 1946** | Storia alternativa: e se la pace non reggesse? |
+| **Corea 1950** | Resisti a Busan, sbarca a Inchon |
+| **Guerra fredda 1962** | I missili sono a Cuba. Vinci senza far scattare l'allarme atomico |
+| **Vietnam 1965** | Giungla, elicotteri e un sentiero che nessuno riesce a chiudere |
+
+C'è anche la **sfida del giorno**: una battaglia breve, la stessa per tutti, con tre stelle da conquistare.
+
+## Con gli amici
+
+<img src="docs/immagini/tv-it.jpg" align="right" width="34%" alt="La TV mostra la mappa comune, il telefono gli ordini segreti">
+
+Ognuno gioca dal proprio telefono, e un computer collegato alla TV può mostrare a tutti il tabellone. Non servono account.
+
+1. Collegatevi alla stessa rete Wi-Fi.
+2. Chi ospita tocca **Invita gli amici**, poi **Invita con un codice QR**.
+3. L'amico inquadra il codice. Sul suo schermo ne compare un secondo.
+4. Chi ospita inquadra il secondo codice, e siete collegati.
+
+Si ripete per ogni amico. Chi ospita tiene il gioco aperto: la partita gira sul suo dispositivo, senza server.
+
+Avete un solo dispositivo? Passatevelo: gli ordini restano nascosti. Se il collegamento non parte, provate con l'hotspot di un telefono: alcune reti di hotel e uffici lo bloccano.
+
+<br clear="right">
+
+## Da soli
+
+Una lezione guidata di circa tre minuti insegna le basi. Poi giochi contro l'IA, con tre livelli di difficoltà: Recluta, Veterano e Stratega.
+
+## Installarlo sul telefono
+
+Dopo il primo avvio si può giocare da soli anche senza internet.
+
+- **iPhone e iPad:** apri il gioco in Safari, tocca Condividi, poi «Aggiungi alla schermata Home».
+- **Android:** apri il gioco in Chrome e scegli «Installa app» o «Aggiungi a schermata Home» dal menu.
+
+## Privacy
+
+Nessun account, nessuna pubblicità, nessuna statistica di gioco raccolta. Le partite restano sul tuo dispositivo. I dettagli sono nella [pagina sulla privacy](https://matmeggio-cmd.github.io/sette-fronti/privacy.html).
+
+## Hai trovato un problema?
+
+[Scrivilo qui](https://github.com/matmeggio-cmd/sette-fronti/issues): indica il dispositivo, il browser e il punto in cui si è fermato.
+
+Per chi vuole guardare dentro: [note per lo sviluppo](docs/SVILUPPO.md).
+
+---
+
+<sub>Gioco indipendente, non collegato ad alcun editore. È una simulazione strategica: le abilità dei comandanti e l'andamento delle partite sono immaginari, e le frasi sono scritte per il gioco. Musica originale; <a href="www/audio/LICENZE.txt">licenze degli strumenti</a>.</sub>
