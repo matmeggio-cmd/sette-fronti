@@ -83,6 +83,10 @@ Nessun account, nessuna pubblicità, nessuna statistica di gioco raccolta. Le pa
 
 Per chi vuole guardare dentro: [note per lo sviluppo](docs/SVILUPPO.md).
 
+## Licenza
+
+**© 2026 matmeggio-cmd, tutti i diritti riservati.** Puoi giocare liberamente; per riutilizzare codice, grafica, musica o testi [chiedi il permesso](https://github.com/matmeggio-cmd/sette-fronti/issues). I dettagli, comprese le parti di altri autori, sono nel file [LICENSE](LICENSE).
+
 ---
 
 <sub>Gioco indipendente, non collegato ad alcun editore. È una simulazione strategica: le abilità dei comandanti e l'andamento delle partite sono immaginari, e le frasi sono scritte per il gioco. Musica originale; <a href="www/audio/LICENZE.txt">licenze degli strumenti</a>.</sub>

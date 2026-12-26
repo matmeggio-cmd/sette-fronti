@@ -83,6 +83,10 @@ No account, no ads, no game analytics collected. Your games stay on your device.
 
 To look inside: [development notes](docs/SVILUPPO.md) (in Italian).
 
+## Licence
+
+**© 2026 matmeggio-cmd, all rights reserved.** You are free to play; to reuse code, artwork, music or texts, please [ask for permission](https://github.com/matmeggio-cmd/sette-fronti/issues). Details, including parts by other authors, are in the [LICENSE](LICENSE) file.
+
 ---
 
 <sub>An independent game, not affiliated with any publisher. It is a strategy simulation: commanders' abilities and the course of games are fictional, and their lines were written for the game. Original music; <a href="www/audio/LICENZE.txt">instrument licences</a>.</sub>

@@ -1,0 +1,49 @@
+Sette Fronti (Seven Fronts)
+© 2026 matmeggio-cmd. Tutti i diritti riservati. / All rights reserved.
+
+
+ITALIANO
+
+Puoi giocare liberamente a Sette Fronti all'indirizzo
+https://matmeggio-cmd.github.io/sette-fronti/ e installarlo da lì sui tuoi
+dispositivi. Puoi leggere il codice pubblicato in questo repository.
+
+Per copiare, modificare, distribuire, vendere o riutilizzare altrove il codice,
+la grafica, la musica, i testi o il nome del gioco serve prima il permesso
+scritto di matmeggio-cmd. Per chiederlo:
+https://github.com/matmeggio-cmd/sette-fronti/issues
+
+Restano salvi i diritti previsti dalla legge e quelli che le condizioni di
+GitHub riconoscono ai suoi utenti, come la copia (fork) dentro GitHub.
+
+Il gioco è fornito così com'è, senza garanzie, nei limiti consentiti dalla legge.
+
+
+ENGLISH
+
+You may freely play Seven Fronts at
+https://matmeggio-cmd.github.io/sette-fronti/ and install it from there on your
+own devices. You may read the code published in this repository.
+
+Copying, modifying, distributing, selling or reusing elsewhere the code,
+artwork, music, texts or name of the game requires prior written permission from
+matmeggio-cmd. To ask for it:
+https://github.com/matmeggio-cmd/sette-fronti/issues
+
+Rights granted by law, and those that GitHub's terms give its users, such as
+forking within GitHub, are not affected.
+
+The game is provided as is, without warranty, to the extent permitted by law.
+
+
+PARTI DI TERZI / THIRD-PARTY COMPONENTS
+
+Quanto sopra non vale per i componenti di altri autori, che restano soggetti
+alle rispettive licenze. / The above does not apply to components by other
+authors, which remain under their own licences:
+
+- Caratteri / Fonts: www/fonts/OFL.txt
+- Suoni degli strumenti / Instrument samples: www/audio/LICENZE.txt
+- Codici QR / QR codes: www/js/qr/LICENZE.txt
+- Capacitor: www/fonts/CAPACITOR-LICENSE.txt
+- Geografia / Geography: Natural Earth (pubblico dominio / public domain)
