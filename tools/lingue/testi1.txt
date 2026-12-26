@@ -1,0 +1,359 @@
+# italiano ¦ english ¦ español — {0} pezzo tradotto a sua volta, {0#} numero, {0*} nome lasciato com'è, [a|b] varianti
+Sette Fronti ¦ Seven Fronts ¦ Siete Frentes
+Lingua ¦ Language ¦ Idioma
+Lingua non disponibile ¦ Language not available ¦ Idioma no disponible
+Scenario ¦ Scenario ¦ Escenario
+Round ¦ Round ¦ Ronda
+Round {0#} ¦ Round {0} ¦ Ronda {0}
+{0#} round ¦ {0} rounds ¦ {0} rondas
+{0}, round {1#} ¦ {0}, round {1} ¦ {0}, ronda {1}
+Continua: {0}, round {1#} ¦ Continue: {0}, round {1} ¦ Continuar: {0}, ronda {1}
+Nazioni che comandi ¦ Nations you command ¦ Naciones que diriges
+Conosci e rinomina i comandanti ¦ Meet and rename the commanders ¦ Conoce y renombra a los comandantes
+Regole aggiuntive ¦ Extra rules ¦ Reglas adicionales
+Obiettivo ¦ Goal ¦ Objetivo
+Obiettivi ¦ Objectives ¦ Objetivos
+Città ¦ Cities ¦ Ciudades
+Capitali ¦ Capitals ¦ Capitales
+Economia ¦ Economy ¦ Economía
+Combattimento ¦ Combat ¦ Combate
+Dadi con i numeri ¦ Numbered dice ¦ Dados con números
+Dadi colorati ¦ Coloured dice ¦ Dados de colores
+Posture, vantaggio di forza, una sola battaglia per round. ¦ Stances, force advantage, a single battle per round. ¦ Posturas, ventaja de fuerza, una sola batalla por ronda.
+Valori di attacco e difesa, più turni di fuoco finché una parte cede o si ferma. ¦ Attack and defence values, with rounds of fire until one side breaks or stops. ¦ Valores de ataque y defensa, con varios turnos de fuego hasta que un bando cede o se detiene.
+Difficoltà dell’IA ¦ AI difficulty ¦ Dificultad de la IA
+Vale solo per gli avversari. ¦ Applies to opponents only. ¦ Solo afecta a los adversarios.
+Gli alleati guidati dall’IA giocano sempre da Veterani. ¦ Allies led by the AI always play as Veterans. ¦ Los aliados dirigidos por la IA siempre juegan como Veteranos.
+Giocare insieme ¦ Play together ¦ Jugar juntos
+Apri una partita in locale ¦ Host a local game ¦ Crear una partida local
+Unisciti a una partita ¦ Join a game ¦ Unirse a una partida
+Tabellone sulla TV ¦ Board on the TV ¦ Tablero en la TV
+Ognuno sul proprio dispositivo, senza server né internet. ¦ Each player on their own device, with no server and no internet. ¦ Cada uno en su dispositivo, sin servidor ni internet.
+Le scelte restano sullo schermo di chi le fa. ¦ Choices stay on the screen of whoever makes them. ¦ Las decisiones se quedan en la pantalla de quien las toma.
+Sullo stesso dispositivo ¦ On the same device ¦ En el mismo dispositivo
+Passa il dispositivo ¦ Pass the device ¦ Pasar el dispositivo
+Nasconde gli ordini tra una nazione e l’altra. ¦ Hides orders between one nation and the next. ¦ Oculta las órdenes entre una nación y otra.
+Come si gioca ¦ How to play ¦ Cómo se juega
+Nuova partita ¦ New game ¦ Nueva partida
+Installa sull’iPhone ¦ Install on iPhone ¦ Instalar en el iPhone
+In Safari tocca Condividi, poi «Aggiungi alla schermata Home». ¦ In Safari tap Share, then “Add to Home Screen”. ¦ En Safari toca Compartir y luego «Añadir a pantalla de inicio».
+Si apre a tutto schermo e funziona senza internet. ¦ It opens full screen and works without internet. ¦ Se abre a pantalla completa y funciona sin internet.
+Ho capito ¦ Got it ¦ Entendido
+Ho capito, nascondi ¦ Got it, hide ¦ Entendido, ocultar
+OK ¦ OK ¦ OK
+Audio ¦ Sound ¦ Audio
+Musica e suoni ¦ Music and sounds ¦ Música y sonidos
+Musica ¦ Music ¦ Música
+Ambiente ¦ Ambience ¦ Ambiente
+Effetti ¦ Effects ¦ Efectos
+Musica e ambiente suonano su un solo dispositivo: il tabellone, se è collegato, altrimenti chi ospita. ¦ Music and ambience play on one device only: the board display, if connected, otherwise the host. ¦ La música y el ambiente suenan en un solo dispositivo: el tablero, si está conectado; si no, el anfitrión.
+Primavera {0#} ¦ Spring {0} ¦ Primavera de {0}
+Settembre {0#} ¦ September {0} ¦ Septiembre de {0}
+Inizio {0#} ¦ Early {0} ¦ Principios de {0}
+Fronte orientale ¦ Eastern Front ¦ Frente oriental
+Guerra nel Pacifico ¦ War in the Pacific ¦ Guerra en el Pacífico
+Guerra fredda {0#} ¦ Cold War {0} ¦ Guerra Fría {0}
+La guerra al culmine: si combatte in tutto il mondo. ¦ The war at its height: fighting rages all over the world. ¦ La guerra en su apogeo: se combate en todo el mundo.
+La Polonia è sola. ¦ Poland stands alone. ¦ Polonia está sola.
+URSS e Stati Uniti restano in pace fino al round 5, o finché l’Asse non li attacca. ¦ The USSR and the United States stay at peace until round 5, or until the Axis attacks them. ¦ La URSS y Estados Unidos siguen en paz hasta la ronda 5, o hasta que el Eje los ataque.
+La svolta: si combatte dentro Stalingrado, gli americani sono in Algeria, il Giappone difende il suo perimetro. ¦ The turning point: fighting inside Stalingrad, Americans in Algeria, Japan holding its perimeter. ¦ El punto de inflexión: se combate dentro de Stalingrado, los estadounidenses están en Argelia y Japón defiende su perímetro.
+Germania contro Unione Sovietica. ¦ Germany against the Soviet Union. ¦ Alemania contra la Unión Soviética.
+Quindici regioni, dieci round. ¦ Fifteen regions, ten rounds. ¦ Quince regiones, diez rondas.
+Portaerei, isole e giungla: il Giappone contro tre avversari. ¦ Carriers, islands and jungle: Japan against three opponents. ¦ Portaaviones, islas y jungla: Japón contra tres adversarios.
+E se la pace non reggesse? ¦ What if the peace did not hold? ¦ ¿Y si la paz no durara?
+Occidente contro blocco orientale. ¦ The West against the Eastern Bloc. ¦ Occidente contra el Bloque oriental.
+Partita completa ¦ Full game ¦ Partida completa
+Partita media ¦ Medium game ¦ Partida media
+Duello rapido ¦ Quick duel ¦ Duelo rápido
+Storia alternativa ¦ Alternate history ¦ Historia alternativa
+Asse: due tra Londra, Mosca e Washington. ¦ Axis: two of London, Moscow and Washington. ¦ Eje: dos entre Londres, Moscú y Washington.
+Alleati: Berlino e Tokyo. ¦ Allies: Berlin and Tokyo. ¦ Aliados: Berlín y Tokio.
+Germania: Mosca, Leningrado e Stalingrado. ¦ Germany: Moscow, Leningrad and Stalingrad. ¦ Alemania: Moscú, Leningrado y Stalingrado.
+URSS: Berlino. ¦ USSR: Berlin. ¦ URSS: Berlín.
+Altrimenti vince chi ha guadagnato più valore strategico dopo {0#} round. ¦ Otherwise whoever has gained more strategic value after {0} rounds wins. ¦ Si no, gana quien haya ganado más valor estratégico tras {0} rondas.
+Giappone: Australia orientale o India, più Hawaii, Alaska o la costa americana. ¦ Japan: Eastern Australia or India, plus Hawaii, Alaska or the American coast. ¦ Japón: Australia oriental o la India, más Hawái, Alaska o la costa estadounidense.
+Alleati: Tokyo. ¦ Allies: Tokyo. ¦ Aliados: Tokio.
+Est: due tra Berlino, Londra e Tokyo. ¦ East: two of Berlin, London and Tokyo. ¦ Este: dos entre Berlín, Londres y Tokio.
+Ovest: Mosca o Chongqing. ¦ West: Moscow or Chongqing. ¦ Oeste: Moscú o Chongqing.
+{0}: vince con {1#} città chiave, oppure se ne ha almeno {2#} dopo {3#} round. ¦ {0}: wins with {1} key cities, or by holding at least {2} after {3} rounds. ¦ {0}: gana con {1} ciudades clave, o si tiene al menos {2} tras {3} rondas.
+Altrimenti la vittoria va all’altra parte ({0}). ¦ Otherwise victory goes to the other side ({0}). ¦ Si no, la victoria es del otro bando ({0}).
+Vince chi controlla {0#} delle {1#} città chiave alla fine di un round. ¦ Whoever controls {0} of the {1} key cities at the end of a round wins. ¦ Gana quien controle {0} de las {1} ciudades clave al final de una ronda.
+Vince chi a fine round controlla territori per un valore strategico di {0#} ({1}) o {2#} ({3}). ¦ Whoever controls territories with a strategic value of {0} ({1}) or {2} ({3}) at the end of a round wins. ¦ Gana quien al final de la ronda controle territorios con un valor estratégico de {0} ({1}) o {2} ({3}).
+Dopo {0#} round vince la parte con meno stress sul fronte interno. ¦ After {0} rounds the side with less stress on the home front wins. ¦ Tras {0} rondas gana el bando con menos estrés en el frente interno.
+Rinforzi iniziali per equilibrare: {0}. ¦ Starting reinforcements for balance: {0}. ¦ Refuerzos iniciales para equilibrar: {0}.
+{0} +{1} ({2}) ¦ {0} +{1} ({2}) ¦ {0} +{1} ({2})
+{0} ({1}) ¦ {0} ({1:bare}) ¦ {0} ({1:bare})
+Unità speciali ¦ Special units ¦ Unidades especiales
+Marines, paracadutisti, meccanizzati, carri pesanti, tattici, cacciatorpediniere, bunker. ¦ Marines, paratroopers, mechanized infantry, heavy tanks, tactical bombers, destroyers, bunkers. ¦ Marines, paracaidistas, mecanizados, tanques pesados, bombarderos tácticos, destructores y búnkeres.
+Alto comando ¦ High Command ¦ Alto mando
+Quartieri generali, truppe scelte, super corazzate, fabbriche sotterranee, coscrizione e cantieri del Pacifico. ¦ Headquarters, elite troops, super battleships, underground factories, conscription and Pacific shipyards. ¦ Cuarteles generales, tropas de élite, superacorazados, fábricas subterráneas, reclutamiento y astilleros del Pacífico.
+Vantaggi nazionali ¦ National advantages ¦ Ventajas nacionales
+Ogni nazione ha punti di forza propri: U-Boot, kamikaze, coscrizione, insurrezioni. ¦ Every nation has its own strengths: U-boats, kamikaze, conscription, uprisings. ¦ Cada nación tiene sus puntos fuertes: submarinos U-Boot, kamikazes, reclutamiento, insurrecciones.
+Obiettivi nazionali ¦ National objectives ¦ Objetivos nacionales
+Risorse in più per chi raggiunge i propri traguardi storici. ¦ Extra resources for nations that reach their historical goals. ¦ Más recursos para quien alcance sus metas históricas.
+Eventi e meteo ¦ Events and weather ¦ Eventos y clima
+A ogni round accade qualcosa, annunciato con un round di anticipo. ¦ Something happens every round, announced one round ahead. ¦ En cada ronda ocurre algo, anunciado con una ronda de antelación.
+Programma atomico ¦ Atomic programme ¦ Programa atómico
+Uranio, acqua pesante, reattori e B-29: la corsa alla bomba. ¦ Uranium, heavy water, reactors and B-29s: the race for the bomb. ¦ Uranio, agua pesada, reactores y B-29: la carrera por la bomba.
+Ricerca ¦ Research ¦ Investigación
+Scegli un progetto e tenta la sorte: ogni tentativo costa 5 risorse. ¦ Pick a project and try your luck: each attempt costs 5 resources. ¦ Elige un proyecto y prueba suerte: cada intento cuesta 5 recursos.
+Petrolio sintetico: 2 petrolio gratuiti nell’offerta per l’ordine di turno. ¦ Synthetic oil: 2 free oil in the bid for turn order. ¦ Petróleo sintético: 2 de petróleo gratis en la puja por el orden de turno.
+Branchi di U-Boot: ogni sommergibile lancia due dadi contro i convogli. ¦ U-boat wolfpacks: each submarine rolls two dice against convoys. ¦ Manadas de U-Boot: cada submarino lanza dos dados contra los convoyes.
+Mare Nostrum: +2 dadi nelle battaglie navali del Mediterraneo. ¦ Mare Nostrum: +2 dice in naval battles in the Mediterranean. ¦ Mare Nostrum: +2 dados en las batallas navales del Mediterráneo.
+Kamikaze: +3 dadi nelle battaglie navali attorno al Giappone e alle Filippine. ¦ Kamikaze: +3 dice in naval battles around Japan and the Philippines. ¦ Kamikaze: +3 dados en las batallas navales alrededor de Japón y Filipinas.
+Non un passo indietro: +2 dadi quando difende i propri territori originari. ¦ Not one step back: +2 dice when defending its original territories. ¦ Ni un paso atrás: +2 dados cuando defiende sus territorios originales.
+Coscrizione: nei round pari, 1 fanteria gratuita a Mosca. ¦ Conscription: in even rounds, 1 free infantry in Moscow. ¦ Reclutamiento: en las rondas pares, 1 infantería gratis en Moscú.
+Decifratori: durante la pianificazione vedi tre ordini nemici. ¦ Codebreakers: during planning you see three enemy orders. ¦ Descifradores: durante la planificación ves tres órdenes enemigas.
+Affitti e prestiti: se il Mare di Barents è libero da nemici, l’URSS riceve 1 petrolio, 1 ferro e 1 provvista. ¦ Lend-Lease: if the Barents Sea is free of enemies, the USSR receives 1 oil, 1 iron and 1 supply. ¦ Préstamo y Arriendo: si el Mar de Barents está libre de enemigos, la URSS recibe 1 de petróleo, 1 de hierro y 1 suministro.
+Insurrezione: 1 fanteria nasce in ogni territorio cinese occupato e senza presidio. ¦ Uprising: 1 infantry appears in every occupied, ungarrisoned Chinese territory. ¦ Insurrección: aparece 1 infantería en cada territorio chino ocupado y sin guarnición.
+Fortezza Europa: Francia, Norvegia e Balcani ¦ Fortress Europe: France, Norway and the Balkans ¦ Fortaleza Europa: Francia, Noruega y los Balcanes
+Oriente: due tra Leningrado, Mosca e Stalingrado ¦ The East: two of Leningrad, Moscow and Stalingrad ¦ Oriente: dos entre Leningrado, Moscú y Stalingrado
+Londra o Egitto all’Asse ¦ London or Egypt in Axis hands ¦ Londres o Egipto en manos del Eje
+Mediterraneo senza navi nemiche ¦ Mediterranean free of enemy ships ¦ Mediterráneo sin barcos enemigos
+Impero: Libia, Grecia ed Egitto ¦ Empire: Libya, Greece and Egypt ¦ Imperio: Libia, Grecia y Egipto
+Area di risorse: Indie, Malesia e Filippine ¦ Resource area: the Indies, Malaya and the Philippines ¦ Zona de recursos: Indias, Malasia y Filipinas
+Perimetro: Nuova Guinea, Salomone, Caroline, Marshall ¦ Perimeter: New Guinea, Solomons, Carolines, Marshalls ¦ Perímetro: Nueva Guinea, Salomón, Carolinas, Marshall
+Patria intatta: Leningrado, Mosca, Stalingrado ¦ Motherland intact: Leningrad, Moscow, Stalingrad ¦ Patria intacta: Leningrado, Moscú, Stalingrado
+Avanzata: Polonia, Balcani o Finlandia ¦ Advance: Poland, the Balkans or Finland ¦ Avance: Polonia, los Balcanes o Finlandia
+Atlantico libero da navi nemiche ¦ Atlantic free of enemy ships ¦ Atlántico libre de barcos enemigos
+Impero: Egitto, India e Malesia ¦ Empire: Egypt, India and Malaya ¦ Imperio: Egipto, la India y Malasia
+Ritorno in Europa: Francia o Italia ¦ Return to Europe: France or Italy ¦ Regreso a Europa: Francia o Italia
+Isole del Pacifico: due tra Caroline, Marshall, Iwo Jima, Salomone ¦ Pacific islands: two of the Carolines, Marshalls, Iwo Jima, Solomons ¦ Islas del Pacífico: dos entre Carolinas, Marshall, Iwo Jima y Salomón
+Strada della Birmania aperta: India e Birmania ¦ Burma Road open: India and Burma ¦ Ruta de Birmania abierta: la India y Birmania
+Grandi città: Pechino o Shanghai ¦ Great cities: Beijing or Shanghai ¦ Grandes ciudades: Pekín o Shanghái
+Baltico: Leningrado ¦ Baltic: Leningrad ¦ Báltico: Leningrado
+Marcia sul Volga: Ucraina e Stalingrado ¦ March on the Volga: Ukraine and Stalingrad ¦ Marcha al Volga: Ucrania y Stalingrado
+Impero d’Oriente: India e Malesia ¦ Eastern empire: India and Malaya ¦ Imperio de Oriente: India y Malasia
+Australia al sicuro: Australia orientale e Nuova Guinea ¦ Australia safe: Eastern Australia and New Guinea ¦ Australia a salvo: Australia Oriental y Nueva Guinea
+Ritorno nelle Filippine ¦ Return to the Philippines ¦ Regreso a Filipinas
+Francia libera ¦ France free ¦ Francia libre
+Isola dopo isola: +2 dadi negli sbarchi. ¦ Island hopping: +2 dice in landings. ¦ De isla en isla: +2 dados en los desembarcos.
+isola dopo isola ¦ island hopping ¦ de isla en isla
+Aiuti all’Europa: se l’Atlantico del Nord è libero da nemici, l’Inghilterra riceve 1 petrolio, 1 ferro e 1 provvista. ¦ Aid to Europe: if the North Atlantic is free of enemies, England receives 1 oil, 1 iron and 1 supply. ¦ Ayuda a Europa: si el Atlántico Norte está libre de enemigos, Inglaterra recibe 1 petróleo, 1 hierro y 1 suministro.
+{0} non [riceve|ricevono] petrolio. ¦ No oil for {0}. ¦ Sin petróleo para {0}.
+Caccia a reazione ¦ Jet fighters ¦ Cazas a reacción
+Sommergibili elettrici ¦ Electric submarines ¦ Submarinos eléctricos
+Artiglieria a razzo ¦ Rocket artillery ¦ Artillería de cohetes
+Bombardieri pesanti ¦ Heavy bombers ¦ Bombarderos pesados
+Corazze inclinate ¦ Sloped armour ¦ Blindaje inclinado
+Produzione in serie ¦ Mass production ¦ Producción en serie
+Carburante sintetico ¦ Synthetic fuel ¦ Combustible sintético
++1 dado ai caccia ¦ +1 die for fighters ¦ +1 dado a los cazas
++1 dado ai sommergibili ¦ +1 die for submarines ¦ +1 dado a los submarinos
++1 dado all’artiglieria ¦ +1 die for artillery ¦ +1 dado a la artillería
++1 dado ai bombardieri ¦ +1 die for bombers ¦ +1 dado a los bombarderos
++1 dado ai corazzati ¦ +1 die for tanks ¦ +1 dado a los blindados
+1 unità in più per ogni fabbrica ¦ 1 extra unit per factory ¦ 1 unidad más por cada fábrica
++2 petrolio a round ¦ +2 oil per round ¦ +2 de petróleo por ronda
++{0#} unità a round ¦ +{0} units per round ¦ +{0} unidades por ronda
+Fronte tranquillo ¦ Quiet front ¦ Frente tranquilo
+Nessun effetto particolare. ¦ No special effect. ¦ Sin efectos especiales.
+Generale Inverno ¦ General Winter ¦ General Invierno
+Chi combatte contro i sovietici nei loro territori lancia 3 dadi in meno. ¦ Anyone fighting the Soviets in their own territories rolls 3 fewer dice. ¦ Quien combata contra los soviéticos en sus territorios lanza 3 dados menos.
+Tempeste oceaniche ¦ Ocean storms ¦ Tormentas oceánicas
+Nessuna incursione sui convogli in questo round. ¦ No convoy raids this round. ¦ No hay incursiones contra convoyes en esta ronda.
+Nebbia fitta ¦ Thick fog ¦ Niebla espesa
+Gli aerei possono muoversi di una sola regione. ¦ Aircraft can move only one region. ¦ Los aviones solo pueden moverse una región.
+Nuovi pozzi ¦ New oil wells ¦ Nuevos pozos
+Ogni nazione riceve 2 petrolio, tranne la Cina. ¦ Every nation except China receives 2 oil. ¦ Todas las naciones menos China reciben 2 de petróleo.
+Partigiani ¦ Partisans ¦ Partisanos
+Le ferrovie di un territorio occupato sono fuori uso per questo round. ¦ The railways of an occupied territory are out of action this round. ¦ Los ferrocarriles de un territorio ocupado quedan inutilizados en esta ronda.
+Discorso alla radio ¦ Radio address ¦ Discurso por radio
+La nazione più provata riceve 2 medaglie. ¦ The most strained nation receives 2 medals. ¦ La nación más castigada recibe 2 medallas.
+Mercato nero ¦ Black market ¦ Mercado negro
+Ogni nazione perde 1 provvista. ¦ Every nation loses 1 supply. ¦ Cada nación pierde 1 suministro.
+Teoria ¦ Theory ¦ Teoría
+Reazione ¦ Reaction ¦ Reacción
+Progetto ¦ Project ¦ Proyecto
+Collaudo ¦ Testing ¦ Pruebas
+Georgij Žukov ¦ Georgy Zhukov ¦ Gueorgui Zhúkov
+Dwight Eisenhower ¦ Dwight Eisenhower ¦ Dwight Eisenhower
+Erwin Rommel ¦ Erwin Rommel ¦ Erwin Rommel
+Bernard Montgomery ¦ Bernard Montgomery ¦ Bernard Montgomery
+Giovanni Messe ¦ Giovanni Messe ¦ Giovanni Messe
+Isoroku Yamamoto ¦ Isoroku Yamamoto ¦ Isoroku Yamamoto
+Li Zongren ¦ Li Zongren ¦ Li Zongren
+Maresciallo ¦ Marshal ¦ Mariscal
+Feldmaresciallo ¦ Field Marshal ¦ Mariscal de campo
+Generale ¦ General ¦ General
+Ammiraglio ¦ Admiral ¦ Almirante
+Nell’autunno del 1941 fermò i tedeschi alle porte di Mosca. ¦ In the autumn of 1941 he stopped the Germans at the gates of Moscow. ¦ En el otoño de 1941 detuvo a los alemanes a las puertas de Moscú.
+Nel 1945 le sue armate conquistarono Berlino. ¦ In 1945 his armies took Berlin. ¦ En 1945 sus ejércitos conquistaron Berlín.
+Alla testa dell’Afrikakorps si guadagnò il soprannome di «Volpe del deserto». ¦ Leading the Afrika Korps, he earned the nickname “the Desert Fox”. ¦ Al frente del Afrika Korps se ganó el apodo de «Zorro del Desierto».
+Nel giugno 1942 prese Tobruk e fu promosso feldmaresciallo. ¦ In June 1942 he took Tobruk and was promoted to field marshal. ¦ En junio de 1942 tomó Tobruk y fue ascendido a mariscal de campo.
+Nell’autunno del 1942, alla guida dell’Ottava Armata, sconfisse Rommel a El Alamein. ¦ In the autumn of 1942, at the head of the Eighth Army, he defeated Rommel at El Alamein. ¦ En el otoño de 1942, al mando del Octavo Ejército, derrotó a Rommel en El Alamein.
+Nel 1944 comandò le truppe di terra nello sbarco in Normandia. ¦ In 1944 he commanded the ground forces in the Normandy landings. ¦ En 1944 mandó las tropas terrestres en el desembarco de Normandía.
+Comandò il corpo di spedizione italiano in Russia. ¦ He commanded the Italian expeditionary corps in Russia. ¦ Mandó el cuerpo expedicionario italiano en Rusia.
+Nel 1943 guidò la Prima Armata in Tunisia, fino alla resa di maggio. ¦ In 1943 he led the First Army in Tunisia until the surrender in May. ¦ En 1943 dirigió el Primer Ejército en Túnez hasta la rendición de mayo.
+Comandava la Flotta Combinata e ideò l’attacco a Pearl Harbor. ¦ He commanded the Combined Fleet and conceived the attack on Pearl Harbor. ¦ Mandaba la Flota Combinada e ideó el ataque a Pearl Harbor.
+Morì nell’aprile del 1943, quando gli americani abbatterono il suo aereo. ¦ He died in April 1943, when the Americans shot down his plane. ¦ Murió en abril de 1943, cuando los estadounidenses derribaron su avión.
+Nella primavera del 1938 attirò i giapponesi in trappola a Taierzhuang: fu la prima grande vittoria cinese della guerra. ¦ In the spring of 1938 he lured the Japanese into a trap at Taierzhuang: the first great Chinese victory of the war. ¦ En la primavera de 1938 atrajo a los japoneses a una trampa en Taierzhuang: fue la primera gran victoria china de la guerra.
+Comandante supremo degli Alleati in Europa, guidò lo sbarco in Normandia del 6 giugno 1944. ¦ Supreme Allied Commander in Europe, he led the Normandy landings of 6 June 1944. ¦ Comandante supremo aliado en Europa, dirigió el desembarco de Normandía del 6 de junio de 1944.
+Nel 1953 divenne presidente degli Stati Uniti. ¦ In 1953 he became President of the United States. ¦ En 1953 fue presidente de Estados Unidos.
+I comandanti ¦ The commanders ¦ Los comandantes
+Il tuo comandante ¦ Your commander ¦ Tu comandante
+Ogni nazione è guidata da un comandante storico. ¦ Every nation is led by a historical commander. ¦ Cada nación está dirigida por un comandante histórico.
+La tua nazione è guidata da un comandante storico. ¦ Your nation is led by a historical commander. ¦ Tu nación está dirigida por un comandante histórico.
+Se vuoi puoi cambiargli nome: lo vedranno tutti i giocatori. ¦ You can rename them if you like: all players will see it. ¦ Si quieres puedes cambiarle el nombre: lo verán todos los jugadores.
+Nome in partita ¦ Name in the game ¦ Nombre en la partida
+{0}, {1*}. Tocca per cambiare nome ¦ {0}, {1}. Tap to rename ¦ {0}, {1}. Toca para cambiar el nombre
+Salva ¦ Save ¦ Guardar
+Annulla ¦ Cancel ¦ Cancelar
+Ripristina ¦ Restore ¦ Restaurar
+Recluta ¦ Recruit ¦ Recluta
+Veterano ¦ Veteran ¦ Veterano
+Stratega ¦ Strategist ¦ Estratega
+Attacca con prudenza eccessiva, spreca ordini e ignora gli eventi. ¦ Attacks too cautiously, wastes orders and ignores events. ¦ Ataca con excesiva prudencia, malgasta órdenes e ignora los eventos.
+Coordina gli attacchi, difende le capitali e sfrutta gli eventi annunciati. ¦ Coordinates attacks, defends capitals and exploits announced events. ¦ Coordina los ataques, defiende las capitales y aprovecha los eventos anunciados.
+Simula più piani a ogni round e sceglie il migliore. ¦ Simulates several plans every round and picks the best. ¦ Simula varios planes en cada ronda y elige el mejor.
+Non conosce i tuoi ordini. ¦ It does not know your orders. ¦ No conoce tus órdenes.
+Livello dell’IA avversaria: {0}. ¦ Enemy AI level: {0}. ¦ Nivel de la IA adversaria: {0}.
+IA ¦ AI ¦ IA
+Il gioco è pronto ¦ The game is ready ¦ El juego está listo
+Petrolio ¦ Oil ¦ Petróleo
+Ferro ¦ Iron ¦ Hierro
+Provviste ¦ Supplies ¦ Suministros
+Provvista ¦ Supply ¦ Suministro
+{0#} petrolio ¦ {0} oil ¦ {0} de petróleo
+{0#} ferro ¦ {0} iron ¦ {0} de hierro
+{0#} provvista ¦ {0} supply ¦ {0} suministro
+{0#} provviste ¦ {0} supplies ¦ {0} suministros
+{0#} risorse ¦ {0} resources ¦ {0} recursos
+{0#} risorsa ¦ {0} resource ¦ {0} recurso
+{0#} unità ¦ {0} units ¦ {0} unidades
+1 unità ¦ 1 unit ¦ 1 unidad
+{0#} medaglie ¦ {0} medals ¦ {0} medallas
+{0#} medaglia ¦ {0} medal ¦ {0} medalla
+Risorse ¦ Resources ¦ Recursos
+Le tue risorse: {0}. Tocca per i dettagli ¦ Your resources: {0}. Tap for details ¦ Tus recursos: {0}. Toca para ver detalles
+Le tue risorse ¦ Your resources ¦ Tus recursos
+Costo ¦ Cost ¦ Coste
+Costo: {0}. Tocca per i dettagli ¦ Cost: {0}. Tap for details ¦ Coste: {0}. Toca para ver detalles
+Rendita {0}: {1}. Tocca per i dettagli ¦ Income {0:da}: {1}. Tap for details ¦ Renta {0:di}: {1}. Toca para ver detalles
+Rendita {0}: . Tocca per i dettagli ¦ Income {0:da}: none ¦ Renta {0:di}: ninguna
+Rendita di {0}: {1}. Tocca per i dettagli ¦ Income from {0:n}: {1}. Tap for details ¦ Renta {0:di}: {1}. Toca para ver detalles
+Rendita di {0}: . Tocca per i dettagli ¦ Income from {0:n}: none ¦ Renta {0:di}: ninguna
+Rendita di {0} ¦ Income from {0:n} ¦ Renta {0:di}
+Rendita a round: {0}. Tocca per i dettagli ¦ Income per round: {0}. Tap for details ¦ Renta por ronda: {0}. Toca para ver detalles
+Rendita {0} ¦ Income {0:da} ¦ Renta {0:di}
+Rendita a round ¦ Income per round ¦ Renta por ronda
+Serve per costruire carri, aerei e navi. ¦ Needed to build tanks, aircraft and ships. ¦ Sirve para construir tanques, aviones y barcos.
+Puoi anche offrirlo per scegliere quando muovere. ¦ You can also bid it to choose when you move. ¦ También puedes ofrecerlo para elegir cuándo mover.
+Serve per costruire cannoni, carri, aerei e navi, e per le riparazioni. ¦ Needed to build guns, tanks, aircraft and ships, and for repairs. ¦ Sirve para construir cañones, tanques, aviones y barcos, y para las reparaciones.
+Viveri, gomma ed equipaggiamento: servono per ogni unità. ¦ Food, rubber and equipment: every unit needs them. ¦ Víveres, caucho y equipo: los necesita cada unidad.
+La fanteria costa solo provviste. ¦ Infantry costs only supplies. ¦ La infantería solo cuesta suministros.
+Neutrale ¦ Neutral ¦ Neutral
+Capitale ¦ Capital ¦ Capital
+Medaglie ¦ Medals ¦ Medallas
+Medaglia: −1 stress ¦ Medal: −1 stress ¦ Medalla: −1 de estrés
+Stress ¦ Stress ¦ Estrés
+Morale ¦ Morale ¦ Moral
+Zona ¦ Zone ¦ Zona
+zona {0} ¦ {0} zone ¦ zona {0}
+{0}: zona {1} ¦ {0}: {1} zone ¦ {0}: zona {1}
+Bianca ¦ White ¦ Blanca
+Blu ¦ Blue ¦ Azul
+Gialla ¦ Yellow ¦ Amarilla
+Arancione ¦ Orange ¦ Naranja
+Rossa ¦ Red ¦ Roja
+Grigia ¦ Grey ¦ Gris
+Collassata ¦ Collapsed ¦ Colapsada
+Il paese regge: nessuna penalità ¦ The country holds: no penalty ¦ El país resiste: sin penalización
+Disordini civili: paghi 3 risorse a ogni round ¦ Civil unrest: you pay 3 resources every round ¦ Disturbios civiles: pagas 3 recursos en cada ronda
+Ferrovie e porti fuori uso: niente scambi via mare ¦ Railways and ports out of action: no trade by sea ¦ Ferrocarriles y puertos inutilizados: sin comercio marítimo
+Rifornimenti interrotti: 3 ordini in meno ¦ Supply lines cut: 3 fewer orders ¦ Abastecimiento interrumpido: 3 órdenes menos
+Collasso economico: nessuna nuova risorsa ¦ Economic collapse: no new resources ¦ Colapso económico: ningún recurso nuevo
+Diserzioni di massa: perdi tante unità quanto è lo stress ¦ Mass desertion: you lose as many units as your stress ¦ Deserciones masivas: pierdes tantas unidades como tu estrés
+Pianificazione ¦ Planning ¦ Planificación
+Movimento ¦ Movement ¦ Movimiento
+Produzione ¦ Production ¦ Producción
+Schieramento ¦ Deployment ¦ Despliegue
+{0#}. {1} ¦ {0}. {1} ¦ {0}. {1}
+più forti della fanteria in attacco e in difesa ¦ stronger than infantry in attack and defence ¦ más fuertes que la infantería en ataque y defensa
+in difesa, 1 dado in più contro i corazzati ¦ in defence, 1 extra die against tanks ¦ en defensa, 1 dado más contra los blindados
+3 dadi in più se hanno con sé 4 unità di terra della stessa nazione ¦ 3 extra dice when alongside 4 land units of the same nation ¦ 3 dados más si las acompañan 4 unidades terrestres de la misma nación
+costano poco e scovano i sommergibili ¦ cheap, and good at hunting submarines ¦ cuestan poco y localizan a los submarinos
+ogni nazione ne ha poche; servono 4 colpi per affondarle ¦ each nation has only a few; it takes 4 hits to sink one ¦ cada nación tiene pocos; hacen falta 4 impactos para hundirlos
+volano fino a 3 regioni, si difendono meglio e portano l’atomica ¦ fly up to 3 regions, defend better and carry the atomic bomb ¦ vuelan hasta 3 regiones, se defienden mejor y llevan la bomba atómica
+percorrono 2 territori, se il primo è amico ¦ cross 2 territories if the first is friendly ¦ recorren 2 territorios si el primero es amigo
+2 dadi in più quando sbarcano ¦ 2 extra dice when landing ¦ 2 dados más cuando desembarcan
+si lanciano fino a 2 regioni di distanza, con 1 dado in più ¦ drop up to 2 regions away, with 1 extra die ¦ saltan hasta a 2 regiones de distancia, con 1 dado más
+lenti, ma quasi inarrestabili ¦ slow, but almost unstoppable ¦ lentos, pero casi imparables
+non si muovono, ma sono molto forti in difesa ¦ cannot move, but very strong in defence ¦ no se mueven, pero son muy fuertes en defensa
+i più efficaci contro terra e navi ¦ the most effective against land units and ships ¦ los más eficaces contra tierra y barcos
+impediscono ai sommergibili di immergersi ¦ keep submarines from diving ¦ impiden que los submarinos se sumerjan
+{0} di {1#}, {2} ¦ {0} per {1}, {2} ¦ {0} de {1}, {2}
+di 1 ¦ of 1 ¦ de 1
+Regole ¦ Rules ¦ Reglas
+Ogni round ha sette fasi. ¦ Each round has seven phases. ¦ Cada ronda tiene siete fases.
+Tutte le nazioni scrivono gli ordini in segreto, poi li eseguono una dopo l’altra. ¦ All nations write their orders in secret, then carry them out one after another. ¦ Todas las naciones escriben sus órdenes en secreto y luego las ejecutan una tras otra.
+Incassi tre risorse dai territori: petrolio, ferro e provviste. ¦ You collect three resources from your territories: oil, iron and supplies. ¦ Cobras tres recursos de tus territorios: petróleo, hierro y suministros.
+Tocca le loro icone per leggere a cosa servono. ¦ Tap their icons to read what they are for. ¦ Toca sus iconos para leer para qué sirven.
+Una regione contesa rende la metà. ¦ A contested region yields half. ¦ Una región disputada rinde la mitad.
+Ogni nazione scrive gli ordini in segreto. ¦ Each nation writes its orders in secret. ¦ Cada nación escribe sus órdenes en secreto.
+Tocca un tuo territorio, scegli le unità, poi la destinazione evidenziata. ¦ Tap one of your territories, choose the units, then the highlighted destination. ¦ Toca un territorio tuyo, elige las unidades y luego el destino resaltado.
+Oppure tieni premuto sul territorio e trascina fino alla destinazione. ¦ Or press and hold the territory and drag to the destination. ¦ O mantén pulsado el territorio y arrastra hasta el destino.
+Fino a 9 ordini (6 per Italia e Cina), massimo 8 unità ciascuno, di una sola categoria. ¦ Up to 9 orders (6 for Italy and China), at most 8 units each, all of one category. ¦ Hasta 9 órdenes (6 para Italia y China), máximo 8 unidades cada una, de una sola categoría.
+Offrendo petrolio puoi scegliere se muovere tra i primi o tra gli ultimi. ¦ By bidding oil you can choose to move among the first or the last. ¦ Ofreciendo petróleo puedes elegir si mover entre los primeros o entre los últimos.
+Le unità di terra si spostano di 1 territorio, oppure in treno a qualsiasi distanza tra territori amici. ¦ Land units move 1 territory, or any distance by train between friendly territories. ¦ Las unidades terrestres se mueven 1 territorio, o en tren a cualquier distancia entre territorios amigos.
+Sui binari chiari si viaggia; una croce rossa segna dove la linea è interrotta da bombe, partigiani, combattimenti o morale basso. ¦ Trains run on the light tracks; a red cross marks where the line is cut by bombs, partisans, fighting or low morale. ¦ Por las vías claras se viaja; una cruz roja marca dónde la línea está cortada por bombas, partisanos, combates o moral baja.
+Aerei e navi si spostano di 2 regioni. ¦ Aircraft and ships move 2 regions. ¦ Los aviones y los barcos se mueven 2 regiones.
+Le truppe si imbarcano in un round e sbarcano in quello dopo: senza scorta, i trasporti attaccati affondano. ¦ Troops embark in one round and land in the next: without an escort, transports that are attacked sink. ¦ Las tropas embarcan en una ronda y desembarcan en la siguiente: sin escolta, los transportes atacados se hunden.
+Se lasci una regione dove ci sono nemici, altrettante tue unità devono restare a trattenerli. ¦ If you leave a region with enemies in it, an equal number of your units must stay to pin them. ¦ Si abandonas una región con enemigos, otras tantas unidades tuyas deben quedarse para retenerlos.
+il dado a 12 facce ha 4 gialle (fanteria, sommergibili), 3 blu (artiglieria, incrociatori), 2 verdi (corazzati, caccia, portaerei), 1 rossa (bombardieri, corazzate), 1 nera (jolly) e 1 bianca (elimina un’unità già danneggiata). ¦ the 12-sided die has 4 yellow faces (infantry, submarines), 3 blue (artillery, cruisers), 2 green (tanks, fighters, carriers), 1 red (bombers, battleships), 1 black (wild) and 1 white (eliminates an already damaged unit). ¦ el dado de 12 caras tiene 4 amarillas (infantería, submarinos), 3 azules (artillería, cruceros), 2 verdes (blindados, cazas, portaaviones), 1 roja (bombarderos, acorazados), 1 negra (comodín) y 1 blanca (elimina una unidad ya dañada).
+La postura che scegli decide quanti dadi lanci. ¦ The stance you choose decides how many dice you roll. ¦ La postura que eliges decide cuántos dados lanzas.
+Chi schiera più tipi di unità di superficie annulla le facce nere e bianche del nemico. ¦ Whoever fields more types of surface units cancels the enemy’s black and white faces. ¦ Quien despliega más tipos de unidades de superficie anula las caras negras y blancas del enemigo.
+ogni unità colpisce con un tiro pari o inferiore al suo valore. ¦ each unit hits with a roll equal to or lower than its value. ¦ cada unidad acierta con una tirada igual o inferior a su valor.
+Ogni artiglieria porta a 2 il valore d’attacco di una fanteria. ¦ Each artillery raises the attack value of one infantry to 2. ¦ Cada artillería sube a 2 el valor de ataque de una infantería.
+Gli aerei atterrano in un territorio amico, entro 2 regioni. ¦ Aircraft land in a friendly territory within 2 regions. ¦ Los aviones aterrizan en un territorio amigo, a un máximo de 2 regiones.
+Poi arrivano le unità costruite nel round precedente. ¦ Then the units built in the previous round arrive. ¦ Después llegan las unidades construidas en la ronda anterior.
+Perdere unità e territori crea stress. ¦ Losing units and territories causes stress. ¦ Perder unidades y territorios crea estrés.
+Quando lo stress raggiunge la soglia, il paese scivola nella zona successiva: ¦ When stress reaches the threshold, the country slips into the next zone: ¦ Cuando el estrés llega al umbral, el país cae en la zona siguiente:
+Le medaglie riducono lo stress: si ottengono con le conquiste o comprando beni civili. ¦ Medals reduce stress: you earn them through conquests or by buying civilian goods. ¦ Las medallas reducen el estrés: se obtienen con las conquistas o comprando bienes civiles.
+Costruisci nei territori con una fabbrica: ognuno produce tante unità quanto il suo valore strategico. ¦ Build in territories with a factory: each produces as many units as its strategic value. ¦ Construye en los territorios con fábrica: cada uno produce tantas unidades como su valor estratégico.
+Le unità entrano in campo nel round dopo. ¦ Units take the field in the next round. ¦ Las unidades entran en juego en la ronda siguiente.
+Una volta a round puoi scambiare risorse con un paese neutrale. ¦ Once per round you can trade resources with a neutral country. ¦ Una vez por ronda puedes intercambiar recursos con un país neutral.
+Patti ¦ Pacts ¦ Pactos
+URSS e Giappone non possono attaccarsi finché il patto regge; romperlo costa 6 stress. ¦ The USSR and Japan cannot attack each other while the pact holds; breaking it costs 6 stress. ¦ La URSS y Japón no pueden atacarse mientras dure el pacto; romperlo cuesta 6 de estrés.
+Inglesi e americani non entrano in territorio sovietico, salvo per inseguire l’Asse. ¦ British and American forces do not enter Soviet territory, except to pursue the Axis. ¦ Ingleses y estadounidenses no entran en territorio soviético, salvo para perseguir al Eje.
+Disponibili se attivi la regola aggiuntiva. ¦ Available if you turn on the extra rule. ¦ Disponibles si activas la regla adicional.
+Guerra totale ¦ Total war ¦ Guerra total
+8 fanterie, 5 unità di terra uguali o 3 aerei uguali costruiti nello stesso round ne danno un’altra gratuita. ¦ 8 infantry, 5 identical land units or 3 identical aircraft built in the same round give another one free. ¦ 8 infanterías, 5 unidades terrestres iguales o 3 aviones iguales construidos en la misma ronda dan otra gratis.
+Coscrizione ¦ Conscription ¦ Reclutamiento
+una volta a partita l’URSS arruola fino a 6 fanterie a Mosca, al costo di 1 provvista ciascuna. ¦ once per game the USSR enlists up to 6 infantry in Moscow, at a cost of 1 supply each. ¦ una vez por partida la URSS alista hasta 6 infanterías en Moscú, al coste de 1 suministro cada una.
+Difesa della patria ¦ Home defence ¦ Defensa de la patria
+al primo sbarco in Gran Bretagna o Giappone i difensori hanno fino a 5 dadi in più. ¦ at the first landing in Great Britain or Japan the defenders get up to 5 extra dice. ¦ en el primer desembarco en Gran Bretaña o Japón los defensores tienen hasta 5 dados más.
+Cantieri del Pacifico ¦ Pacific shipyards ¦ Astilleros del Pacífico
+Giappone e Stati Uniti ricevono navi gratuite per quattro round. ¦ Japan and the United States receive free ships for four rounds. ¦ Japón y Estados Unidos reciben barcos gratis durante cuatro rondas.
+Branco di lupi ¦ Wolfpack ¦ Manada de lobos
+tre o più sommergibili tedeschi insieme valgono +3 dadi. ¦ three or more German submarines together are worth +3 dice. ¦ tres o más submarinos alemanes juntos valen +3 dados.
+Fabbrica sotterranea ¦ Underground factory ¦ Fábrica subterránea
+Industria pesante ¦ Heavy industry ¦ Industria pesada
+costa {0#} risorse e fa costruire {1#} unità in più a round. ¦ costs {0} resources and lets you build {1} more units per round. ¦ cuesta {0} recursos y permite construir {1} unidades más por ronda.
+costa {0#} risorse e resiste ai bombardamenti strategici, ma non all’atomica. ¦ costs {0} resources and withstands strategic bombing, but not the atomic bomb. ¦ cuesta {0} recursos y resiste los bombardeos estratégicos, pero no la bomba atómica.
+Eventi ¦ Events ¦ Eventos
+Dal secondo round ne accade uno a ogni round. ¦ From the second round, one happens every round. ¦ Desde la segunda ronda ocurre uno en cada ronda.
+Il gioco lo annuncia con un round di anticipo. ¦ The game announces it one round ahead. ¦ El juego lo anuncia con una ronda de antelación.
+Ogni obiettivo raggiunto rende 1 petrolio, 1 ferro e 1 provvista all’inizio del round. ¦ Each objective reached yields 1 oil, 1 iron and 1 supply at the start of the round. ¦ Cada objetivo alcanzado rinde 1 de petróleo, 1 de hierro y 1 suministro al inicio de la ronda.
+Li trovi nella schermata Situazione. ¦ You will find them on the Situation screen. ¦ Los encontrarás en la pantalla Situación.
+Durante la produzione scegli un progetto, spendi 5 risorse e lanci un dado: riesce con 6. ¦ During production pick a project, spend 5 resources and roll a die: it succeeds on a 6. ¦ Durante la producción eliges un proyecto, gastas 5 recursos y lanzas un dado: tiene éxito con un 6.
+A ogni fallimento la soglia di quel progetto cala di 1. ¦ With each failure that project’s threshold drops by 1. ¦ Con cada fallo, el umbral de ese proyecto baja en 1.
+Puoi cambiare progetto quando vuoi, senza perdere i progressi. ¦ You can switch project whenever you like without losing progress. ¦ Puedes cambiar de proyecto cuando quieras sin perder los avances.
+La Cina può studiare solo l’artiglieria a razzo. ¦ China can research only rocket artillery. ¦ China solo puede investigar la artillería de cohetes.
+Durante la produzione devi completare quattro fasi di ricerca. ¦ During production you must complete four research stages. ¦ Durante la producción debes completar cuatro fases de investigación.
+Ogni tentativo riesce con 10 o più su un dado a 12 facce; puoi farne 4 a round. ¦ Each attempt succeeds on 10 or more on a 12-sided die; you can make 4 per round. ¦ Cada intento tiene éxito con 10 o más en un dado de 12 caras; puedes hacer 4 por ronda.
+Germania, URSS e Stati Uniti hanno già il laboratorio; le altre nazioni possono aprirlo con 7 risorse. ¦ Germany, the USSR and the United States already have a laboratory; other nations can open one for 7 resources. ¦ Alemania, la URSS y Estados Unidos ya tienen laboratorio; las demás naciones pueden abrirlo por 7 recursos.
+Per una bomba servono 3 uranio, 3 acqua pesante, 2 risorse e un reattore integro. ¦ A bomb takes 3 uranium, 3 heavy water, 2 resources and an intact reactor. ¦ Una bomba requiere 3 de uranio, 3 de agua pesada, 2 recursos y un reactor intacto.
+L’uranio si trova in Germania, USA centrali, Canada occidentale, Congo-Angola e Asia Centrale. ¦ Uranium is found in Germany, the Central USA, Western Canada, Congo-Angola and Central Asia. ¦ El uranio se encuentra en Alemania, EE. UU. central, Canadá occidental, Congo-Angola y Asia Central.
+L’acqua pesante viene da Norvegia-Danimarca, Ucraina o da un impianto costruito da te. ¦ Heavy water comes from Norway-Denmark, Ukraine or a plant you build. ¦ El agua pesada viene de Noruega-Dinamarca, Ucrania o de una planta construida por ti.
+Le navi nemiche possono affondare i carichi oltremare. ¦ Enemy ships can sink overseas shipments. ¦ Los barcos enemigos pueden hundir los cargamentos de ultramar.
+La bomba parte con un bombardiere, che deve superare lo scontro aereo, e non si può usare dove ci sono truppe amiche. ¦ The bomb travels with a bomber, which must survive the air combat, and cannot be used where there are friendly troops. ¦ La bomba va en un bombardero, que debe superar el combate aéreo, y no puede usarse donde haya tropas amigas.
+Scegli il bersaglio: le truppe (4 dadi, ognuno distrugge un’unità con 8 o meno), l’industria, oppure un reattore o un impianto. ¦ Choose the target: troops (4 dice, each destroying a unit on 8 or less), industry, or a reactor or plant. ¦ Elige el blanco: las tropas (4 dados, cada uno destruye una unidad con 8 o menos), la industria, o bien un reactor o una planta.
+Il territorio resta comunque contaminato. ¦ The territory is contaminated in any case. ¦ El territorio queda contaminado en todo caso.
+Inglesi e americani possono usarla solo sulla madrepatria nemica. ¦ The British and Americans can use it only on the enemy homeland. ¦ Ingleses y estadounidenses solo pueden usarla contra la metrópoli enemiga.
+Chi conquista un reattore ottiene metà delle scorte nemiche e due ricerche gratuite. ¦ Whoever captures a reactor gets half the enemy stockpile and two free research stages. ¦ Quien conquista un reactor obtiene la mitad de las reservas enemigas y dos investigaciones gratis.
+Chi conquista una capitale con laboratorio ne ottiene due per ogni fase completata dal nemico. ¦ Whoever captures a capital with a laboratory gets two for each stage the enemy has completed. ¦ Quien conquista una capital con laboratorio obtiene dos por cada fase completada por el enemigo.
+Negli scenari {0#} e {1#}, chi possiede miniera, impianto, reattore e ricerca completa conta una città chiave in più. ¦ In the {0} and {1} scenarios, whoever owns a mine, a plant, a reactor and complete research counts one extra key city. ¦ En los escenarios de {0} y {1}, quien posee mina, planta, reactor e investigación completa cuenta una ciudad clave más.
+chi è in guerra riceve risorse in più a ogni round. ¦ nations at war receive extra resources every round. ¦ quien está en guerra recibe recursos extra en cada ronda.
+Nello scenario del 1939 quelle dell’Asse sono dimezzate. ¦ In the 1939 scenario those of the Axis are halved. ¦ En el escenario de 1939, los del Eje se reducen a la mitad.
+Rendita di guerra ¦ War income ¦ Renta de guerra

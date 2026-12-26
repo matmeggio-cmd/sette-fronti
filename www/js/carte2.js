@@ -1,0 +1,179 @@
+// Carte nazionali degli altri teatri: Grande Guerra, Corea, Vietnam, Guerra fredda. Sei carte per nazione, coerenti con lo scenario.
+// Gli effetti comuni arrivano da carte.js (K); fx = effetto speciale già previsto dal motore; ia = come l'IA valuta la carta.
+import {freddo,SENT} from './regole.js';
+export default K=>{const {R,U,E,S,num,terra,mine,miei,costa,nemico,occupati,binari,dai,arriva,esposti,amico,rg,land,taglio,fiacca,calma,distendi,spedisci,affonda,colpisci,fabbrica,trappola}=K;
+const C={},P=(n,o)=>{for(const k in o)C[k]={n,...o[k]}},qui=l=>x=>l.includes(x.i);
+const att=(d,f=()=>1)=>({dd:d,f:x=>x.att&&!x.sea&&f(x)}),dif=(d,f=()=>1)=>({dd:d,f:x=>!x.att&&!x.sea&&f(x)}),mar=(d,f=()=>1)=>({dd:d,f:x=>x.sea&&f(x)});
+const con=(k,...t)=>x=>num(x.mio,...t)>=k,pochi=x=>terra(x.mio).length>0&&terra(x.mio).length<5,ally=x=>x.L.some(y=>y.n!==x.n),cielo=x=>x.en.some(y=>U[y.t].k==='A'),sbarco=x=>!!x.g.landed?.[x.i];
+const rin=(l,t,k)=>({ia:'presidio',mete:(g,n)=>(l||land()).filter(i=>mine(g,n,i)),do:(g,n,i)=>arriva(g,i,n,t,k)});
+const dono=v=>({do:(g,n)=>dai(g,n,v)}),medaglie={ia:'caminetto',do:K.medaglie};
+const sab=f=>binari((g,n)=>occupati(g,n,f)),mira=f=>({mir:1,mete:(g,n)=>occupati(g,n,i=>f(g,n,i))});
+const vicino=(d,...t)=>(g,n,i)=>K.portata(g,n,t,d).has(i);
+const DA={dife:'+3 dadi quando difendi un territorio insieme a un alleato.',art3:'+3 dadi quando attacchi con almeno 3 artiglierie.',pochi:'+3 dadi quando attacchi un territorio con non più di 4 tue unità di terra.',ally:'+3 dadi quando attacchi un territorio insieme a un alleato.',inf3:'+3 dadi quando difendi con almeno 3 fanterie.',art1:'+3 dadi quando difendi un territorio con almeno 1 artiglieria.',aer:'+3 dadi quando difendi un territorio attaccato anche dagli aerei.',cifra:'Scegli un tuo territorio: se viene attaccato, prima della battaglia accorrono fino a 3 tue unità di terra dai territori vicini.',esp:'1 fanteria nasce subito in ognuno dei tuoi 2 territori più esposti.',volo:'In questo round i tuoi aerei volano una regione più lontano.',fab:'Apri per sempre una fabbrica in un tuo territorio che non ce l’ha.',ris:'3 fanterie arrivano subito in un tuo territorio.',calma:'Perdi subito fino a 4 punti di stress.',med:'Ricevi subito 2 medaglie.',jet:'+3 dadi nelle battaglie di terra in cui hai almeno 1 caccia.',col:'Colpisci una fabbrica nemica entro 2 regioni da un tuo caccia o bombardiere: 1 danno, e il nemico perde 1 di ogni risorsa.',sfonda:'Dopo la tua prima conquista del round, i corazzati superstiti occupano anche un territorio vicino rimasto senza difensori.',mira:'chi lo difende lancia 2 dadi in meno, per questo round.',ferma:'le ferrovie si fermano e chi lo difende lancia 2 dadi in meno, per questo round.'};
+const pari=(d,f)=>({dd:d,f:x=>!x.sea&&f(x)}),cifra={fx:'cifra',ia:'cifra',mete:K.cifra,do:()=>''},insieme={d:DA.ally,...att(3,ally)},gemme={d:DA.esp,do:esposti};
+// ---------- Grande Guerra ----------
+P('WGE',{
+  aladestra:{t:'Ala destra',d:'+3 dadi quando attacchi il Belgio, la Piccardia o Verdun-Champagne.',...att(3,qui(['gbel','gpic','gver']))},
+  nube:{t:'Nube gialla',d:'Scegli un territorio nemico confinante con il tuo: '+DA.mira,...mira((g,n,i)=>R[i].adj.some(j=>mine(g,n,j)))},
+  assedio:{t:'Cannoni d’assedio',d:DA.art3,...att(3,con(3,'art'))},
+  sottomari:{t:'Guerra sotto i mari',d:'+3 dadi nelle battaglie navali in cui hai almeno 1 sommergibile.',...mar(3,con(1,'ss'))},
+  assalto:{t:'Truppe d’assalto',d:DA.pochi,...att(3,pochi)},
+  verso_est:{t:'Tradotte verso est',d:'Fino a 3 fanterie passano subito dalla Renania a un altro tuo territorio.',...spedisci('gren',(g,n,i)=>mine(g,n,i))}});
+P('WAU',{
+  mortai:{t:'Mortai boemi',d:'+3 dadi quando attacchi con almeno 2 artiglierie.',...att(3,con(2,'art'))},
+  danubio:{t:'Barche sul Danubio',d:'+4 dadi quando attacchi la Serbia, la Romania o la Bulgaria.',...att(4,qui(['gser','grou','gbul']))},
+  cime:{t:'Cacciatori delle cime',d:'+4 dadi quando difendi il Tirolo-Trentino o la Croazia-Bosnia.',...dif(4,qui(['gtir','gist']))},
+  undici:{t:'Undici lingue, un esercito',...gemme},
+  vienna:{t:'Riserve da Vienna',d:DA.ris,...rin(null,'inf',3)},
+  fratelli:{t:'Fratelli d’armi',...insieme}});
+P('WOT',{
+  stretti:{t:'Mine negli Stretti',d:'Affondi la nave nemica meno preziosa nel Mar Nero o nel Mare Egeo.',...affonda(['qner','qege'])},
+  scogliere:{t:'Scogliere e trincee',d:'+4 dadi quando difendi Costantinopoli o la Siria-Palestina.',...dif(4,qui(['gcos','gsir']))},
+  deserto:{t:'Colonna del deserto',d:'+3 dadi quando attacchi l’Egitto, la Siria-Palestina o la Mesopotamia.',...att(3,qui(['gegi','gsir','gmes']))},
+  baghdad:{t:'Ferrovia di Baghdad',d:'Fino a 3 fanterie passano subito da Costantinopoli a un tuo territorio in Asia.',...spedisci('gcos',(g,n,i)=>mine(g,n,i)&&['gana','garm','gsir','gmes'].includes(i))},
+  passi:{t:'Passi innevati',d:'+4 dadi quando combatti in Armenia ottomana o nel Caucaso.',...pari(4,qui(['garm','gcau']))},
+  duenavi:{t:'Le navi grigie',d:'1 incrociatore arriva subito nel Mar Nero o nel Mare Egeo, se non ci sono navi nemiche.',ia:'dono',mete:(g,n)=>['qner','qege'].filter(i=>!E.foes(g,i,n,'N')),do:(g,n,i)=>arriva(g,i,n,'cr',1)}});
+P('WFR',{
+  taxi:{t:'Taxi verso il fronte',d:'Fino a 3 fanterie passano subito da Parigi alla Piccardia, a Verdun-Champagne o al Belgio, se sono in mano all’Intesa.',...spedisci('gpar',(g,n,i)=>['gpic','gver','gbel'].includes(i)&&amico(g,n,i))},
+  viasacra:{t:'La Via Sacra',d:DA.cifra,...cifra},
+  settantacinque:{t:'Cannoni da 75',d:DA.art1,...dif(3,con(1,'art'))},
+  posto:{t:'Tenere a ogni costo',d:DA.inf3,...dif(3,con(3,'inf'))},
+  carrini:{t:'Carri leggeri',d:'1 carro d’assalto arriva subito a Parigi. Si gioca dal round 4.',se:(g,n)=>g.round>=4&&mine(g,n,'gpar'),ia:'dono',do:(g,n)=>arriva(g,'gpar',n,'arm',1)},
+  africani:{t:'Reggimenti d’Africa',d:'2 fanterie arrivano subito in Algeria-Tunisia o a Lione-Provenza.',...rin(['galg','glio'],'inf',2)}});
+P('WUK',{
+  mostri:{t:'Mostri d’acciaio',d:'+4 dadi quando attacchi con almeno 1 carro d’assalto.',...att(4,con(1,'arm'))},
+  blocco:{t:'Blocco navale',d:'Un nemico a tua scelta perde fino a 2 ferro e 2 provviste.',...taglio([0,2,2])},
+  volontari:{t:'Volontari per la patria',d:'3 fanterie arrivano subito a Londra o in Scozia-Inghilterra del Nord.',...rin(['glon','gsco'],'inf',3)},
+  stanza:{t:'Stanza dei codici',d:'+3 dadi in ogni tua battaglia navale.',...mar(3)},
+  oceani:{t:'Da oltre gli oceani',d:'2 fanterie arrivano subito in Egitto o in Irlanda.',...rin(['gegi','girl'],'inf',2)},
+  rivolta:{t:'Rivolta nel deserto',d:'Scegli un territorio nemico tra Siria-Palestina, Mesopotamia, Armenia ottomana e Anatolia: le ferrovie si fermano, chi lo difende perde 1 fanteria e lancia 2 dadi in meno, per questo round.',...sab(i=>['gsir','gmes','garm','gana'].includes(i)),do:K.razzia,ia:'trappola'}});
+P('WRU',{
+  fango:{t:'Fango e neve',d:'In questo round chi combatte contro di te nei territori russi lancia 2 dadi in meno.',fx:'inverno',dd:-2,f:x=>!x.sea&&R[x.i].w==='WRU'},
+  rullo:{t:'Rullo compressore',d:'+4 dadi quando attacchi con almeno 5 fanterie.',...att(4,con(5,'inf'))},
+  siberiani:{t:'Reggimenti siberiani',d:'3 fanterie arrivano subito a Mosca o nel Don-Kuban.',...rin(['gmos','gdon'],'inf',3)},
+  estate:{t:'Offensiva d’estate',d:'+3 dadi quando attacchi la Galizia, la Transilvania o l’Ungheria.',...att(3,qui(['ggal','gtra','gbud']))},
+  cosacchi:{t:'Cosacchi',d:'+3 dadi quando attacchi con almeno 1 squadrone di cavalleria.',...att(3,con(1,'mec'))},
+  ritirata:{t:'Lunga ritirata',d:'I territori russi che il nemico conquista in questo round non gli rendono nulla per 2 round.',fx:'bruciata',ia:'bruciata'}});
+P('WIT',{
+  arditi:{t:'Arditi',d:'+4 dadi quando chi attacca ha meno unità di terra di chi difende.',...att(4,x=>terra(x.mio).length>0&&terra(x.en).length>terra(x.L).length)},
+  ghiacciai:{t:'Guerra sui ghiacciai',d:'+4 dadi quando difendi il Tirolo-Trentino, il Veneto o Milano-Torino.',...dif(4,qui(['gtir','gven','gmil']))},
+  barchini:{t:'Motoscafi nella notte',d:'Affondi la nave nemica meno preziosa nel Mare Adriatico o nel Mar Ionio.',...affonda(['qadr','qion'])},
+  ragazzi:{t:'Ragazzi del ’99',d:'2 fanterie arrivano subito in un tuo territorio, e perdi fino a 2 punti di stress.',...rin(null,'inf',2),do:(g,n,i)=>{const N=g.nat[n];N.stress-=Math.min(2,N.stress);return arriva(g,i,n,'inf',2)}},
+  volantini:{t:'Volantini dal cielo',d:'Un nemico a tua scelta riceve 2 punti di stress.',...fiacca(2)},
+  muli:{t:'Cannoni a dorso di mulo',d:'+3 dadi quando combatti in Tirolo-Trentino, in Veneto o in Croazia-Bosnia con almeno 1 artiglieria.',...pari(3,x=>['gtir','gven','gist'].includes(x.i)&&con(1,'art')(x))}});
+// ---------- Vietnam ----------
+P('VNN',{
+  sentiero:{t:'Il sentiero di notte',d:'Fino a 3 fanterie passano subito da Dong Hoi a una regione del sentiero di Ho Chi Minh in mano al Nord.',...spedisci('vdhg',(g,n,i)=>SENT.includes(i)&&amico(g,n,i))},
+  missili:{t:'Missili terra-aria',d:DA.aer,...dif(3,cielo)},
+  capodanno:{t:'La notte di Capodanno',d:'+3 dadi quando attacchi una città chiave del Vietnam del Sud.',...att(3,x=>R[x.i].vc&&R[x.i].w==='VNS')},
+  biciclette:{t:'Biciclette cariche',d:'Ricevi subito 2 ferro e 2 provviste.',...dono([0,2,2])},
+  colline:{t:'Cannoni sulle colline',d:DA.art3,...att(3,con(3,'art'))},
+  piloti:{t:'Piloti del delta',d:'1 caccia arriva subito ad Hanoi o ad Haiphong.',...rin(['vhan','vhai'],'ftr',1)}});
+P('VNC',{
+  cunicoli:{t:'Sotto terra',d:DA.inf3,...dif(3,con(3,'inf'))},
+  trappole:{t:'Trappole nella giungla',d:'Un territorio nemico confinante con il tuo perde 1 fanteria. Deve averne almeno 2.',...trappola},
+  ponti:{t:'Ponti di notte',d:'Scegli un territorio nemico del Vietnam del Sud: '+DA.ferma,...sab(i=>R[i].w==='VNS')},
+  villaggi:{t:'Villaggi amici',...gemme},
+  riso:{t:'Riso nascosto',d:'Ricevi subito 1 ferro e 3 provviste.',...dono([0,1,3])},
+  mordi:{t:'Mordi e fuggi',d:DA.pochi,...att(3,pochi)}});
+P('VNA',{
+  cavalieri:{t:'Cavalieri del cielo',d:'+3 dadi quando attacchi con almeno 1 squadra in elicottero.',...att(3,con(1,'par'))},
+  pioggia:{t:'Tuono da alta quota',d:'Scegli un territorio nemico entro 2 regioni da un tuo bombardiere: '+DA.mira,...mira(vicino(2,'bmb'))},
+  costa:{t:'Tiro dal mare',d:'+3 dadi nelle battaglie di terra accanto a un mare con tue navi.',...pari(3,x=>R[x.i].adj.some(j=>R[j].sea&&E.cnt(E.units(x.g,j,x.n),'N')))},
+  spettacolo:{t:'Spettacolo al fronte',d:DA.calma,...calma(4)},
+  ascolto:{t:'Radio in ascolto',d:DA.cifra,...cifra},
+  piste:{t:'Piste nella giungla',d:DA.volo,volo:()=>1}});
+P('VNS',{
+  guardie:{t:'Guardie di villaggio',d:'+4 dadi quando difendi un territorio e le tue unità di terra sono solo fanterie.',...dif(4,x=>con(1,'inf')(x)&&terra(x.mio).length===num(x.mio,'inf'))},
+  motovedette:{t:'Motovedette sui fiumi',d:'+4 dadi quando difendi Saigon o il Delta del Mekong.',...dif(4,qui(['vsai','vmek']))},
+  berretti:{t:'Berretti rossi',d:'2 squadre in elicottero arrivano subito a Saigon.',...rin(['vsai'],'par',2)},
+  porti:{t:'Porti pieni',d:'Ricevi subito 2 petrolio, 2 ferro e 2 provviste.',...dono([2,2,2])},
+  risaie:{t:'Blindati nelle risaie',d:'+3 dadi quando attacchi con almeno 1 carro armato o reparto su M113.',...att(3,con(1,'arm','mec'))},
+  fianco:{t:'Fianco a fianco',d:DA.dife,...dif(3,ally)}});
+P('VNK',{
+  maninude:{t:'A mani nude',d:'+3 dadi nelle battaglie di terra in cui hai almeno 3 fanterie.',...pari(3,con(3,'inf'))},
+  base:{t:'Base delle tigri',d:DA.art1,...dif(3,con(1,'art'))},
+  pattuglia:{t:'Pattuglia notturna',d:'Chi attacca un territorio dove hai almeno 2 fanterie lancia 2 dadi in meno.',...dif(-2,con(2,'inf'))},
+  porto:{t:'Cambio al fronte',d:'2 fanterie arrivano subito in un tuo territorio.',...rin(null,'inf',2)},
+  draghi:{t:'Draghi blu',d:'2 marines arrivano subito a Qui Nhon o a Cam Ranh.',...rin(['vqui','vcam'],'mar',2)},
+  paga:{t:'Contratti oltremare',d:'Ricevi subito 2 petrolio, 2 ferro e 1 provvista.',...dono([2,2,1])}});
+// ---------- Corea ----------
+P('KRN',{
+  colonna:{t:'Colonna di carri',d:'+4 dadi quando attacchi con almeno 2 corazzati.',...att(4,con(2,'arm'))},
+  tregiorni:{t:'In tre giorni',d:DA.sfonda,fx:'sfonda',ia:'sfonda'},
+  infiltrati:{t:'Infiltrati dietro le linee',d:'Scegli un territorio nemico della Corea del Sud: '+DA.ferma,...sab(i=>R[i].w==='KRS')},
+  granito:{t:'Sotto le colline',d:DA.inf3,...dif(3,con(3,'inf'))},
+  sottoterra:{t:'Fabbrica sotto la montagna',d:DA.fab,...fabbrica},
+  mineporto:{t:'Mine nel porto',d:'Affondi la nave nemica meno preziosa nel Mare di Hungnam, nel Mar Giallo o nel Mare di Inchon.',...affonda(['kjan','kgia','kinc'])}});
+P('KRC',{
+  oltreyalu:{t:'Oltre lo Yalu',d:'3 fanterie arrivano subito a Shenyang o a Jilin.',...rin(['kant','kjil'],'inf',3)},
+  trombe:{t:'Trombe nella notte',d:'+4 dadi quando attacchi con almeno 4 fanterie.',...att(4,con(4,'inf'))},
+  sottozero:{t:'Trenta sotto zero',d:'In questo round chi combatte contro di te nelle regioni del Nord lancia 2 dadi in meno.',fx:'inverno',dd:-2,f:x=>!x.sea&&freddo(x.i)&&R[x.i].w!=='KRS'},
+  marcianotte:{t:'Marcia senza luci',d:DA.cifra,...cifra},
+  vicolo:{t:'Il vicolo dei caccia',d:'+4 dadi nelle battaglie di terra contro aerei nemici in cui hai almeno 1 caccia.',...pari(4,x=>con(1,'ftr')(x)&&cielo(x))},
+  raccolto:{t:'Raccolto per il fronte',d:'Ricevi subito 2 ferro e 3 provviste.',...dono([0,2,3])}});
+P('KRS',{
+  pontisaltati:{t:'Ponti fatti saltare',d:'I territori sudcoreani che il nemico conquista in questo round non gli rendono nulla per 2 round.',fx:'bruciata',ia:'bruciata'},
+  studenti:{t:'Studenti volontari',...gemme},
+  busan:{t:'Navi per Busan',d:'2 fanterie arrivano subito a Busan.',...rin(['kpus'],'inf',2)},
+  guide:{t:'Guide del posto',...insieme},
+  isole:{t:'Partigiani delle isole',d:'Scegli un territorio nemico della Corea del Nord: '+DA.ferma,...sab(i=>R[i].w==='KRN')},
+  gerle:{t:'Portatori di montagna',d:'Ricevi subito 2 ferro e 2 provviste.',...dono([0,2,2])}});
+P('KRA',{
+  marea:{t:'Alta marea',d:'+3 dadi in ogni tuo sbarco.',...att(3,sbarco)},
+  riparati:{t:'Riparati in Giappone',d:'1 corazzato arriva subito a Kyushu o a Busan, se è in mano alle Nazioni Unite.',ia:'presidio',mete:(g,n)=>['kkyu','kpus'].filter(i=>amico(g,n,i)),do:(g,n,i)=>arriva(g,i,n,'arm',1)},
+  ali:{t:'Ali a freccia',d:DA.jet,...pari(3,con(1,'ftr','cf'))},
+  ospedale:{t:'Ospedale da campo',d:DA.calma,...calma(4)},
+  vagoni:{t:'Vagoni volanti',d:'Un alleato a tua scelta riceve 1 petrolio, 2 ferro e 1 provvista.',...K.aiuti([1,2,1])},
+  centrali:{t:'Bersagli sullo Yalu',d:DA.col,...colpisci}});
+P('KRB',{
+  baschi:{t:'Incursione dal mare',d:DA.pochi,...att(3,pochi)},
+  leggera:{t:'Portaerei leggera',d:'Scegli un territorio nemico affacciato su un mare con tue navi: '+DA.mira,...mira((g,n,i)=>R[i].adj.some(j=>R[j].sea&&E.cnt(E.units(g,j,n),'N')))},
+  collina:{t:'La collina non cade',d:DA.dife,...dif(3,ally)},
+  continenti:{t:'Da cinque continenti',d:'2 fanterie arrivano subito a Kure o a Busan, se è in mano alle Nazioni Unite.',ia:'presidio',mete:(g,n)=>['kkur','kpus'].filter(i=>amico(g,n,i)),do:(g,n,i)=>arriva(g,i,n,'inf',2)},
+  bloccocosta:{t:'Blocco della costa',d:'Un nemico a tua scelta perde fino a 2 petrolio e 2 provviste.',...taglio([2,0,2])},
+  te:{t:'Tè in trincea',d:DA.med,...medaglie}});
+// ---------- Guerra fredda ----------
+P('CUS',{
+  telefono:{t:'Telefono rosso',d:'L’allarme atomico risale subito di 1.',...distendi},
+  foto:{t:'Fotografie dal cielo',d:'Scegli un territorio nemico entro 2 regioni da un tuo aereo: '+DA.mira,...mira(vicino(2,'ftr','bmb','tac'))},
+  ponteaereo:{t:'Ponte aereo su Berlino',d:'2 fanterie arrivano subito in Germania Ovest.',...rin(['fbdr'],'inf',2)},
+  gruppo:{t:'Portaerei a tutta forza',d:'In questo round le tue navi che viaggiano con una portaerei si spostano di 3 mari, se la rotta è libera.',navi:1},
+  luna:{t:'Obiettivo Luna',d:DA.med,...medaglie},
+  scudoradar:{t:'Scudo radar',d:DA.aer,...dif(3,cielo)}});
+P('CUK',{
+  agente:{t:'Agente doppio',d:'Un nemico a tua scelta perde fino a 1 petrolio, 1 ferro e 2 provviste.',...taglio([1,1,2])},
+  caccia_ss:{t:'Caccia al sottomarino',d:'+3 dadi in ogni tua battaglia navale.',...mar(3)},
+  speciali:{t:'Reparti speciali',d:DA.pochi,...att(3,pochi)},
+  basioltre:{t:'Basi in capo al mondo',d:DA.volo,volo:()=>1},
+  verticale:{t:'Decollo verticale',d:'+4 dadi quando attacchi un territorio affacciato sul mare con almeno 1 caccia.',...att(4,x=>con(1,'ftr','cf')(x)&&costa(x.i))},
+  petroliere:{t:'Rotta delle petroliere',d:'Ricevi subito 3 petrolio e 1 ferro. Serve almeno un territorio alleato tra Libia, Iran e Medio Oriente.',se:(g,n)=>['flib','fira','fmeo'].some(i=>amico(g,n,i)&&!E.embattled(g,i)),...dono([3,1,0])}});
+P('CFR',{
+  autonoma:{t:'Fare da soli',d:'+4 dadi quando difendi la Francia-Benelux o l’Italia.',...dif(4,qui(['ffra','fita']))},
+  legionari:{t:'Legionari',d:'2 fanterie arrivano subito in un tuo territorio.',...rin(null,'inf',2)},
+  veloci:{t:'Carri veloci',d:DA.sfonda,fx:'sfonda',ia:'sfonda'},
+  tunnel:{t:'Il tunnel sotto le Alpi',d:DA.cifra,...cifra},
+  boom:{t:'Boom economico',d:'Ricevi subito 1 petrolio, 3 ferro e 2 provviste.',...dono([1,3,2])},
+  delta:{t:'Caccia ad ala a delta',d:DA.jet,...pari(3,con(1,'ftr','cf'))}});
+P('CSU',{
+  grandefreddo:{t:'Il grande freddo',d:'In questo round chi combatte contro di te nelle regioni sovietiche più fredde lancia 2 dadi in meno.',fx:'inverno',dd:-2,f:x=>!x.sea&&freddo(x.i)},
+  cuba:{t:'Navi per Cuba',d:'2 fanterie arrivano subito a Cuba.',...rin(['fcub'],'inf',2)},
+  millecarri:{t:'Mille carri',d:'+3 dadi quando attacchi con almeno 3 carri armati.',...att(3,con(3,'arm'))},
+  cosmo:{t:'Primi nel cosmo',d:'Ricevi subito 1 medaglia, e ogni nemico riceve 1 punto di stress.',ia:'dono',do:(g,n)=>{g.nat[n].medals++;for(const m of K.rivali(g,n))g.nat[m].stress++;return'Una medaglia in più, e il mondo guarda in alto: 1 punto di stress a ogni nemico.'}},
+  vertice:{t:'Vertice a sorpresa',d:'Perdi subito fino a 3 punti di stress, e ogni tuo alleato ne perde 1.',...calma(3),do:(g,n)=>{const t=calma(3).do(g,n);for(const m of g.order)if(m!==n&&g.nat[m].alive&&E.side(m)===E.side(n)&&g.nat[m].stress>0)g.nat[m].stress--;return t}},
+  ghiacci:{t:'Sotto i ghiacci',d:'+3 dadi nelle battaglie navali in cui hai almeno 1 sottomarino.',...mar(3,con(1,'ss'))}});
+P('CPW',{
+  muro:{t:'Un muro in una notte',d:'+4 dadi quando difendi la Germania Est, la Polonia o la Cecoslovacchia-Ungheria.',...dif(4,qui(['fddr','fpol','fcec']))},
+  manovre:{t:'Grandi manovre',...insieme},
+  ufficio:{t:'Spie in ufficio',d:'Scegli un territorio nemico in Europa: '+DA.ferma,...sab(i=>['fbdr','ffra','fita','fnor','fgre','fspa'].includes(i))},
+  cartoline:{t:'Cartoline di leva',...gemme},
+  acciaio:{t:'Acciaio fraterno',d:'Ricevi subito 1 petrolio, 3 ferro e 1 provvista.',...dono([1,3,1])},
+  guado:{t:'Carri al guado',d:'+3 dadi quando attacchi con almeno 1 carro armato o reparto di fanteria corazzata.',...att(3,con(1,'arm','mec'))}});
+P('CCN',{
+  grandemarcia:{t:'Marcia di mille villaggi',d:'Fino a 3 fanterie passano subito da Pechino a un altro tuo territorio.',...spedisci('fcin',(g,n,i)=>mine(g,n,i))},
+  milizia:{t:'Milizia popolare',d:'+4 dadi quando difendi un territorio cinese con almeno 4 fanterie.',...dif(4,x=>R[x.i].w==='CCN'&&con(4,'inf')(x))},
+  altaquota:{t:'Il tetto del mondo',d:'+4 dadi quando difendi lo Xinjiang-Tibet o il Sichuan-Yunnan.',...dif(4,qui(['fxin','fsic']))},
+  massa:{t:'Avanzata di massa',d:'+4 dadi quando attacchi con almeno 5 fanterie.',...att(4,con(5,'inf'))},
+  forni:{t:'Forni nei cortili',d:'Ricevi subito 3 ferro e 1 provvista.',...dono([0,3,1])},
+  pista:{t:'Pista nella giungla',d:'Scegli un territorio nemico tra Thailandia-Indocina, Corea del Sud e Birmania: '+DA.ferma,...sab(i=>['fsia','fsko','fbir'].includes(i))}});
+return C};

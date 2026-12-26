@@ -1,0 +1,4 @@
+// Piccolo server di www/ per gli strumenti che disegnano nel browser
+import {createServer} from 'node:http';import {readFile} from 'node:fs/promises';
+const root=new URL('../www/',import.meta.url).pathname,mt={html:'text/html',js:'text/javascript',css:'text/css'};
+export async function servi(){const s=createServer(async(q,r)=>{if(q.url==='/vuota'){r.setHeader('content-type','text/html');return r.end('<!DOCTYPE html><link rel=stylesheet href=style.css><body>')}try{const f=new URL(q.url,'http://x').pathname.slice(1)||'index.html';const d=await readFile(root+f);r.setHeader('content-type',mt[f.split('.').pop()]||'application/octet-stream');r.end(d)}catch{r.statusCode=404;r.end()}}).listen(0);await new Promise(r=>s.once('listening',r));return{url:`http://localhost:${s.address().port}/`,chiudi:()=>s.close()}}

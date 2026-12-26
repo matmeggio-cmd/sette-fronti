@@ -1,0 +1,2286 @@
++0 petrolio
++1 unità a round
++10 ferro
++10 provviste
++11 provviste
++12 petrolio
++13 ferro
+, acqua pesante
+, bombe pronte
+0 di 1, ogni nazione ne ha poche; servono 4 colpi per affondarle
+0 di 10, più forti della fanteria in attacco e in difesa
+0 di 2, 3 dadi in più se hanno con sé 4 unità di terra della stessa nazione
+0 di 2, ogni nazione ne ha poche; servono 4 colpi per affondarle
+0 di 3, 3 dadi in più se hanno con sé 4 unità di terra della stessa nazione
+0 di 6, più forti della fanteria in attacco e in difesa
+0 di 9, costano poco e scovano i sommergibili
+0 di 9, in difesa, 1 dado in più contro i corazzati
+1 dadi da lanciare
+1 di 8 unità
+1 ferro
+1 petrolio
+1 provvista
+1. Economia
+10 dadi da lanciare
+1 bombardiere da Shanghai-Canton. Tocca un territorio evidenziato, oppure usa il campo consigliato.
+2 dadi in più quando sbarcano
+2 ferro
+2 petrolio
+2 provviste
+2. Pianificazione
+3 di 8 unità
+3 provviste
+3. Movimento
+4. Combattimento
+5 risorse qualsiasi per 1 medaglia. Ne hai 0
+5 risorse qualsiasi per 1 medaglia. Ne hai 1
+5. Schieramento
+6 round
+6. Morale
+7. Produzione
+: +1 dado ai bombardieri.
+: +1 dado ai caccia.
+: +1 dado ai corazzati.
+: +1 dado ai sommergibili.
+: +1 dado all’artiglieria.
+: +2 petrolio a round.
+: 1 unità in più per ogni fabbrica.
+: 2 dadi in più quando sbarcano.
+: 3 dadi in più se hanno con sé 4 unità di terra della stessa nazione.
+: 8 fanterie, 5 unità di terra uguali o 3 aerei uguali costruiti nello stesso round ne danno un’altra gratuita.
+: Giappone e Stati Uniti ricevono navi gratuite per quattro round.
+: al primo sbarco in Gran Bretagna o Giappone i difensori hanno fino a 5 dadi in più.
+: attiva, collega 10 territori
+: attiva, collega 11 territori
+: attiva, collega un altro territorio
+: chi combatte contro i sovietici nei loro territori lancia 3 dadi in meno.
+: chi è in guerra riceve risorse in più a ogni round. Nello scenario del 1939 quelle dell’Asse sono dimezzate.
+: collasso economico: nessuna nuova risorsa.
+: costa 2 risorse e fa costruire 1 unità in più a round.
+: costa 2 risorse e resiste ai bombardamenti strategici, ma non all’atomica.
+: costano poco e scovano i sommergibili.
+: costruisce fino a 1 unità a round
+: costruisce fino a 2 unità a round
+: diserzioni di massa: perdi tante unità quanto è lo stress.
+: disordini civili: paghi 3 risorse a ogni round.
+: elimina 1 artiglieria
+: elimina 1 artiglieria e 1 corazzato
+: elimina 1 artiglieria, 1 meccanizzato e 1 reparto scelto
+: elimina 1 bombardiere
+: elimina 1 caccia
+: elimina 1 caccia imbarcato
+: elimina 1 corazzato e 1 caccia
+: elimina 1 fanteria
+: elimina 1 fanteria e 1 artiglieria
+: elimina 1 fanteria e 1 caccia
+: elimina 1 fanteria, 1 colpo non letale
+: elimina 1 fanteria, 1 artiglieria, 1 reparto scelto e 5 corazzati
+: elimina 1 reparto scelto e 1 caccia
+: elimina 1 sommergibile, 1 colpo non letale
+: elimina 2 fanterie, 1 artiglieria e 1 reparto di paracadutisti
+: elimina 3 corazzati
+: elimina 3 fanterie
+: elimina 3 fanterie e 1 artiglieria
+: elimina 3 fanterie, 1 artiglieria e 1 corazzato
+: elimina 3 fanterie, 1 artiglieria, 1 corazzato e 1 caccia
+: elimina 3 fanterie, 2 colpi non letali
+: elimina 5 fanterie
+: elimina 6 fanterie, 2 artiglierie e 1 corazzato
+: eliminano 1 bombardiere e 1 caccia, 2 colpi non letali
+: eliminano 1 caccia, 1 colpo non letale
+: eliminano 1 corazzato, 1 colpo non letale
+: ferma finché non ripari i danni delle bombe
+: ferma: morale in zona gialla
+: ferma: si combatte nel territorio
+: ferrovie e porti fuori uso: niente scambi via mare.
+: gli aerei possono muoversi di una sola regione.
+: i più efficaci contro terra e navi.
+: il bombardiere è stato abbattuto, la bomba è perduta
+: il dado a 12 facce ha 4 gialle (fanteria, sommergibili), 3 blu (artiglieria, incrociatori), 2 verdi (corazzati, caccia, portaerei), 1 rossa (bombardieri, corazzate), 1 nera (jolly) e 1 bianca (elimina un’unità già danneggiata). La postura che scegli decide quanti dadi lanci. Chi schiera più tipi di unità di superficie annulla le facce nere e bianche del nemico.
+: il paese regge: nessuna penalità.
+: impediscono ai sommergibili di immergersi.
+: in difesa, 1 dado in più contro i corazzati.
+: isola senza ferrovia
+: la nazione più provata riceve 2 medaglie.
+: le ferrovie di un territorio occupato sono fuori uso per questo round.
+: lenti, ma quasi inarrestabili.
+: nessun territorio amico collegato
+: nessuna incursione sui convogli in questo round.
+: nessuna unità eliminata
+: non si muovono, ma sono molto forti in difesa.
+: ogni nazione ne ha poche; servono 4 colpi per affondarle.
+: ogni nazione perde 1 provvista.
+: ogni nazione riceve 2 petrolio, tranne la Cina.
+: ogni unità colpisce con un tiro pari o inferiore al suo valore.
+: percorrono 2 territori, se il primo è amico.
+: più forti della fanteria in attacco e in difesa.
+: rifornimenti interrotti: 3 ordini in meno.
+: si lanciano fino a 2 regioni di distanza, con 1 dado in più.
+: tre o più sommergibili tedeschi insieme valgono +3 dadi.
+: una volta a partita l’URSS arruola fino a 6 fanterie a Mosca, al costo di 1 provvista ciascuna.
+A Leningrado, attivo dal prossimo round
+A Leningrado, attivo tra 2 round
+A ogni round accade qualcosa, annunciato con un round di anticipo.
+A piedi o attacco
+Aerei e navi si spostano di 2 regioni. Le truppe si imbarcano in un round e sbarcano in quello dopo: senza scorta, i trasporti attaccati affondano.
+Affitti e prestiti: se il Mare di Barents è libero da nemici, l’URSS riceve 1 petrolio, 1 ferro e 1 provvista.
+Affronta
+Africa occidentale in mano tedesca
+Africa occidentale: territorio sguarnito. Conquista della Germania
+Africa orientale: territorio sguarnito. Conquista dell’Unione Sovietica
+Aggiungi un messaggio
+Aiutatemi a difendere Pechino!
+Aiutatemi a difendere Stalingrado-Caucaso!
+Aiutatemi a difendere gli USA centrali!
+Aiutatemi a difendere la Birmania!
+Aiutatemi a difendere la Francia!
+Aiutatemi a difendere la Germania!
+Aiutatemi a difendere la Malesia-Singapore!
+Aiutatemi a difendere la Polonia-Ungheria!
+Aiutatemi a difendere le Isole Marshall!
+Aiutatemi a difendere lo Xinjiang-Tibet!
+Aiutatemi a difendere l’Algeria-Marocco!
+Aiutatemi a difendere l’Estremo Oriente sovietico!
+Al comando
+Alla testa dell’Afrikakorps si guadagnò il soprannome di «Volpe del deserto». Nel giugno 1942 prese Tobruk e fu promosso feldmaresciallo.
+Alleati +2 dadi: non un passo indietro
+Alleati tirano
+Alleati, attacco
+Alleati, difesa
+Alleati: da 2 a
+Ambiente
+Ammiraglio, Giappone
+Ancora nessun messaggio. Puoi chiedere un attacco o aiuto in difesa, oppure mostrare i tuoi ordini. Gli alleati guidati dall’IA rispondono e, se possono, cambiano piano.
+Annulla
+Antiaerea 0 / Terrestre 2
+Antiaerea 0 / Terrestre 3
+Approcci occidentali: battaglia navale
+Approcci occidentali: incursione sui convogli, Inghilterra −1 ferro, Inghilterra −1 ferro
+Apri una partita in locale
+Arancione
+Aria
+Aria 0 / Suolo 2
+Aria 0 / Suolo 3
+Aria/Suolo 0 / Strategica 1
+Aria/Suolo 1 / Strategica 0
+Arruola
+Artiglieria a razzo
+Asia Centrale: battaglia terrestre
+Aspetta qualche secondo prima di scrivere ancora
+Aspetto e suoni
+Asse (sommergibili a sorpresa)
+Asse +3 dadi: quartier generale
+Asse -3 dadi: inverno
+Asse tira
+Asse, attacco
+Asse, difesa
+Asse: da 1 a
+Asse: due tra Londra, Mosca e Washington. Alleati: Berlino e Tokyo.
+Asse: vince con 8 città chiave, oppure se ne ha almeno 4 dopo 10 round. Altrimenti la vittoria va all’altra parte (Alleati).
+Assembla
+Atlantico centrale → Mediterraneo occidentale, 2 unità
+Atlantico del Nord: battaglia navale
+Atlantico libero da navi nemiche
+Attacchiamo insieme Leningrado!
+Attacchiamo insieme Pechino!
+Attacchiamo insieme gli USA orientali!
+Attacchiamo insieme il Madagascar!
+Attacchiamo insieme la Bielorussia-Baltici!
+Attacchiamo insieme la Cina meridionale!
+Attacchiamo insieme la Mongolia!
+Attacchiamo insieme la Nuova Guinea!
+Attacchiamo insieme le Hawaii!
+Attacchiamo insieme le Indie orientali!
+Attacchiamo insieme lo Xinjiang-Tibet!
+Attacchiamo insieme l’Argentina-Ande!
+Attacchiamo insieme l’Italia!
+Attacco
+Attacco Chongqing dalla Cina meridionale con 5 unità. Puoi aiutarmi?
+Attacco Leningrado dalla Bielorussia-Baltici con 8 unità. Puoi aiutarmi?
+Attacco Pechino dalla Manciuria con 8 unità. Puoi aiutarmi?
+Attacco Shanghai-Canton da Chongqing con 4 unità. Puoi aiutarmi?
+Attacco Shanghai-Canton da Chongqing con 8 unità. Puoi aiutarmi?
+Attacco Shanghai-Canton da Pechino con 5 unità. Puoi aiutarmi?
+Attacco Shanghai-Canton da Pechino con 8 unità. Puoi aiutarmi?
+Attacco gli Urali dal Mare di Barents con 4 unità. Puoi aiutarmi?
+Attacco i Balcani dalla Germania con 5 unità. Puoi aiutarmi?
+Attacco la Birmania dall’India con 6 unità. Puoi aiutarmi?
+Attacco la Cina meridionale dallo Xinjiang-Tibet con 6 unità. Puoi aiutarmi?
+Attacco la Cina meridionale dall’India con 5 unità. Puoi aiutarmi?
+Attacco la Francia dall’Italia con 6 unità. Puoi aiutarmi?
+Attacco la Germania dalla Polonia-Ungheria con 8 unità. Puoi aiutarmi?
+Attacco la Norvegia-Danimarca dal Mare del Nord con 4 unità. Puoi aiutarmi?
+Attacco lo Xinjiang-Tibet dall’India con 6 unità. Puoi aiutarmi?
+Attacco l’Estremo Oriente sovietico dal Pacifico giapponese con 6 unità. Puoi aiutarmi?
+Attacco l’India dall’Iran con 8 unità. Puoi aiutarmi?
+Attacco l’Iran da Stalingrado-Caucaso con 6 unità. Puoi aiutarmi?
+Attacco l’Italia dalla Germania con 8 unità. Puoi aiutarmi?
+Attacco richiesto
+Atterra in Cina meridionale
+Audio
+Avanti
+Balcani in mano inglese
+Balcani in mano sovietica
+Balcani: battaglia terrestre. Conquista dell’Inghilterra
+Balcani: battaglia terrestre. Conquista dell’Unione Sovietica
+Balcani: territorio sguarnito. Conquista dell’Unione Sovietica
+Bandiera americana su Shanghai
+Bandiera cinese su Calcutta
+Bandiera inglese su Shanghai
+Bandiera sovietica su Berlino
+Bandiera sovietica su Calcutta
+Bandiera sovietica su Parigi
+Bandiera sovietica su Roma
+Bandiera tedesca su Leningrado
+Battaglia navale
+Battaglia terrestre
+Beni civili
+Bernard Montgomery
+Bianca
+Birmania in mano inglese
+Birmania in mano sovietica
+Birmania: territorio sguarnito. Conquista dell’Unione Sovietica
+Blocco orientale (sommergibili a sorpresa)
+Blocco orientale +2 dadi: non un passo indietro
+Blocco orientale +3 dadi: quartier generale
+Blocco orientale tira
+Blocco orientale, attacco
+Blocco orientale, difesa
+Blocco orientale: da 3 a
+Blocco orientale: vince con 8 città chiave, oppure se ne ha almeno 7 dopo 8 round. Altrimenti la vittoria va all’altra parte (Occidente).
+Blu
+Bomba atomica
+Bombardieri pesanti
+Branchi di U-Boot: ogni sommergibile lancia due dadi contro i convogli.
+Branco di lupi
+Caccia a reazione
+Cade Chongqing
+Canale di Panama: per passare serve il controllo del Messico-Caraibi
+Canale di Suez: per passare serve il controllo dell’Egitto
+Cantieri del Pacifico
+Capitali
+Carburante sintetico
+Che piano hai per questo round?
+Che piano hai?
+Chi combatte contro i sovietici nei loro territori lancia 3 dadi in meno.
+Chi conquista un reattore ottiene metà delle scorte nemiche e due ricerche gratuite. Chi conquista una capitale con laboratorio ne ottiene due per ogni fase completata dal nemico.
+Chi controlla cosa e dove sono le unità
+Chiedi difesa
+Chiedi un attacco
+Chiudi
+Chongqing: 0 di 3
+Cina meridionale di nuovo in mano cinese
+Cina meridionale in mano inglese
+Cina meridionale: 0 di 2
+Cina meridionale: battaglia terrestre. Conquista della Cina
+Cina meridionale: battaglia terrestre. Conquista dell’Inghilterra
+Cina meridionale: battaglia terrestre. Conquista dell’Unione Sovietica
+Cina, Li Zongren. Tocca per cambiare nome
+Cina: 1 artiglieria e 2 fanterie → India
+Cina: 1 artiglieria e 4 fanterie → Shanghai-Canton
+Cina: 1 artiglieria e 5 fanterie → Chongqing
+Cina: 1 artiglieria e 5 fanterie → Xinjiang-Tibet
+Cina: 2 artiglierie e 3 fanterie → Cina meridionale
+Cina: 2 fanterie → Chongqing
+Cina: 6 fanterie → Cina meridionale
+Cina: Attacco Shanghai-Canton da Pechino con 5 unità. Puoi aiutarmi?
+Cina: Attacco la Cina meridionale dallo Xinjiang-Tibet con 6 unità. Puoi aiutarmi?
+Cina: Gli ordini di questo round sono partiti. Ne parliamo al prossimo.
+Cina: morale
+Cina: ordine Chongqing → Balcani annullato (percorso interrotto).
+Cina: ordine Manciuria → Chongqing annullato (percorso interrotto).
+Cina: ordine Pechino → Balcani annullato (percorso interrotto).
+Cina: produzione
+Cina: vantaggi
+Cina: zona blu
+Cina: zona gialla
+Cina: è il tuo turno di muovere
+Città
+Città chiave
+Città chiave e capitali, con chi le controlla
+Collaudo
+Comandante supremo degli Alleati in Europa, guidò lo sbarco in Normandia del 6 giugno 1944. Nel 1953 divenne presidente degli Stati Uniti.
+Comandava la Flotta Combinata e ideò l’attacco a Pearl Harbor. Morì nell’aprile del 1943, quando gli americani abbatterono il suo aereo.
+Comandò il corpo di spedizione italiano in Russia. Nel 1943 guidò la Prima Armata in Tunisia, fino alla resa di maggio.
+Combatti
+Combattimento
+Come si gioca
+Compra
+Conferma
+Conferma ordini
+Congo-Angola in mano tedesca
+Congo-Angola: territorio sguarnito. Conquista della Germania
+Conosci e rinomina i comandanti
+Consultazioni
+Consultazioni con gli alleati
+Consuma 3 uranio e 3 acqua pesante
+Continua
+Continua: Fronte orientale, round 1
+Continua: Guerra fredda 1946, round 2
+Continua: Guerra fredda 1946, round 3
+Continua: Primavera 1942, round 2
+Continua: Settembre 1939, round 1
+Convogli: Australia orientale (1 ferro, 2 provviste)
+Convogli: Brasile (1 ferro, 1 provviste)
+Convogli: Canada orientale (1 ferro, 2 provviste)
+Convogli: Giappone (2 ferro, 2 provviste)
+Convogli: Gran Bretagna (2 ferro, 2 provviste)
+Convogli: India (1 ferro, 2 provviste)
+Convogli: Indie orientali (4 petrolio)
+Convogli: Indocina-Siam (2 provviste)
+Convogli: Iran (2 petrolio); Medio Oriente (2 petrolio)
+Convogli: Italia (1 ferro, 2 provviste)
+Convogli: Leningrado (1 ferro, 1 provviste)
+Convogli: Manciuria (2 ferro, 1 provviste)
+Convogli: Norvegia-Danimarca (2 ferro)
+Convogli: Shanghai-Canton (1 ferro, 2 provviste)
+Convogli: Sudafrica (2 ferro)
+Convogli: USA centrali (2 petrolio, 1 provviste)
+Convogli: USA occidentali (2 petrolio, 1 ferro)
+Convogli: USA orientali (2 ferro, 2 provviste)
+Coordina gli attacchi, difende le capitali e sfrutta gli eventi annunciati.
+Corazze inclinate
+Coscrizione
+Coscrizione: nei round pari, 1 fanteria gratuita a Mosca.
+Costa 9 ferro. Danni: 1, ne ripari 1
+Costa Est USA → Atlantico iberico, 2 unità
+Costo: Artiglieria: 2 ferro, 1 provvista. Tocca per i dettagli
+Costo: Bombardieri tattici: 2 petrolio, 2 ferro, 1 provvista. Tocca per i dettagli
+Costo: Bombardieri: 2 petrolio, 2 ferro, 1 provvista. Tocca per i dettagli
+Costo: Bunker: 3 ferro, 1 provvista. Tocca per i dettagli
+Costo: Caccia
+Costo: Caccia: 2 petrolio, 1 ferro, 1 provvista. Tocca per i dettagli
+Costo: Cacciacarri
+Costo: Cacciacarri: 1 petrolio, 2 ferro, 1 provvista. Tocca per i dettagli
+Costo: Cacciatorpediniere: 1 petrolio, 2 ferro, 1 provvista. Tocca per i dettagli
+Costo: Carri pesanti
+Costo: Carri pesanti: 2 petrolio, 3 ferro, 1 provvista. Tocca per i dettagli
+Costo: Corazzate
+Costo: Corazzate: 3 petrolio, 4 ferro, 3 provviste. Tocca per i dettagli
+Costo: Corazzati: 1 petrolio, 2 ferro, 1 provvista. Tocca per i dettagli
+Costo: Corvette
+Costo: Corvette: 1 petrolio, 1 ferro, 1 provvista. Tocca per i dettagli
+Costo: Fanteria
+Costo: Fanteria: 2 provviste. Tocca per i dettagli
+Costo: Incrociatori: 2 petrolio, 3 ferro, 2 provviste. Tocca per i dettagli
+Costo: Marines
+Costo: Marines: 1 ferro, 2 provviste. Tocca per i dettagli
+Costo: Meccanizzati: 1 petrolio, 1 ferro, 2 provviste. Tocca per i dettagli
+Costo: Paracadutisti: 1 petrolio, 2 provviste. Tocca per i dettagli
+Costo: Portaerei: 4 petrolio, 3 ferro, 3 provviste. Tocca per i dettagli
+Costo: Quartieri generali
+Costo: Quartieri generali: 2 petrolio, 2 ferro, 2 provviste. Tocca per i dettagli
+Costo: Sommergibili
+Costo: Sommergibili: 1 petrolio, 2 ferro, 1 provvista. Tocca per i dettagli
+Costo: Super corazzate
+Costo: Super corazzate: 4 petrolio, 6 ferro, 4 provviste. Tocca per i dettagli
+Costo: Truppe scelte
+Costo: Truppe scelte: 1 ferro, 3 provviste. Tocca per i dettagli
+Costruisci
+Costruisci nei territori con una fabbrica: ognuno produce tante unità quanto il suo valore strategico. Le unità entrano in campo nel round dopo. Una volta a round puoi scambiare risorse con un paese neutrale.
+Costruisci prima una nave
+Dadi colorati
+Dadi con i numeri
+Dadi: 5, 2, 4, 3, 6, 5, 5
+Dadi: aria 0, superficie 1
+Dadi: aria 0, superficie 2
+Dadi: aria 0, superficie 4 (porto +2)
+Dadi: aria 1, superficie 7 (porto +2)
+Dagli altri fronti
+Dai prima qualche ordine: si condividono durante la pianificazione
+Dal round 2
+Dal secondo round ne accade uno a ogni round. Il gioco lo annuncia con un round di anticipo.
+Decifratori: durante la pianificazione vedi tre ordini nemici.
+Diario di guerra
+Dichiara guerra agli Stati Uniti (+2 stress)
+Dichiara guerra all’Unione Sovietica (+2 stress)
+Difensiva 0 / Offensiva 1
+Difensiva 1 / Offensiva 0
+Difesa
+Difesa della patria
+Difesa richiesta
+Difficoltà dell’IA
+Disattiva per lanciarli da soli. Con velocità «Immediata» partono sempre da soli.
+Disattiva per usare i simboli NATO.
+Discorso alla radio
+Discorso alla radio: Cina
+Discorso alla radio: Inghilterra
+Discorso alla radio: Unione Sovietica
+Disponibili se attivi la regola aggiuntiva.
+Dopo 4 round: obiettivi strategici conquistati.
+Dopo 6 round vince la parte con meno stress sul fronte interno.
+Dopo 8 round: 6 città chiave su 7 richieste all’attaccante dopo 8 round.
+Duello rapido
+Durante la produzione devi completare quattro fasi di ricerca. Ogni tentativo riesce con 10 o più su un dado a 12 facce; puoi farne 4 a round. Germania, URSS e Stati Uniti hanno già il laboratorio; le altre nazioni possono aprirlo con 7 risorse.
+Durante la produzione scegli un progetto, spendi 5 risorse e lanci un dado: riesce con 6. A ogni fallimento la soglia di quel progetto cala di 1. Puoi cambiare progetto quando vuoi, senza perdere i progressi. La Cina può studiare solo l’artiglieria a razzo.
+Dwight Eisenhower
+E se la pace non reggesse? Occidente contro blocco orientale.
+Ecco i miei ordini
+Economia
+Edizione del round 1
+Edizione del round 2
+Effetti
+Egitto in mano sovietica
+Egitto: battaglia terrestre
+Egitto: territorio sguarnito. Conquista dell’Unione Sovietica
+Elimina
+Elimina ordine
+Erwin Rommel
+Esci al menu
+Esegui
+Est: due tra Berlino, Londra e Tokyo. Ovest: Mosca o Chongqing.
+Estremo Oriente sovietico: battaglia terrestre
+Eventi
+Eventi e meteo
+Fabbrica
+Fabbrica sotterranea
+Feldmaresciallo, Germania
+Ferrovia
+Fine round
+Fino a 6 fanterie a Mosca, 1 provvista l’una, una sola volta
+Fino a 9 ordini (6 per Italia e Cina), massimo 8 unità ciascuno, di una sola categoria. Offrendo petrolio puoi scegliere se muovere tra i primi o tra gli ultimi.
+Finora era in mano americana. Valore strategico: 3.
+Finora era in mano americana. Valore strategico: 4.
+Finora era in mano cinese. Valore strategico: 2.
+Finora era in mano cinese. Valore strategico: 3.
+Finora era in mano inglese. Valore strategico: 2.
+Finora era in mano inglese. Valore strategico: 6.
+Finora era in mano sovietica. Valore strategico: 2.
+Finora era in mano tedesca. Valore strategico: 3.
+Fortezza Europa: Francia, Norvegia e Balcani
+Francia: 0 di 3
+Fronte orientale
+Fronte orientale. Germania: Mosca, Leningrado e Stalingrado. URSS: Berlino. Altrimenti vince chi ha guadagnato più valore strategico dopo 10 round.
+Fumo, fronti, convogli, meteo e scene di battaglia. Disattiva per risparmiare batteria.
+Generale Inverno
+Generale, Cina
+Generale, Inghilterra
+Generale, Italia
+Generale, Stati Uniti
+Georgij Žukov
+Germania contro Unione Sovietica. Quindici regioni, dieci round.
+Germania → Francia
+Germania, Erwin Rommel. Tocca per cambiare nome
+Germania: 0 di 6
+Germania: 1 di 6
+Germania: 1 quartier generale in campo a Leningrado.
+Germania: 1 bombardiere e 2 caccia → Leningrado
+Germania: 1 bombardiere e 2 caccia → Urali
+Germania: 1 caccia → Leningrado
+Germania: 1 caccia → Urali
+Germania: 1 corazzata e 1 sommergibile → Mare di Barents
+Germania: 1 corazzato e 1 fanteria → Africa occidentale
+Germania: 1 corazzato e 2 fanterie → Ucraina
+Germania: 1 corazzato → Congo-Angola
+Germania: 1 corazzato → Sudafrica
+Germania: 1 corazzato, 1 artiglieria e 1 fanteria → Leningrado
+Germania: 1 corazzato, 1 artiglieria e 2 fanterie → Leningrado
+Germania: 1 fanteria → Leningrado
+Germania: 2 artiglierie e 3 fanterie → Polonia-Ungheria
+Germania: 2 corazzati → Polonia-Ungheria
+Germania: 2 corazzati → Stalingrado-Caucaso
+Germania: 2 corazzati, 2 artiglierie e 3 fanterie → Ucraina
+Germania: 2 corazzati, 2 artiglierie e 4 fanterie → Leningrado
+Germania: 2 fanterie → Leningrado
+Germania: 3 artiglierie e 1 fanteria → Polonia-Ungheria
+Germania: 3 bombardieri e 1 caccia → Francia
+Germania: 3 corazzati e 3 artiglierie → Urali
+Germania: 3 corazzati, 1 artiglieria e 3 fanterie → Germania
+Germania: 3 fanterie → Leningrado
+Germania: 3 sommergibili → Mar del Labrador
+Germania: Mosca, Leningrado e Stalingrado. URSS: Berlino. Altrimenti vince chi ha guadagnato più valore strategico dopo 10 round.
+Germania: battaglia terrestre. Conquista dell’Unione Sovietica
+Germania: morale
+Germania: obiettivi
+Germania: produzione
+Germania: vantaggi
+Germania: zona blu
+Germania: zona gialla
+Germania: è il tuo turno di muovere
+Gialla
+Giappone, Isoroku Yamamoto. Tocca per cambiare nome
+Giappone: 0 di 6
+Giappone: 1 caccia → Chongqing
+Giappone: 1 corazzata, 2 portaerei e 1 incrociatore → Mar Cinese Meridionale
+Giappone: 1 corazzato, 2 artiglierie e 5 fanterie → Pechino
+Giappone: 2 artiglierie e 4 fanterie → Chongqing
+Giappone: 2 bombardieri e 2 caccia → Pechino
+Giappone: 2 caccia → Chongqing
+Giappone: Australia orientale o India, più Hawaii, Alaska o la costa americana. Alleati: Tokyo. Altrimenti vince chi ha guadagnato più valore strategico dopo 12 round.
+Giappone: Gli ordini di questo round sono partiti. Ne parliamo al prossimo.
+Giappone: morale
+Giappone: produzione
+Giappone: vantaggi
+Gibilterra: per passare serve il controllo della Gran Bretagna
+Giocare insieme
+Giovanni Messe
+Gli Stati Uniti conquistano Shanghai-Canton.
+Gli aerei atterrano in un territorio amico, entro 2 regioni. Poi arrivano le unità costruite nel round precedente.
+Gli avversari prima di te hanno già mosso. Tocca un ordine per annullarlo.
+Gli ordini di questo round sono partiti. Ne parliamo al prossimo.
+Grecia-Albania in mano sovietica
+Grecia-Albania: territorio sguarnito. Conquista dell’Unione Sovietica
+Grigia
+Guarda la mappa
+Guerra dichiarata all’Unione Sovietica
+Guerra fredda 1946
+Guerra fredda 1946. Blocco orientale: vince con 8 città chiave, oppure se ne ha almeno 7 dopo 8 round. Altrimenti la vittoria va all’altra parte (Occidente).
+Guerra nel Pacifico
+Guerra totale
+Hai esaurito gli ordini.
+Hai raggiunto la soglia: scivolerai nella zona successiva.
+Ho capito
+Ho capito, nascondi
+I comandanti
+IA
+Il bombardiere atomico punta all’obiettivo
+Il costo della guerra
+Il mio piano: Chongqing → Cina meridionale con 5 unità; Xinjiang-Tibet → Cina meridionale con 5 unità.
+Il mio piano: India → Cina meridionale con 7 unità; Iran → Medio Oriente con 6 unità.
+Il tuo comandante
+Immediata
+Immune ai bombardamenti strategici
+Impero: Egitto, India e Malesia
+Impianto di acqua pesante
+In Germania, attivo dal prossimo round
+In Germania, attivo tra 2 round
+In Safari tocca Condividi, poi «Aggiungi alla schermata Home». Si apre a tutto schermo e funziona senza internet.
+In treno, tra amici
+Incassi tre risorse dai territori: petrolio, ferro e provviste. Tocca le loro icone per leggere a cosa servono. Una regione contesa rende la metà.
+Incursione sui convogli
+India: battaglia terrestre. Conquista della Cina
+India: battaglia terrestre. Conquista dell’Unione Sovietica
+Indocina-Siam: territorio sguarnito. Conquista dell’Unione Sovietica
+Industria pesante
+Inghilterra, Bernard Montgomery. Tocca per cambiare nome
+Inghilterra: 1 artiglieria e 1 fanteria → Mar dei Coralli
+Inghilterra: 1 artiglieria e 1 fanteria → Shanghai-Canton
+Inghilterra: 1 artiglieria e 2 fanterie → Medio Oriente
+Inghilterra: 1 artiglieria e 3 fanterie → Cina meridionale
+Inghilterra: 1 artiglieria e 5 fanterie → Birmania
+Inghilterra: 1 artiglieria → Chongqing
+Inghilterra: 1 bombardiere → Chongqing
+Inghilterra: 1 bombardiere → Francia
+Inghilterra: 1 caccia → Balcani
+Inghilterra: 1 caccia → Birmania
+Inghilterra: 1 caccia → Chongqing
+Inghilterra: 1 caccia → Cina meridionale
+Inghilterra: 1 cacciatorpediniere e 3 sommergibili → Mare di Barents
+Inghilterra: 1 cacciatorpediniere → Mare di Barents
+Inghilterra: 1 corazzata, 1 portaerei e 2 incrociatori → Approcci occidentali
+Inghilterra: 1 corazzata, 1 portaerei e 2 incrociatori → Mare di Barents
+Inghilterra: 1 corazzata, 1 portaerei, 3 incrociatori, 1 cacciatorpediniere e 1 sommergibile → Mediterraneo occidentale
+Inghilterra: 1 corazzato e 1 fanteria → Asia Centrale
+Inghilterra: 1 corazzato e 1 fanteria → Egitto
+Inghilterra: 1 corazzato e 2 fanterie → Iran
+Inghilterra: 1 corazzato e 4 fanterie → Atlantico iberico
+Inghilterra: 1 corazzato e 4 fanterie → Costa Est USA
+Inghilterra: 1 corazzato e 4 fanterie → Libia-Tunisia
+Inghilterra: 1 corazzato e 4 fanterie → Mediterraneo occidentale
+Inghilterra: 1 corazzato, 1 artiglieria e 2 fanterie → Francia
+Inghilterra: 1 corazzato, 1 artiglieria e 2 fanterie → Mare del Nord
+Inghilterra: 1 corazzato, 1 meccanizzato, 1 cacciacarri e 3 fanterie → Xinjiang-Tibet
+Inghilterra: 1 corazzato, 1 quartier generale, 1 artiglieria e 1 fanteria → Mare del Nord
+Inghilterra: 1 corazzato, 1 quartier generale, 1 artiglieria e 1 fanteria → Norvegia-Danimarca
+Inghilterra: 1 corvetta → Atlantico iberico
+Inghilterra: 1 corvetta → Mare del Nord
+Inghilterra: 1 fanteria → Balcani
+Inghilterra: 1 fanteria → Cina meridionale
+Inghilterra: 1 fanteria → Iran
+Inghilterra: 1 incrociatore e 1 corvetta → Mare di Bering
+Inghilterra: 1 incrociatore e 1 corvetta → Pacifico giapponese
+Inghilterra: 1 incrociatore e 1 sommergibile → Atlantico del Nord
+Inghilterra: 1 incrociatore → Mar di Giava-Celebes
+Inghilterra: 1 incrociatore → Mediterraneo occidentale
+Inghilterra: 1 portaerei e 1 incrociatore → Mar Cinese Meridionale
+Inghilterra: 1 portaerei e 1 incrociatore → Mar Cinese Orientale
+Inghilterra: 1 portaerei e 1 incrociatore → Mar dei Coralli
+Inghilterra: 1 portaerei e 1 incrociatore → Mare del Giappone
+Inghilterra: 1 portaerei e 1 incrociatore → Pacifico giapponese
+Inghilterra: 1 reparto scelto e 2 meccanizzati → Chongqing
+Inghilterra: 1 reparto scelto e 2 meccanizzati → Shanghai-Canton
+Inghilterra: 1 reparto scelto → Chongqing
+Inghilterra: 1 reparto scelto, 2 meccanizzati e 1 reparto di paracadutisti → Cina meridionale
+Inghilterra: 2 bombardieri e 2 caccia → Chongqing
+Inghilterra: 2 bombardieri e 2 caccia → Cina meridionale
+Inghilterra: 2 caccia → Balcani
+Inghilterra: 2 corazzati → Balcani
+Inghilterra: 2 corazzati, 1 artiglieria e 1 fanteria → Mare del Nord
+Inghilterra: 2 corazzati, 1 artiglieria e 1 fanteria → Mare di Barents
+Inghilterra: 2 corazzati, 1 artiglieria e 1 fanteria → Urali
+Inghilterra: 2 fanterie → Cina meridionale
+Inghilterra: 2 fanterie → India
+Inghilterra: 2 fanterie → Sudan
+Inghilterra: 2 incrociatori, 3 cacciatorpediniere e 3 corvette → Atlantico iberico
+Inghilterra: 2 incrociatori, 3 cacciatorpediniere e 3 corvette → Mediterraneo occidentale
+Inghilterra: 2 meccanizzati → Pechino
+Inghilterra: 2 reparti di paracadutisti e 1 fanteria → Approcci occidentali
+Inghilterra: 2 reparti di paracadutisti e 1 fanteria → Mar del Labrador
+Inghilterra: 2 reparti scelti, 1 cacciacarri, 1 artiglieria e 2 fanterie → Estremo Oriente sovietico
+Inghilterra: 2 reparti scelti, 1 cacciacarri, 1 artiglieria e 2 fanterie → Mar dei Coralli
+Inghilterra: 3 bombardieri e 1 caccia → Shanghai-Canton
+Inghilterra: 4 fanterie → Chongqing
+Inghilterra: Il Madagascar è già in mano nostra.
+Inghilterra: Produzione in serie
+Inghilterra: obiettivi
+Inghilterra: vantaggi
+Inghilterra: zona blu
+Inghilterra: zona gialla
+Ingrandisci
+Inizio
+Inizio 1943
+Installa sull’iPhone
+Insurrezione: 1 fanteria nasce in ogni territorio cinese occupato e senza presidio.
+Interra
+Invia
+Iran in mano sovietica
+Iran: battaglia terrestre
+Iran: battaglia terrestre. Conquista dell’Unione Sovietica
+Isoroku Yamamoto
+Italia: 0 di 4
+Italia: 1 corazzato e 1 artiglieria → Africa occidentale
+Italia: 1 corazzato, 1 artiglieria e 4 fanterie → Ucraina
+Italia: 1 fanteria → Congo-Angola
+Italia: 1 fanteria → Egitto
+Italia: 2 corazzati, 2 artiglierie e 1 fanteria → Francia
+Italia: 2 fanterie → Congo-Angola
+Italia: 2 fanterie → Mediterraneo orientale
+Italia: 2 fanterie → Norvegia-Danimarca
+Italia: Gli ordini di questo round sono partiti. Ne parliamo al prossimo.
+Kamikaze: +3 dadi nelle battaglie navali attorno al Giappone e alle Filippine.
+La Germania conquista Leningrado.
+La Germania conquista Stalingrado-Caucaso.
+La Polonia è sola. URSS e Stati Uniti restano in pace fino al round 5, o finché l’Asse non li attacca.
+La bomba parte con un bombardiere, che deve superare lo scontro aereo, e non si può usare dove ci sono truppe amiche. Scegli il bersaglio: le truppe (4 dadi, ognuno distrugge un’unità con 8 o meno), l’industria, oppure un reattore o un impianto. Il territorio resta comunque contaminato. Inglesi e americani possono usarla solo sulla madrepatria nemica.
+La guerra al culmine: si combatte in tutto il mondo.
+La guerra è perduta
+La guerra è vinta
+La mappa della guerra round per round
+La nazione più provata riceve 2 medaglie.
+La regione resta contesa: si combatterà ancora al prossimo round.
+La svolta: si combatte dentro Stalingrado, gli americani sono in Algeria, il Giappone difende il suo perimetro.
+La tua nazione è guidata da un comandante storico. Se vuoi puoi cambiargli nome: lo vedranno tutti i giocatori.
+Lancia i dadi con il dito
+Le ferrovie di un territorio occupato sono fuori uso per questo round.
+Le medaglie riducono lo stress: si ottengono con le conquiste o comprando beni civili.
+Le nuove unità sono in campo
+Le tue risorse: 0 petrolio, 0 ferro, 0 provviste. Tocca per i dettagli
+Le tue risorse: 0 petrolio, 11 ferro, 15 provviste. Tocca per i dettagli
+Le unità di terra si spostano di 1 territorio, oppure in treno a qualsiasi distanza tra territori amici. Sui binari chiari si viaggia; una croce rossa segna dove la linea è interrotta da bombe, partigiani, combattimenti o morale basso.
+Leningrado: 0 di 1
+Leningrado: 0 di 2
+Li Zongren
+Lingua
+Livello dell’IA avversaria: Stratega.
+Livello dell’IA avversaria: Veterano.
+Lo scontro è finito.
+Londra o Egitto all’Asse
+L’Inghilterra conquista Chongqing.
+L’Inghilterra conquista Shanghai-Canton.
+L’Inghilterra conquista la Birmania.
+L’Inghilterra conquista la Cina meridionale.
+L’Unione Sovietica conquista Chongqing.
+L’Unione Sovietica conquista Shanghai-Canton.
+L’Unione Sovietica conquista Stalingrado-Caucaso.
+L’Unione Sovietica conquista la Cina meridionale.
+L’Unione Sovietica conquista la Francia.
+L’Unione Sovietica conquista la Germania.
+L’Unione Sovietica conquista la Norvegia-Danimarca.
+L’Unione Sovietica conquista l’Iran.
+L’Unione Sovietica conquista l’Italia.
+L’Unione Sovietica conquista l’Ucraina.
+Manciuria → Pechino
+Manciuria: 0 di 3
+Mappa animata
+Mappa del mondo
+Mappa del mondo in piccolo: tocca per spostarti
+Mar Cinese Orientale → Golfo del Bengala, 5 unità
+Mar Cinese Orientale: incursione sui convogli, Cina −1 ferro, Cina −1 ferro
+Mar Cinese Orientale: incursione sui convogli, nessun effetto
+Mar dei Coralli: battaglia navale
+Mar dei Coralli: incursione sui convogli, nessun effetto
+Mar del Labrador: battaglia navale
+Mar di Giava-Celebes: incursione sui convogli, Giappone −1 petrolio, Giappone −1 petrolio, Giappone −1 petrolio
+Mare
+Mare Nostrum: +2 dadi nelle battaglie navali del Mediterraneo.
+Mare del Giappone: incursione sui convogli, Cina −1 ferro
+Mare del Nord: incursione sui convogli, Unione Sovietica −1 ferro
+Mare del Nord: incursione sui convogli, Unione Sovietica −1 ferro, Unione Sovietica −1 ferro
+Mare di Barents: battaglia navale
+Mare di Barents: incursione sui convogli, Germania −1 ferro
+Mare di Barents: incursione sui convogli, Unione Sovietica −1 ferro
+Mare di Barents: incursione sui convogli, Unione Sovietica −1 ferro, Unione Sovietica −1 ferro, Unione Sovietica −1 ferro
+Mare di Barents: incursione sui convogli, nessun effetto
+Mare di Bering → Pacifico giapponese, 3 unità
+Mare di varo
+Maresciallo, Unione Sovietica
+Marines, paracadutisti, meccanizzati, carri pesanti, tattici, cacciatorpediniere, bunker.
+Medaglia: −1 stress
+Medaglie
+Medio Oriente in mano sovietica
+Medio Oriente: battaglia terrestre. Conquista dell’Unione Sovietica
+Mediterraneo occidentale → Mediterraneo orientale, 1 unità
+Mediterraneo occidentale: incursione sui convogli, Unione Sovietica −1 ferro, Unione Sovietica −1 ferro
+Mediterraneo occidentale: incursione sui convogli, Unione Sovietica −1 ferro, Unione Sovietica −1 ferro, Unione Sovietica −1 ferro, Unione Sovietica −1 ferro, Unione Sovietica −1 ferro, Unione Sovietica −1 ferro
+Mediterraneo occidentale: incursione sui convogli, nessun effetto
+Mediterraneo orientale → Balcani, 6 unità
+Mediterraneo orientale: battaglia navale
+Meno Artiglieria
+Meno Bombardieri
+Meno Bombardieri tattici
+Meno Bunker
+Meno Caccia
+Meno Cacciacarri
+Meno Cacciatorpediniere
+Meno Carri pesanti
+Meno Corazzate
+Meno Corazzati
+Meno Corvette
+Meno Fanteria
+Meno Incrociatori
+Meno Marines
+Meno Meccanizzati
+Meno Paracadutisti
+Meno Portaerei
+Meno Quartieri generali
+Meno Sommergibili
+Meno Super corazzate
+Meno Truppe scelte
+Menu e situazione
+Mercato nero
+Messaggi decrittati
+Messaggio
+Minaccia
+Morale
+Mosca: 0 di 5
+Mosca: 1 di 5
+Mostra i miei ordini
+Movimento
+Musica
+Musica e suoni
+Nasconde gli ordini tra una nazione e l’altra.
+Nazione
+Nazioni che comandi
+Nebbia fitta
+Negli scenari 1939 e 1946, chi possiede miniera, impianto, reattore e ricerca completa conta una città chiave in più.
+Nella primavera del 1938 attirò i giapponesi in trappola a Taierzhuang: fu la prima grande vittoria cinese della guerra.
+Nell’autunno del 1941 fermò i tedeschi alle porte di Mosca. Nel 1945 le sue armate conquistarono Berlino.
+Nell’autunno del 1942, alla guida dell’Ottava Armata, sconfisse Rommel a El Alamein. Nel 1944 comandò le truppe di terra nello sbarco in Normandia.
+Nessuna incursione sui convogli in questo round.
+Nessuna unità.
+Nome in partita
+Non un passo indietro: +2 dadi quando difende i propri territori originari.
+Normale
+Norvegia-Danimarca in mano inglese
+Norvegia-Danimarca in mano sovietica
+Norvegia-Danimarca: battaglia terrestre. Conquista dell’Unione Sovietica
+Norvegia-Danimarca: territorio sguarnito. Conquista dell’Inghilterra
+Notizie dal Fronte
+Nuova partita
+Nuovi pozzi
+OK
+Obiettivi nazionali
+Obiettivo
+Occidente (bombardamento navale)
+Occidente tira
+Occidente, attacco
+Occidente, difesa
+Occidente: da 9 a
+Offerta per l’ordine di turno
+Ogni artiglieria porta a 2 il valore d’attacco di una fanteria.
+Ogni nazione ha punti di forza propri: U-Boot, kamikaze, coscrizione, insurrezioni.
+Ogni nazione perde 1 provvista.
+Ogni nazione riceve 2 petrolio, tranne la Cina.
+Ogni nazione scrive gli ordini in segreto. Tocca un tuo territorio, scegli le unità, poi la destinazione evidenziata. Oppure tieni premuto sul territorio e trascina fino alla destinazione.
+Ogni nazione è guidata da un comandante storico. Se vuoi puoi cambiargli nome: lo vedranno tutti i giocatori.
+Ogni obiettivo raggiunto rende 1 petrolio, 1 ferro e 1 provvista all’inizio del round. Li trovi nella schermata Situazione.
+Ogni round ha sette fasi. Tutte le nazioni scrivono gli ordini in segreto, poi li eseguono una dopo l’altra.
+Ogni round: +0 uranio, +1 acqua pesante, se i carichi arrivano. Il numero nel cerchio è il costo in risorse qualsiasi.
+Ogni round: +1 uranio, +2 acqua pesante, se i carichi arrivano. Il numero nel cerchio è il costo in risorse qualsiasi.
+Ognuno sul proprio dispositivo, senza server né internet. Le scelte restano sullo schermo di chi le fa.
+Ora tocca una destinazione evidenziata.
+Ora: Discorso alla radio.
+Ora: Generale Inverno.
+Ora: Nuovi pozzi.
+Ora: Partigiani (Cina meridionale).
+Ora: Partigiani (Italia).
+Ora: Partigiani (Malesia-Singapore).
+Ora: Partigiani (Ucraina).
+Ora: Tempeste oceaniche.
+Ordini 0 di 6
+Ordini 0 di 9
+Ordini condivisi
+Oriente: due tra Leningrado, Mosca e Stalingrado
+Pacifico giapponese → Mar Cinese Orientale, 2 unità
+Pacifico giapponese: incursione sui convogli, nessun effetto
+Partigiani
+Partigiani: Cina meridionale
+Partigiani: Italia
+Partigiani: Malesia-Singapore
+Partigiani: Ucraina
+Partita completa
+Partita media
+Passa il dispositivo
+Patti
+Patto rotto: +6 stress
+Pechino: battaglia terrestre
+Pedine sagomate
+Per una bomba servono 3 uranio, 3 acqua pesante, 2 risorse e un reattore integro. L’uranio si trova in Germania, USA centrali, Canada occidentale, Congo-Angola e Asia Centrale. L’acqua pesante viene da Norvegia-Danimarca, Ucraina o da un impianto costruito da te. Le navi nemiche possono affondare i carichi oltremare.
+Perdere unità e territori crea stress. Quando lo stress raggiunge la soglia, il paese scivola nella zona successiva:
+Perdite del Blocco orientale: 1 artiglieria e 1 fanteria. Perdite dell’Occidente: 1 fanteria e 1 caccia.
+Perdite del Blocco orientale: 1 artiglieria e 1 fanteria. Perdite dell’Occidente: 2 fanterie.
+Perdite del Blocco orientale: 1 artiglieria, 2 corazzati, 1 reparto scelto, 1 meccanizzato e 1 cacciacarri. Perdite dell’Occidente: 6 fanterie, 2 artiglierie, 3 corazzati, 2 caccia e 1 bombardiere.
+Perdite del Blocco orientale: 1 artiglieria. Perdite dell’Occidente: 1 reparto scelto, 1 cacciacarri e 1 caccia imbarcato.
+Perdite del Blocco orientale: 1 caccia. Perdite dell’Occidente: 3 fanterie, 1 artiglieria, 1 corazzato e 2 caccia.
+Perdite del Blocco orientale: 1 corazzato e 1 artiglieria. Perdite dell’Occidente: 3 fanterie, 1 artiglieria, 1 corazzato e 1 caccia.
+Perdite del Blocco orientale: 1 corazzato e 3 fanterie. Perdite dell’Occidente: nessuna.
+Perdite del Blocco orientale: 1 corazzato, 1 artiglieria, 3 fanterie e 1 caccia. Perdite dell’Occidente: 7 fanterie, 3 artiglierie, 2 corazzati e 1 caccia.
+Perdite del Blocco orientale: 1 corazzato. Perdite dell’Occidente: 1 fanteria.
+Perdite del Blocco orientale: 1 fanteria, 1 carro pesante, 9 corazzati, 1 reparto scelto e 1 artiglieria. Perdite dell’Occidente: 1 caccia, 6 fanterie, 1 corazzato, 1 artiglieria e 2 caccia imbarcati.
+Perdite del Blocco orientale: 1 fanteria. Perdite dell’Occidente: 1 artiglieria.
+Perdite del Blocco orientale: 1 fanteria. Perdite dell’Occidente: 1 bombardiere e 2 caccia.
+Perdite del Blocco orientale: 1 quartier generale. Perdite dell’Occidente: nessuna.
+Perdite del Blocco orientale: 2 artiglierie e 3 caccia. Perdite dell’Occidente: 3 fanterie.
+Perdite del Blocco orientale: 2 fanterie e 2 artiglierie. Perdite dell’Occidente: nessuna.
+Perdite del Blocco orientale: 2 fanterie. Perdite dell’Occidente: 2 corazzati, 1 fanteria e 3 caccia.
+Perdite del Blocco orientale: 2 fanterie. Perdite dell’Occidente: 4 fanterie e 2 caccia.
+Perdite del Blocco orientale: 3 sommergibili e 1 incrociatore. Perdite dell’Occidente: nessuna.
+Perdite del Blocco orientale: nessuna. Perdite dell’Occidente: 1 bombardiere.
+Perdite del Blocco orientale: nessuna. Perdite dell’Occidente: 1 fanteria.
+Perdite dell’Asse: 1 corazzato, 2 artiglierie, 3 fanterie e 1 caccia. Perdite degli Alleati: 4 fanterie, 2 corazzati e 1 artiglieria. Riparazioni pagate: 1.
+Perdite dell’Asse: 1 corazzato. Perdite degli Alleati: 1 fanteria.
+Perdite dell’Asse: 1 corazzato. Perdite degli Alleati: 1 reparto scelto e 1 fanteria.
+Perdite dell’Asse: 1 fanteria e 1 corazzato. Perdite degli Alleati: nessuna. Riparazioni pagate: 1.
+Perdite dell’Asse: 1 fanteria, 1 artiglieria e 1 corazzato. Perdite degli Alleati: 1 corazzato, 5 fanterie e 1 bombardiere. Riparazioni pagate: 2.
+Perdite dell’Asse: 1 fanteria, 1 artiglieria e 1 corazzato. Perdite degli Alleati: 5 fanterie.
+Perdite dell’Asse: 1 fanteria. Perdite degli Alleati: nessuna.
+Perdite dell’Asse: 1 fanteria. Perdite degli Alleati: nessuna. Riparazioni pagate: 2.
+Perdite dell’Asse: 1 sommergibile. Perdite degli Alleati: 1 sommergibile.
+Perdite dell’Asse: 2 artiglierie e 9 fanterie. Perdite degli Alleati: 9 fanterie, 3 artiglierie e 2 corazzati.
+Perdite dell’Asse: 2 corazzati, 3 artiglierie, 6 fanterie e 1 caccia. Perdite degli Alleati: 7 fanterie, 3 artiglierie e 2 corazzati.
+Perdite dell’Asse: 2 fanterie e 1 artiglieria. Perdite degli Alleati: 1 fanteria.
+Perdite dell’Asse: 2 fanterie e 1 artiglieria. Perdite degli Alleati: 2 artiglierie e 3 fanterie. Riparazioni pagate: 2.
+Perdite dell’Asse: 3 fanterie e 1 corazzato. Perdite degli Alleati: 1 corazzato, 5 fanterie e 1 bombardiere. Riparazioni pagate: 2.
+Perdite dell’Asse: 3 fanterie, 1 bombardiere, 1 caccia e 1 quartier generale. Perdite degli Alleati: 4 fanterie e 1 caccia. Riparazioni pagate: 1.
+Perdite dell’Asse: 3 fanterie. Perdite degli Alleati: 3 corazzati, 2 artiglierie, 3 fanterie, 1 caccia e 1 bombardiere.
+Perdite dell’Asse: 7 fanterie, 2 corazzati e 1 caccia. Perdite degli Alleati: 1 corazzato e 2 artiglierie. Riparazioni pagate: 4.
+Perdite dell’Asse: 7 fanterie. Perdite degli Alleati: 5 fanterie, 2 artiglierie e 1 caccia.
+Perdite dell’Asse: nessuna. Perdite degli Alleati: 1 fanteria.
+Perdite dell’Asse: nessuna. Perdite degli Alleati: 1 sommergibile e 1 incrociatore.
+Perdite dell’Asse: nessuna. Perdite degli Alleati: 1 sommergibile.
+Perdite dell’Asse: nessuna. Perdite degli Alleati: 2 fanterie. Riparazioni pagate: 1.
+Perdite: 10 fanterie, 4 corazzati, 2 caccia, 2 artiglierie e 1 bunker (50 punti, +2 stress).
+Perdite: 1 artiglieria, 1 reparto di paracadutisti e 2 fanterie (9 punti, +0 stress).
+Perdite: 1 caccia (4 punti, +0 stress).
+Perdite: 1 caccia imbarcato e 1 bombardiere (10 punti, +0 stress).
+Perdite: 1 caccia, 6 fanterie, 1 corazzato, 1 artiglieria e 2 caccia imbarcati (30 punti, +1 stress).
+Perdite: 1 fanteria (2 punti, +0 stress).
+Perdite: 1 fanteria e 1 corazzato (6 punti, +0 stress).
+Perdite: 2 fanterie (4 punti, +0 stress).
+Perdite: 2 fanterie e 1 artiglieria (6 punti, +0 stress).
+Perdite: 2 fanterie e 2 artiglierie (8 punti, +0 stress).
+Perdite: 3 fanterie, 2 artiglierie e 1 corazzato (14 punti, +0 stress).
+Perdite: 4 fanterie (8 punti, +0 stress).
+Perdite: 4 fanterie, 1 artiglieria, 2 corazzati e 2 caccia (26 punti, +1 stress).
+Perdite: 4 fanterie, 1 caccia e 1 corazzato (16 punti, +0 stress).
+Perdite: 5 corazzati, 5 artiglierie, 12 fanterie, 1 caccia, 1 bombardiere e 1 sommergibile (70 punti, +4 stress).
+Perdite: 5 fanterie, 1 corazzato, 1 artiglieria, 1 caccia, 3 sommergibili e 1 incrociatore (48 punti, +2 stress).
+Perdite: 5 fanterie, 1 corazzato, 1 bombardiere, 1 caccia e 1 quartier generale (32 punti, +1 stress).
+Perdite: 5 fanterie, 2 artiglierie, 1 caccia, 2 sommergibili e 1 incrociatore (40 punti, +2 stress).
+Perdite: 6 fanterie, 1 artiglieria, 1 corazzato e 1 caccia (22 punti, +1 stress).
+Perdite: nessuna (0 punti, +0 stress).
+Petrolio sintetico: 2 petrolio gratuiti nell’offerta per l’ordine di turno.
+Pianificazione
+Più Artiglieria
+Più Bombardieri
+Più Bombardieri tattici
+Più Bunker
+Più Caccia
+Più Cacciacarri
+Più Cacciatorpediniere
+Più Carri pesanti
+Più Corazzate
+Più Corazzati
+Più Corvette
+Più Fanteria
+Più Incrociatori
+Più Marines
+Più Meccanizzati
+Più Paracadutisti
+Più Portaerei
+Più Quartieri generali
+Più Sommergibili
+Più Super corazzate
+Più Truppe scelte
+Politica
+Portaerei, isole e giungla: il Giappone contro tre avversari.
+Postura Artiglieria
+Postura Bombardieri
+Postura Caccia
+Postura Corazzati
+Postura Fanteria
+Postura Incrociatori
+Postura Quartieri generali
+Posture consigliate
+Posture segrete
+Posture, vantaggio di forza, una sola battaglia per round.
+Potenzia
+Previsto nel round 2: Nuovi pozzi.
+Previsto nel round 2: Partigiani.
+Previsto nel round 2: Tempeste oceaniche.
+Previsto nel round 3: Discorso alla radio.
+Previsto nel round 3: Nuovi pozzi.
+Previsto nel round 4: Generale Inverno.
+Previsto nel round 4: Mercato nero.
+Previsto nel round 4: Partigiani.
+Previsto nel round 5: Mercato nero.
+Previsto nel round 5: Tempeste oceaniche.
+Previsto nel round 8: Discorso alla radio.
+Prima ripara i danni
+Primavera 1942
+Primavera 1942. Asse: due tra Londra, Mosca e Washington. Alleati: Berlino e Tokyo.
+Primavera 1942. Dopo 6 round vince la parte con meno stress sul fronte interno.
+Primavera 1942. Vince chi controlla 9 delle 12 città chiave alla fine di un round.
+Produzione
+Produzione avanzata
+Produzione in serie
+Progetto
+Progetto di ricerca
+Programma atomico
+Prossimo round: Discorso alla radio.
+Prossimo round: Generale Inverno.
+Prossimo round: Mercato nero.
+Prossimo round: Nuovi pozzi.
+Prossimo round: Partigiani.
+Prossimo round: Tempeste oceaniche.
+Puoi costruire nei territori che lampeggiano. Ogni casella sotto la fabbrica è un’unità; l’ancora indica dove scendono le navi. Le unità arrivano dopo le battaglie del prossimo round.
+Quartieri generali, truppe scelte, super corazzate, fabbriche sotterranee, coscrizione e cantieri del Pacifico.
+Rapida
+Reattore
+Reazione
+Recluta
+Regole
+Regole aggiuntive
+Alto comando
+Alto comando: Germania
+Alto comando: Leningrado
+Alto comando: USA occidentali
+Alto comando: USA orientali
+Rendita a round
+Rendita a round:
+Rendita a round: 0 petrolio, 5 ferro, 9 provviste. Tocca per i dettagli
+Rendita a round: 0 petrolio, 6 ferro, 10 provviste. Tocca per i dettagli
+Rendita di Africa occidentale
+Rendita di Africa occidentale: 1 ferro, 2 provviste. Tocca per i dettagli
+Rendita di Africa orientale
+Rendita di Africa orientale: 1 ferro, 2 provviste. Tocca per i dettagli
+Rendita di Alaska
+Rendita di Alaska: 1 petrolio. Tocca per i dettagli
+Rendita di Algeria-Marocco
+Rendita di Algeria-Marocco: 1 ferro, 1 provvista. Tocca per i dettagli
+Rendita di Asia Centrale
+Rendita di Asia Centrale: 1 petrolio, 1 ferro, 2 provviste. Tocca per i dettagli
+Rendita di Australia occidentale
+Rendita di Australia occidentale: 1 ferro, 1 provvista. Tocca per i dettagli
+Rendita di Australia orientale: 2 ferro, 3 provviste. Tocca per i dettagli
+Rendita di Balcani
+Rendita di Balcani: 4 petrolio, 1 ferro, 1 provvista. Tocca per i dettagli
+Rendita di Bielorussia-Baltici
+Rendita di Bielorussia-Baltici: 1 ferro, 2 provviste. Tocca per i dettagli
+Rendita di Birmania
+Rendita di Birmania: . Tocca per i dettagli
+Rendita di Birmania: 1 petrolio, 1 provvista. Tocca per i dettagli
+Rendita di Brasile: 2 ferro, 2 provviste. Tocca per i dettagli
+Rendita di Canada occidentale
+Rendita di Canada occidentale: 2 ferro, 1 provvista. Tocca per i dettagli
+Rendita di Canada orientale
+Rendita di Canada orientale: 1 petrolio, 2 ferro, 3 provviste. Tocca per i dettagli
+Rendita di Chongqing
+Rendita di Chongqing: 1 ferro, 5 provviste. Tocca per i dettagli
+Rendita di Cina meridionale: 1 ferro, 3 provviste. Tocca per i dettagli
+Rendita di Congo-Angola
+Rendita di Congo-Angola: 2 ferro, 1 provvista. Tocca per i dettagli
+Rendita di Corea
+Rendita di Corea: 1 ferro, 1 provvista. Tocca per i dettagli
+Rendita di Egitto
+Rendita di Egitto: 1 provvista. Tocca per i dettagli
+Rendita di Estremo Oriente sovietico: . Tocca per i dettagli
+Rendita di Estremo Oriente sovietico: 1 ferro, 1 provvista. Tocca per i dettagli
+Rendita di Filippine: 1 ferro, 1 provvista. Tocca per i dettagli
+Rendita di Finlandia
+Rendita di Finlandia: 1 ferro, 1 provvista. Tocca per i dettagli
+Rendita di Formosa
+Rendita di Formosa: 1 provvista. Tocca per i dettagli
+Rendita di Francia
+Rendita di Francia: 3 ferro, 3 provviste. Tocca per i dettagli
+Rendita di Germania
+Rendita di Germania: 1 petrolio, 4 ferro, 3 provviste. Tocca per i dettagli
+Rendita di Giappone
+Rendita di Giappone: 4 ferro, 3 provviste. Tocca per i dettagli
+Rendita di Gran Bretagna: 3 ferro, 3 provviste. Tocca per i dettagli
+Rendita di Grecia-Albania: 2 provviste. Tocca per i dettagli
+Rendita di India: 2 ferro, 4 provviste. Tocca per i dettagli
+Rendita di Indie orientali
+Rendita di Indie orientali: 6 petrolio, 1 provvista. Tocca per i dettagli
+Rendita di Indocina-Siam: 3 provviste. Tocca per i dettagli
+Rendita di Iran
+Rendita di Iran: 3 petrolio. Tocca per i dettagli
+Rendita di Italia
+Rendita di Italia: 2 ferro, 3 provviste. Tocca per i dettagli
+Rendita di Leningrado
+Rendita di Leningrado: 1 ferro, 2 provviste. Tocca per i dettagli
+Rendita di Leningrado: 1 provvista. Tocca per i dettagli
+Rendita di Libia-Tunisia: 1 petrolio, 1 provvista. Tocca per i dettagli
+Rendita di Madagascar: 1 provvista. Tocca per i dettagli
+Rendita di Malesia-Singapore: 1 ferro, 2 provviste. Tocca per i dettagli
+Rendita di Manciuria: 4 ferro, 2 provviste. Tocca per i dettagli
+Rendita di Medio Oriente
+Rendita di Medio Oriente: 2 petrolio. Tocca per i dettagli
+Rendita di Medio Oriente: 4 petrolio. Tocca per i dettagli
+Rendita di Messico-Caraibi: 1 petrolio, 1 ferro, 1 provvista. Tocca per i dettagli
+Rendita di Mosca
+Rendita di Mosca: 1 petrolio, 3 ferro, 4 provviste. Tocca per i dettagli
+Rendita di Norvegia-Danimarca
+Rendita di Norvegia-Danimarca: 2 ferro, 1 provvista. Tocca per i dettagli
+Rendita di Nuova Guinea: 1 provvista. Tocca per i dettagli
+Rendita di Nuova Zelanda: 1 provvista. Tocca per i dettagli
+Rendita di Pechino
+Rendita di Pechino: 1 ferro, 3 provviste. Tocca per i dettagli
+Rendita di Polonia-Ungheria
+Rendita di Polonia-Ungheria: 2 ferro, 3 provviste. Tocca per i dettagli
+Rendita di Shanghai-Canton
+Rendita di Shanghai-Canton: 1 ferro, 4 provviste. Tocca per i dettagli
+Rendita di Siberia: 1 ferro, 2 provviste. Tocca per i dettagli
+Rendita di Stalingrado-Caucaso
+Rendita di Stalingrado-Caucaso: 2 petrolio. Tocca per i dettagli
+Rendita di Stalingrado-Caucaso: 5 petrolio, 1 ferro, 1 provvista. Tocca per i dettagli
+Rendita di Sudafrica
+Rendita di Sudafrica: 3 ferro, 1 provvista. Tocca per i dettagli
+Rendita di Sudan
+Rendita di Sudan: 2 provviste. Tocca per i dettagli
+Rendita di USA centrali
+Rendita di USA centrali: 5 petrolio, 2 ferro, 3 provviste. Tocca per i dettagli
+Rendita di USA occidentali: 3 petrolio, 2 ferro, 1 provvista. Tocca per i dettagli
+Rendita di USA orientali
+Rendita di USA orientali: 5 ferro, 5 provviste. Tocca per i dettagli
+Rendita di Ucraina
+Rendita di Ucraina: 3 ferro, 3 provviste. Tocca per i dettagli
+Rendita di Urali
+Rendita di Urali: 1 ferro, 1 provvista. Tocca per i dettagli
+Rendita di Urali: 1 petrolio, 3 ferro, 2 provviste. Tocca per i dettagli
+Rendita di Xinjiang-Tibet: 2 provviste. Tocca per i dettagli
+Resa di ogni territorio: petrolio in rosso, ferro in blu, provviste in giallo
+Ricerca
+Ricerca non completata
+Ricerca nucleare
+Riduci
+Riduci o espandi il pannello
+Riesce con 10 o più su d12. Tentativi: 0 di 4
+Rinforzi iniziali per equilibrare: Germania +1 fanteria (Ucraina).
+Rinforzi iniziali per equilibrare: Germania +4 fanterie e 2 corazzati (Ucraina).
+Rinforzi iniziali per equilibrare: Giappone +3 fanterie (Shanghai-Canton).
+Rinforzi iniziali per equilibrare: Giappone +6 fanterie e 2 artiglierie (Shanghai-Canton), Giappone +1 caccia (Giappone).
+Rinforzi iniziali per equilibrare: Italia +2 fanterie (Italia), Giappone +1 fanteria (Shanghai-Canton).
+Rinforzi iniziali per equilibrare: Italia +3 fanterie (Italia), Giappone +3 fanterie (Shanghai-Canton), Germania +4 fanterie e 2 corazzati (Ucraina), Germania +2 fanterie (Bielorussia-Baltici).
+Rinforzi iniziali per equilibrare: Stati Uniti +1 fanteria (Filippine).
+Rinforzi iniziali per equilibrare: Stati Uniti +3 fanterie (Francia), Inghilterra +1 fanteria (Germania).
+Ripara
+Ripara Leningrado
+Riprendi
+Ripristina
+Riservate: non compaiono sul tabellone né agli avversari
+Risorse
+Risorse in più per chi raggiunge i propri traguardi storici.
+Rompi il patto nippo-sovietico (+6 stress)
+Rossa
+Round
+Round 1
+Round 1. Affondato un carico di acqua pesante partito dalla Norvegia-Danimarca e diretto agli Stati Uniti.
+Round 1. Attacco sospeso in Germania: la regione resta contesa.
+Round 1. Attacco sospeso nel Mar del Labrador: la regione resta contesa.
+Round 1. Attacco sospeso nel Mare di Barents: la regione resta contesa.
+Round 1. Battaglia a Leningrado. Perdite dell’Asse: 2 artiglierie e 9 fanterie. Perdite degli Alleati: 9 fanterie, 3 artiglierie e 2 corazzati.
+Round 1. Battaglia a Leningrado. Perdite dell’Asse: 7 fanterie. Perdite degli Alleati: 5 fanterie, 2 artiglierie e 1 caccia.
+Round 1. Battaglia in Birmania. Perdite dell’Asse: 2 fanterie e 1 artiglieria. Perdite degli Alleati: 1 fanteria.
+Round 1. Battaglia in Cina meridionale. Perdite del Blocco orientale: 4 fanterie. Perdite dell’Occidente: 1 fanteria.
+Round 1. Battaglia in Cina meridionale. Perdite del Blocco orientale: 4 fanterie. Perdite dell’Occidente: 2 fanterie.
+Round 1. Battaglia in Germania. Perdite del Blocco orientale: 1 corazzato, 1 artiglieria, 3 fanterie e 1 caccia. Perdite dell’Occidente: 7 fanterie, 3 artiglierie, 2 corazzati e 1 caccia.
+Round 1. Battaglia in Germania. Perdite del Blocco orientale: 2 fanterie. Perdite dell’Occidente: 5 fanterie, 2 artiglierie e 2 corazzati.
+Round 1. Battaglia in Norvegia-Danimarca. Perdite del Blocco orientale: 1 fanteria. Perdite dell’Occidente: 2 fanterie.
+Round 1. Battaglia in Norvegia-Danimarca. Perdite del Blocco orientale: nessuna. Perdite dell’Occidente: 2 fanterie.
+Round 1. Battaglia in Polonia-Ungheria. Perdite dell’Asse: 2 fanterie e 1 artiglieria. Perdite degli Alleati: 2 artiglierie e 3 fanterie.
+Round 1. Battaglia in Ucraina. Perdite dell’Asse: 1 fanteria, 1 artiglieria e 1 corazzato. Perdite degli Alleati: 1 corazzato, 5 fanterie e 1 bombardiere.
+Round 1. Battaglia in Ucraina. Perdite dell’Asse: 3 fanterie e 1 corazzato. Perdite degli Alleati: 1 corazzato, 5 fanterie e 1 bombardiere.
+Round 1. Battaglia nei Balcani. Perdite del Blocco orientale: 1 fanteria. Perdite dell’Occidente: nessuna.
+Round 1. Battaglia nei Balcani. Perdite del Blocco orientale: 2 fanterie. Perdite dell’Occidente: 2 corazzati, 1 fanteria e 3 caccia.
+Round 1. Battaglia nel Mar Baltico. Perdite dell’Asse: 1 sommergibile. Perdite degli Alleati: 1 sommergibile.
+Round 1. Battaglia nel Mar Baltico. Perdite dell’Asse: nessuna. Perdite degli Alleati: 1 sommergibile.
+Round 1. Battaglia nel Mar del Labrador. Perdite dell’Asse: 2 sommergibili. Perdite degli Alleati: nessuna.
+Round 1. Battaglia nel Mare di Barents. Perdite del Blocco orientale: 3 sommergibili e 1 incrociatore. Perdite dell’Occidente: nessuna.
+Round 1. Battaglia nel Mare di Barents. Perdite del Blocco orientale: 3 sommergibili. Perdite dell’Occidente: nessuna.
+Round 1. Battaglia nel Mediterraneo orientale. Perdite dell’Asse: nessuna. Perdite degli Alleati: 1 incrociatore.
+Round 1. Battaglia nell’Atlantico del Nord. Perdite dell’Asse: 2 sommergibili. Perdite degli Alleati: nessuna.
+Round 1. Cina: 1 artiglieria e 5 fanterie da Shanghai-Canton allo Xinjiang-Tibet.
+Round 1. Cina: 1 artiglieria e 5 fanterie dalla Cina meridionale a Chongqing.
+Round 1. Cina: 2 fanterie dallo Xinjiang-Tibet a Chongqing.
+Round 1. Cina: ordine Chongqing → Balcani annullato (percorso interrotto).
+Round 1. Cina: ordine Manciuria → Balcani annullato (percorso interrotto).
+Round 1. Cina: ordine Pechino → Balcani annullato (percorso interrotto).
+Round 1. Germania: 1 bombardiere e 2 caccia dalla Germania a Leningrado.
+Round 1. Germania: 1 corazzata e 1 sommergibile dal Mare di Norvegia al Mare di Barents.
+Round 1. Germania: 1 corazzato dalla Libia-Tunisia al Congo-Angola.
+Round 1. Germania: 1 corazzato e 1 fanteria dall’Algeria-Marocco all’Africa occidentale.
+Round 1. Germania: 1 corazzato e 2 fanterie dai Balcani all’Ucraina.
+Round 1. Germania: 1 corazzato, 1 artiglieria e 2 fanterie dalla Polonia-Ungheria a Leningrado.
+Round 1. Germania: 1 fanteria dalla Finlandia a Leningrado.
+Round 1. Germania: 1 fanteria dalla Norvegia-Danimarca a Leningrado.
+Round 1. Germania: 2 corazzati, 2 artiglierie e 3 fanterie dalla Germania all’Ucraina.
+Round 1. Germania: 2 corazzati, 2 artiglierie e 4 fanterie dalla Bielorussia-Baltici a Leningrado.
+Round 1. Germania: 3 artiglierie e 1 fanteria dalla Germania alla Polonia-Ungheria.
+Round 1. Germania: 3 bombardieri e 1 caccia dalla Germania alla Francia.
+Round 1. Germania: 3 fanterie dalla Finlandia a Leningrado.
+Round 1. Germania: 3 sommergibili dagli Approcci occidentali al Mar del Labrador.
+Round 1. Germania: 3 sommergibili dal Mare di Norvegia al Mar del Labrador.
+Round 1. Germania: ordine Germania → Francia annullato (annullato dal comandante).
+Round 1. Giappone: 1 caccia dalla Manciuria a Chongqing.
+Round 1. Giappone: 1 corazzata, 2 portaerei e 1 incrociatore dal Pacifico giapponese al Mar Cinese Meridionale.
+Round 1. Giappone: 1 corazzato, 2 artiglierie e 5 fanterie dalla Manciuria a Pechino.
+Round 1. Giappone: 2 artiglierie e 4 fanterie da Shanghai-Canton a Chongqing.
+Round 1. Giappone: 2 bombardieri e 2 caccia dal Giappone a Pechino.
+Round 1. Giappone: 2 caccia da Shanghai-Canton a Chongqing.
+Round 1. Gli Stati Uniti assemblano una bomba atomica.
+Round 1. Gli Stati Uniti commerciano con l’Arabia: +2 petrolio.
+Round 1. Il fronte interno dell’Inghilterra peggiora: zona blu.
+Round 1. Il fronte interno dell’Unione Sovietica peggiora: zona blu.
+Round 1. Incursione sui convogli (Mar Cinese Orientale): Cina −1 ferro, Cina −1 ferro.
+Round 1. Incursione sui convogli (Mar Cinese Orientale): nessuna perdita.
+Round 1. Incursione sui convogli (Mar dei Coralli): nessuna perdita.
+Round 1. Incursione sui convogli (Mar di Giava-Celebes): Giappone −1 petrolio, Giappone −1 petrolio, Giappone −1 petrolio.
+Round 1. Incursione sui convogli (Mare di Barents): nessuna perdita.
+Round 1. Incursione sui convogli (Pacifico giapponese): nessuna perdita.
+Round 1. Inghilterra: 1 artiglieria e 1 fanteria dall’Australia orientale al Mar dei Coralli.
+Round 1. Inghilterra: 1 artiglieria e 3 fanterie dall’India alla Cina meridionale.
+Round 1. Inghilterra: 1 caccia dall’Egitto ai Balcani.
+Round 1. Inghilterra: 1 caccia dall’India alla Birmania.
+Round 1. Inghilterra: 1 caccia dall’India alla Cina meridionale.
+Round 1. Inghilterra: 1 corazzata, 1 portaerei e 2 incrociatori dal Mare del Nord agli Approcci occidentali.
+Round 1. Inghilterra: 1 corazzata, 1 portaerei e 2 incrociatori dal Mare del Nord al Mare di Barents.
+Round 1. Inghilterra: 1 corazzato, 1 artiglieria e 2 fanterie dalla Gran Bretagna al Mare del Nord.
+Round 1. Inghilterra: 1 fanteria dalla Grecia-Albania ai Balcani.
+Round 1. Inghilterra: 1 incrociatore dalla Grande baia australiana al Mar di Giava-Celebes.
+Round 1. Inghilterra: 1 incrociatore e 1 sommergibile dall’Atlantico iberico all’Atlantico del Nord.
+Round 1. Inghilterra: 2 caccia dalla Germania ai Balcani.
+Round 1. Inghilterra: 2 corazzati dalla Germania ai Balcani (2 unità trattenute dal nemico).
+Round 1. Inghilterra: 2 fanterie dalla Birmania alla Cina meridionale.
+Round 1. Inghilterra: 2 fanterie dall’Indocina-Siam alla Cina meridionale.
+Round 1. Inghilterra: ordine Germania → Balcani annullato (ordine bloccato dal nemico).
+Round 1. Inghilterra: ordine Medio Oriente → Africa occidentale annullato (percorso interrotto).
+Round 1. Inghilterra: ordine Mediterraneo orientale → Mediterraneo occidentale annullato (flotta bloccata dal nemico).
+Round 1. Inizia il round 1: le nazioni incassano le risorse.
+Round 1. Italia: 1 corazzato e 1 artiglieria dalla Libia-Tunisia all’Africa occidentale.
+Round 1. Italia: 1 corazzato, 1 artiglieria e 4 fanterie dall’Italia all’Ucraina.
+Round 1. Italia: 1 fanteria dalla Libia-Tunisia al Congo-Angola.
+Round 1. Italia: 1 fanteria dalla Libia-Tunisia all’Egitto.
+Round 1. Italia: 2 corazzati, 2 artiglierie e 1 fanteria dall’Italia alla Francia.
+Round 1. Italia: 2 fanterie dalla Grecia-Albania al Mediterraneo orientale.
+Round 1. Italia: 2 fanterie dalla Grecia-Albania alla Norvegia-Danimarca.
+Round 1. Italia: 2 fanterie dalla Libia-Tunisia al Congo-Angola.
+Round 1. La Germania conquista Leningrado: +1 medaglia. Per l’Unione Sovietica, +2 stress.
+Round 1. La Germania conquista il Congo-Angola: +1 medaglia. Per l’Inghilterra, +1 stress.
+Round 1. La Germania conquista l’Africa occidentale: +1 medaglia. Per l’Inghilterra, +1 stress.
+Round 1. La Germania dichiara guerra all’Unione Sovietica: +2 stress per chi attacca.
+Round 1. L’Inghilterra commercia con l’Arabia: +2 petrolio.
+Round 1. L’Inghilterra conquista i Balcani: +1 medaglia. Per l’Unione Sovietica, +2 stress.
+Round 1. L’Inghilterra conquista la Birmania: +1 medaglia. Per il Giappone, +1 stress.
+Round 1. L’Inghilterra conquista la Cina meridionale: +1 medaglia. Per la Cina, +2 stress.
+Round 1. L’Unione Sovietica conquista la Germania: +3 medaglie. Per l’Inghilterra, +6 stress.
+Round 1. L’Unione Sovietica conquista la Norvegia-Danimarca: +1 medaglia. Per gli Stati Uniti, +1 stress.
+Round 1. L’Unione Sovietica rompe il patto nippo-sovietico: +6 stress.
+Round 1. Mobilitazione sovietica: +5 risorse.
+Round 1. Ordine di turno: Germania, Giappone, Unione Sovietica, Inghilterra, Italia, Cina, Stati Uniti.
+Round 1. Ordine di turno: Germania, Inghilterra, Cina, Italia, Giappone, Unione Sovietica, Stati Uniti.
+Round 1. Ordine di turno: Germania, Italia, Giappone, Cina, Inghilterra, Unione Sovietica, Stati Uniti.
+Round 1. Ordine di turno: Germania, Unione Sovietica.
+Round 1. Ordine di turno: Unione Sovietica, Germania.
+Round 1. Ordine di turno: Unione Sovietica, Inghilterra, Cina, Stati Uniti.
+Round 1. Stati Uniti: 1 artiglieria e 1 fanteria dagli USA occidentali alla Costa Ovest USA.
+Round 1. Stati Uniti: 1 corazzata, 2 incrociatori e 1 sommergibile dalla Costa Est USA all’Atlantico del Nord.
+Round 1. Stati Uniti: 1 corazzato e 1 fanteria dagli USA centrali al Golfo del Messico.
+Round 1. Stati Uniti: 1 corazzato, 1 artiglieria e 4 fanterie dal Giappone al Mar Cinese Orientale.
+Round 1. Stati Uniti: 1 portaerei e 1 incrociatore dal Mar dei Coralli al Mar di Giava-Celebes.
+Round 1. Stati Uniti: 2 caccia dalla Francia alla Germania.
+Round 1. Stati Uniti: 2 corazzati, 1 artiglieria e 2 fanterie dagli USA orientali alla Costa Est USA.
+Round 1. Stati Uniti: 2 corazzati, 1 artiglieria e 3 fanterie dalla Francia alla Germania.
+Round 1. Stati Uniti: 2 fanterie dalle Filippine al Mar Cinese Meridionale.
+Round 1. Stati Uniti: 2 fanterie dalle Hawaii alle Acque delle Hawaii.
+Round 1. Unione Sovietica: 1 artiglieria da Leningrado alla Polonia-Ungheria (6 unità trattenute dal nemico).
+Round 1. Unione Sovietica: 1 artiglieria e 2 fanterie da Leningrado alla Norvegia-Danimarca.
+Round 1. Unione Sovietica: 1 bombardiere dagli Urali all’Ucraina.
+Round 1. Unione Sovietica: 1 bombardiere e 2 caccia da Mosca alla Norvegia-Danimarca.
+Round 1. Unione Sovietica: 1 caccia da Leningrado alla Germania.
+Round 1. Unione Sovietica: 1 caccia da Leningrado alla Polonia-Ungheria.
+Round 1. Unione Sovietica: 1 caccia dai Balcani alla Germania.
+Round 1. Unione Sovietica: 1 caccia dall’Ucraina alla Germania.
+Round 1. Unione Sovietica: 1 corazzato da Mosca all’Ucraina.
+Round 1. Unione Sovietica: 1 sommergibile dal Pacifico giapponese al Mar dei Coralli.
+Round 1. Unione Sovietica: 2 artiglierie e 5 fanterie da Leningrado alla Polonia-Ungheria.
+Round 1. Unione Sovietica: 2 caccia dalla Polonia-Ungheria alla Germania.
+Round 1. Unione Sovietica: 2 corazzati, 1 artiglieria e 3 fanterie dagli Urali a Leningrado.
+Round 1. Unione Sovietica: 2 corazzati, 1 artiglieria e 3 fanterie dai Balcani alla Germania.
+Round 1. Unione Sovietica: 5 corazzati e 3 artiglierie dalla Polonia-Ungheria alla Germania.
+Round 1. Unione Sovietica: 5 fanterie da Stalingrado-Caucaso all’Ucraina.
+Round 1. Unione Sovietica: ordine Asia Centrale → Leningrado annullato (percorso interrotto).
+Round 1. Unione Sovietica: ordine Leningrado → Polonia-Ungheria annullato (ordine bloccato dal nemico).
+Round 1. Unione Sovietica: ordine Mosca → Ucraina annullato (annullato dal comandante).
+Round 1. Unione Sovietica: ordine Polonia-Ungheria → Germania annullato (annullato dal comandante).
+Round 1. Unione Sovietica: programma atomico, fase 1 di 4 completata.
+Round 2
+Round 2. Abbattuto il bombardiere atomico diretto in Estremo Oriente sovietico.
+Round 2. Attacco sospeso in Francia: la regione resta contesa.
+Round 2. Attacco sospeso in Iran: la regione resta contesa.
+Round 2. Battaglia a Shanghai-Canton. Perdite del Blocco orientale: 1 corazzato e 3 fanterie. Perdite dell’Occidente: nessuna.
+Round 2. Battaglia a Stalingrado-Caucaso. Perdite dell’Asse: 1 corazzato. Perdite degli Alleati: 1 fanteria.
+Round 2. Battaglia in Estremo Oriente sovietico. Perdite del Blocco orientale: 1 fanteria. Perdite dell’Occidente: 1 bombardiere e 2 caccia.
+Round 2. Battaglia in Francia. Perdite del Blocco orientale: 2 artiglierie e 3 caccia. Perdite dell’Occidente: 3 fanterie.
+Round 2. Battaglia in India. Perdite del Blocco orientale: 1 fanteria. Perdite dell’Occidente: 3 fanterie.
+Round 2. Battaglia in India. Perdite del Blocco orientale: 2 fanterie. Perdite dell’Occidente: 1 fanteria.
+Round 2. Battaglia in Iran. Perdite del Blocco orientale: 1 artiglieria e 1 fanteria. Perdite dell’Occidente: 2 fanterie.
+Round 2. Battaglia in Iran. Perdite del Blocco orientale: 1 corazzato, 1 artiglieria e 1 fanteria. Perdite dell’Occidente: nessuna.
+Round 2. Battaglia in Italia. Perdite del Blocco orientale: 1 caccia. Perdite dell’Occidente: 3 fanterie, 1 artiglieria, 1 corazzato e 2 caccia.
+Round 2. Battaglia in Italia. Perdite del Blocco orientale: 1 corazzato e 1 artiglieria. Perdite dell’Occidente: 3 fanterie, 1 artiglieria, 1 corazzato e 1 caccia.
+Round 2. Battaglia in Polonia-Ungheria. Perdite dell’Asse: nessuna. Perdite degli Alleati: 2 fanterie.
+Round 2. Battaglia nel Mar dei Coralli. Perdite del Blocco orientale: 1 sommergibile. Perdite dell’Occidente: nessuna.
+Round 2. Bombardamento strategico su Leningrado: −1 provvista, fabbrica danneggiata.
+Round 2. Cina: 1 bombardiere in campo in India.
+Round 2. Cina: 1 cacciacarri in campo in India.
+Round 2. Cina: 1 reparto scelto in campo in India.
+Round 2. Cina: 2 artiglierie e 3 fanterie da Chongqing alla Cina meridionale.
+Round 2. Cina: 3 artiglierie in campo in Manciuria.
+Round 2. Cina: 6 fanterie dallo Xinjiang-Tibet alla Cina meridionale.
+Round 2. Coscrizione dell’Armata Rossa: 6 fanterie a Mosca.
+Round 2. Evento: Partigiani (Italia). Le ferrovie di un territorio occupato sono fuori uso per questo round.
+Round 2. Evento: Partigiani (Ucraina). Le ferrovie di un territorio occupato sono fuori uso per questo round.
+Round 2. Evento: Tempeste oceaniche. Nessuna incursione sui convogli in questo round.
+Round 2. Germania: 1 bombardiere e 2 caccia dalla Germania a Leningrado.
+Round 2. Germania: 1 caccia dalla Norvegia-Danimarca a Leningrado.
+Round 2. Germania: 1 caccia dalla Norvegia-Danimarca agli Urali.
+Round 2. Germania: 1 caccia dall’Ucraina agli Urali.
+Round 2. Germania: 1 quartier generale in campo a Leningrado.
+Round 2. Germania: 2 artiglierie e 3 fanterie dalla Germania alla Polonia-Ungheria.
+Round 2. Germania: 2 corazzati dalla Germania alla Polonia-Ungheria.
+Round 2. Germania: 2 corazzati dall’Ucraina a Stalingrado-Caucaso.
+Round 2. Germania: 2 fanterie dalla Norvegia-Danimarca a Leningrado.
+Round 2. Germania: 3 corazzati e 3 artiglierie da Leningrado agli Urali.
+Round 2. Germania: 3 corazzati, 1 artiglieria e 3 fanterie dall’Ucraina alla Germania.
+Round 2. Germania: 3 fanterie dalla Finlandia a Leningrado.
+Round 2. Gli Stati Uniti conquistano Shanghai-Canton: +1 medaglia. Per la Cina, +2 stress.
+Round 2. Il fronte interno degli Stati Uniti peggiora: zona blu.
+Round 2. Il fronte interno della Cina peggiora: zona blu.
+Round 2. Il fronte interno dell’Inghilterra peggiora: zona blu.
+Round 2. Il fronte interno dell’Unione Sovietica peggiora: zona blu.
+Round 2. Incursione sui convogli (Approcci occidentali): Inghilterra −1 ferro, Inghilterra −1 ferro.
+Round 2. Incursione sui convogli (Mare di Barents): Germania −1 ferro.
+Round 2. Inghilterra: 1 artiglieria in campo in Australia orientale.
+Round 2. Inghilterra: 1 artiglieria in campo in Canada orientale.
+Round 2. Inghilterra: 1 bombardiere dalla Gran Bretagna alla Francia.
+Round 2. Inghilterra: 1 bombardiere in campo in Australia orientale.
+Round 2. Inghilterra: 1 bunker in campo in Sudafrica.
+Round 2. Inghilterra: 1 caccia in campo in Gran Bretagna.
+Round 2. Inghilterra: 1 caccia in campo in India.
+Round 2. Inghilterra: 1 cacciacarri in campo in India.
+Round 2. Inghilterra: 1 cacciatorpediniere in campo nel Mare del Nord.
+Round 2. Inghilterra: 1 corazzato e 2 fanterie dall’Egitto all’Iran.
+Round 2. Inghilterra: 1 corazzato in campo in Canada orientale.
+Round 2. Inghilterra: 1 corazzato in campo in Gran Bretagna.
+Round 2. Inghilterra: 1 corazzato, 1 artiglieria e 2 fanterie dalla Gran Bretagna al Mare del Nord.
+Round 2. Inghilterra: 1 corvetta in campo nel Mar dei Coralli.
+Round 2. Inghilterra: 1 corvetta in campo nel Mare del Nord.
+Round 2. Inghilterra: 1 fanteria dalla Grecia-Albania ai Balcani.
+Round 2. Inghilterra: 1 fanteria dalla Malesia-Singapore alla Cina meridionale.
+Round 2. Inghilterra: 1 fanteria dalla Malesia-Singapore all’Iran.
+Round 2. Inghilterra: 1 fanteria in campo in Australia orientale.
+Round 2. Inghilterra: 1 fanteria in campo in Gran Bretagna.
+Round 2. Inghilterra: 1 incrociatore in campo nel Mare del Nord.
+Round 2. Inghilterra: 1 meccanizzato in campo in India.
+Round 2. Inghilterra: 1 portaerei e 1 incrociatore dal Golfo del Bengala al Mar Cinese Meridionale.
+Round 2. Inghilterra: 1 portaerei e 1 incrociatore dal Golfo del Bengala al Mar dei Coralli.
+Round 2. Inghilterra: 1 quartier generale in campo in Gran Bretagna.
+Round 2. Inghilterra: 1 reparto scelto in campo in Australia orientale.
+Round 2. Inghilterra: 1 sommergibile in campo nel Mar dei Coralli.
+Round 2. Inghilterra: 2 fanterie dal Medio Oriente all’India.
+Round 2. Inghilterra: 2 fanterie in campo in Canada orientale.
+Round 2. Inghilterra: ordine Cina meridionale → Shanghai-Canton annullato (ordine bloccato dal nemico).
+Round 2. Inghilterra: ordine Egitto → Iran annullato (percorso interrotto).
+Round 2. Inghilterra: ordine Malesia-Singapore → Cina meridionale annullato (percorso interrotto).
+Round 2. Inghilterra: ordine Medio Oriente → India annullato (percorso interrotto).
+Round 2. Inghilterra: programma atomico, fase 1 di 4 completata.
+Round 2. Inizia il round 2: le nazioni incassano le risorse.
+Round 2. La Cina conquista la Cina meridionale: +1 medaglia. Per l’Inghilterra, +2 stress.
+Round 2. La Cina conquista l’India: +1 medaglia. Per l’Inghilterra, +3 stress.
+Round 2. La Germania conquista Leningrado: +1 medaglia. Per l’Unione Sovietica, +2 stress.
+Round 2. La Germania conquista Stalingrado-Caucaso: +1 medaglia. Per l’Unione Sovietica, +3 stress.
+Round 2. L’Inghilterra commercia con l’Arabia: +2 petrolio.
+Round 2. L’Inghilterra completa una ricerca: produzione in serie.
+Round 2. L’Inghilterra conquista Shanghai-Canton: +1 medaglia. Per la Cina, +2 stress.
+Round 2. L’Unione Sovietica conquista i Balcani: +1 medaglia. Per l’Inghilterra, +2 stress.
+Round 2. L’Unione Sovietica conquista l’Iran: +1 medaglia. Per l’Inghilterra, +1 stress.
+Round 2. L’Unione Sovietica conquista l’Italia: +3 medaglie. Per gli Stati Uniti, +4 stress.
+Round 2. L’Unione Sovietica rompe il patto nippo-sovietico: +6 stress.
+Round 2. Ordine di turno: Germania, Inghilterra, Giappone, Cina, Italia, Unione Sovietica, Stati Uniti.
+Round 2. Ordine di turno: Germania, Unione Sovietica.
+Round 2. Ordine di turno: Inghilterra, Cina, Unione Sovietica, Stati Uniti.
+Round 2. Stati Uniti: 1 artiglieria e 1 fanteria dalla Costa Ovest USA al Mare di Bering.
+Round 2. Stati Uniti: 1 bombardiere e 2 caccia dal Giappone all’Estremo Oriente sovietico.
+Round 2. Stati Uniti: 1 caccia in campo in Francia.
+Round 2. Stati Uniti: 1 corazzata in campo nel Mar Cinese Orientale.
+Round 2. Stati Uniti: 1 corazzata, 1 portaerei e 2 incrociatori dalla Costa Est USA all’Atlantico del Nord.
+Round 2. Stati Uniti: 1 corazzato e 1 fanteria dal Golfo del Messico al Mar del Labrador.
+Round 2. Stati Uniti: 1 corazzato in campo in Francia.
+Round 2. Stati Uniti: 1 corazzato, 1 artiglieria e 4 fanterie dal Mar Cinese Orientale a Shanghai-Canton.
+Round 2. Stati Uniti: 1 corvetta in campo nel Mar Cinese Orientale.
+Round 2. Stati Uniti: 1 incrociatore in campo nel Mar Cinese Orientale.
+Round 2. Stati Uniti: 1 portaerei in campo nel Mar Cinese Orientale.
+Round 2. Stati Uniti: 1 portaerei, 1 incrociatore e 1 sommergibile dalle Acque delle Hawaii alla Costa Ovest USA.
+Round 2. Stati Uniti: 1 reparto di paracadutisti in campo negli USA orientali.
+Round 2. Stati Uniti: 2 fanterie dal Mar Cinese Meridionale a Shanghai-Canton.
+Round 2. Unione Sovietica: 1 artiglieria in campo a Stalingrado-Caucaso.
+Round 2. Unione Sovietica: 1 artiglieria in campo in Italia.
+Round 2. Unione Sovietica: 1 bombardiere e 2 caccia dalla Norvegia-Danimarca alla Francia.
+Round 2. Unione Sovietica: 1 bunker in campo a Leningrado.
+Round 2. Unione Sovietica: 1 caccia dalla Germania alla Francia.
+Round 2. Unione Sovietica: 1 caccia in campo a Stalingrado-Caucaso.
+Round 2. Unione Sovietica: 1 cacciacarri in campo in Germania.
+Round 2. Unione Sovietica: 1 carro pesante in campo in Germania.
+Round 2. Unione Sovietica: 1 corazzato dalla Germania all’Italia.
+Round 2. Unione Sovietica: 1 corazzato e 3 fanterie dall’Ucraina ai Balcani.
+Round 2. Unione Sovietica: 1 corazzato in campo a Leningrado.
+Round 2. Unione Sovietica: 1 corazzato in campo in Germania.
+Round 2. Unione Sovietica: 1 corazzato, 1 artiglieria e 1 fanteria da Stalingrado-Caucaso all’Iran.
+Round 2. Unione Sovietica: 1 fanteria dall’Asia Centrale a Stalingrado-Caucaso.
+Round 2. Unione Sovietica: 1 fanteria in campo a Stalingrado-Caucaso.
+Round 2. Unione Sovietica: 1 fanteria in campo in Italia.
+Round 2. Unione Sovietica: 1 incrociatore e 2 sommergibili dal Mar Baltico agli Approcci occidentali.
+Round 2. Unione Sovietica: 1 meccanizzato in campo in Germania.
+Round 2. Unione Sovietica: 1 quartier generale in campo in Germania.
+Round 2. Unione Sovietica: 1 quartier generale in campo in Italia.
+Round 2. Unione Sovietica: 1 reparto scelto in campo a Mosca.
+Round 2. Unione Sovietica: 1 reparto scelto in campo in Germania.
+Round 2. Unione Sovietica: 1 sommergibile dal Pacifico giapponese al Mar dei Coralli.
+Round 2. Unione Sovietica: 3 artiglierie dalla Germania alla Francia.
+Round 2. Unione Sovietica: 4 fanterie in campo a Mosca.
+Round 2. Unione Sovietica: 5 corazzati e 3 artiglierie dalla Polonia-Ungheria alla Germania.
+Round 2. Unione Sovietica: 6 fanterie dalla Polonia-Ungheria ai Balcani.
+Round 2. Unione Sovietica: ordine Estremo Oriente sovietico → Shanghai-Canton annullato (percorso interrotto).
+Round 2. Unione Sovietica: ordine Leningrado → Bielorussia-Baltici annullato (ordine bloccato dal nemico).
+Round 2. Unione Sovietica: ordine Polonia-Ungheria → Ucraina annullato (ordine bloccato dal nemico).
+Round 2. Unione Sovietica: ordine Ucraina → Shanghai-Canton annullato (percorso interrotto).
+Round 2. Unione Sovietica: programma atomico, fase 2 di 4 completata.
+Round 3. Battaglia in Francia. Perdite del Blocco orientale: 1 artiglieria, 2 corazzati, 1 reparto scelto, 1 meccanizzato e 1 cacciacarri. Perdite dell’Occidente: 6 fanterie, 2 artiglierie, 3 corazzati, 2 caccia e 1 bombardiere.
+Round 3. Cina: ordine Manciuria → Chongqing annullato (percorso interrotto).
+Round 3. Evento: Discorso alla radio (Inghilterra). La nazione più provata riceve 2 medaglie.
+Round 3. Evento: Discorso alla radio (Unione Sovietica). La nazione più provata riceve 2 medaglie.
+Round 3. Evento: Nuovi pozzi. Ogni nazione riceve 2 petrolio, tranne la Cina.
+Round 3. Inghilterra: 1 artiglieria da Shanghai-Canton a Chongqing.
+Round 3. Inghilterra: 1 caccia dalla Cina meridionale a Chongqing.
+Round 3. Inghilterra: 1 caccia dall’India a Chongqing.
+Round 3. Inghilterra: 1 corazzato e 1 fanteria dall’Iran all’Asia Centrale.
+Round 3. Inghilterra: 1 corazzato, 1 meccanizzato, 1 cacciacarri e 3 fanterie dall’India allo Xinjiang-Tibet.
+Round 3. Inghilterra: 1 incrociatore dal Mediterraneo orientale al Mediterraneo occidentale.
+Round 3. Inghilterra: 4 fanterie dalla Cina meridionale a Chongqing.
+Round 3. L’Unione Sovietica conquista i Balcani: +1 medaglia. Per la Germania, +2 stress.
+Round 3. L’Unione Sovietica conquista la Francia: +1 medaglia. Per gli Stati Uniti, +3 stress.
+Round 3. L’Unione Sovietica conquista la Grecia-Albania: +1 medaglia. Per l’Inghilterra, +1 stress.
+Round 3. Ordine di turno: Stati Uniti, Cina, Unione Sovietica, Inghilterra.
+Round 3. Stati Uniti: 1 bombardiere dagli USA orientali al Canada occidentale.
+Round 3. Stati Uniti: 1 bombardiere e 2 caccia dal Giappone a Shanghai-Canton.
+Round 3. Stati Uniti: 1 incrociatore dal Mediterraneo orientale al Mediterraneo occidentale.
+Round 3. Unione Sovietica: 1 artiglieria e 2 fanterie dalla Bielorussia-Baltici all’Asia Centrale.
+Round 3. Unione Sovietica: 1 carro pesante, 1 corazzato, 1 quartier generale, 1 reparto scelto, 1 meccanizzato e 1 cacciacarri dalla Germania alla Francia.
+Round 3. Unione Sovietica: 1 corazzato da Leningrado alla Norvegia-Danimarca.
+Round 3. Unione Sovietica: 1 corazzato e 1 fanteria dai Balcani alla Grecia-Albania.
+Round 3. Unione Sovietica: 1 corazzato, 1 artiglieria e 3 fanterie dalla Corea allo Xinjiang-Tibet.
+Round 3. Unione Sovietica: 1 fanteria da Mosca a Leningrado.
+Round 3. Unione Sovietica: 1 reparto scelto, 3 artiglierie e 2 fanterie da Mosca a Stalingrado-Caucaso.
+Round 3. Unione Sovietica: 2 corazzati dall’Ucraina ai Balcani.
+Round 3. Unione Sovietica: 6 corazzati dall’Italia alla Francia.
+Round 3. Unione Sovietica: ordine Ucraina → Bielorussia-Baltici annullato (ordine bloccato dal nemico).
+Round 4. Battaglia a Chongqing. Perdite del Blocco orientale: 1 fanteria. Perdite dell’Occidente: 1 artiglieria.
+Round 4. Battaglia a Shanghai-Canton. Perdite del Blocco orientale: 1 artiglieria e 1 fanteria. Perdite dell’Occidente: 1 fanteria e 1 caccia.
+Round 4. Coscrizione dell’Armata Rossa: 6 fanterie a Mosca.
+Round 4. Incursione sui convogli (Mare del Nord): Unione Sovietica −1 ferro.
+Round 4. Incursione sui convogli (Mediterraneo occidentale): Unione Sovietica −1 ferro, Unione Sovietica −1 ferro.
+Round 4. Inghilterra: 1 bombardiere in campo in India.
+Round 4. Inghilterra: 1 bunker in campo in Canada orientale.
+Round 4. Inghilterra: 1 cacciacarri in campo in Australia orientale.
+Round 4. Inghilterra: 1 cacciatorpediniere in campo nel Mare del Nord.
+Round 4. Inghilterra: 1 corazzata, 1 portaerei, 3 incrociatori, 1 cacciatorpediniere e 1 sommergibile dagli Approcci occidentali al Mediterraneo occidentale.
+Round 4. Inghilterra: 1 corazzato, 1 quartier generale, 1 artiglieria e 1 fanteria dalla Gran Bretagna al Mare del Nord.
+Round 4. Inghilterra: 1 corvetta dal Golfo di Guinea all’Atlantico iberico.
+Round 4. Inghilterra: 1 incrociatore in campo nel Mar dei Coralli.
+Round 4. Inghilterra: 1 meccanizzato in campo in India.
+Round 4. Inghilterra: 1 reparto di paracadutisti in campo in Canada orientale.
+Round 4. Inghilterra: 1 reparto scelto in campo in India.
+Round 4. Inghilterra: 1 sommergibile in campo nel Mare del Nord.
+Round 4. Inghilterra: 2 reparti scelti, 1 cacciacarri, 1 artiglieria e 2 fanterie dall’Australia orientale al Mar dei Coralli.
+Round 4. Inghilterra: ordine Iran → Asia Centrale annullato (ordine bloccato dal nemico).
+Round 4. Inghilterra: ordine Sudafrica → Iran annullato (percorso interrotto).
+Round 4. L’Unione Sovietica conquista la Cina meridionale: +1 medaglia. Per l’Inghilterra, +2 stress.
+Round 4. L’Unione Sovietica conquista l’Iran: +1 medaglia. Per l’Inghilterra, +1 stress.
+Round 4. Unione Sovietica: 1 bombardiere tattico in campo a Leningrado.
+Round 4. Unione Sovietica: 1 bunker in campo a Stalingrado-Caucaso.
+Round 4. Unione Sovietica: 1 caccia in campo in Francia.
+Round 4. Unione Sovietica: 1 cacciacarri in campo a Stalingrado-Caucaso.
+Round 4. Unione Sovietica: 1 carro pesante in campo in Francia.
+Round 4. Unione Sovietica: 1 carro pesante, 4 corazzati, 1 quartier generale, 1 reparto scelto e 1 artiglieria dalla Germania a Pechino.
+Round 4. Unione Sovietica: 1 meccanizzato in campo a Stalingrado-Caucaso.
+Round 4. Unione Sovietica: 2 artiglierie da Leningrado all’Asia Centrale.
+Round 4. Unione Sovietica: 2 corazzati in campo a Mosca.
+Round 4. Unione Sovietica: 4 fanterie dai Balcani allo Xinjiang-Tibet.
+Round 4. Unione Sovietica: 4 fanterie in campo in Germania.
+Round 4. Unione Sovietica: 8 fanterie da Mosca alla Corea.
+Round 5. Attacco sospeso a Shanghai-Canton: la regione resta contesa.
+Round 5. Battaglia in Medio Oriente. Perdite del Blocco orientale: 1 artiglieria. Perdite dell’Occidente: 1 artiglieria e 2 fanterie.
+Round 5. Evento: Tempeste oceaniche. Nessuna incursione sui convogli in questo round.
+Round 5. Inghilterra: 1 reparto di paracadutisti in campo in Canada orientale.
+Round 5. Insurrezione cinese a Shanghai-Canton: nasce 1 fanteria.
+Round 5. L’Inghilterra conquista la Cina meridionale: +1 medaglia. Per la Cina, +2 stress.
+Round 5. L’Inghilterra conquista la Norvegia-Danimarca: +1 medaglia. Per l’Unione Sovietica, +1 stress.
+Round 5. L’Unione Sovietica commercia con l’Arabia: +2 petrolio.
+Round 5. L’Unione Sovietica conquista Shanghai-Canton: +1 medaglia. Per l’Inghilterra, +2 stress.
+Round 5. L’Unione Sovietica conquista il Medio Oriente: +1 medaglia. Per l’Inghilterra, +2 stress.
+Round 5. Stati Uniti: 1 corazzato in campo negli USA orientali.
+Round 5. Stati Uniti: 1 reparto di paracadutisti in campo negli USA orientali.
+Round 5. Stati Uniti: ordine Acque delle Hawaii → Mar dei Coralli annullato (annullato dal comandante).
+Round 5. Unione Sovietica: 1 bombardiere tattico in campo in Germania.
+Round 6. Attacco sospeso in Estremo Oriente sovietico: la regione resta contesa.
+Round 6. Battaglia a Chongqing. Perdite del Blocco orientale: 2 fanterie e 2 artiglierie. Perdite dell’Occidente: nessuna.
+Round 6. Battaglia in Estremo Oriente sovietico. Perdite del Blocco orientale: 1 artiglieria e 2 fanterie. Perdite dell’Occidente: 1 reparto scelto, 1 artiglieria e 2 fanterie.
+Round 6. Cade la capitale: l’Inghilterra saccheggia 108 risorse.
+Round 6. Evento: Nuovi pozzi. Ogni nazione riceve 2 petrolio, tranne la Cina.
+Round 6. Guerra totale: 1 artiglieria in più per l’Unione Sovietica.
+Round 6. Guerra totale: 1 caccia in più per l’Unione Sovietica.
+Round 6. Guerra totale: 1 fanteria in più per l’Unione Sovietica.
+Round 6. Il fronte interno della Cina peggiora: zona gialla.
+Round 6. Incursione sui convogli (Mare del Nord): Unione Sovietica −1 ferro, Unione Sovietica −1 ferro.
+Round 6. Incursione sui convogli (Mediterraneo occidentale): Unione Sovietica −1 ferro, Unione Sovietica −1 ferro.
+Round 6. Inghilterra: 1 bombardiere dall’India a Chongqing.
+Round 6. Inghilterra: 1 reparto scelto e 2 meccanizzati dalla Cina meridionale a Chongqing.
+Round 6. Inghilterra: 2 bombardieri e 2 caccia dalla Cina meridionale a Chongqing.
+Round 6. Inghilterra: 2 corazzati, 1 artiglieria e 1 fanteria dalla Gran Bretagna al Mare del Nord.
+Round 6. Inghilterra: 2 fanterie in campo in Australia orientale.
+Round 6. Inghilterra: 2 incrociatori, 3 cacciatorpediniere e 3 corvette dal Mare del Nord all’Atlantico iberico.
+Round 6. Inghilterra: 2 reparti di paracadutisti e 1 fanteria dal Canada orientale al Mar del Labrador.
+Round 6. Inghilterra: 2 reparti scelti, 1 cacciacarri, 1 artiglieria e 2 fanterie dal Pacifico giapponese all’Estremo Oriente sovietico.
+Round 6. Inghilterra: ordine Sudafrica → Egitto annullato (percorso interrotto).
+Round 6. L’Inghilterra conquista Chongqing: +3 medaglie. Per la Cina, +3 stress.
+Round 6. L’Inghilterra risolleva il morale: zona blu.
+Round 6. L’Unione Sovietica conquista la Norvegia-Danimarca: +1 medaglia. Per l’Inghilterra, +1 stress.
+Round 6. L’Unione Sovietica conquista l’Egitto: +1 medaglia. Per l’Inghilterra, +2 stress.
+Round 6. L’Unione Sovietica conquista l’India: +1 medaglia. Per l’Inghilterra, +3 stress.
+Round 6. Unione Sovietica: 1 corazzato dal Medio Oriente all’Egitto.
+Round 6. Unione Sovietica: 2 bombardieri tattici e 1 caccia dalla Germania alla Norvegia-Danimarca.
+Round 7. Battaglia in Libia-Tunisia. Perdite del Blocco orientale: 1 corazzato. Perdite dell’Occidente: 1 fanteria.
+Round 7. Evento: Partigiani (Malesia-Singapore). Le ferrovie di un territorio occupato sono fuori uso per questo round.
+Round 7. Inghilterra: 1 cacciatorpediniere e 3 sommergibili dal Mare del Nord al Mare di Barents.
+Round 7. Inghilterra: 1 incrociatore e 1 corvetta dal Pacifico giapponese al Mare di Bering.
+Round 7. Inghilterra: 1 reparto scelto e 2 meccanizzati da Chongqing a Shanghai-Canton.
+Round 7. Inghilterra: 2 corazzati, 1 artiglieria e 1 fanteria dal Mare del Nord al Mare di Barents.
+Round 7. Inghilterra: 2 incrociatori, 3 cacciatorpediniere e 3 corvette dall’Atlantico iberico al Mediterraneo occidentale.
+Round 7. Inghilterra: 2 reparti di paracadutisti e 1 fanteria dal Mar del Labrador agli Approcci occidentali.
+Round 7. Inghilterra: 3 bombardieri e 1 caccia da Chongqing a Shanghai-Canton.
+Round 7. Inghilterra: ordine Sudafrica → Sudan annullato (percorso interrotto).
+Round 7. Insurrezione cinese in Cina meridionale: nasce 1 fanteria.
+Round 7. L’Inghilterra conquista Shanghai-Canton: +1 medaglia. Per la Cina, +2 stress.
+Round 7. L’Inghilterra risolleva il morale: zona bianca.
+Round 7. L’Unione Sovietica commercia con la Svezia: +3 ferro.
+Round 7. L’Unione Sovietica conquista il Sudan: +1 medaglia. Per l’Inghilterra, +1 stress.
+Round 7. L’Unione Sovietica conquista la Birmania: +1 medaglia. Per l’Inghilterra, +1 stress.
+Round 7. L’Unione Sovietica conquista la Cina meridionale: +1 medaglia. Per l’Inghilterra, +2 stress.
+Round 7. Ordine di turno: Cina, Unione Sovietica, Inghilterra, Stati Uniti.
+Round 7. Stati Uniti: 1 portaerei, 1 incrociatore e 1 sommergibile dalle Acque delle Hawaii al Mare di Bering.
+Round 7. Stati Uniti: ordine Atlantico centrale → Mediterraneo occidentale annullato (annullato dal comandante).
+Round 7. Unione Sovietica: 1 corazzato dall’Egitto alla Libia-Tunisia.
+Round 7. Unione Sovietica: 1 meccanizzato dal Medio Oriente al Sudan.
+Round 7. Unione Sovietica: 2 artiglierie dall’India alla Birmania.
+Round 7. Unione Sovietica: 2 artiglierie in campo a Stalingrado-Caucaso.
+Round 7. Unione Sovietica: 8 fanterie dalla Corea alla Manciuria.
+Round 8. Evento: Discorso alla radio (Cina). La nazione più provata riceve 2 medaglie.
+Round 8. Insurrezione cinese a Chongqing: nasce 1 fanteria.
+Round 8. Unione Sovietica: 1 meccanizzato dal Sudan all’Africa orientale.
+Salta al risultato
+Salva
+Scambi
+Scegli il prossimo scontro
+Scegli le posture: ogni unità combatte in aria, in superficie o divisa tra le due.
+Scegli un progetto
+Scegli un progetto e tenta la sorte: ogni tentativo costa 5 risorse.
+Scenario
+Scheda del territorio
+Schieramento
+Scontro aereo: Asse 0 dadi, Alleati 3
+Scontro aereo: Asse 0 dadi, Alleati 5
+Scontro di superficie: Asse 1 dadi, Alleati 6
+Scontro di superficie: Asse 18 dadi, Alleati 3. Vantaggio di forza: Asse
+Scoperte
+Scorta 0 / Offensiva 1
+Scrivi agli alleati
+Se lasci una regione dove ci sono nemici, altrettante tue unità devono restare a trattenerli.
+Segnala agli alleati
+Serve per costruire cannoni, carri, aerei e navi, e per le riparazioni.
+Serve per costruire carri, aerei e navi. Puoi anche offrirlo per scegliere quando muovere.
+Sette Fronti
+Settembre 1939
+Settembre 1939. Asse: vince con 8 città chiave, oppure se ne ha almeno 4 dopo 10 round. Altrimenti la vittoria va all’altra parte (Alleati).
+Shanghai di nuovo in mano cinese
+Shanghai-Canton → Chongqing
+Shanghai-Canton: territorio sguarnito. Conquista dell’Inghilterra
+Simula più piani a ogni round e sceglie il migliore. Non conosce i tuoi ordini. Vale solo per gli avversari. Gli alleati guidati dall’IA giocano sempre da Veterani.
+Situazione, round 1
+Situazione, round 2
+Solo industrie originarie
+Sommergibili elettrici
+Sono io
+Sospendi l’attacco
+Sposta i cursori: in aria colpisci gli aerei, in superficie tutto il resto. Offensiva dà più dadi ma le unità cadono prima.
+Stalingrado-Caucaso di nuovo in mano sovietica
+Stalingrado-Caucaso in mano tedesca
+Stalingrado-Caucaso: 0 di 3
+Stati Uniti, Dwight Eisenhower. Tocca per cambiare nome
+Stati Uniti: 1 reparto di paracadutisti in campo negli USA orientali.
+Stati Uniti: 1 artiglieria e 1 fanteria → Costa Ovest USA
+Stati Uniti: 1 artiglieria e 1 fanteria → Mar Cinese Orientale
+Stati Uniti: 1 artiglieria e 1 fanteria → Mare di Bering
+Stati Uniti: 1 artiglieria e 1 fanteria → Pacifico giapponese
+Stati Uniti: 1 bombardiere e 2 caccia → Estremo Oriente sovietico
+Stati Uniti: 1 bombardiere e 2 caccia → Shanghai-Canton
+Stati Uniti: 1 bombardiere → Canada occidentale
+Stati Uniti: 1 corazzata, 1 portaerei e 2 incrociatori → Atlantico del Nord
+Stati Uniti: 1 corazzata, 1 portaerei e 2 incrociatori → Mare di Barents
+Stati Uniti: 1 corazzata, 2 incrociatori e 1 sommergibile → Atlantico del Nord
+Stati Uniti: 1 corazzato e 1 fanteria → Atlantico centrale
+Stati Uniti: 1 corazzato e 1 fanteria → Golfo del Messico
+Stati Uniti: 1 corazzato e 1 fanteria → Mar del Labrador
+Stati Uniti: 1 corazzato e 1 fanteria → Mare di Norvegia
+Stati Uniti: 1 corazzato e 1 fanteria → Mediterraneo occidentale
+Stati Uniti: 1 corazzato e 1 reparto di paracadutisti → Atlantico iberico
+Stati Uniti: 1 corazzato e 1 reparto di paracadutisti → Costa Est USA
+Stati Uniti: 1 corazzato, 1 artiglieria e 4 fanterie → Mar Cinese Orientale
+Stati Uniti: 1 corazzato, 1 artiglieria e 4 fanterie → Shanghai-Canton
+Stati Uniti: 1 incrociatore → Mediterraneo occidentale
+Stati Uniti: 1 portaerei e 1 incrociatore → Mar di Giava-Celebes
+Stati Uniti: 1 portaerei, 1 incrociatore e 1 sommergibile → Costa Ovest USA
+Stati Uniti: 1 portaerei, 1 incrociatore e 1 sommergibile → Mare di Bering
+Stati Uniti: 2 caccia → Germania
+Stati Uniti: 2 corazzati, 1 artiglieria e 2 fanterie → Atlantico del Nord
+Stati Uniti: 2 corazzati, 1 artiglieria e 2 fanterie → Costa Est USA
+Stati Uniti: 2 corazzati, 1 artiglieria, 1 reparto di paracadutisti e 2 fanterie → Atlantico iberico
+Stati Uniti: 2 corazzati, 1 artiglieria, 1 reparto di paracadutisti e 2 fanterie → Balcani
+Stati Uniti: 2 fanterie → Acque delle Hawaii
+Stati Uniti: 2 fanterie → Mar Cinese Meridionale
+Stati Uniti: 2 fanterie → Shanghai-Canton
+Stati Uniti: atterraggio
+Stati Uniti: morale
+Stati Uniti: produzione
+Stati Uniti: vantaggi
+Stati Uniti: zona blu
+Stati Uniti: zona gialla
+Stati Uniti: è il tuo turno di muovere
+Storia alternativa
+Stratega
+Stress
+Stretti danesi: per passare serve il controllo della Norvegia-Danimarca
+Stretti turchi: per passare serve il controllo della Turchia
+Stretto di Malacca: per passare serve il controllo della Malesia-Singapore
+Sudan in mano sovietica
+Sudan: territorio sguarnito. Conquista dell’Inghilterra
+Sudan: territorio sguarnito. Conquista dell’Unione Sovietica
+Suggerisci
+Sullo stesso dispositivo
+Tabellone sulla TV
+Tempeste oceaniche
+Tenta
+Teoria
+Terra
+Terre
+Territorio con fabbrica
+Territorio sguarnito
+Territorio:
+Tocca a
+Tocca il territorio da attaccare
+Tocca il territorio da difendere
+Tocca un territorio di terra
+Tocca una regione dove hai delle unità per dare un ordine.
+Tocca uno scontro per vederlo sulla mappa. L’ordine conta: conquistare un porto aiuta le flotte vicine.
+Togli
+Torna agli ordini
+Torna al menu
+Torna alla mappa
+Torna alla mappa per indicare un territorio
+Tra gli ultimi
+Tra i primi
+Turno di fuoco 1
+Turno di fuoco 2
+Tutti gli alleati
+URSS e Giappone non possono attaccarsi finché il patto regge; romperlo costa 6 stress. Inglesi e americani non entrano in territorio sovietico, salvo per inseguire l’Asse.
+USA centrali: 0 di 4
+USA occidentali: 0 di 3
+USA orientali: 0 di 6
+USA orientali: 1 di 6
+Un tentativo per round, 5 risorse
+Unione Sovietica, Georgij Žukov. Tocca per cambiare nome
+Unione Sovietica: 1 artiglieria e 2 fanterie → Asia Centrale
+Unione Sovietica: 1 artiglieria e 2 fanterie → Norvegia-Danimarca
+Unione Sovietica: 1 artiglieria e 2 fanterie → Stalingrado-Caucaso
+Unione Sovietica: 1 artiglieria → Polonia-Ungheria
+Unione Sovietica: 1 bombardiere e 2 caccia → Francia
+Unione Sovietica: 1 bombardiere e 2 caccia → Italia
+Unione Sovietica: 1 bombardiere e 2 caccia → Norvegia-Danimarca
+Unione Sovietica: 1 bombardiere e 3 caccia → Francia
+Unione Sovietica: 1 bombardiere → Ucraina
+Unione Sovietica: 1 caccia → Francia
+Unione Sovietica: 1 caccia → Germania
+Unione Sovietica: 1 caccia → India
+Unione Sovietica: 1 caccia → Polonia-Ungheria
+Unione Sovietica: 1 caccia → Ucraina
+Unione Sovietica: 1 carro pesante, 1 corazzato, 1 quartier generale, 1 reparto scelto, 1 meccanizzato e 1 cacciacarri → Francia
+Unione Sovietica: 1 carro pesante, 1 corazzato, 1 reparto scelto, 1 cacciacarri, 1 artiglieria e 3 fanterie → Italia
+Unione Sovietica: 1 carro pesante, 1 quartier generale e 6 fanterie → Pechino
+Unione Sovietica: 1 carro pesante, 1 reparto scelto, 1 cacciacarri, 3 artiglierie e 1 fanteria → Norvegia-Danimarca
+Unione Sovietica: 1 carro pesante, 1 reparto scelto, 1 meccanizzato, 1 cacciacarri, 3 artiglierie e 1 fanteria → Medio Oriente
+Unione Sovietica: 1 carro pesante, 2 corazzati, 1 meccanizzato, 1 cacciacarri, 2 artiglierie e 1 fanteria → Norvegia-Danimarca
+Unione Sovietica: 1 carro pesante, 2 corazzati, 2 reparti scelti, 1 meccanizzato e 2 artiglierie → Medio Oriente
+Unione Sovietica: 1 carro pesante, 4 corazzati, 1 quartier generale, 1 reparto scelto e 1 artiglieria → Pechino
+Unione Sovietica: 1 carro pesante, 4 corazzati, 1 quartier generale, 1 reparto scelto e 1 artiglieria → Shanghai-Canton
+Unione Sovietica: 1 carro pesante, 5 corazzati e 1 quartier generale → Manciuria
+Unione Sovietica: 1 corazzato e 1 artiglieria → Medio Oriente
+Unione Sovietica: 1 corazzato e 1 fanteria → Grecia-Albania
+Unione Sovietica: 1 corazzato e 1 fanteria → India
+Unione Sovietica: 1 corazzato e 1 fanteria → Xinjiang-Tibet
+Unione Sovietica: 1 corazzato e 3 fanterie → Balcani
+Unione Sovietica: 1 corazzato e 3 fanterie → Shanghai-Canton
+Unione Sovietica: 1 corazzato → Egitto
+Unione Sovietica: 1 corazzato → Indocina-Siam
+Unione Sovietica: 1 corazzato → Italia
+Unione Sovietica: 1 corazzato → Libia-Tunisia
+Unione Sovietica: 1 corazzato → Mosca
+Unione Sovietica: 1 corazzato → Norvegia-Danimarca
+Unione Sovietica: 1 corazzato → Ucraina
+Unione Sovietica: 1 corazzato, 1 artiglieria e 1 fanteria → Asia Centrale
+Unione Sovietica: 1 corazzato, 1 artiglieria e 1 fanteria → Cina meridionale
+Unione Sovietica: 1 corazzato, 1 artiglieria e 2 fanterie → Francia
+Unione Sovietica: 1 corazzato, 1 artiglieria e 3 fanterie → Stalingrado-Caucaso
+Unione Sovietica: 1 corazzato, 1 reparto scelto, 1 artiglieria e 3 fanterie → Leningrado
+Unione Sovietica: 1 corazzato, 1 reparto scelto, 2 artiglierie e 4 fanterie → Francia
+Unione Sovietica: 1 corazzato, 3 artiglierie e 2 fanterie → Iran
+Unione Sovietica: 1 corazzato, 4 artiglierie e 1 fanteria → Iran
+Unione Sovietica: 1 corazzato, 6 artiglierie e 1 fanteria → India
+Unione Sovietica: 1 fanteria → Leningrado
+Unione Sovietica: 1 fanteria → Stalingrado-Caucaso
+Unione Sovietica: 1 incrociatore e 2 sommergibili → Approcci occidentali
+Unione Sovietica: 1 meccanizzato → Africa orientale
+Unione Sovietica: 1 meccanizzato → Sudan
+Unione Sovietica: 1 meccanizzato → Ucraina
+Unione Sovietica: 1 meccanizzato, 1 cacciacarri, 2 artiglierie e 4 fanterie → Francia
+Unione Sovietica: 1 reparto scelto, 3 artiglierie e 2 fanterie → Egitto
+Unione Sovietica: 1 reparto scelto, 3 artiglierie e 2 fanterie → Stalingrado-Caucaso
+Unione Sovietica: 1 sommergibile → Mar dei Coralli
+Unione Sovietica: 2 artiglierie e 2 fanterie → Grecia-Albania
+Unione Sovietica: 2 artiglierie e 5 fanterie → Polonia-Ungheria
+Unione Sovietica: 2 artiglierie → Asia Centrale
+Unione Sovietica: 2 artiglierie → Birmania
+Unione Sovietica: 2 artiglierie → Indocina-Siam
+Unione Sovietica: 2 artiglierie → Mosca
+Unione Sovietica: 2 bombardieri tattici e 1 caccia → Norvegia-Danimarca
+Unione Sovietica: 2 caccia → Germania
+Unione Sovietica: 2 caccia → Polonia-Ungheria
+Unione Sovietica: 2 corazzati → Balcani
+Unione Sovietica: 2 corazzati → Germania
+Unione Sovietica: 2 corazzati, 1 artiglieria e 3 fanterie → Germania
+Unione Sovietica: 2 corazzati, 1 artiglieria e 3 fanterie → Leningrado
+Unione Sovietica: 2 corazzati, 1 cacciacarri e 2 artiglierie → Chongqing
+Unione Sovietica: 2 corazzati, 1 cacciacarri e 2 artiglierie → Cina meridionale
+Unione Sovietica: 3 artiglierie → Francia
+Unione Sovietica: 3 caccia → Leningrado
+Unione Sovietica: 3 caccia → Stalingrado-Caucaso
+Unione Sovietica: 3 caccia → Ucraina
+Unione Sovietica: 3 corazzati, 1 quartier generale, 2 artiglierie e 2 fanterie → Estremo Oriente sovietico
+Unione Sovietica: 3 corazzati, 2 artiglierie e 2 fanterie → Italia
+Unione Sovietica: 3 corazzati, 2 artiglierie e 3 fanterie → Balcani
+Unione Sovietica: 3 fanterie → Leningrado
+Unione Sovietica: 4 caccia → Italia
+Unione Sovietica: 4 fanterie → Xinjiang-Tibet
+Unione Sovietica: 5 corazzati e 3 artiglierie → Germania
+Unione Sovietica: 5 corazzati → Shanghai-Canton
+Unione Sovietica: 5 fanterie → Ucraina
+Unione Sovietica: 6 corazzati e 2 artiglierie → Ucraina
+Unione Sovietica: 6 corazzati → Francia
+Unione Sovietica: 6 fanterie → Balcani
+Unione Sovietica: 7 corazzati e 1 artiglieria → Italia
+Unione Sovietica: 8 fanterie → Balcani
+Unione Sovietica: 8 fanterie → Corea
+Unione Sovietica: 8 fanterie → Manciuria
+Unione Sovietica: Gli ordini di questo round sono partiti. Ne parliamo al prossimo.
+Unione Sovietica: morale
+Unione Sovietica: ordine Asia Centrale → Leningrado annullato (percorso interrotto).
+Unione Sovietica: ordine Estremo Oriente sovietico → Shanghai-Canton annullato (percorso interrotto).
+Unione Sovietica: ordine Leningrado → Polonia-Ungheria annullato (ordine bloccato dal nemico).
+Unione Sovietica: ordine Ucraina → Shanghai-Canton annullato (percorso interrotto).
+Unione Sovietica: produzione
+Unione Sovietica: vantaggi
+Unione Sovietica: zona blu
+Unione Sovietica: è il tuo turno di muovere
+Unisciti a una partita
+Unità
+Unità perdute
+Unità perdute in tutta la partita.
+Unità speciali
+Urali: 0 di 3
+Urali: battaglia terrestre. Conquista dell’Inghilterra
+Uranio
+Uranio, acqua pesante, reattori e B-29: la corsa alla bomba.
+Valore strategico 1
+Valore strategico 1 · centro di reclutamento
+Valore strategico 1 · impianto di acqua pesante (D)
+Valore strategico 1 · scambia ferro
+Valore strategico 1 · scambia petrolio
+Valore strategico 1 · scambia provviste
+Valore strategico 1 · uranio (U)
+Valore strategico 2
+Valore strategico 2 · centro di reclutamento
+Valore strategico 2 · città chiave: Leningrado
+Valore strategico 2 · città chiave: Leningrado · bombe: 1
+Valore strategico 2 · città chiave: Manila
+Valore strategico 2 · città chiave: Shanghai
+Valore strategico 2 · impianto di acqua pesante (D)
+Valore strategico 2 · scambia provviste
+Valore strategico 3 · capitale · centro di reclutamento
+Valore strategico 3 · città chiave: Calcutta · industria pesante
+Valore strategico 3 · città chiave: Parigi
+Valore strategico 3 · città chiave: San Francisco
+Valore strategico 3 · industria pesante
+Valore strategico 4 · capitale · città chiave: Roma
+Valore strategico 5 · capitale · città chiave: Londra
+Valori di attacco e difesa, più turni di fuoco finché una parte cede o si ferma.
+Vantaggi nazionali
+Varo delle navi in
+Vedi Algeria-Marocco
+Vedi Argentina-Ande
+Vedi Balcani
+Vedi Bielorussia-Baltici
+Vedi Birmania
+Vedi Chongqing
+Vedi Cina meridionale
+Vedi Estremo Oriente sovietico
+Vedi Francia
+Vedi Germania
+Vedi Hawaii
+Vedi India
+Vedi Indie orientali
+Vedi Iran
+Vedi Isole Marshall
+Vedi Italia
+Vedi Leningrado
+Vedi Madagascar
+Vedi Malesia-Singapore
+Vedi Mongolia
+Vedi Norvegia-Danimarca
+Vedi Nuova Guinea
+Vedi Pechino
+Vedi Polonia-Ungheria
+Vedi Shanghai-Canton
+Vedi Stalingrado-Caucaso
+Vedi USA centrali
+Vedi USA orientali
+Vedi Urali
+Vedi Xinjiang-Tibet
+Velocità
+Verde: sicuro. Arancione: forze pari. Rosso: il nemico vicino è più forte
+Veterano
+Vince chi controlla 9 delle 12 città chiave alla fine di un round.
+Viste della mappa
+Vittoria: Alleati
+Vittoria: Occidente
+Viveri, gomma ed equipaggiamento: servono per ogni unità. La fanteria costa solo provviste.
+Xinjiang-Tibet: 0 di 1
+Zona
+attacco 1
+attacco 2
+bianca
+blu
+bombe
+città
+di 1
+di 2
+difesa 1
+difesa 2
+gialla
+i più efficaci contro terra e navi
+impediscono ai sommergibili di immergersi
+lenti, ma quasi inarrestabili
+non si muovono, ma sono molto forti in difesa
+percorrono 2 territori, se il primo è amico
+petrolio
+si lanciano fino a 2 regioni di distanza, con 1 dado in più
+su 4. Medaglie e beni civili:
+su 5. Medaglie e beni civili:
+: distrugge 1 caccia e 1 corazzato; territorio contaminato, +4 stress per l’Unione Sovietica
+Riserve profonde
+: +2 dadi quando attacca con almeno 6 unità di terra.
+riserve profonde
+Asse +2 dadi: riserve profonde
+Accumula, poi colpisce in massa.
+La Russia è grande, e io ho pazienza.
+Non ci fermiamo: avanti le riserve!
+Un altro passo verso Berlino.
+Terreno perso, tempo guadagnato.
+Lo riprenderemo in inverno.
+Ve l’avevo detto: era solo questione di tempo.
+Le mie riserve erano profonde, ma non infinite.
+Un patto con me si rompe una volta sola.
+Accumula, poi colpisce in massa. Contro di te: 1 vinta, 3 perse.
+Tradimento: l’Unione Sovietica rompe il patto segreto con l’Inghilterra.
+L’Unione Sovietica rompe il patto segreto con l’Italia.
+L’Unione Sovietica rifiuta la tregua.
+Patto con l’Unione Sovietica rispettato fino in fondo: +1 medaglia.
+Patto segreto con l’Unione Sovietica: tregua fino al round 4.
+Nessuna risposta alla proposta di tregua: Unione Sovietica.
+Stai per tradire: Unione Sovietica.
+Proposta inviata: Unione Sovietica. Risposta al prossimo round.
+Unione Sovietica, sconfitto
+Volpe del deserto
+: +2 dadi quando attacca con almeno 2 corazzati.
+volpe del deserto
+Asse +2 dadi: volpe del deserto
+Rischia: attacca appena può.
+Chi aspetta ha già perso.
+Troppo lenti: eravamo già passati.
+I carri non aspettano nessuno.
+Mi avete sorpreso. Non succederà due volte.
+Un passo indietro, per prendere la rincorsa.
+La velocità batte i numeri.
+Senza carburante, anche una volpe si ferma.
+Bel colpo. Al posto vostro avrei fatto lo stesso.
+Rischia: attacca appena può. Contro di te: 1 vinta, 3 perse.
+Tradimento: la Germania rompe il patto segreto con l’Inghilterra.
+La Germania rompe il patto segreto con l’Italia.
+La Germania rifiuta la tregua.
+Patto con la Germania rispettato fino in fondo: +1 medaglia.
+Patto segreto con la Germania: tregua fino al round 4.
+Nessuna risposta alla proposta di tregua: Germania.
+Stai per tradire: Germania.
+Proposta inviata: Germania. Risposta al prossimo round.
+Germania, sconfitto
+Preparazione
+: +2 dadi quando attacca con il doppio delle unità nemiche.
+preparazione
+Asse +2 dadi: preparazione
+Aspetta di essere più forte, poi non lascia scampo.
+Quando attaccherò, sarà tutto pronto.
+Esattamente come previsto dal piano.
+Un lavoro ordinato, signori.
+Il piano resta valido. Cambia solo la data.
+Prendete nota: qui si torna.
+La preparazione vince le guerre.
+Mi serviva ancora una settimana.
+Un gentiluomo mantiene la parola. Voi no.
+Aspetta di essere più forte, poi non lascia scampo. Contro di te: 1 vinta, 3 perse.
+Tradimento: l’Inghilterra rompe il patto segreto con l’Inghilterra.
+L’Inghilterra rompe il patto segreto con l’Italia.
+L’Inghilterra rifiuta la tregua.
+Patto con l’Inghilterra rispettato fino in fondo: +1 medaglia.
+Patto segreto con l’Inghilterra: tregua fino al round 4.
+Nessuna risposta alla proposta di tregua: Inghilterra.
+Stai per tradire: Inghilterra.
+Proposta inviata: Inghilterra. Risposta al prossimo round.
+Inghilterra, sconfitto
+Ostinazione
+: +2 dadi quando difende un territorio.
+ostinazione
+Asse +2 dadi: ostinazione
+Tiene le posizioni e contrattacca di rado.
+Abbiamo poco, ma qui non si passa.
+Con quello che avevamo, un miracolo.
+I miei ragazzi meritano una medaglia.
+Abbiamo resistito finché si poteva.
+Ci costa caro, ma non è finita.
+Nessuno avrebbe scommesso su di noi.
+Gli uomini hanno dato tutto. I mezzi non c’erano.
+Mi fidavo. Errore mio.
+Tiene le posizioni e contrattacca di rado. Contro di te: 1 vinta, 3 perse.
+Tradimento: l’Italia rompe il patto segreto con l’Inghilterra.
+L’Italia rompe il patto segreto con l’Italia.
+L’Italia rifiuta la tregua.
+Patto con l’Italia rispettato fino in fondo: +1 medaglia.
+Patto segreto con l’Italia: tregua fino al round 4.
+Nessuna risposta alla proposta di tregua: Italia.
+Stai per tradire: Italia.
+Proposta inviata: Italia. Risposta al prossimo round.
+Italia, sconfitto
+Colpo a sorpresa
+: +2 dadi nelle battaglie navali con una portaerei.
+colpo a sorpresa
+Asse +2 dadi: colpo a sorpresa
+Cerca la battaglia decisiva sul mare.
+L’oceano è vasto. Non saprete da dove arrivo.
+Il mare ci ha aperto la strada.
+Un’altra isola, un’altra base.
+Conosco la vostra industria: la temevo.
+La marea cambia sempre.
+La sorpresa vale una flotta.
+Avevamo svegliato un avversario troppo grande.
+Anche la sorpresa ha un prezzo. Lo pagherete.
+Cerca la battaglia decisiva sul mare. Contro di te: 1 vinta, 3 perse.
+Tradimento: il Giappone rompe il patto segreto con l’Inghilterra.
+Il Giappone rompe il patto segreto con l’Italia.
+Il Giappone rifiuta la tregua.
+Patto con il Giappone rispettato fino in fondo: +1 medaglia.
+Patto segreto con il Giappone: tregua fino al round 4.
+Nessuna risposta alla proposta di tregua: Giappone.
+Stai per tradire: Giappone.
+Proposta inviata: Giappone. Risposta al prossimo round.
+Giappone, sconfitto
+Trappola
+: +2 dadi quando difende un territorio cinese.
+trappola
+Asse +2 dadi: trappola
+Cede spazio e aspetta il momento giusto.
+Venite pure avanti. Il paese è grande.
+La trappola si è chiusa.
+Questa terra torna a casa.
+Più avanzate, più siete lontani da casa.
+Perdiamo una città, non la guerra.
+Chi sa aspettare vince.
+Abbiamo ceduto troppo spazio.
+Le promesse rotte si ricordano a lungo.
+Cede spazio e aspetta il momento giusto. Contro di te: 1 vinta, 3 perse.
+Tradimento: la Cina rompe il patto segreto con l’Inghilterra.
+La Cina rompe il patto segreto con l’Italia.
+La Cina rifiuta la tregua.
+Patto con la Cina rispettato fino in fondo: +1 medaglia.
+Patto segreto con la Cina: tregua fino al round 4.
+Nessuna risposta alla proposta di tregua: Cina.
+Stai per tradire: Cina.
+Proposta inviata: Cina. Risposta al prossimo round.
+Cina, sconfitto
+Coalizione
+: +2 dadi negli sbarchi e quando attacca insieme a un alleato.
+coalizione
+Asse +2 dadi: coalizione
+Coordina gli alleati e prepara gli sbarchi.
+Insieme siamo più forti. Vedrete.
+Testa di ponte sicura. Avanti gli altri.
+Ottimo lavoro di squadra.
+Ci riorganizziamo e torniamo.
+Un porto perso, non la rotta.
+Nessuno di noi ce l’avrebbe fatta da solo.
+La responsabilità della sconfitta è soltanto mia.
+Il mondo saprà che cosa vale la vostra firma.
+Coordina gli alleati e prepara gli sbarchi. Contro di te: 1 vinta, 3 perse.
+Tradimento: gli Stati Uniti rompono il patto segreto con l’Inghilterra.
+Gli Stati Uniti rompono il patto segreto con l’Italia.
+Gli Stati Uniti rifiutano la tregua.
+Patto con gli Stati Uniti rispettato fino in fondo: +1 medaglia.
+Patto segreto con gli Stati Uniti: tregua fino al round 4.
+Nessuna risposta alla proposta di tregua: Stati Uniti.
+Stai per tradire: Stati Uniti.
+Proposta inviata: Stati Uniti. Risposta al prossimo round.
+Stati Uniti, sconfitto
+Il patto segreto si rompe: +4 stress e −2 medaglie. Domani lo sapranno tutti.
+Tregua fino al round 4. Attaccare per primo è un tradimento: +4 stress e −2 medaglie.
+El Alamein
+Egitto, ottobre 1942
+Rommel ha poco carburante e le linee troppo lunghe. Caccialo dalla Libia prima che riceva rinforzi.
+Conquista: Libia-Tunisia
+Egitto, ottobre 1942 · 3 giorni di fila
+Sfida del giorno n. 1: El Alamein
+Sfida del giorno n. 1
+Sette Fronti, sfida n. 1: El Alamein
+Libia-Tunisia resiste!
+Operazione Urano
+Stalingrado, novembre 1942
+La città è contesa casa per casa. Libera Stalingrado e taglia fuori il nemico riprendendo l’Ucraina.
+Conquista: Stalingrado-Caucaso, Ucraina
+Stalingrado, novembre 1942 · 3 giorni di fila
+Sfida del giorno n. 2: Operazione Urano
+Sfida del giorno n. 2
+Sette Fronti, sfida n. 2: Operazione Urano
+Stalingrado-Caucaso resiste!
+Sbarco in Normandia
+Manica, giugno 1944
+Le navi sono già davanti alla costa. Comandi americani e inglesi: conquista la Francia e tieni la testa di ponte.
+Conquista: Francia
+Manica, giugno 1944 · 3 giorni di fila
+Sfida del giorno n. 3: Sbarco in Normandia
+Sfida del giorno n. 3
+Sette Fronti, sfida n. 3: Sbarco in Normandia
+Francia resiste!
+Alle porte di Mosca
+Mosca, dicembre 1941
+I tedeschi sono a pochi chilometri. Tieni la capitale per tre round, anche a costo di cedere terreno altrove.
+Tieni: Mosca
+Mosca, dicembre 1941 · 3 giorni di fila
+Sfida del giorno n. 4: Alle porte di Mosca
+Sfida del giorno n. 4
+Sette Fronti, sfida n. 4: Alle porte di Mosca
+Mosca resiste!
+Midway
+Pacifico, giugno 1942
+I decifratori hanno scoperto il piano nemico. Raggiungi Midway con la flotta e resta padrone di quelle acque.
+Conquista: Acque di Midway
+Pacifico, giugno 1942 · 3 giorni di fila
+Sfida del giorno n. 5: Midway
+Sfida del giorno n. 5
+Sette Fronti, sfida n. 5: Midway
+Acque di Midway resiste!
+Verso Roma
+Tirreno, gennaio 1944
+La strada per Roma passa dal mare. Sbarca con americani e inglesi e prendi l’Italia.
+Conquista: Italia
+Tirreno, gennaio 1944 · 3 giorni di fila
+Sfida del giorno n. 6: Verso Roma
+Sfida del giorno n. 6
+Sette Fronti, sfida n. 6: Verso Roma
+Italia resiste!
+Changsha
+Cina, dicembre 1941
+Due attacchi sono già falliti, il terzo è alle porte. Tieni la Cina meridionale e Chongqing per tre round.
+Tieni: Cina meridionale, Chongqing
+Cina, dicembre 1941 · 3 giorni di fila
+Sfida del giorno n. 7: Changsha
+Sfida del giorno n. 7
+Sette Fronti, sfida n. 7: Changsha
+Cina meridionale resiste!
+Operazione Bagration
+Bielorussia, giugno 1944
+Il fronte tedesco è sottile e lungo. Sfondalo e arriva in Polonia entro tre round.
+Conquista: Bielorussia-Baltici, Polonia-Ungheria
+Bielorussia, giugno 1944 · 3 giorni di fila
+Sfida del giorno n. 8: Operazione Bagration
+Sfida del giorno n. 8
+Sette Fronti, sfida n. 8: Operazione Bagration
+Bielorussia-Baltici resiste!
+La strada della Birmania
+Imphal, marzo 1944
+Il nemico sta per attaccare l’India. Fermalo e poi riprendi la Birmania.
+Conquista: India, Birmania
+Imphal, marzo 1944 · 3 giorni di fila
+Sfida del giorno n. 9: La strada della Birmania
+Sfida del giorno n. 9
+Sette Fronti, sfida n. 9: La strada della Birmania
+India resiste!
+Tempesta d’agosto
+Manciuria, agosto 1945
+Attacco su tutto il fronte: Manciuria e Corea devono cadere entro tre round.
+Conquista: Manciuria, Corea
+Manciuria, agosto 1945 · 3 giorni di fila
+Sfida del giorno n. 10: Tempesta d’agosto
+Sfida del giorno n. 10
+Sette Fronti, sfida n. 10: Tempesta d’agosto
+Manciuria resiste!
+Ritorno nelle Filippine
+Leyte, ottobre 1944
+La flotta giapponese gioca tutto. Vinci la battaglia sul mare, poi porta a terra le truppe.
+Conquista: Filippine
+Leyte, ottobre 1944 · 3 giorni di fila
+Sfida del giorno n. 11: Ritorno nelle Filippine
+Sfida del giorno n. 11
+Sette Fronti, sfida n. 11: Ritorno nelle Filippine
+Filippine resiste!
+Gazala
+Libia, maggio 1942
+Questa volta comandi Rommel e Messe. Sfonda verso l’Egitto prima che gli inglesi si riorganizzino.
+Conquista: Egitto
+Libia, maggio 1942 · 3 giorni di fila
+Sfida del giorno n. 12: Gazala
+Sfida del giorno n. 12
+Sette Fronti, sfida n. 12: Gazala
+Egitto resiste!
+Guadalcanal
+Isole Salomone, agosto 1942
+Una pista d’atterraggio nella giungla vale una flotta. Prendi le isole e difendi il mare intorno.
+Conquista: Isole Salomone, Mar dei Coralli
+Isole Salomone, agosto 1942 · 3 giorni di fila
+Sfida del giorno n. 13: Guadalcanal
+Sfida del giorno n. 13
+Sette Fronti, sfida n. 13: Guadalcanal
+Isole Salomone resiste!
+Berlino
+Oder, aprile 1945
+L’ultima battaglia in Europa. La capitale è una fortezza: colpiscila insieme, da tutte le direzioni.
+Conquista: Germania
+Oder, aprile 1945 · 3 giorni di fila
+Sfida del giorno n. 14: Berlino
+Sfida del giorno n. 14
+Sette Fronti, sfida n. 14: Berlino
+Germania resiste!
+Attraverso le Ardenne
+Mosa, maggio 1940
+Nessuno si aspetta i carri nella foresta. Occupa la Francia in tre round.
+Mosa, maggio 1940 · 3 giorni di fila
+Sfida del giorno n. 15: Attraverso le Ardenne
+Sfida del giorno n. 15
+Sette Fronti, sfida n. 15: Attraverso le Ardenne
+Erwin Rommel prende Berlino
+Battaglia decisiva: Germania, round 3
+Erwin Rommel prende Parigi
+Battaglia decisiva: Francia, round 3
+Erwin Rommel prende la Polonia-Ungheria
+Battaglia decisiva: Polonia-Ungheria, round 3
+Erwin Rommel prende i Balcani
+Battaglia decisiva: Balcani, round 3
+Erwin Rommel prende la Norvegia-Danimarca
+Battaglia decisiva: Norvegia-Danimarca, round 3
+Erwin Rommel prende la Finlandia
+Battaglia decisiva: Finlandia, round 3
+Erwin Rommel prende l’Ucraina
+Battaglia decisiva: Ucraina, round 3
+Erwin Rommel prende la Bielorussia-Baltici
+Battaglia decisiva: Bielorussia-Baltici, round 3
+Erwin Rommel prende l’Algeria-Marocco
+Battaglia decisiva: Algeria-Marocco, round 3
+Erwin Rommel prende Roma
+Battaglia decisiva: Italia, round 3
+Erwin Rommel prende la Grecia-Albania
+Battaglia decisiva: Grecia-Albania, round 3
+Erwin Rommel prende la Libia-Tunisia
+Battaglia decisiva: Libia-Tunisia, round 3
+Erwin Rommel prende Mosca
+Battaglia decisiva: Mosca, round 3
+Erwin Rommel prende Leningrado
+Battaglia decisiva: Leningrado, round 3
+Erwin Rommel prende Stalingrado-Caucaso
+Battaglia decisiva: Stalingrado-Caucaso, round 3
+Erwin Rommel prende gli Urali
+Battaglia decisiva: Urali, round 3
+Erwin Rommel prende l’Asia Centrale
+Battaglia decisiva: Asia Centrale, round 3
+Erwin Rommel prende la Siberia
+Battaglia decisiva: Siberia, round 3
+Erwin Rommel prende l’Estremo Oriente sovietico
+Battaglia decisiva: Estremo Oriente sovietico, round 3
+Erwin Rommel prende Londra
+Battaglia decisiva: Gran Bretagna, round 3
+Erwin Rommel prende il Canada orientale
+Battaglia decisiva: Canada orientale, round 3
+Erwin Rommel prende il Canada occidentale
+Battaglia decisiva: Canada occidentale, round 3
+Erwin Rommel prende l’Egitto
+Battaglia decisiva: Egitto, round 3
+Erwin Rommel prende il Medio Oriente
+Battaglia decisiva: Medio Oriente, round 3
+Erwin Rommel prende l’Iran
+Battaglia decisiva: Iran, round 3
+Erwin Rommel prende Calcutta
+Battaglia decisiva: India, round 3
+Erwin Rommel prende il Sudafrica
+Battaglia decisiva: Sudafrica, round 3
+Erwin Rommel prende l’Africa orientale
+Battaglia decisiva: Africa orientale, round 3
+Erwin Rommel prende il Sudan
+Battaglia decisiva: Sudan, round 3
+Erwin Rommel prende l’Africa occidentale
+Battaglia decisiva: Africa occidentale, round 3
+Erwin Rommel prende il Congo-Angola
+Battaglia decisiva: Congo-Angola, round 3
+Erwin Rommel prende il Madagascar
+Battaglia decisiva: Madagascar, round 3
+Erwin Rommel prende l’Australia occidentale
+Battaglia decisiva: Australia occidentale, round 3
+Erwin Rommel prende l’Australia orientale
+Battaglia decisiva: Australia orientale, round 3
+Erwin Rommel prende la Nuova Zelanda
+Battaglia decisiva: Nuova Zelanda, round 3
+Erwin Rommel prende la Nuova Guinea
+Battaglia decisiva: Nuova Guinea, round 3
+Erwin Rommel prende Washington
+Battaglia decisiva: USA orientali, round 3
+Erwin Rommel prende gli USA centrali
+Battaglia decisiva: USA centrali, round 3
+Erwin Rommel prende San Francisco
+Battaglia decisiva: USA occidentali, round 3
+Erwin Rommel prende l’Alaska
+Battaglia decisiva: Alaska, round 3
+Erwin Rommel prende il Messico-Caraibi
+Battaglia decisiva: Messico-Caraibi, round 3
+Erwin Rommel prende il Brasile
+Battaglia decisiva: Brasile, round 3
+Erwin Rommel prende la Groenlandia-Islanda
+Battaglia decisiva: Groenlandia-Islanda, round 3
+Erwin Rommel prende le Hawaii
+Battaglia decisiva: Hawaii, round 3
+Erwin Rommel prende Chongqing
+Battaglia decisiva: Chongqing, round 3
+Erwin Rommel prende lo Xinjiang-Tibet
+Battaglia decisiva: Xinjiang-Tibet, round 3
+Erwin Rommel prende la Cina meridionale
+Battaglia decisiva: Cina meridionale, round 3
+Erwin Rommel prende Tokyo
+Battaglia decisiva: Giappone, round 3
+Erwin Rommel prende la Corea
+Battaglia decisiva: Corea, round 3
+Erwin Rommel prende la Manciuria
+Battaglia decisiva: Manciuria, round 3
+Erwin Rommel prende Pechino
+Battaglia decisiva: Pechino, round 3
+Erwin Rommel prende Shanghai
+Battaglia decisiva: Shanghai-Canton, round 3
+Erwin Rommel prende Formosa
+Battaglia decisiva: Formosa, round 3
+Erwin Rommel prende l’Indocina-Siam
+Battaglia decisiva: Indocina-Siam, round 3
+Erwin Rommel prende la Birmania
+Battaglia decisiva: Birmania, round 3
+Erwin Rommel prende la Malesia-Singapore
+Battaglia decisiva: Malesia-Singapore, round 3
+Erwin Rommel prende le Indie orientali
+Battaglia decisiva: Indie orientali, round 3
+Erwin Rommel prende Manila
+Battaglia decisiva: Filippine, round 3
+Erwin Rommel prende Iwo Jima
+Battaglia decisiva: Iwo Jima, round 3
+Erwin Rommel prende le Isole Caroline
+Battaglia decisiva: Isole Caroline, round 3
+Erwin Rommel prende le Isole Marshall
+Battaglia decisiva: Isole Marshall, round 3
+Erwin Rommel prende le Isole Salomone
+Battaglia decisiva: Isole Salomone, round 3
+Erwin Rommel prende la Turchia
+Battaglia decisiva: Turchia, round 3
+Erwin Rommel prende la Spagna-Portogallo
+Battaglia decisiva: Spagna-Portogallo, round 3
+Erwin Rommel prende la Svezia
+Battaglia decisiva: Svezia, round 3
+Erwin Rommel prende l’Arabia
+Battaglia decisiva: Arabia, round 3
+Erwin Rommel prende la Mongolia
+Battaglia decisiva: Mongolia, round 3
+Erwin Rommel prende l’Afghanistan
+Battaglia decisiva: Afghanistan, round 3
+Erwin Rommel prende la Colombia-Venezuela
+Battaglia decisiva: Colombia-Venezuela, round 3
+Erwin Rommel prende l’Argentina-Ande
+Battaglia decisiva: Argentina-Ande, round 3
+Sfida n. 4 riuscita: 812 punti
+Sfida n. 4: 164 punti
+Vittoria: Asse, dopo 7 round
+Vittoria: Alleati, dopo 7 round
+Round 1 di 3
+812 punti
+3 giorni di fila
+3 giorni di fila. Domani ti aspetta una nuova situazione.
+2 stelle su 3
+3 round, fino a 4 ordini per nazione. Tutti partono dalla stessa situazione: conta il primo tentativo della giornata.
+Patto con l’Unione Sovietica
+Proposta dell’Unione Sovietica
+Patto con la Germania
+Proposta della Germania
+Patto con l’Inghilterra
+Proposta dell’Inghilterra
+Patto con l’Italia
+Proposta dell’Italia
+Patto con il Giappone
+Proposta del Giappone
+Patto con la Cina
+Proposta della Cina
+Patto con gli Stati Uniti
+Proposta degli Stati Uniti

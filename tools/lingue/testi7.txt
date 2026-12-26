@@ -1,0 +1,103 @@
+Rullo compressore ¦ Steamroller ¦ Apisonadora
+Ha conquistato {0#} territori. ¦ Conquered {0} territories. ¦ Conquistó {0} territorios.
+Turista di lusso ¦ Luxury tourist ¦ Turista de lujo
+Ha visitato {0#} grandi città, senza prenotare. ¦ Visited {0} great cities without a booking. ¦ Visitó {0} grandes ciudades sin reserva.
+Citofonare altrove ¦ Try next door ¦ Llame a otra puerta
+Ha respinto {0#} attacchi. ¦ Beat back {0} attacks. ¦ Rechazó {0} ataques.
+Dadi truccati ¦ Loaded dice ¦ Dados trucados
+Ha messo a segno {0#} colpi più del previsto. Controllate le maniche. ¦ Landed {0} more hits than expected. Check those sleeves. ¦ Acertó {0} impactos más de lo previsto. Revisad las mangas.
+Nuvoletta personale ¦ Personal rain cloud ¦ Nubecita personal
+I dadi sono in debito di {0#} colpi. ¦ The dice owe this player {0} hits. ¦ Los dados le deben {0} impactos.
+Contabile distratto ¦ Absent-minded accountant ¦ Contable despistado
+Ha perso per strada {0#} unità. ¦ Lost {0} units along the way. ¦ Perdió {0} unidades por el camino.
+Braccino corto ¦ Tight fist ¦ Puño cerrado
+Ha finito la guerra con {0#} risorse sotto il materasso. ¦ Ended the war with {0} resources under the mattress. ¦ Acabó la guerra con {0} recursos bajo el colchón.
+Catena di montaggio ¦ Assembly line ¦ Cadena de montaje
+Ha costruito {0#} unità. ¦ Built {0} units. ¦ Construyó {0} unidades.
+Lumaca da combattimento ¦ Combat snail ¦ Caracol de combate
+In media {0#} secondi per ogni decisione. ¦ On average, {0} seconds per decision. ¦ De media, {0} segundos por decisión.
+Prima agisco, poi penso ¦ Act first, think later ¦ Primero actúo, luego pienso
+Generale da divano ¦ Couch general ¦ General de sofá
+Meno ordini di tutti: {0#} in tutta la guerra. ¦ Fewest orders of all: {0} in the whole war. ¦ Menos órdenes que nadie: {0} en toda la guerra.
+Vulcano di idee ¦ Volcano of ideas ¦ Volcán de ideas
+Più ordini di tutti: {0#} in tutta la guerra. ¦ Most orders of all: {0} in the whole war. ¦ Más órdenes que nadie: {0} en toda la guerra.
+Capostazione ¦ Station master ¦ Jefe de estación
+{0#} tradotte partite in orario. ¦ {0} troop trains left on time. ¦ {0} trenes de tropas salieron puntuales.
+Battaglia nella vasca ¦ Bathtub battle ¦ Batalla en la bañera
+Ha affondato {0#} navi. ¦ Sank {0} ships. ¦ Hundió {0} barcos.
+Asso dei cieli ¦ Ace of the skies ¦ As de los cielos
+Ha abbattuto {0#} aerei. ¦ Shot down {0} aircraft. ¦ Derribó {0} aviones.
+Scienziato pazzo ¦ Mad scientist ¦ Científico loco
+{0#} scoperte, e il laboratorio è ancora in piedi. ¦ {0} discoveries, and the lab is still standing. ¦ {0} descubrimientos, y el laboratorio sigue en pie.
+Coltellino svizzero ¦ Swiss army knife ¦ Navaja suiza
+Ha tradito un patto. Sempre con il sorriso. ¦ Broke a pact. Always with a smile. ¦ Rompió un pacto. Siempre con una sonrisa.
+Ha tradito più di un patto. Sempre con il sorriso. ¦ Broke more than one pact. Always with a smile. ¦ Rompió más de un pacto. Siempre con una sonrisa.
+Schiena da pugnalare ¦ Easy back to stab ¦ Espalda apuñalable
+Si fidava. Ha imparato. ¦ Trusted someone. Lesson learned. ¦ Se fiaba. Ha aprendido.
+Ha stretto un patto segreto e lo ha rispettato fino in fondo. ¦ Made a secret pact and kept it to the very end. ¦ Hizo un pacto secreto y lo respetó hasta el final.
+Rubrica piena ¦ Full address book ¦ Agenda llena
+Ha proposto {0#} tregue segrete. ¦ Proposed {0} secret truces. ¦ Propuso {0} treguas secretas.
+Radio sempre accesa ¦ Radio always on ¦ Radio siempre encendida
+{0#} messaggi agli alleati. ¦ {0} messages to allies. ¦ {0} mensajes a los aliados.
+Angelo custode ¦ Guardian angel ¦ Ángel de la guarda
+Ha difeso la terra degli alleati una volta. ¦ Defended an ally’s land once. ¦ Defendió la tierra de un aliado una vez.
+Ha difeso la terra degli alleati {0#} volte. ¦ Defended allied land {0} times. ¦ Defendió la tierra de los aliados {0} veces.
+Ha combattuto {0#} volte accanto agli alleati. ¦ Fought {0} times beside allies. ¦ Combatió {0} veces junto a los aliados.
+Palla di vetro ¦ Crystal ball ¦ Bola de cristal
+Ha indovinato {0#} pronostici su {1#}. ¦ Got {0} predictions out of {1} right. ¦ Acertó {0} pronósticos de {1}.
+Previsioni del tempo ¦ Weather forecast ¦ Previsión del tiempo
+Ha sbagliato {0#} pronostici su {1#}. ¦ Got {0} predictions out of {1} wrong. ¦ Falló {0} pronósticos de {1}.
+Ortolano scatenato ¦ Greengrocer on the loose ¦ Verdulero desatado
+Ha lanciato {0#} pomodori. ¦ Threw {0} tomatoes. ¦ Lanzó {0} tomates.
+Insalata mista ¦ Mixed salad ¦ Ensalada mixta
+Ha ricevuto {0#} pomodori in faccia. ¦ Took {0} tomatoes to the face. ¦ Recibió {0} tomates en la cara.
+Idolo delle folle ¦ Crowd favourite ¦ Ídolo de masas
+{0#} tra applausi e rose. ¦ {0} rounds of applause and roses. ¦ {0} entre aplausos y rosas.
+Cuore tenero ¦ Soft heart ¦ Corazón tierno
+Ha regalato {0#} rose. In guerra. ¦ Gave away {0} roses. In a war. ¦ Regaló {0} rosas. En plena guerra.
+Sveglia umana ¦ Human alarm clock ¦ Despertador humano
+Ha messo fretta agli altri {0#} volte. ¦ Hurried the others {0} times. ¦ Metió prisa a los demás {0} veces.
+Pesce in barile ¦ Poker face ¦ Cara de póker
+Non un messaggio, non un gesto. Cosa stava tramando? ¦ Not a message, not a gesture. What was the plan? ¦ Ni un mensaje, ni un gesto. ¿Qué estaría tramando?
+Fino in fondo ¦ To the very end ¦ Hasta el final
+C’era all’inizio e c’era alla fine. Non è da tutti. ¦ There at the start, there at the end. Not everyone can say that. ¦ Estuvo al principio y al final. No todos pueden decirlo.
+Trofei della partita ¦ Trophies of the game ¦ Trofeos de la partida
+Trofei con gli amici ¦ Trophies with friends ¦ Trofeos con amigos
+Si vincono a fine partita, quando si gioca in due o più. ¦ Won at the end of a game with two or more players. ¦ Se ganan al final, cuando juegan dos o más.
+Vittorie della serata ¦ Tonight’s wins ¦ Victorias de la noche
+Esci ¦ Leave ¦ Salir
+Pomodoro ¦ Tomato ¦ Tomate
+Rosa ¦ Rose ¦ Rosa
+Applauso ¦ Applause ¦ Aplauso
+Risata ¦ Laugh ¦ Risa
+Brividi ¦ Shivers ¦ Escalofríos
+Sbrigati! ¦ Hurry up! ¦ ¡Date prisa!
+Sfida ¦ Challenge ¦ Desafío
+Mi arrendo ¦ I give up ¦ Me rindo
+Gesti ¦ Gestures ¦ Gestos
+Metti fretta ¦ Hurry this player ¦ Meter prisa
+Mostra i gesti degli altri ¦ Show other players’ gestures ¦ Mostrar los gestos de los demás
+Calma: aspetta qualche secondo ¦ Easy: wait a few seconds ¦ Calma: espera unos segundos
+Tempo per decidere ¦ Time to decide ¦ Tiempo para decidir
+Libero ¦ Unlimited ¦ Libre
+{0#} minuti ¦ {0} minutes ¦ {0} minutos
+Vale per gli ordini e per la produzione. Allo scadere partono le scelte già fatte. ¦ Applies to orders and production. When time runs out, the choices already made are used. ¦ Vale para las órdenes y la producción. Al agotarse, se usan las decisiones ya tomadas.
+Ognuno si prende il tempo che vuole. ¦ Everyone takes as long as they like. ¦ Cada uno se toma el tiempo que quiera.
+Tempo scaduto: valgono le scelte già fatte ¦ Time’s up: your choices so far count ¦ Se acabó el tiempo: valen las decisiones ya tomadas
+Chi vince? ¦ Who wins? ¦ ¿Quién gana?
+Pronostici ¦ Predictions ¦ Pronósticos
+non risponde, forse ha lo schermo spento ¦ not answering, the screen may be off ¦ no responde, quizá tenga la pantalla apagada
+Chi ospita non risponde: forse ha lo schermo spento. La partita riprende da sola. ¦ The host isn’t answering: their screen may be off. The game will resume on its own. ¦ El anfitrión no responde: quizá tenga la pantalla apagada. La partida seguirá sola.
+Colpo di scena ¦ Plot twist ¦ Giro inesperado
+Notizie dal fronte ¦ News from the front ¦ Noticias del frente
+Tradimento! ¦ Betrayal! ¦ ¡Traición!
+Rigioca ¦ Rematch ¦ Revancha
+Tutti ¦ Everyone ¦ Todos
+In compagnia ¦ In company ¦ En compañía
+Il pulsante con il sorriso lancia un gesto a tutti o a un giocatore: compare anche sulla TV. ¦ The smiley button throws a gesture at everyone or at one player: it also appears on the TV. ¦ El botón de la sonrisa lanza un gesto a todos o a un jugador: también aparece en la TV.
+Chi non partecipa a una battaglia può pronosticare chi vince. ¦ Anyone not in a battle can predict who will win. ¦ Quien no participa en una batalla puede pronosticar quién gana.
+A fine partita ognuno riceve da uno a tre trofei per come ha giocato e per come ha trattato gli altri. ¦ At the end everyone receives one to three trophies for how they played and how they treated the others. ¦ Al final cada uno recibe de uno a tres trofeos por cómo ha jugado y cómo ha tratado a los demás.
+Chi resta collegato può rigiocare subito. ¦ Anyone who stays connected can play again right away. ¦ Quien sigue conectado puede volver a jugar enseguida.
+Dardanelli ¦ Dardanelles ¦ Dardanelos
+Privacy ¦ Privacy ¦ Privacidad
+Che cosa resta sul tuo dispositivo ¦ What stays on your device ¦ Qué se queda en tu dispositivo

@@ -1,0 +1,308 @@
+Situazione ¦ Situation ¦ Situación
+Situazione, round {0#} ¦ Situation, round {0} ¦ Situación, ronda {0}
+Nazione ¦ Nation ¦ Nación
+Terre ¦ Lands ¦ Tierras
+Unità ¦ Units ¦ Unidades
+{0}: obiettivi ¦ {0}: objectives ¦ {0}: objetivos
+{0}: vantaggi ¦ {0}: advantages ¦ {0}: ventajas
+{0}: produzione ¦ {0}: production ¦ {0}: producción
+{0}: atterraggio ¦ {0}: landing ¦ {0}: aterrizaje
+{0}: morale ¦ {0}: morale ¦ {0}: moral
+Scoperte ¦ Discoveries ¦ Descubrimientos
+Scoperte: {0} ¦ Discoveries: {0} ¦ Descubrimientos: {0}
+Città chiave ¦ Key cities ¦ Ciudades clave
+città chiave: {0} ¦ key city: {0} ¦ ciudad clave: {0}
+Velocità ¦ Speed ¦ Velocidad
+Normale ¦ Normal ¦ Normal
+Rapida ¦ Fast ¦ Rápida
+Immediata ¦ Instant ¦ Inmediata
+Aspetto e suoni ¦ Look and sound ¦ Aspecto y sonido
+Lancia i dadi con il dito ¦ Roll the dice with your finger ¦ Lanza los dados con el dedo
+Disattiva per lanciarli da soli. ¦ Turn off to have them roll by themselves. ¦ Desactiva para que se lancen solos.
+Con velocità «Immediata» partono sempre da soli. ¦ At “Instant” speed they always roll by themselves. ¦ Con velocidad «Inmediata» siempre se lanzan solos.
+Pedine sagomate ¦ Shaped pieces ¦ Fichas con silueta
+Disattiva per usare i simboli NATO. ¦ Turn off to use NATO symbols. ¦ Desactiva para usar los símbolos OTAN.
+Mappa animata ¦ Animated map ¦ Mapa animado
+Fumo, fronti, convogli, meteo e scene di battaglia. ¦ Smoke, front lines, convoys, weather and battle scenes. ¦ Humo, frentes, convoyes, clima y escenas de batalla.
+Disattiva per risparmiare batteria. ¦ Turn off to save battery. ¦ Desactiva para ahorrar batería.
+Diario di guerra ¦ War diary ¦ Diario de guerra
+Esci al menu ¦ Quit to menu ¦ Salir al menú
+Riprendi ¦ Resume ¦ Reanudar
+Collegamenti ¦ Connections ¦ Conexiones
+Menu e situazione ¦ Menu and situation ¦ Menú y situación
+Mappa del mondo ¦ World map ¦ Mapa del mundo
+Mappa del mondo in piccolo: tocca per spostarti ¦ Small world map: tap to move ¦ Mapa del mundo en pequeño: toca para moverte
+Ingrandisci ¦ Zoom in ¦ Ampliar
+Riduci ¦ Zoom out ¦ Reducir
+Riduci o espandi il pannello ¦ Collapse or expand the panel ¦ Contrae o expande el panel
+Viste della mappa ¦ Map views ¦ Vistas del mapa
+Consultazioni ¦ Consultations ¦ Consultas
+Consultazioni con gli alleati ¦ Consultations with allies ¦ Consultas con los aliados
+Politica ¦ Political ¦ Política
+Chi controlla cosa e dove sono le unità ¦ Who controls what and where the units are ¦ Quién controla qué y dónde están las unidades
+Minaccia ¦ Threat ¦ Amenaza
+Verde: sicuro. Arancione: forze pari. Rosso: il nemico vicino è più forte ¦ Green: safe. Orange: even forces. Red: the nearby enemy is stronger ¦ Verde: seguro. Naranja: fuerzas iguales. Rojo: el enemigo cercano es más fuerte
+Resa di ogni territorio: petrolio in rosso, ferro in blu, provviste in giallo ¦ Yield of each territory: oil in red, iron in blue, supplies in yellow ¦ Rendimiento de cada territorio: petróleo en rojo, hierro en azul, suministros en amarillo
+Città chiave e capitali, con chi le controlla ¦ Key cities and capitals, with who controls them ¦ Ciudades clave y capitales, con quién las controla
+bombe ¦ bombs ¦ bombas
+bombe: {0#} ¦ bombs: {0} ¦ bombas: {0}
+Valore strategico ¦ Strategic value ¦ Valor estratégico
+Valore strategico {0#} ¦ Strategic value {0} ¦ Valor estratégico {0}
+Valore strategico: {0#}. ¦ Strategic value: {0}. ¦ Valor estratégico: {0}.
+Scheda del territorio ¦ Territory card ¦ Ficha del territorio
+Fuori dallo scenario. ¦ Outside the scenario. ¦ Fuera del escenario.
+centro di reclutamento ¦ recruitment centre ¦ centro de reclutamiento
+uranio (U) ¦ uranium (U) ¦ uranio (U)
+Uranio ¦ Uranium ¦ Uranio
+Acqua pesante ¦ Heavy water ¦ Agua pesada
+{0#} uranio ¦ {0} uranium ¦ {0} de uranio
+{0#} acqua pesante ¦ {0} heavy water ¦ {0} de agua pesada
+bombe pronte ¦ bombs ready ¦ bombas listas
+impianto di acqua pesante (D) ¦ heavy water plant (D) ¦ planta de agua pesada (D)
+impianto di acqua pesante (D), in costruzione ¦ heavy water plant (D), under construction ¦ planta de agua pesada (D), en construcción
+Impianto di acqua pesante ¦ Heavy water plant ¦ Planta de agua pesada
+reattore (R) ¦ reactor (R) ¦ reactor (R)
+reattore (R), in costruzione ¦ reactor (R), under construction ¦ reactor (R), en construcción
+in costruzione ¦ under construction ¦ en construcción
+Reattore ¦ Reactor ¦ Reactor
+contaminato: resa −{0#} ¦ contaminated: yield −{0} ¦ contaminado: rendimiento −{0}
+contaminato ¦ contaminated ¦ contaminado
+scambia ferro ¦ trades iron ¦ comercia hierro
+scambia petrolio ¦ trades oil ¦ comercia petróleo
+scambia provviste ¦ trades supplies ¦ comercia suministros
+Fabbrica ¦ Factory ¦ Fábrica
+costruisce fino a {0#} unità a round ¦ builds up to {0} units per round ¦ construye hasta {0} unidades por ronda
+ferma per i danni ¦ stopped by damage ¦ parada por los daños
+{0#} in arrivo ¦ {0} on the way ¦ {0} en camino
+Ferrovia ¦ Railway ¦ Ferrocarril
+isola senza ferrovia ¦ island with no railway ¦ isla sin ferrocarril
+binari sabotati dai partigiani, solo per questo round ¦ tracks sabotaged by partisans, this round only ¦ vías saboteadas por los partisanos, solo en esta ronda
+ferma finché non ripari i danni delle bombe ¦ stopped until you repair the bomb damage ¦ parado hasta que repares los daños de las bombas
+ferma: morale in zona {0} ¦ stopped: morale in the {0} zone ¦ parado: moral en zona {0}
+ferma: si combatte nel territorio ¦ stopped: fighting in the territory ¦ parado: se combate en el territorio
+attiva, collega un altro territorio ¦ running, links one other territory ¦ activo, conecta con otro territorio
+attiva, collega {0#} territori ¦ running, links {0} territories ¦ activo, conecta {0} territorios
+nessun territorio amico collegato ¦ no friendly territory connected ¦ ningún territorio amigo conectado
+Nessuna unità. ¦ No units. ¦ Ninguna unidad.
+Terra ¦ Land ¦ Tierra
+Mare ¦ Sea ¦ Mar
+Aria ¦ Air ¦ Aire
+Canale di Suez ¦ Suez Canal ¦ Canal de Suez
+Canale di Panama ¦ Panama Canal ¦ Canal de Panamá
+Gibilterra ¦ Gibraltar ¦ Gibraltar
+Stretti turchi ¦ Turkish Straits ¦ Estrechos turcos
+Stretti danesi ¦ Danish Straits ¦ Estrechos daneses
+Stretto di Malacca ¦ Strait of Malacca ¦ Estrecho de Malaca
+{0}: per passare serve il controllo {1} ¦ {0}: to pass you need control {1:di} ¦ {0}: para pasar hay que controlar {1:n}
+Territorio sguarnito ¦ Undefended territory ¦ Territorio desguarnecido
+Territorio con fabbrica ¦ Territory with a factory ¦ Territorio con fábrica
+Territorio ¦ Territory ¦ Territorio
+Ordini {0#} di {1#} ¦ Orders {0} of {1} ¦ Órdenes {0} de {1}
+Ordini ¦ Orders ¦ Órdenes
+{0#} di {1#} ¦ {0} of {1} ¦ {0} de {1}
+di {0#} ¦ of {0} ¦ de {0}
+{0#} di {1#} unità ¦ {0} of {1} units ¦ {0} de {1} unidades
+Suggerisci ¦ Suggest ¦ Sugerir
+Conferma ordini ¦ Confirm orders ¦ Confirmar órdenes
+Conferma ¦ Confirm ¦ Confirmar
+Elimina ordine ¦ Delete order ¦ Eliminar orden
+Elimina ¦ Delete ¦ Eliminar
+Offerta per l’ordine di turno ¦ Bid for turn order ¦ Puja por el orden de turno
+Tra i primi ¦ Among the first ¦ Entre los primeros
+Tra gli ultimi ¦ Among the last ¦ Entre los últimos
+Rompi il patto nippo-sovietico (+{0#} stress) ¦ Break the Soviet-Japanese pact (+{0} stress) ¦ Romper el pacto soviético-japonés (+{0} de estrés)
+Patto rotto: +{0#} stress ¦ Pact broken: +{0} stress ¦ Pacto roto: +{0} de estrés
+Dichiara guerra {0} (+{1#} stress) ¦ Declare war on {0:n} (+{1} stress) ¦ Declarar la guerra {0:a} (+{1} de estrés)
+Guerra dichiarata {0} ¦ War declared on {0:n} ¦ Guerra declarada {0:a}
+Sei in pace fino al round {0#} ¦ You are at peace until round {0} ¦ Estás en paz hasta la ronda {0}
+Sei in pace fino al round {0#}: puoi riorganizzarti ma non attaccare. ¦ You are at peace until round {0}: you can reorganize but not attack. ¦ Estás en paz hasta la ronda {0}: puedes reorganizarte, pero no atacar.
+puoi riorganizzarti ma non attaccare. ¦ you can reorganize but not attack. ¦ puedes reorganizarte, pero no atacar.
+Messaggi decrittati ¦ Decrypted messages ¦ Mensajes descifrados
+{0} → {1} ¦ {0:bare} → {1:bare} ¦ {0:bare} → {1:bare}
+{0} → {1}, {2#} unità ¦ {0:bare} → {1:bare}, {2} units ¦ {0:bare} → {1:bare}, {2} unidades
+Tocca una regione dove hai delle unità per dare un ordine. ¦ Tap a region where you have units to give an order. ¦ Toca una región donde tengas unidades para dar una orden.
+Ora tocca una destinazione evidenziata. ¦ Now tap a highlighted destination. ¦ Ahora toca un destino resaltado.
+Hai esaurito gli ordini. ¦ You have used all your orders. ¦ Has agotado las órdenes.
+Nemici presenti: {0#}. ¦ Enemies present: {0}. ¦ Enemigos presentes: {0}.
+Resteranno altrettante unità a trattenerli. ¦ An equal number of units will stay to pin them. ¦ Se quedarán otras tantas unidades para retenerlos.
+Scegli le unità da muovere. ¦ Choose the units to move. ¦ Elige las unidades que quieres mover.
+A piedi o attacco ¦ On foot or attack ¦ A pie o ataque
+A piedi ¦ On foot ¦ A pie
+In treno, tra amici ¦ By train, among friends ¦ En tren, entre amigos
+Treno ¦ Train ¦ Tren
+Treno: {0} ¦ Train: {0} ¦ Tren: {0}
+nessuna destinazione libera ¦ no free destination ¦ ningún destino libre
+non disponibile qui ¦ not available here ¦ no disponible aquí
+Favorevole ¦ Favourable ¦ Favorable
+Incerto ¦ Uncertain ¦ Incierto
+Rischioso ¦ Risky ¦ Arriesgado
+Invadere {0}? ¦ Invade {0:n}? ¦ ¿Invadir {0:n}?
+Attaccare {0}? ¦ Attack {0:n}? ¦ ¿Atacar {0:n}?
+Invadere ¦ Invade ¦ Invadir
+Attaccare ¦ Attack ¦ Atacar
+È neutrale: invaderla costa 1 stress. ¦ It is neutral: invading it costs 1 stress. ¦ Es neutral: invadirlo cuesta 1 de estrés.
+Conquista immediata: {0*}% ¦ Immediate capture: {0}% ¦ Conquista inmediata: {0} %
+Conquista immediata ¦ Immediate capture ¦ Conquista inmediata
+di successo in questo round ¦ chance of success this round ¦ de éxito en esta ronda
+Con i dadi colorati si combatte una volta per round: la regione può restare contesa. ¦ With coloured dice you fight once per round: the region may stay contested. ¦ Con los dados de colores se combate una vez por ronda: la región puede quedar disputada.
+Perdite medie: tu {0*} su {1#}, nemico {2*} su {3#} ¦ Average losses: you {0} of {1}, enemy {2} of {3} ¦ Bajas medias: tú {0} de {1}, enemigo {2} de {3}
+Stima con le forze visibili ora: il nemico può ancora muovere. ¦ Estimate based on the forces visible now: the enemy may still move. ¦ Estimación con las fuerzas visibles ahora: el enemigo aún puede mover.
+Movimento speciale: {0}. ¦ Special movement: {0}. ¦ Movimiento especial: {0}.
+sbarco ¦ landing ¦ desembarco
+lancio ¦ airdrop ¦ lanzamiento
+sfondamento ¦ breakthrough ¦ ruptura
+treno ¦ train ¦ tren
+Truppe ¦ Troops ¦ Tropas
+Industria ¦ Industry ¦ Industria
+4 dadi, colpiscono con 8 o meno ¦ 4 dice, hitting on 8 or less ¦ 4 dados, aciertan con 8 o menos
+6 dadi di danni ¦ 6 dice of damage ¦ 6 dados de daños
+Distrutto ¦ Destroyed ¦ Destruido
+Bomba atomica ¦ Atomic bomb ¦ Bomba atómica
+Bomba atomica pronta. ¦ Atomic bomb ready. ¦ Bomba atómica lista.
+Scegli il bersaglio. ¦ Choose the target. ¦ Elige el blanco.
+Il territorio resta contaminato e il nemico subisce 4 stress. ¦ The territory is contaminated and the enemy suffers 4 stress. ¦ El territorio queda contaminado y el enemigo sufre 4 de estrés.
+Se il bombardiere viene abbattuto, la bomba è persa. ¦ If the bomber is shot down, the bomb is lost. ¦ Si derriban el bombardero, la bomba se pierde.
+Invadi ¦ Invade ¦ Invadir
+Attacca ¦ Attack ¦ Atacar
+Vola senza bomba ¦ Fly without the bomb ¦ Volar sin bomba
+Indietro ¦ Back ¦ Atrás
+{0}: destinazione non raggiungibile ¦ {0}: destination out of reach ¦ {0}: destino fuera de alcance
+Destinazione non raggiungibile ¦ Destination out of reach ¦ Destino fuera de alcance
+Lo stato maggiore non ha mosse da suggerire ¦ The general staff has no moves to suggest ¦ El estado mayor no tiene movimientos que sugerir
+Torna alla mappa per indicare un territorio ¦ Go back to the map to point out a territory ¦ Vuelve al mapa para señalar un territorio
+Torna alla mappa ¦ Back to the map ¦ Volver al mapa
+Torna agli ordini ¦ Back to orders ¦ Volver a las órdenes
+Torna al menu ¦ Back to menu ¦ Volver al menú
+Prossimo round: {0}. ¦ Next round: {0}. ¦ Próxima ronda: {0}.
+Ora: {0}. ¦ Now: {0}. ¦ Ahora: {0}.
+Dal round {0#} ¦ From round {0} ¦ Desde la ronda {0}
+Tocca a ¦ It is the turn of ¦ Le toca a
+Al comando ¦ Take command ¦ Tomar el mando
+Sono io ¦ That’s me ¦ Soy yo
+{0}: è il tuo turno di muovere ¦ {0}: it is your turn to move ¦ {0}: es tu turno de mover
+Gli avversari prima di te hanno già mosso. ¦ The opponents before you have already moved. ¦ Los adversarios antes que tú ya han movido.
+Tocca un ordine per annullarlo. ¦ Tap an order to cancel it. ¦ Toca una orden para anularla.
+Esegui ¦ Execute ¦ Ejecutar
+Notizie dal Fronte ¦ News from the Front ¦ Noticias del Frente
+Notizie dal fronte, round {0#} ¦ News from the front, round {0} ¦ Noticias del frente, ronda {0}
+Edizione del round {0#} ¦ Round {0} edition ¦ Edición de la ronda {0}
+Avanti ¦ Next ¦ Siguiente
+Continua ¦ Continue ¦ Continuar
+Chiudi ¦ Close ¦ Cerrar
+in mano tedesca ¦ in German hands ¦ en manos alemanas
+in mano italiana ¦ in Italian hands ¦ en manos italianas
+in mano giapponese ¦ in Japanese hands ¦ en manos japonesas
+in mano sovietica ¦ in Soviet hands ¦ en manos soviéticas
+in mano inglese ¦ in British hands ¦ en manos inglesas
+in mano americana ¦ in American hands ¦ en manos estadounidenses
+in mano cinese ¦ in Chinese hands ¦ en manos chinas
+tedesca ¦ German ¦ alemana
+italiana ¦ Italian ¦ italiana
+giapponese ¦ Japanese ¦ japonesa
+sovietica ¦ Soviet ¦ soviética
+inglese ¦ British ¦ inglesa
+americana ¦ American ¦ estadounidense
+cinese ¦ Chinese ¦ china
+Cade {0} ¦ {0:bare} falls ¦ Cae {0:n}
+{0} di nuovo {1} ¦ {0} once again {1} ¦ {0}, de nuevo {1}
+{0} in mano {1} ¦ {0} in {1} hands ¦ {0}, en mano {1}
+{0} in mano tedesca ¦ {0} in German hands ¦ {0}, en manos alemanas
+{0} in mano italiana ¦ {0} in Italian hands ¦ {0}, en manos italianas
+{0} in mano giapponese ¦ {0} in Japanese hands ¦ {0}, en manos japonesas
+{0} in mano sovietica ¦ {0} in Soviet hands ¦ {0}, en manos soviéticas
+{0} in mano inglese ¦ {0} in British hands ¦ {0}, en manos inglesas
+{0} in mano americana ¦ {0} in American hands ¦ {0}, en manos estadounidenses
+{0} in mano cinese ¦ {0} in Chinese hands ¦ {0}, en manos chinas
+Bandiera tedesca {0} ¦ German flag over {0:n} ¦ Bandera alemana {0:in}
+Bandiera italiana {0} ¦ Italian flag over {0:n} ¦ Bandera italiana {0:in}
+Bandiera giapponese {0} ¦ Japanese flag over {0:n} ¦ Bandera japonesa {0:in}
+Bandiera sovietica {0} ¦ Soviet flag over {0:n} ¦ Bandera soviética {0:in}
+Bandiera inglese {0} ¦ British flag over {0:n} ¦ Bandera inglesa {0:in}
+Bandiera americana {0} ¦ American flag over {0:n} ¦ Bandera estadounidense {0:in}
+Bandiera cinese {0} ¦ Chinese flag over {0:n} ¦ Bandera china {0:in}
+su {0} ¦ {0:su} ¦ {0:su}
+Finora era {0}. ¦ Until now it was {0}. ¦ Hasta ahora estaba {0}.
+Finora era neutrale. ¦ Until now it was neutral. ¦ Hasta ahora era neutral.
+{0} in guerra ¦ {0} at war ¦ {0} en guerra
+Finisce la neutralità: il conflitto si allarga. ¦ Neutrality ends: the conflict spreads. ¦ Acaba la neutralidad: el conflicto se extiende.
+Fronti immobili ¦ Fronts at a standstill ¦ Frentes inmóviles
+Nessun territorio ha cambiato bandiera. ¦ No territory has changed hands. ¦ Ningún territorio ha cambiado de bandera.
+Dagli altri fronti ¦ From the other fronts ¦ De los otros frentes
+[E un|Un] altro territorio. ¦ And one more territory. ¦ Y otro territorio.
+[E altri|Altri] {0#} territori. ¦ And {0} more territories. ¦ Y otros {0} territorios.
+{0} [conquista|conquistano] {1}. ¦ {0} captures {1}. ¦ {0} conquista {1}.
+Unità perdute ¦ Units lost ¦ Unidades perdidas
+Previsto nel round {0#}: {1}. ¦ Forecast for round {0}: {1}. ¦ Previsto para la ronda {0}: {1}.
+{0} dichiara guerra {1}: +2 stress per chi attacca. ¦ {0} declares war on {1:n}: +2 stress for the attacker. ¦ {0} declara la guerra {1:a}: +2 de estrés para el atacante.
+{0} dichiarano guerra {1}: +2 stress per chi attacca. ¦ {0} declares war on {1:n}: +2 stress for the attacker. ¦ {0} declara la guerra {1:a}: +2 de estrés para el atacante.
+Mobilitazione sovietica: +5 risorse. ¦ Soviet mobilization: +5 resources. ¦ Movilización soviética: +5 recursos.
+Nessuna bomba disponibile ¦ No bomb available ¦ Ninguna bomba disponible
+Serve un bombardiere ¦ A bomber is needed ¦ Hace falta un bombardero
+Solo su territori ¦ Only on territories ¦ Solo en territorios
+Solo su territorio nemico ¦ Only on enemy territory ¦ Solo en territorio enemigo
+Gli Alleati occidentali possono usarla solo sulla madrepatria nemica ¦ The Western Allies can use it only on the enemy homeland ¦ Los Aliados occidentales solo pueden usarla contra la metrópoli enemiga
+Truppe amiche nella regione ¦ Friendly troops in the region ¦ Tropas amigas en la región
+Nessuna unità scelta ¦ No units chosen ¦ Ninguna unidad elegida
+Un ordine può muovere una sola categoria: terra, aria o mare ¦ An order can move only one category: land, air or sea ¦ Una orden solo puede mover una categoría: tierra, aire o mar
+I bunker non si muovono ¦ Bunkers cannot move ¦ Los búnkeres no se mueven
+Ordini esauriti per questo round ¦ No orders left this round ¦ Órdenes agotadas en esta ronda
+Massimo 8 unità per ordine ¦ At most 8 units per order ¦ Máximo 8 unidades por orden
+Unità non disponibili ¦ Units not available ¦ Unidades no disponibles
+Unità non disponibile ¦ Unit not available ¦ Unidad no disponible
+{0} [entra|entrano] in guerra. ¦ {0} enters the war. ¦ {0} entra en la guerra.
+Evento: {0} ¦ Event: {0} ¦ Evento: {0}
+Insurrezione cinese {0}: nasce 1 fanteria. ¦ Chinese uprising {0:in}: 1 infantry appears. ¦ Insurrección china {0:in}: aparece 1 infantería.
+Affondato un carico di {0} partito {1@} e diretto {2@}. ¦ A shipment of {0} {1} bound for {2:n} was sunk. ¦ Hundido un cargamento de {0} {1} con destino {2:a}.
+Non disponibile ¦ Not available ¦ No disponible
+Risorse insufficienti ¦ Not enough resources ¦ Recursos insuficientes
+Laboratorio già attivo ¦ Laboratory already running ¦ Laboratorio ya activo
+Serve un laboratorio ¦ A laboratory is needed ¦ Hace falta un laboratorio
+Ricerca completata ¦ Research complete ¦ Investigación completada
+Massimo 4 tentativi per round ¦ At most 4 attempts per round ¦ Máximo 4 intentos por ronda
+Serve un territorio industriale ¦ An industrial territory is needed ¦ Hace falta un territorio industrial
+Già presente ¦ Already there ¦ Ya presente
+Ricerca non completata ¦ Research not complete ¦ Investigación no completada
+Servono 3 uranio e 3 acqua pesante ¦ 3 uranium and 3 heavy water are needed ¦ Hacen falta 3 de uranio y 3 de agua pesada
+Serve un reattore attivo e integro ¦ A running, intact reactor is needed ¦ Hace falta un reactor activo e intacto
+{0}: programma atomico, fase {1#} di {2#} completata. ¦ {0}: atomic programme, stage {1} of {2} complete. ¦ {0}: programa atómico, fase {1} de {2} completada.
+{0} [assembla|assemblano] una bomba atomica. ¦ {0} assembles an atomic bomb. ¦ {0} ensambla una bomba atómica.
+Nessun danno ¦ No damage ¦ Sin daños
+Una riparazione per round ¦ One repair per round ¦ Una reparación por ronda
+Servono 9 ferro ¦ 9 iron are needed ¦ Hacen falta 9 de hierro
+Abbattuto il bombardiere atomico diretto {0}. ¦ The atomic bomber bound for {0:n} was shot down. ¦ Derribado el bombardero atómico con destino {0:a}.
+il bombardiere è stato abbattuto, la bomba è perduta ¦ the bomber was shot down, the bomb is lost ¦ el bombardero fue derribado, la bomba se ha perdido
+industria distrutta ¦ industry destroyed ¦ industria destruida
+industria danneggiata ({0#}) ¦ industry damaged ({0}) ¦ industria dañada ({0})
+reattore distrutto ¦ reactor destroyed ¦ reactor destruido
+impianto di acqua pesante distrutto ¦ heavy water plant destroyed ¦ planta de agua pesada destruida
+territorio contaminato ¦ territory contaminated ¦ territorio contaminado
++4 stress per {0} ¦ +4 stress for {0:n} ¦ +4 de estrés {0:per}
+{0#} unità distrutta ¦ {0} unit destroyed ¦ {0} unidad destruida
+{0#} unità distrutte ¦ {0} units destroyed ¦ {0} unidades destruidas
+Bomba atomica {0} ¦ Atomic bomb {0} ¦ Bomba atómica {0}
+{0} ha usato l’arma nucleare: {1}. ¦ {0} has used the atomic weapon: {1}. ¦ {0} ha usado el arma nuclear: {1}.
+{0} hanno usato l’arma nucleare: {1}. ¦ {0} has used the atomic weapon: {1}. ¦ {0} ha usado el arma nuclear: {1}.
+[ha|hanno] usato l’arma nucleare: {0}. ¦ has used the atomic weapon: {0}. ¦ ha usado el arma nuclear: {0}.
+Cantieri del Pacifico, {0}: {1}. ¦ Pacific shipyards, {0}: {1}. ¦ Astilleros del Pacífico, {0}: {1}.
+Solo Unione Sovietica ¦ Soviet Union only ¦ Solo la Unión Soviética
+Già usata ¦ Already used ¦ Ya usada
+Solo in guerra ¦ Only when at war ¦ Solo en guerra
+Dal round 2 ¦ From round 2 ¦ Desde la ronda 2
+Mosca non è sicura ¦ Moscow is not safe ¦ Moscú no está segura
+Servono provviste ¦ Supplies are needed ¦ Hacen falta suministros
+Solo industrie originarie ¦ Original industries only ¦ Solo industrias originales
+Prima ripara i danni ¦ Repair the damage first ¦ Repara antes los daños
+Coscrizione dell’Armata Rossa: {0} a Mosca. ¦ Red Army conscription: {0} in Moscow. ¦ Reclutamiento del Ejército Rojo: {0} en Moscú.
+{0} [completa|completano] una ricerca: {1}. ¦ {0} completes a research project: {1}. ¦ {0} completa una investigación: {1}.
+Inizia il round {0#}: le nazioni incassano le risorse. ¦ Round {0} begins: the nations collect their resources. ¦ Empieza la ronda {0}: las naciones cobran sus recursos.
+Ordine di turno: {0}. ¦ Turn order: {0}. ¦ Orden de turno: {0}.
+Ordine di turno ¦ Turn order ¦ Orden de turno
+{0}: ordine {1} → {2} annullato ({3}). ¦ {0}: order {1:bare} → {2:bare} cancelled ({3}). ¦ {0}: orden {1:bare} → {2:bare} anulada ({3}).
+annullato dal comandante ¦ cancelled by the commander ¦ anulada por el comandante
+unità non più presenti ¦ units no longer there ¦ unidades ya no presentes
+territorio vietato dai patti ¦ territory barred by treaty ¦ territorio prohibido por los pactos
+percorso interrotto ¦ route cut ¦ ruta interrumpida
+ordine bloccato dal nemico ¦ order blocked by the enemy ¦ orden bloqueada por el enemigo
+trasporti bloccati da navi nemiche ¦ transports blocked by enemy ships ¦ transportes bloqueados por barcos enemigos
+rotta chiusa ¦ route closed ¦ ruta cerrada
+flotta bloccata dal nemico ¦ fleet blocked by the enemy ¦ flota bloqueada por el enemigo

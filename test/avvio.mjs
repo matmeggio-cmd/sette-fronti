@@ -1,0 +1,6 @@
+// Le prove partono dalla preparazione della partita, come per chi conosce già il gioco: introduzione vista, regole aperte,
+// «Gioca» premuto da solo se non c'è una partita da continuare. casa.mjs e tutorial.mjs provano invece il percorso vero.
+export const pronto=async x=>{await x.addInitScript(()=>{try{if(!localStorage.getItem('settefronti.tut'))localStorage.setItem('settefronti.tut','1');localStorage.setItem('settefronti.piu','1');sessionStorage.setItem('settefronti.visto','1')}catch{}
+  let n=0;const f=()=>{if(n||window.__casa)return;const b=document.querySelector('[data-a=gioca]');if(b&&!document.querySelector('[data-a=cont]')){n=1;setTimeout(()=>b.click(),0)}};new MutationObserver(f).observe(document,{subtree:true,childList:true})});return x};
+// dalla preparazione alla schermata per entrare nella partita di un altro
+export const unisci=async p=>{await p.waitForSelector('.hero .bk');await p.evaluate(()=>{window.__casa=1;document.querySelector('.hero .bk').click()});await p.waitForSelector('[data-a=insieme]');await p.evaluate(()=>document.querySelector('[data-a=insieme]').click());await p.waitForSelector('[data-a=join]');await p.evaluate(()=>document.querySelector('[data-a=join]').click())};

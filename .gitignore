@@ -1,0 +1,9 @@
+node_modules/
+ios/App/App/public/
+.DS_Store
+xcuserdata/
+.build/
+/live-*.png
+negozio/grezze/
+_site/
+__pycache__/

@@ -1,0 +1,107 @@
+Invita un giocatore ¦ Invite a player ¦ Invitar a un jugador
+1. Il tuo invito ¦ 1. Your invitation ¦ 1. Tu invitación
+Fallo inquadrare o mandalo a chi entra. ¦ Let the other player scan it, or send it to them. ¦ Deja que el otro jugador lo escanee o envíaselo.
+Dovete essere sulla stessa rete Wi-Fi. ¦ You must be on the same Wi-Fi network. ¦ Debéis estar en la misma red Wi-Fi.
+Link di invito ¦ Invitation link ¦ Enlace de invitación
+2. La sua risposta ¦ 2. Their reply ¦ 2. Su respuesta
+Sul suo schermo compare un secondo codice: inquadralo, oppure incollalo qui. ¦ A second code appears on their screen: scan it, or paste it here. ¦ En su pantalla aparece un segundo código: escanéalo o pégalo aquí.
+Inquadra il QR ¦ Scan the QR code ¦ Escanear el QR
+Incolla ¦ Paste ¦ Pegar
+Tieni premuto nel riquadro e scegli Incolla ¦ Press and hold in the box, then choose Paste ¦ Mantén pulsado el recuadro y elige Pegar
+Fotocamera non disponibile: copia e incolla il codice ¦ Camera not available: copy and paste the code ¦ Cámara no disponible: copia y pega el código
+Inquadra il codice QR sull’altro schermo. ¦ Point the camera at the QR code on the other screen. ¦ Apunta al código QR de la otra pantalla.
+Questo QR non è di Sette Fronti. ¦ This QR code is not from Sette Fronti. ¦ Este QR no es de Sette Fronti.
+Codice QR ¦ QR code ¦ Código QR
+Collegamento non riuscito. ¦ Connection failed. ¦ No se pudo conectar.
+Riprovate con questo codice nuovo. ¦ Try again with this new code. ¦ Probad otra vez con este código nuevo.
+La tua risposta ¦ Your reply ¦ Tu respuesta
+Fai inquadrare questo codice a chi ospita, oppure mandaglielo. ¦ Let the host scan this code, or send it to them. ¦ Deja que el anfitrión escanee este código o envíaselo.
+Il collegamento parte appena lo riceve. ¦ You connect as soon as they receive it. ¦ La conexión empieza en cuanto lo reciba.
+Tieni aperta questa pagina. ¦ Keep this page open. ¦ Mantén abierta esta página.
+Se dopo un minuto non succede nulla, controllate di essere sulla stessa rete e chiedi un nuovo invito: il Wi-Fi di hotel e uffici a volte blocca il collegamento, l’hotspot di un telefono no. ¦ If nothing happens after a minute, check that you are on the same network and ask for a new invitation: hotel and office Wi-Fi sometimes blocks the connection, a phone hotspot does not. ¦ Si tras un minuto no pasa nada, comprobad que estáis en la misma red y pide otra invitación: el Wi-Fi de hoteles y oficinas a veces bloquea la conexión; el punto de acceso de un teléfono, no.
+Ricomincia ¦ Start over ¦ Empezar de nuevo
+Invito ricevuto. ¦ Invitation received. ¦ Invitación recibida.
+Scegli il tuo nome e continua. ¦ Choose your name and continue. ¦ Elige tu nombre y continúa.
+Invito ricevuto da chi ospita ¦ Invitation received from the host ¦ Invitación recibida del anfitrión
+Prima esci dalla partita in corso, poi riapri il link ¦ Leave the current game first, then open the link again ¦ Sal primero de la partida en curso y vuelve a abrir el enlace
+1 cade dopo aver risposto ¦ 1 falls after returning fire ¦ 1 cae tras responder
+{0#} cadono dopo aver risposto ¦ {0} fall after returning fire ¦ {0} caen tras responder
+Carica partita ¦ Load game ¦ Cargar partida
+Salva partita ¦ Save game ¦ Guardar partida
+Partite salvate ¦ Saved games ¦ Partidas guardadas
+Copia di sicurezza ¦ Backup ¦ Copia de seguridad
+Partite, carriera e trofei restano solo su questo dispositivo: se cancelli i dati del browser, spariscono. ¦ Games, career and trophies stay only on this device: if you clear the browser data, they are gone. ¦ Las partidas, la carrera y los trofeos solo se guardan en este dispositivo: si borras los datos del navegador, desaparecen.
+Una partita nel file non è leggibile: verrà importato tutto il resto. ¦ One game in the file cannot be read: everything else will be imported. ¦ Una partida del archivo no se puede leer: se importará todo lo demás.
+Posti finiti ¦ No slots left ¦ No quedan huecos
+Puoi tenere {0#} partite salvate. ¦ You can keep {0} saved games. ¦ Puedes tener {0} partidas guardadas.
+Scegli quale sostituire. ¦ Choose which one to replace. ¦ Elige cuál sustituir.
+Hai una partita in corso ¦ You have a game in progress ¦ Tienes una partida en curso
+Se vai avanti, l’altra partita prende il suo posto. ¦ If you go on, the other game takes its place. ¦ Si sigues, la otra partida ocupa su lugar.
+Vuoi salvarla prima? ¦ Do you want to save it first? ¦ ¿Quieres guardarla antes?
+Salva e continua ¦ Save and continue ¦ Guardar y seguir
+Inizia senza salvare ¦ Start without saving ¦ Empezar sin guardar
+Carica senza salvare ¦ Load without saving ¦ Cargar sin guardar
+Non c’è ancora nulla da salvare ¦ There is nothing to save yet ¦ Todavía no hay nada que guardar
+Partita salvata. ¦ Game saved. ¦ Partida guardada.
+La ritrovi in «Carica partita» ¦ Find it under “Load game” ¦ La encontrarás en «Cargar partida»
+Non c’è abbastanza spazio: partita non salvata ¦ Not enough space: game not saved ¦ No hay espacio suficiente: partida no guardada
+Non c’è abbastanza spazio: partita non caricata ¦ Not enough space: game not loaded ¦ No hay espacio suficiente: partida no cargada
+Salva ¦ Save ¦ Guardar
+Carica ¦ Load ¦ Cargar
+Elimina ¦ Delete ¦ Eliminar
+Nessuna, per ora. ¦ None yet. ¦ Ninguna por ahora.
+Mentre giochi, tocca ≡ in alto e poi «Salva partita». ¦ While playing, tap ≡ at the top, then “Save game”. ¦ Mientras juegas, toca ≡ arriba y luego «Guardar partida».
+Una partita riparte dall’inizio della fase in cui l’hai salvata. ¦ A game restarts from the beginning of the phase you saved it in. ¦ La partida se reanuda desde el inicio de la fase en que la guardaste.
+Quella in corso si salva anche da sola. ¦ The game in progress also saves itself. ¦ La que está en curso también se guarda sola.
+Da un file ¦ From a file ¦ Desde un archivo
+Porta le partite e la carriera su un altro dispositivo. ¦ Move your games and career to another device. ¦ Lleva tus partidas y tu carrera a otro dispositivo.
+Eliminare questa partita? ¦ Delete this game? ¦ ¿Eliminar esta partida?
+Non si può annullare. ¦ This cannot be undone. ¦ No se puede deshacer.
+La partita la salva chi ospita. ¦ The host saves the game. ¦ La partida la guarda el anfitrión.
+Caccia e bombardieri tattici possono anche posarsi su una portaerei: ognuna ne accoglie 2. ¦ Fighters and tactical bombers can also land on an aircraft carrier: each one takes 2. ¦ Los cazas y los bombarderos tácticos también pueden posarse en un portaaviones: cada uno acoge 2.
+Chi non trova posto va perduto. ¦ Aircraft with nowhere to land are lost. ¦ Los aviones que no encuentran sitio se pierden.
+{0}: aerei perduti {1}, senza una pista o una portaerei dove atterrare. ¦ {0}: aircraft lost {1:in}, with no airfield or carrier to land on. ¦ {0}: aviones perdidos {1:in}, sin una pista ni un portaaviones donde aterrizar.
+Senza ritorno: {0}. ¦ No way back: {0}. ¦ Sin regreso: {0}.
+Vicino a {0} non c’è un territorio amico né una portaerei con posto: dopo lo scontro andranno perduti. ¦ There is no friendly territory or carrier with room near {0}: they will be lost after the battle. ¦ Cerca de {0} no hay ningún territorio amigo ni un portaaviones con sitio: se perderán tras el combate.
+Ritorno incerto: {0}. ¦ Uncertain return: {0}. ¦ Regreso incierto: {0}.
+Si salvano solo se conquisti: {0}. ¦ They survive only if you capture: {0}. ¦ Solo se salvan si conquistas: {0}.
+{0}: confermi lo spostamento? ¦ {0}: confirm this move? ¦ {0}: ¿confirmas el movimiento?
+Sposta lo stesso ¦ Move anyway ¦ Mover igualmente
+Aerei a rischio ¦ Aircraft at risk ¦ Aviones en peligro
+Rivedi gli ordini ¦ Review orders ¦ Revisar las órdenes
+Conferma lo stesso ¦ Confirm anyway ¦ Confirmar igualmente
+Aerei perduti ¦ Aircraft lost ¦ Aviones perdidos
+{0}: {1}. Nessuna pista amica o portaerei a portata. ¦ {0}: {1}. No friendly airfield or carrier within range. ¦ {0}: {1}. Ninguna pista amiga ni portaaviones al alcance.
+Nessuna pista amica o portaerei a portata. ¦ No friendly airfield or carrier within range. ¦ Ninguna pista amiga ni portaaviones al alcance.
+L’Unione Sovietica ne ha una in più quando nella partita c’è il Giappone. ¦ The Soviet Union has one more when Japan is in the game. ¦ La Unión Soviética tiene una más cuando Japón está en la partida.
+Trattato di non aggressione ¦ Non-Aggression Treaty ¦ Tratado de no agresión
+Se in questo round il Giappone attacca un tuo territorio sovietico, 4 fanterie accorrono lì prima della battaglia. ¦ If Japan attacks one of your Soviet territories this round, 4 infantry rush there before the battle. ¦ Si en esta ronda Japón ataca uno de tus territorios soviéticos, 4 infanterías acuden allí antes de la batalla.
+Se non attacca, riprendi la carta. ¦ If it does not attack, take the card back. ¦ Si no ataca, recuperas la carta.
+Non vale più se sei tu ad attaccare per primo. ¦ It is void if you attack first. ¦ Pierde su valor si atacas tú primero.
+Quattro fanterie aspettano una mossa giapponese. ¦ Four infantry await a Japanese move. ¦ Cuatro infanterías esperan un movimiento japonés.
+Scegli un territorio in Europa. ¦ Choose a territory in Europe. ¦ Elige un territorio en Europa.
+Se gli Alleati lo hanno liberato, vi insorgono 3 tue fanterie. ¦ If the Allies have liberated it, 3 of your infantry rise up there. ¦ Si los Aliados lo han liberado, allí se levantan 3 infanterías tuyas.
+Se è ancora nemico, le ferrovie si fermano e chi lo difende lancia 2 dadi in meno, per questo round. ¦ If it is still hostile, its railways stop and its defender rolls 2 fewer dice, for this round. ¦ Si sigue siendo enemigo, los ferrocarriles se detienen y quien lo defiende lanza 2 dados menos, durante esta ronda.
+Un tuo sommergibile che incontra navi nemiche si sacrifica: prima della battaglia affonda la più preziosa, ma non le corazzate. ¦ One of your submarines meeting enemy ships sacrifices itself: before the battle it sinks the most valuable one, but not battleships. ¦ Un submarino tuyo que encuentra barcos enemigos se sacrifica: antes de la batalla hunde el más valioso, pero no los acorazados.
++2 dadi in ogni tuo sbarco. ¦ +2 dice in each of your landings. ¦ +2 dados en cada desembarco tuyo.
+Dopo il primo che riesce, fino a 2 fanterie o marines occupano anche un altro territorio nemico senza difensori sullo stesso mare. ¦ After the first successful one, up to 2 infantry or marines also occupy another undefended enemy territory on the same sea. ¦ Tras el primero que tenga éxito, hasta 2 infanterías o marines ocupan también otro territorio enemigo sin defensores en el mismo mar.
+{0}: un sommergibile si sacrifica {1}. ¦ {0}: a submarine sacrifices itself {1:in}. ¦ {0}: un submarino se sacrifica {1:in}.
++4 dadi quando chi attacca ha meno unità di terra di chi difende. ¦ +4 dice when you attack and your side has fewer land units than the defender. ¦ +4 dados cuando atacas y tu bando tiene menos unidades de tierra que el defensor.
++3 dadi quando combatti in Tirolo-Trentino, in Veneto o in Croazia-Bosnia con almeno 1 artiglieria. ¦ +3 dice when you fight in Tyrol-Trentino, Veneto or Croatia-Bosnia with at least 1 artillery. ¦ +3 dados cuando combates en Tirol-Trentino, en Véneto o en Croacia-Bosnia con al menos 1 artillería.
++4 dadi quando difendi un territorio e le tue unità di terra sono solo fanterie. ¦ +4 dice when you defend a territory and your land units are all infantry. ¦ +4 dados cuando defiendes un territorio y tus unidades de tierra son solo infantería.
+Chi attacca un territorio dove hai almeno 2 fanterie lancia 2 dadi in meno. ¦ Whoever attacks a territory where you have at least 2 infantry rolls 2 fewer dice. ¦ Quien ataca un territorio donde tienes al menos 2 infanterías lanza 2 dados menos.
++4 dadi nelle battaglie di terra contro aerei nemici in cui hai almeno 1 caccia. ¦ +4 dice in land battles against enemy aircraft where you have at least 1 fighter. ¦ +4 dados en las batallas terrestres contra aviones enemigos en las que tienes al menos 1 caza.
++4 dadi quando attacchi un territorio affacciato sul mare con almeno 1 caccia. ¦ +4 dice when you attack a coastal territory with at least 1 fighter. ¦ +4 dados cuando atacas un territorio costero con al menos 1 caza.
+Ricevi subito 1 medaglia, e ogni nemico riceve 1 punto di stress. ¦ Gain 1 medal at once, and every enemy receives 1 stress point. ¦ Recibes de inmediato 1 medalla, y cada enemigo recibe 1 punto de estrés.
+Una medaglia in più, e il mondo guarda in alto: 1 punto di stress a ogni nemico. ¦ One more medal, and the world looks up: 1 stress point to every enemy. ¦ Una medalla más, y el mundo mira hacia arriba: 1 punto de estrés a cada enemigo.
+Perdi subito fino a 3 punti di stress, e ogni tuo alleato ne perde 1. ¦ Lose up to 3 stress points at once, and each of your allies loses 1. ¦ Pierdes de inmediato hasta 3 puntos de estrés, y cada aliado tuyo pierde 1.
++4 dadi quando difendi un territorio cinese con almeno 4 fanterie. ¦ +4 dice when you defend a Chinese territory with at least 4 infantry. ¦ +4 dados cuando defiendes un territorio chino con al menos 4 infanterías.
+2 fanterie arrivano subito in un tuo territorio, e perdi fino a 2 punti di stress. ¦ 2 infantry arrive at once in one of your territories, and you lose up to 2 stress points. ¦ 2 infanterías llegan de inmediato a uno de tus territorios, y pierdes hasta 2 puntos de estrés.
+trattato di non aggressione ¦ non-aggression treaty ¦ tratado de no agresión
+Invita con un codice QR ¦ Invite with a QR code ¦ Invitar con un código QR
+Un codice per ogni amico. ¦ One code for each friend. ¦ Un código para cada amigo.
+Quando è entrato, scegli qui sotto la sua nazione. ¦ Once they are in, choose their nation below. ¦ Cuando haya entrado, elige abajo su nación.
+Da questa pagina non si possono invitare altri dispositivi ¦ You cannot invite other devices from this page ¦ Desde esta página no se puede invitar a otros dispositivos
+Il sito che la mostra blocca il collegamento tra telefoni e la fotocamera, quindi il codice QR non può funzionare. ¦ The site showing it blocks the camera and connections between phones, so the QR code cannot work. ¦ El sitio que la muestra bloquea la cámara y la conexión entre teléfonos, así que el código QR no puede funcionar.
+Serve il gioco aperto dal suo indirizzo web o dalla schermata Home. ¦ You need the game opened from its own web address or from the Home Screen. ¦ Hace falta abrir el juego desde su propia dirección web o desde la pantalla de inicio.
+Qui potete giocare passandovi questo dispositivo. ¦ Here you can play by passing this device around. ¦ Aquí podéis jugar pasándoos este dispositivo.

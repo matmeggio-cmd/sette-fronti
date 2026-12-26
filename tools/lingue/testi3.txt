@@ -1,0 +1,375 @@
+{0#} unità trattenute dal nemico ¦ {0} units pinned by the enemy ¦ {0} unidades retenidas por el enemigo
+{0#} unità trattenuta dal nemico ¦ {0} unit pinned by the enemy ¦ {0} unidad retenida por el enemigo
+{0} [invade|invadono] {1}, finora neutrale: +1 stress. ¦ {0} invades {1}, neutral until now: +1 stress. ¦ {0} invade {1}, hasta ahora neutral: +1 de estrés.
+{0} rompe il patto nippo-sovietico: +6 stress. ¦ {0} breaks the Soviet-Japanese pact: +6 stress. ¦ {0} rompe el pacto soviético-japonés: +6 de estrés.
+{0} {1#} dadi: {2} ¦ {0} {1} dice: {2} ¦ {0} {1} dados: {2}
+inverno ¦ winter ¦ invierno
+kamikaze ¦ kamikaze ¦ kamikaze
+Mare Nostrum ¦ Mare Nostrum ¦ Mare Nostrum
+non un passo indietro ¦ not one step back ¦ ni un paso atrás
+sbarco dei marines ¦ marine landing ¦ desembarco de marines
+lancio dei paracadutisti ¦ paratroop drop ¦ salto de paracaidistas
+quartier generale ¦ headquarters ¦ cuartel general
+cacciacarri ¦ tank destroyers ¦ cazacarros
+truppe scelte ¦ elite troops ¦ tropas de élite
+fabbrica danneggiata ¦ factory damaged ¦ fábrica dañada
+fabbrica danneggiata due volte ¦ factory damaged twice ¦ fábrica dañada dos veces
+fabbrica danneggiata {0#} volte ¦ factory damaged {0} times ¦ fábrica dañada {0} veces
+fabbrica danneggiata (×{0#}) ¦ factory damaged (×{0}) ¦ fábrica dañada (×{0})
+bombardiere abbattuto dalla contraerea ¦ bomber shot down by flak ¦ bombardero derribado por la antiaérea
+Bombardamento strategico ¦ Strategic bombing ¦ Bombardeo estratégico
+Bombardamento strategico {0}: {1}. ¦ Strategic bombing {0:di}: {1}. ¦ Bombardeo estratégico {0}: {1}.
+nessun effetto ¦ no effect ¦ sin efecto
+Attacco sospeso {0}: la regione resta contesa. ¦ Attack called off {0:in}: the region stays contested. ¦ Ataque suspendido {0:in}: la región sigue disputada.
+La guarnigione {0} elimina {1}. ¦ The garrison {0} eliminates {1}. ¦ La guarnición {0} elimina {1}.
+{0} {1#} petrolio ¦ {0} {1} oil ¦ {0} {1} de petróleo
+{0} {1#} ferro ¦ {0} {1} iron ¦ {0} {1} de hierro
+{0} {1#} provvista ¦ {0} {1} supply ¦ {0} {1} suministro
+{0} {1#} provviste ¦ {0} {1} supplies ¦ {0} {1} suministros
+Incursione sui convogli ({0}): {1}. ¦ Convoy raid ({0}): {1}. ¦ Incursión contra convoyes ({0}): {1}.
+Incursione sui convogli ¦ Convoy raid ¦ Incursión contra convoyes
+{0}: incursione sui convogli, {1} ¦ {0}: convoy raid, {1} ¦ {0}: incursión contra convoyes, {1}
+Convogli ¦ Convoys ¦ Convoyes
+Convogli: {0} ¦ Convoys: {0} ¦ Convoyes: {0}
+nessuna perdita ¦ no losses ¦ sin pérdidas
+{0} affondano i trasporti {1}. ¦ {0:in} the transports {1} go down. ¦ {0:in} se hunden los transportes {1}.
+Battaglia {0}. ¦ Battle {0:in}. ¦ Batalla {0:in}.
+Perdite {0}: {1}. ¦ Losses {0}: {1}. ¦ Bajas {0}: {1}.
+Perdite: {0} ({1*} punti, +{2#} stress). ¦ Losses: {0} ({1} points, +{2} stress). ¦ Bajas: {0} ({1} puntos, +{2} de estrés).
+Riparazioni pagate: {0#}. ¦ Repairs paid: {0}. ¦ Reparaciones pagadas: {0}.
+nessuna ¦ none ¦ ninguna
+{0} [resiste e si allea|resistono e si alleano] con {1}. ¦ {0} resists and joins forces with {1:n}. ¦ {0} resiste y se alía {1:con}.
+{0} [cattura|catturano] il reattore {1}: due ricerche gratuite. ¦ {0} seizes the reactor {1:in}: two free research stages. ¦ {0} captura el reactor {1}: dos investigaciones gratis.
+{0} [cattura|catturano] il laboratorio nemico: {1#} ricerche gratuite. ¦ {0} seizes the enemy laboratory: {1} free research stages. ¦ {0} captura el laboratorio enemigo: {1} investigaciones gratis.
+{0} [conquista|conquistano] {1}: +{2#} medaglia. ¦ {0} captures {1}: +{2} medal. ¦ {0} conquista {1}: +{2} medalla.
+{0} [conquista|conquistano] {1}: +{2#} medaglie. ¦ {0} captures {1}: +{2} medals. ¦ {0} conquista {1}: +{2} medallas.
+Per {0}, +{1#} stress. ¦ For {0:n}, +{1} stress. ¦ Para {0:n}, +{1} de estrés.
+Cade la capitale: {0} [saccheggia|saccheggiano] {1}. ¦ The capital falls: {0} plunders {1}. ¦ Cae la capital: {0} saquea {1}.
+{0} [occupa|occupano] {1}. ¦ {0} occupies {1}. ¦ {0} ocupa {1}.
+Il patto nippo-sovietico si dissolve. ¦ The Soviet-Japanese pact dissolves. ¦ El pacto soviético-japonés se disuelve.
+{0}: aerei perduti {1}, senza un campo dove atterrare. ¦ {0}: aircraft lost {1:in}, with no airfield to land on. ¦ {0}: aviones perdidos {1:in}, sin un aeródromo donde aterrizar.
+{0}: lancio {1} annullato, la bomba rientra. ¦ {0}: drop {1} cancelled, the bomb returns. ¦ {0}: lanzamiento {1} anulado, la bomba regresa.
+Guerra totale: {0} in più per {1}. ¦ Total war: {0} extra for {1:n}. ¦ Guerra total: {0} más {1:per}.
+{0}: {1} in campo {2@}. ¦ {0}: {1} deployed {2:in}. ¦ {0}: {1} en juego {2:in}.
+Il fronte interno {0} peggiora: zona {1}. ¦ The home front {0} worsens: {1} zone. ¦ El frente interno {0} empeora: zona {1}.
+{0} [risolleva|risollevano] il morale: zona {1}. ¦ {0} lifts its morale: {1} zone. ¦ {0} levanta la moral: zona {1}.
+{0}: 1 unità diserta. ¦ {0}: 1 unit deserts. ¦ {0}: deserta 1 unidad.
+{0}: {1#} unità disertano. ¦ {0}: {1} units desert. ¦ {0}: desertan {1} unidades.
+{0} [commercia|commerciano] con {1}: {2}. ¦ {0} trades with {1:n}: {2}. ¦ {0} comercia {1:con}: {2}.
+non controllato ¦ not controlled ¦ no controlado
+limite raggiunto ¦ limit reached ¦ límite alcanzado
+non è un centro di reclutamento ¦ not a recruitment centre ¦ no es un centro de reclutamiento
+qui non c’è una fabbrica ¦ there is no factory here ¦ aquí no hay fábrica
+la Cina produce solo fanteria e artiglieria ¦ China builds only infantry and artillery ¦ China solo produce infantería y artillería
+nessun porto ¦ no port ¦ sin puerto
+capacità industriale esaurita ¦ industrial capacity used up ¦ capacidad industrial agotada
+[Crolla|Crollano] {0}: fuori dalla guerra. ¦ {0} collapses: out of the war. ¦ {0} se derrumba: fuera de la guerra.
+{0#} città chiave ¦ {0} key cities ¦ {0} ciudades clave
+economia dominante, valore {0#} ¦ dominant economy, value {0} ¦ economía dominante, valor {0}
+obiettivi strategici conquistati ¦ strategic objectives captured ¦ objetivos estratégicos conquistados
+collasso di tutte le nazioni nemiche ¦ collapse of all enemy nations ¦ colapso de todas las naciones enemigas
+{0#} città chiave su {1#} richieste all’attaccante dopo {2#} round ¦ {0} key cities of the {1} the attacker needed after {2} rounds ¦ {0} ciudades clave de las {1} exigidas al atacante tras {2} rondas
+più valore strategico guadagnato in {0#} round ¦ more strategic value gained in {0} rounds ¦ más valor estratégico ganado en {0} rondas
+minor stress dopo 6 round ¦ less stress after 6 rounds ¦ menos estrés tras 6 rondas
+Vittoria: {0} ¦ Victory: {0} ¦ Victoria: {0}
+Dopo {0#} round: {1}. ¦ After {0} rounds: {1}. ¦ Tras {0} rondas: {1}.
+Inizio ¦ Start ¦ Inicio
+La guerra è vinta ¦ The war is won ¦ La guerra está ganada
+La guerra è perduta ¦ The war is lost ¦ La guerra está perdida
+La mappa della guerra round per round ¦ The map of the war, round by round ¦ El mapa de la guerra, ronda a ronda
+Guarda la mappa ¦ View the map ¦ Ver el mapa
+Il costo della guerra ¦ The cost of the war ¦ El coste de la guerra
+Unità perdute in tutta la partita. ¦ Units lost over the whole game. ¦ Unidades perdidas en toda la partida.
+{0}: da {1#} a ¦ {0}: from {1} to ¦ {0}: de {1} a
+Tocca il territorio da attaccare ¦ Tap the territory to attack ¦ Toca el territorio que atacar
+Tocca il territorio da difendere ¦ Tap the territory to defend ¦ Toca el territorio que defender
+Tocca un territorio di terra ¦ Tap a land territory ¦ Toca un territorio terrestre
+Scegli il prossimo scontro ¦ Choose the next clash ¦ Elige el próximo combate
+Tocca uno scontro per vederlo sulla mappa. ¦ Tap a clash to see it on the map. ¦ Toca un combate para verlo en el mapa.
+L’ordine conta: conquistare un porto aiuta le flotte vicine. ¦ The order matters: capturing a port helps nearby fleets. ¦ El orden importa: conquistar un puerto ayuda a las flotas cercanas.
+Combatti ¦ Fight ¦ Combatir
+Affronta ¦ Engage ¦ Afrontar
+Battaglia navale ¦ Naval battle ¦ Batalla naval
+Battaglia terrestre ¦ Land battle ¦ Batalla terrestre
+{0}: {1}. Conquista {2} ¦ {0}: {1}. Captured by {2:n} ¦ {0}: {1}. Lo conquista {2:n}
+Conquista {0} ¦ Captured by {0:n} ¦ Lo conquista {0:n}
+{0}: territorio sguarnito ¦ {0}: undefended territory ¦ {0}: territorio desguarnecido
+Trasporti senza scorta ¦ Transports without escort ¦ Transportes sin escolta
+Lo scontro è finito. ¦ The clash is over. ¦ El combate ha terminado.
+La regione resta contesa: si combatterà ancora al prossimo round. ¦ The region stays contested: there will be more fighting next round. ¦ La región sigue disputada: se volverá a combatir en la próxima ronda.
+Scontro aereo ¦ Air combat ¦ Combate aéreo
+Scontro di superficie ¦ Surface combat ¦ Combate de superficie
+Scontro aereo: {0} {1#} dadi, {2} {3#} ¦ Air combat: {0} {1} dice, {2} {3} ¦ Combate aéreo: {0} {1} dados, {2} {3}
+Scontro di superficie: {0} {1#} dadi, {2} {3#} ¦ Surface combat: {0} {1} dice, {2} {3} ¦ Combate de superficie: {0} {1} dados, {2} {3}
+Vantaggio di forza: {0} ¦ Force advantage: {0} ¦ Ventaja de fuerza: {0}
+Turno di fuoco {0#} ¦ Round of fire {0} ¦ Turno de fuego {0}
+{0} tira ¦ {0} rolls ¦ {0} dispara
+{0} tirano ¦ {0} roll ¦ {0} disparan
+{0} (sommergibili a sorpresa) ¦ {0} (submarine surprise) ¦ {0} (submarinos por sorpresa)
+{0} (bombardamento navale) ¦ {0} (naval bombardment) ¦ {0} (bombardeo naval)
+nessuna unità eliminata ¦ no units eliminated ¦ ninguna unidad eliminada
+[elimina|eliminano] {0} ¦ eliminated: {0} ¦ eliminadas: {0}
+{0}: elimina {1} ¦ {0}: eliminates {1} ¦ {0}: elimina {1}
+{0}: eliminano {1} ¦ {0}: eliminate {1} ¦ {0}: eliminan {1}
+{0#} colpo non letale ¦ {0} non-lethal hit ¦ {0} impacto no letal
+{0#} colpi non letali ¦ {0} non-lethal hits ¦ {0} impactos no letales
+Trascina i dadi e lanciali ¦ Drag the dice and throw them ¦ Arrastra los dados y lánzalos
+Trascina il dado e lancialo ¦ Drag the die and throw it ¦ Arrastra el dado y lánzalo
+Fai scorrere il dito più in fretta e lascia andare ¦ Swipe faster and let go ¦ Desliza el dedo más rápido y suelta
+Lancia ¦ Roll ¦ Lanzar
+Lancia {0*} ¦ {0} rolls ¦ Lanza {0}
+In attesa del lancio di {0*}. ¦ Waiting for {0} to roll. ¦ Esperando el lanzamiento de {0}.
+{0#} dadi da lanciare ¦ {0} dice to roll ¦ {0} dados por lanzar
+Dadi: aria {0}, superficie {1} ¦ Dice: air {0}, surface {1} ¦ Dados: aire {0}, superficie {1}
+Dadi: {0*} ¦ Dice: {0} ¦ Dados: {0}
+porto +2 ¦ port +2 ¦ puerto +2
+Salta al risultato ¦ Skip to the result ¦ Ir al resultado
+Sospendi l’attacco ¦ Call off the attack ¦ Suspender el ataque
+{0}, attacco ¦ {0}, attack ¦ {0}, ataque
+{0}, difesa ¦ {0}, defence ¦ {0}, defensa
+attacco {0#} ¦ attack {0} ¦ ataque {0}
+difesa {0#} ¦ defence {0} ¦ defensa {0}
+Attacco ¦ Attack ¦ Ataque
+Difesa ¦ Defence ¦ Defensa
+Postura {0} ¦ Stance: {0} ¦ Postura: {0}
+Posture segrete ¦ Secret stances ¦ Posturas secretas
+Posture consigliate ¦ Suggested stances ¦ Posturas aconsejadas
+Scegli le posture: ogni unità combatte in aria, in superficie o divisa tra le due. ¦ Choose stances: each unit fights in the air, on the surface or split between the two. ¦ Elige las posturas: cada unidad combate en el aire, en superficie o repartida entre ambas.
+Sposta i cursori: in aria colpisci gli aerei, in superficie tutto il resto. ¦ Move the sliders: in the air you hit aircraft, on the surface everything else. ¦ Mueve los controles: en el aire golpeas a los aviones, en superficie todo lo demás.
+Offensiva dà più dadi ma le unità cadono prima. ¦ Offensive gives more dice, but the units fall first. ¦ Ofensiva da más dados, pero las unidades caen antes.
+Difensiva {0#} / Offensiva {1#} ¦ Defensive {0} / Offensive {1} ¦ Defensiva {0} / Ofensiva {1}
+Antiaerea {0#} / Terrestre {1#} ¦ Anti-air {0} / Ground {1} ¦ Antiaérea {0} / Terrestre {1}
+Aria {0#} / Suolo {1#} ¦ Air {0} / Ground {1} ¦ Aire {0} / Suelo {1}
+Aria/Suolo {0#} / Strategica {1#} ¦ Air/Ground {0} / Strategic {1} ¦ Aire/Suelo {0} / Estratégica {1}
+Scorta {0#} / Offensiva {1#} ¦ Escort {0} / Offensive {1} ¦ Escolta {0} / Ofensiva {1}
+{0*} / {1*} ¦ {0} / {1} ¦ {0} / {1}
+Difensiva ¦ Defensive ¦ Defensiva
+Offensiva ¦ Offensive ¦ Ofensiva
+Antiaerea ¦ Anti-air ¦ Antiaérea
+Terrestre ¦ Ground ¦ Terrestre
+Suolo ¦ Ground ¦ Suelo
+Aria/Suolo ¦ Air/Ground ¦ Aire/Suelo
+Strategica ¦ Strategic ¦ Estratégica
+Scorta ¦ Escort ¦ Escolta
+Immersione ¦ Dive ¦ Inmersión
+{0} {1@}. Tocca un territorio evidenziato, oppure usa il campo consigliato. ¦ {0} {1}. Tap a highlighted territory, or use the suggested airfield. ¦ {0} {1}. Toca un territorio resaltado o usa el aeródromo aconsejado.
+Atterra {0} ¦ Land {0:in} ¦ Aterrizar {0:in}
+Fine round ¦ End of round ¦ Fin de ronda
+{0}: risollevare il morale? ¦ {0}: lift morale? ¦ {0}: ¿levantar la moral?
+Puoi spendere {0#} medaglie per tornare dalla zona {1} alla {2}. ¦ You can spend {0} medals to go back from the {1} zone to the {2} one. ¦ Puedes gastar {0} medallas para volver de la zona {1} a la {2}.
+Tienile ¦ Keep them ¦ Guardarlas
+Spendi ¦ Spend ¦ Gastar
+Hai raggiunto la soglia: scivolerai nella zona successiva. ¦ You have reached the threshold: you will slip into the next zone. ¦ Has llegado al umbral: caerás en la zona siguiente.
+non basta ¦ not enough ¦ no basta
+Le nuove unità sono in campo ¦ The new units are in the field ¦ Las nuevas unidades están en juego
+Compra ¦ Buy ¦ Comprar
+Beni civili ¦ Civilian goods ¦ Bienes civiles
+{0#} risorse qualsiasi per {1#} medaglia. ¦ Any {0} resources for {1} medal. ¦ {0} recursos cualesquiera por {1} medalla.
+Ne hai {0#} ¦ You have {0} ¦ Tienes {0}
+su {0#}. Medaglie e beni civili: ¦ of {0}. Medals and civilian goods: ¦ de {0}. Medallas y bienes civiles:
+Arruola ¦ Enlist ¦ Alistar
+Fino a 6 fanterie a Mosca, 1 provvista l’una, una sola volta ¦ Up to 6 infantry in Moscow, 1 supply each, once only ¦ Hasta 6 infanterías en Moscú, 1 suministro cada una, una sola vez
+Alto comando: {0} ¦ High Command: {0} ¦ Alto mando: {0}
+Potenzia ¦ Upgrade ¦ Mejorar
+Interra ¦ Bury ¦ Soterrar
+Immune ai bombardamenti strategici ¦ Immune to strategic bombing ¦ Inmune a los bombardeos estratégicos
+Laboratorio ¦ Laboratory ¦ Laboratorio
+Apre la ricerca nucleare ¦ Opens nuclear research ¦ Abre la investigación nuclear
+Apri ¦ Open ¦ Abrir
+Ricerca nucleare ¦ Nuclear research ¦ Investigación nuclear
+Riesce con {0#} o più su d{1*}. ¦ Succeeds on {0} or more on a d{1}. ¦ Éxito con {0} o más en un d{1}.
+Tentativi: {0#} di {1#} ¦ Attempts: {0} of {1} ¦ Intentos: {0} de {1}
+Tenta ¦ Try ¦ Intentar
+{0}, attivo dal prossimo round ¦ {0:in}, active from next round ¦ {0:in}, activo desde la próxima ronda
+{0}, attivo tra {1#} round ¦ {0:in}, active in {1} rounds ¦ {0:in}, activo en {1} rondas
+Costruisci ¦ Build ¦ Construir
+Costruisci prima una nave ¦ Build a ship first ¦ Construye antes un barco
+Costruisci prima una nave, poi tocca il mare dove vararla ¦ Build a ship first, then tap the sea where it will be launched ¦ Construye antes un barco y luego toca el mar donde botarlo
+Assembla ¦ Assemble ¦ Ensamblar
+Consuma {0#} uranio e {1#} acqua pesante ¦ Uses {0} uranium and {1} heavy water ¦ Consume {0} de uranio y {1} de agua pesada
+Ogni round: +{0#} uranio, +{1#} acqua pesante, se i carichi arrivano. ¦ Each round: +{0} uranium, +{1} heavy water, if the shipments arrive. ¦ Cada ronda: +{0} de uranio, +{1} de agua pesada, si llegan los cargamentos.
+Il numero nel cerchio è il costo in risorse qualsiasi. ¦ The number in the circle is the cost in any resources. ¦ El número en el círculo es el coste en recursos cualesquiera.
+{0}: dai {1}, ricevi {2} ¦ {0}: give {1}, get {2} ¦ {0}: das {1}, recibes {2}
+Scambia ¦ Trade ¦ Intercambiar
+Scambi ¦ Trades ¦ Intercambios
+Scambi con i neutrali ¦ Trade with neutrals ¦ Comercio con los neutrales
+Uno per round: 2 petrolio = 3 ferro = 5 provviste. ¦ One per round: 2 oil = 3 iron = 5 supplies. ¦ Uno por ronda: 2 de petróleo = 3 de hierro = 5 suministros.
+Fatto ¦ Done ¦ Hecho
+Non controlli nessuna fabbrica. ¦ You control no factories. ¦ No controlas ninguna fábrica.
+Ripara ¦ Repair ¦ Reparar
+Ripara {0} ¦ Repair {0:n} ¦ Reparar {0:n}
+Costa {0#} ferro. ¦ Costs {0} iron. ¦ Cuesta {0} de hierro.
+Danni: {0#}, ne ripari {1#} ¦ Damage: {0}, you repair {1} ¦ Daños: {0}, reparas {1}
+Puoi costruire nei territori che lampeggiano. ¦ You can build in the flashing territories. ¦ Puedes construir en los territorios que parpadean.
+Ogni casella sotto la fabbrica è un’unità; l’ancora indica dove scendono le navi. ¦ Each box under the factory is a unit; the anchor shows where ships are launched. ¦ Cada casilla bajo la fábrica es una unidad; el ancla indica dónde se botan los barcos.
+Le unità arrivano dopo le battaglie del prossimo round. ¦ Units arrive after the battles of the next round. ¦ Las unidades llegan tras las batallas de la próxima ronda.
+Mare di varo ¦ Launch sea ¦ Mar de botadura
+Varo delle navi in ¦ Ships launched in ¦ Botadura de barcos en
+Più {0} ¦ Add {0} ¦ Añadir {0}
+Meno {0} ¦ Remove {0} ¦ Quitar {0}
+Togli ¦ Remove ¦ Quitar
+Progetto di ricerca ¦ Research project ¦ Proyecto de investigación
+Scegli un progetto ¦ Choose a project ¦ Elige un proyecto
+Un tentativo per round, {0#} risorse ¦ One attempt per round, {0} resources ¦ Un intento por ronda, {0} recursos
+{0#} risorse. Riesce con {1#} o più; se fallisce, la prossima volta basterà un punto in meno ¦ {0} resources. Succeeds on {1} or more; if it fails, next time one point less will do ¦ {0} recursos. Éxito con {1} o más; si falla, la próxima vez bastará un punto menos
+{0#} risorse. Riesce con {1#}; se fallisce, la prossima volta basterà un punto in meno ¦ {0} resources. Succeeds on {1}; if it fails, next time one point less will do ¦ {0} recursos. Éxito con {1}; si falla, la próxima vez bastará un punto menos
+Riesce con {0#}; se fallisce, la prossima volta basterà un punto in meno ¦ Succeeds on {0}; if it fails, next time one point less will do ¦ Éxito con {0}; si falla, la próxima vez bastará un punto menos
+Riesce con {0#} o più; se fallisce, la prossima volta basterà un punto in meno ¦ Succeeds on {0} or more; if it fails, next time one point less will do ¦ Éxito con {0} o más; si falla, la próxima vez bastará un punto menos
+Hai completato tutti i progetti. ¦ You have completed every project. ¦ Has completado todos los proyectos.
+Serve {0#} o più ¦ You need {0} or more ¦ Necesitas {0} o más
+Serve 6 ¦ You need a 6 ¦ Necesitas un 6
+Ricerca: {0} ¦ Research: {0} ¦ Investigación: {0}
+Dado {0#}: fase completata ¦ Roll {0}: stage complete ¦ Dado {0}: fase completada
+Dado {0#}: serve 10 o più ¦ Roll {0}: 10 or more needed ¦ Dado {0}: hace falta 10 o más
+Dado {0#}: {1}, {2} ¦ Roll {0}: {1}, {2} ¦ Dado {0}: {1}, {2}
+Dado {0#}, serviva {1#}. ¦ Roll {0}, needed {1}. ¦ Dado {0}, hacía falta {1}.
+Dado {0#}, serviva {1#} o più. ¦ Roll {0}, needed {1} or more. ¦ Dado {0}, hacía falta {1} o más.
+Al prossimo tentativo basta {0#} ¦ Next time {0} will do ¦ En el próximo intento basta {0}
+Il bombardiere atomico punta all’obiettivo ¦ The atomic bomber heads for its target ¦ El bombardero atómico va hacia el objetivo
+Riservate: non compaiono sul tabellone né agli avversari ¦ Private: not shown on the board or to opponents ¦ Privadas: no aparecen en el tablero ni a los adversarios
+Tutti gli alleati ¦ All allies ¦ Todos los aliados
+Ancora nessun messaggio. ¦ No messages yet. ¦ Aún no hay mensajes.
+Puoi chiedere un attacco o aiuto in difesa, oppure mostrare i tuoi ordini. ¦ You can ask for an attack or help in defence, or show your orders. ¦ Puedes pedir un ataque o ayuda en la defensa, o mostrar tus órdenes.
+Gli alleati guidati dall’IA rispondono e, se possono, cambiano piano. ¦ Allies led by the AI reply and, if they can, change their plan. ¦ Los aliados dirigidos por la IA responden y, si pueden, cambian de plan.
+Aggiungi un messaggio ¦ Add a message ¦ Añade un mensaje
+Scrivi agli alleati ¦ Write to your allies ¦ Escribe a tus aliados
+Messaggio ¦ Message ¦ Mensaje
+Invia ¦ Send ¦ Enviar
+Segnala agli alleati ¦ Signal your allies ¦ Avisar a los aliados
+Chiedi un attacco ¦ Ask for an attack ¦ Pedir un ataque
+Chiedi difesa ¦ Ask for defence ¦ Pedir defensa
+Mostra i miei ordini ¦ Show my orders ¦ Mostrar mis órdenes
+Che piano hai? ¦ What is your plan? ¦ ¿Qué plan tienes?
+Che piano hai per questo round? ¦ What is your plan for this round? ¦ ¿Qué plan tienes para esta ronda?
+Ecco i miei ordini ¦ Here are my orders ¦ Aquí están mis órdenes
+Attacco richiesto ¦ Attack requested ¦ Ataque solicitado
+Difesa richiesta ¦ Defence requested ¦ Defensa solicitada
+Ordini condivisi ¦ Orders shared ¦ Órdenes compartidas
+Attacchiamo insieme {0}! ¦ Let’s attack {0:n} together! ¦ ¡Ataquemos juntos {0:n}!
+Aiutatemi a difendere {0}! ¦ Help me defend {0:n}! ¦ ¡Ayudadme a defender {0:n}!
+Aspetta qualche secondo prima di scrivere ancora ¦ Wait a few seconds before writing again ¦ Espera unos segundos antes de volver a escribir
+Dai prima qualche ordine: si condividono durante la pianificazione ¦ Give some orders first: they are shared during planning ¦ Da antes alguna orden: se comparten durante la planificación
+Vedi {0} ¦ See {0:n} ¦ Ver {0:n}
+Gli ordini di questo round sono partiti. ¦ This round’s orders have gone out. ¦ Las órdenes de esta ronda ya han salido.
+Ne parliamo al prossimo. ¦ Let’s talk next round. ¦ Lo hablamos en la próxima.
+Indicami un territorio: le flotte le muovo io. ¦ Point me to a territory: I will move the fleets. ¦ Indícame un territorio: las flotas las muevo yo.
+{0} [è|sono] già in mano nostra. ¦ {0} is already ours. ¦ {0} ya es nuestro territorio.
+{0} non [è|sono] in mano nostra: serve prima la conquista. ¦ {0} is not ours: it must be captured first. ¦ {0} no está en nuestras manos: antes hay que conquistarlo.
+Non siamo ancora in guerra: posso solo prepararmi. ¦ We are not at war yet: I can only prepare. ¦ Aún no estamos en guerra: solo puedo prepararme.
+D’accordo: attacco {0} {1@} con {2}. ¦ Agreed: I will attack {0:n} {1} with {2}. ¦ De acuerdo: ataco {0:n} {1:desde} con {2}.
+D’accordo: mando {0} {1@} {2@}. ¦ Agreed: I will send {0} {1:a} {2}. ¦ De acuerdo: envío {0} {1:a} {2:desde}.
+Ho già truppe {0}: tengo la posizione. ¦ I already have troops {0:in}: holding position. ¦ Ya tengo tropas {0:in}: mantengo la posición.
+{0}: non ho truppe abbastanza vicine. ¦ {0}: I have no troops close enough. ¦ {0}: no tengo tropas lo bastante cerca.
+{0}: difese troppo forti per me da solo. ¦ {0}: defences too strong for me alone. ¦ {0}: defensas demasiado fuertes para mí solo.
+Colpisci prima tu, poi arrivo io. ¦ You strike first, then I follow. ¦ Golpea tú primero y luego voy yo.
+Non posso mandare altro {0} senza scoprire il mio fronte. ¦ I cannot send more {0:a} without exposing my own front. ¦ No puedo enviar más {0:a} sin descubrir mi frente.
+Ricevuto. ¦ Understood. ¦ Recibido.
+Tengo conto del tuo piano. ¦ I will take your plan into account. ¦ Tengo en cuenta tu plan.
+Il mio piano: {0}. ¦ My plan: {0}. ¦ Mi plan: {0}.
+Questo round resto in difesa. ¦ I will stay on the defensive this round. ¦ Esta ronda me quedo a la defensiva.
+Attacco {0} {1@} con {2}. ¦ I am attacking {0:n} {1} with {2}. ¦ Ataco {0:n} {1:desde} con {2}.
+Puoi aiutarmi? ¦ Can you help me? ¦ ¿Puedes ayudarme?
+In attesa della partita… ¦ Waiting for the game… ¦ Esperando la partida…
+In attesa degli altri ¦ Waiting for the others ¦ Esperando a los demás
+sta decidendo ¦ is deciding ¦ está decidiendo
+{0*}: sta decidendo ¦ {0}: deciding ¦ {0}: está decidiendo
+{0*}: non è collegato, può rientrare ¦ {0}: not connected, can rejoin ¦ {0}: sin conexión, puede volver
+Giocatore ¦ Player ¦ Jugador
+Giocatore {0#} ¦ Player {0} ¦ Jugador {0}
+Affida all’IA ¦ Hand over to the AI ¦ Dejar a la IA
+Versioni diverse del gioco: aggiornatelo su tutti i dispositivi. ¦ Different versions of the game: update it on every device. ¦ Versiones distintas del juego: actualizadlo en todos los dispositivos.
+Tabellone ¦ Board ¦ Tablero
+Chi ospita ha chiuso il collegamento. ¦ The host closed the connection. ¦ El anfitrión ha cerrado la conexión.
+Questo è un codice di invito: serve il codice di risposta. ¦ This is an invitation code: the reply code is needed. ¦ Este es un código de invitación: hace falta el de respuesta.
+Questo è un codice di risposta: serve il codice di invito. ¦ This is a reply code: the invitation code is needed. ¦ Este es un código de respuesta: hace falta el de invitación.
+Codice non valido: copialo per intero. ¦ Invalid code: copy it in full. ¦ Código no válido: cópialo entero.
+Collegamento non riuscito: controllate di essere sulla stessa rete. ¦ Connection failed: check that you are on the same network. ¦ Conexión fallida: comprobad que estáis en la misma red.
+Nessuna risposta. Riprova con i dispositivi vicini. ¦ No reply. Try again with the devices close together. ¦ Sin respuesta. Prueba de nuevo con los dispositivos cerca.
+Nessuna risposta. ¦ No reply. ¦ Sin respuesta.
+Riprova con i dispositivi vicini. ¦ Try again with the devices close together. ¦ Prueba de nuevo con los dispositivos cerca.
+Condividi ¦ Share ¦ Compartir
+Copia ¦ Copy ¦ Copiar
+Codice copiato ¦ Code copied ¦ Código copiado
+Seleziona il testo e copialo ¦ Select the text and copy it ¦ Selecciona el texto y cópialo
+Invito con codice ¦ Invite with a code ¦ Invitación con código
+Preparo il codice… ¦ Preparing the code… ¦ Preparando el código…
+Questo browser non permette il collegamento diretto. ¦ This browser does not allow direct connections. ¦ Este navegador no permite la conexión directa.
+Codice di invito ¦ Invitation code ¦ Código de invitación
+Codice di risposta ¦ Reply code ¦ Código de respuesta
+Manda questo codice a chi vuoi invitare, sulla stessa rete Wi-Fi. ¦ Send this code to the person you want to invite, on the same Wi-Fi network. ¦ Envía este código a quien quieras invitar, en la misma red Wi-Fi.
+Vale per un solo dispositivo. ¦ It works for one device only. ¦ Vale para un solo dispositivo.
+Incolla qui il codice di risposta che ti rimanda. ¦ Paste here the reply code they send back. ¦ Pega aquí el código de respuesta que te devuelva.
+Collega ¦ Connect ¦ Conectar
+Collegamento in corso… ¦ Connecting… ¦ Conectando…
+Chi ospita ¦ Host ¦ Anfitrión
+Collegato ¦ Connected ¦ Conectado
+Scollegato ¦ Disconnected ¦ Desconectado
+Non collegato ¦ Not connected ¦ Sin conexión
+Scollega ¦ Disconnect ¦ Desconectar
+Partita ¦ Game ¦ Partida
+Consenti l’accesso alla rete locale nelle Impostazioni dell’iPhone ¦ Allow local network access in the iPhone Settings ¦ Permite el acceso a la red local en los Ajustes del iPhone
+Riprendi la partita in locale ¦ Resume the local game ¦ Reanudar la partida local
+Partita in locale ¦ Local game ¦ Partida local
+Questo dispositivo ospita la partita: tienilo acceso e in primo piano. ¦ This device hosts the game: keep it on and in the foreground. ¦ Este dispositivo aloja la partida: mantenlo encendido y en primer plano.
+Gli altri aprono Sette Fronti, toccano «Unisciti a una partita» e scelgono il tuo nome. ¦ The others open Seven Fronts, tap “Join a game” and choose your name. ¦ Los demás abren Siete Frentes, tocan «Unirse a una partida» y eligen tu nombre.
+Bastano Wi-Fi e Bluetooth accesi, anche senza router. ¦ Wi-Fi and Bluetooth just need to be on, even without a router. ¦ Basta con tener Wi-Fi y Bluetooth activados, incluso sin router.
+Ancora nessuno. ¦ Nobody yet. ¦ Nadie todavía.
+Invita con un codice ¦ Invite with a code ¦ Invitar con un código
+Questo dispositivo ¦ This device ¦ Este dispositivo
+Inizia ¦ Start ¦ Empezar
+Il tuo nome ¦ Your name ¦ Tu nombre
+Dispositivi collegati ¦ Connected devices ¦ Dispositivos conectados
+Chi comanda ¦ Who commands ¦ Quién manda
+Nessun dispositivo. ¦ No devices. ¦ Ningún dispositivo.
+Chi si è scollegato può rientrare da «Unisciti a una partita». ¦ Anyone who got disconnected can come back through “Join a game”. ¦ Quien se haya desconectado puede volver desde «Unirse a una partida».
+Mostra a tutti mappa, turni, dadi ed eventi. ¦ Shows everyone the map, turns, dice and events. ¦ Muestra a todos el mapa, los turnos, los dados y los eventos.
+Ordini, offerte, posture, risorse e produzione restano sul tuo schermo. ¦ Orders, bids, stances, resources and production stay on your screen. ¦ Órdenes, pujas, posturas, recursos y producción se quedan en tu pantalla.
+Con AirPlay o cavo ¦ With AirPlay or a cable ¦ Con AirPlay o cable
+Apri il Centro di Controllo, tocca «Duplica schermo» e scegli la TV. ¦ Open Control Centre, tap “Screen Mirroring” and choose the TV. ¦ Abre el Centro de control, toca «Duplicar pantalla» y elige la TV.
+Al posto del tuo schermo comparirà il tabellone. ¦ The board will appear instead of your screen. ¦ En lugar de tu pantalla aparecerá el tablero.
+Da questo telefono ¦ From this phone ¦ Desde este teléfono
+Dal browser il telefono non può mostrare alla TV una schermata diversa dalla sua. ¦ From a browser, the phone cannot show the TV a screen different from its own. ¦ Desde el navegador, el teléfono no puede mostrar en la TV una pantalla distinta de la suya.
+Serve un secondo dispositivo. ¦ A second device is needed. ¦ Hace falta un segundo dispositivo.
+Da questo computer ¦ From this computer ¦ Desde este ordenador
+Apri il tabellone in una finestra e trascinala sulla TV collegata, oppure trasmetti solo quella scheda. ¦ Open the board in a window and drag it to the connected TV, or cast just that tab. ¦ Abre el tablero en una ventana y arrástrala a la TV conectada, o transmite solo esa pestaña.
+Apri la finestra del tabellone ¦ Open the board window ¦ Abrir la ventana del tablero
+Con un altro dispositivo ¦ With another device ¦ Con otro dispositivo
+Collega alla TV un iPad o un computer, apri lì Sette Fronti, tocca «Unisciti a una partita» e scegli «Tabellone». ¦ Connect an iPad or a computer to the TV, open Seven Fronts there, tap “Join a game” and choose “Board”. ¦ Conecta a la TV un iPad o un ordenador, abre allí Siete Frentes, toca «Unirse a una partida» y elige «Tablero».
+Non duplicare lo schermo di un telefono che gioca con altri metodi: mostrerebbe anche le tue scelte. ¦ Do not mirror the screen of a playing phone in any other way: it would show your choices too. ¦ No dupliques de otra forma la pantalla de un teléfono que está jugando: mostraría también tus decisiones.
+Il browser ha bloccato la finestra: consenti i popup o usa un altro dispositivo ¦ The browser blocked the window: allow pop-ups or use another device ¦ El navegador ha bloqueado la ventana: permite las ventanas emergentes o usa otro dispositivo
+Ospite ¦ Guest ¦ Invitado
+Finestra ¦ Window ¦ Ventana
+Vicini ¦ Nearby ¦ Cercanos
+Unisciti con un codice ¦ Join with a code ¦ Unirse con un código
+Rimanda questo codice a chi ospita. ¦ Send this code back to the host. ¦ Devuelve este código al anfitrión.
+Il collegamento parte appena lo incolla. ¦ The connection starts as soon as it is pasted. ¦ La conexión empieza en cuanto lo pegue.
+Entra ¦ Join ¦ Entrar
+Cerco… ¦ Searching… ¦ Buscando…
+Partite vicine ¦ Nearby games ¦ Partidas cercanas
+Incolla il codice di invito ricevuto da chi ospita ¦ Paste the invitation code you received from the host ¦ Pega el código de invitación que te ha dado el anfitrión
+Con un codice ¦ With a code ¦ Con un código
+Questo dispositivo è ¦ This device is ¦ Este dispositivo es
+Un giocatore ¦ A player ¦ Un jugador
+Il tabellone ¦ The board ¦ El tablero
+Collegamento interrotto. ¦ Connection lost. ¦ Conexión interrumpida.
+La partita ti aspetta. ¦ The game is waiting for you. ¦ La partida te espera.
+Ricollegati ¦ Reconnect ¦ Volver a conectar
+Stanno decidendo ¦ Deciding now ¦ Están decidiendo
+La partita prosegue. ¦ The game goes on. ¦ La partida continúa.
+In attesa che chi ospita inizi la partita. ¦ Waiting for the host to start the game. ¦ Esperando a que el anfitrión empiece la partida.
+Scegli ¦ Choose ¦ Elegir
+Tua ¦ Yours ¦ Tuya
+Tocca una nazione libera per comandarla. ¦ Tap a free nation to command it. ¦ Toca una nación libre para dirigirla.
+Chi ospita può cambiare le assegnazioni. ¦ The host can change the assignments. ¦ El anfitrión puede cambiar las asignaciones.
+Collegamento chiuso ¦ Connection closed ¦ Conexión cerrada
+La nazione è passata ad altri ¦ The nation has passed to someone else ¦ La nación ha pasado a otro jugador
+URSS ¦ USSR ¦ URSS
+{0#} stress ¦ {0} stress ¦ {0} de estrés
+{0} in più per {1} ¦ {0} extra for {1:n} ¦ {0} más {1:per}
+Produzione avanzata ¦ Advanced production ¦ Producción avanzada
+Attacco {0} {1@} con {2#} unità. ¦ I am attacking {0:n} {1} with {2} units. ¦ Ataco {0:n} {1:desde} con {2} unidades.
+Bomba atomica {0@} {1@}: {2}. ¦ Atomic bomb {0} {1}: {2}. ¦ Bomba atómica {0} {1}: {2}.
+fabbrica danneggiata ({0#}) ¦ factory damaged ({0}) ¦ fábrica dañada ({0})
+{0} → {1} con {2} ¦ {0:bare} → {1:bare} with {2} ¦ {0:bare} → {1:bare} con {2}
+{0} in costruzione ¦ {0} under construction ¦ {0} en construcción
+[distrugge|distruggono] {0} ¦ destroyed: {0} ¦ destruidas: {0}

@@ -1,0 +1,546 @@
+# Teatri nuovi: Vietnam, Corea, Grande Guerra, Guerra fredda
+Seconda guerra mondiale ¦ Second World War ¦ Segunda Guerra Mundial
+Vietnam ¦ Vietnam ¦ Vietnam
+Grande Guerra ¦ Great War ¦ Gran Guerra
+Guerra fredda ¦ Cold War ¦ Guerra fría
+Altre guerre ¦ Other wars ¦ Otras guerras
+Regole di questa guerra ¦ Rules of this war ¦ Reglas de esta guerra
+Allarme atomico ¦ Atomic alert ¦ Alerta atómica
+allarme ¦ alert ¦ alerta
+Allarme atomico: livello {0#} ¦ Atomic alert: level {0} ¦ Alerta atómica: nivel {0}
+Città chiave conquistate in territorio nemico: {0} {1#}, {2} {3#}. ¦ Key cities captured in enemy territory: {0} {1}, {2} {3}. ¦ Ciudades clave conquistadas en territorio enemigo: {0} {1}, {2} {3}.
+{0} [può|possono] studiare solo una scoperta: artiglieria a razzo. ¦ {0} can only research one discovery: rocket artillery. ¦ {0} solo puede investigar un descubrimiento: artillería de cohetes.
+# bandiere e mani
+in mano nordvietnamita ¦ in North Vietnamese hands ¦ en manos norvietnamitas
+in mano sudvietnamita ¦ in South Vietnamese hands ¦ en manos survietnamitas
+in mano sudcoreana ¦ in South Korean hands ¦ en manos surcoreanas
+in mano nordcoreana ¦ in North Korean hands ¦ en manos norcoreanas
+in mano austro-ungarica ¦ in Austro-Hungarian hands ¦ en manos austrohúngaras
+in mano ottomana ¦ in Ottoman hands ¦ en manos otomanas
+in mano francese ¦ in French hands ¦ en manos francesas
+in mano russa ¦ in Russian hands ¦ en manos rusas
+in mano ai Viet Cong ¦ in Viet Cong hands ¦ en manos del Viet Cong
+in mano al Patto di Varsavia ¦ in Warsaw Pact hands ¦ en manos del Pacto de Varsovia
+Bandiera nordvietnamita {0} ¦ North Vietnamese flag over {0:n} ¦ Bandera norvietnamita {0:in}
+Bandiera sudvietnamita {0} ¦ South Vietnamese flag over {0:n} ¦ Bandera survietnamita {0:in}
+Bandiera sudcoreana {0} ¦ South Korean flag over {0:n} ¦ Bandera surcoreana {0:in}
+Bandiera nordcoreana {0} ¦ North Korean flag over {0:n} ¦ Bandera norcoreana {0:in}
+Bandiera austro-ungarica {0} ¦ Austro-Hungarian flag over {0:n} ¦ Bandera austrohúngara {0:in}
+Bandiera ottomana {0} ¦ Ottoman flag over {0:n} ¦ Bandera otomana {0:in}
+Bandiera francese {0} ¦ French flag over {0:n} ¦ Bandera francesa {0:in}
+Bandiera russa {0} ¦ Russian flag over {0:n} ¦ Bandera rusa {0:in}
+{0} in mano nordvietnamita ¦ {0} in North Vietnamese hands ¦ {0}, en manos norvietnamitas
+{0} in mano sudvietnamita ¦ {0} in South Vietnamese hands ¦ {0}, en manos survietnamitas
+{0} in mano sudcoreana ¦ {0} in South Korean hands ¦ {0}, en manos surcoreanas
+{0} in mano nordcoreana ¦ {0} in North Korean hands ¦ {0}, en manos norcoreanas
+{0} in mano austro-ungarica ¦ {0} in Austro-Hungarian hands ¦ {0}, en manos austrohúngaras
+{0} in mano ottomana ¦ {0} in Ottoman hands ¦ {0}, en manos otomanas
+{0} in mano francese ¦ {0} in French hands ¦ {0}, en manos francesas
+{0} in mano russa ¦ {0} in Russian hands ¦ {0}, en manos rusas
+{0} in mano ai Viet Cong ¦ {0} in Viet Cong hands ¦ {0}, en manos del Viet Cong
+{0} in mano al Patto di Varsavia ¦ {0} in Warsaw Pact hands ¦ {0}, en manos del Pacto de Varsovia
+Bandiera dei Viet Cong {0} ¦ Viet Cong flag over {0:n} ¦ Bandera del Viet Cong {0:in}
+Bandiera del Patto di Varsavia {0} ¦ Warsaw Pact flag over {0:n} ¦ Bandera del Pacto de Varsovia {0:in}
+# eventi
+Tifone ¦ Typhoon ¦ Tifón
+Monsone ¦ Monsoon ¦ Monzón
+Nubi basse: gli aerei e gli elicotteri possono muoversi di una sola regione. ¦ Low clouds: aircraft and helicopters can move only one region. ¦ Nubes bajas: los aviones y los helicópteros solo pueden moverse una región.
+Carburante dagli alleati ¦ Fuel from allies ¦ Combustible de los aliados
+Ogni nazione riceve 2 petrolio, tranne i Viet Cong. ¦ Every nation receives 2 oil, except the Viet Cong. ¦ Cada nación recibe 2 de petróleo, salvo el Viet Cong.
+Ogni nazione riceve 2 petrolio. ¦ Every nation receives 2 oil. ¦ Cada nación recibe 2 de petróleo.
+Sabotaggio ¦ Sabotage ¦ Sabotaje
+Le strade di un territorio occupato sono fuori uso per questo round. ¦ The roads of an occupied territory are out of use this round. ¦ Las carreteras de un territorio ocupado quedan fuera de servicio durante esta ronda.
+Visita al fronte ¦ Visit to the front ¦ Visita al frente
+Inverno coreano ¦ Korean winter ¦ Invierno coreano
+Trenta gradi sotto zero: nelle regioni del Nord le Nazioni Unite lanciano 3 dadi in meno. ¦ Thirty degrees below zero: in the northern regions the United Nations roll 3 fewer dice. ¦ Treinta grados bajo cero: en las regiones del Norte las Naciones Unidas tiran 3 dados menos.
+Gelo russo ¦ Russian frost ¦ Helada rusa
+Chi combatte contro i russi nei loro territori lancia 3 dadi in meno. ¦ Anyone fighting the Russians in their territories rolls 3 fewer dice. ¦ Quien combate contra los rusos en sus territorios tira 3 dados menos.
+Aerei e dirigibili possono muoversi di una sola regione. ¦ Aircraft and airships can move only one region. ¦ Los aviones y los dirigibles solo pueden moverse una región.
+Prestito di guerra ¦ War loan ¦ Empréstito de guerra
+Tregua di Natale ¦ Christmas truce ¦ Tregua de Navidad
+Tessera del pane ¦ Bread ration ¦ Cartilla del pan
+Chi combatte contro i sovietici nelle loro regioni fredde lancia 3 dadi in meno. ¦ Anyone fighting the Soviets in their cold regions rolls 3 fewer dice. ¦ Quien combate contra los soviéticos en sus regiones frías tira 3 dados menos.
+Spie ¦ Spies ¦ Espías
+Corsa allo spazio ¦ Space race ¦ Carrera espacial
+# scoperte
+Missili aria-aria ¦ Air-to-air missiles ¦ Misiles aire-aire
+Guida radar ¦ Radar guidance ¦ Guía por radar
++1 dado a bombardieri ed elicotteri d’attacco ¦ +1 die to bombers and attack helicopters ¦ +1 dado a bombarderos y helicópteros de ataque
+Corazze migliorate ¦ Improved armour ¦ Blindaje mejorado
++1 dado ai carri armati ¦ +1 die to tanks ¦ +1 dado a los carros de combate
+Ponte aereo ¦ Airlift ¦ Puente aéreo
+Oleodotto ¦ Oil pipeline ¦ Oleoducto
+Ali a freccia ¦ Swept wings ¦ Alas en flecha
+Mirini radar ¦ Radar sights ¦ Miras de radar
++1 dado a bombardieri e cacciabombardieri ¦ +1 die to bombers and fighter-bombers ¦ +1 dado a bombarderos y cazabombarderos
+Ponte navale ¦ Sea bridge ¦ Puente naval
+Mitragliatrice sincronizzata ¦ Synchronised machine gun ¦ Ametralladora sincronizada
++1 dado ai biplani ¦ +1 die to biplanes ¦ +1 dado a los biplanos
+Siluri a lunga gittata ¦ Long-range torpedoes ¦ Torpedos de largo alcance
+Fuoco di sbarramento ¦ Barrage fire ¦ Fuego de barrera
+Dirigibili giganti ¦ Giant airships ¦ Dirigibles gigantes
++1 dado ai dirigibili ¦ +1 die to airships ¦ +1 dado a los dirigibles
+Carri leggeri ¦ Light tanks ¦ Carros ligeros
++1 dado ai carri d’assalto ¦ +1 die to assault tanks ¦ +1 dado a los carros de asalto
+Economia di guerra ¦ War economy ¦ Economía de guerra
+Carbone razionato ¦ Rationed coal ¦ Carbón racionado
+Volo supersonico ¦ Supersonic flight ¦ Vuelo supersónico
+Sottomarini nucleari ¦ Nuclear submarines ¦ Submarinos nucleares
++1 dado ai sottomarini ¦ +1 die to submarines ¦ +1 dado a los submarinos
+Missili tattici ¦ Tactical missiles ¦ Misiles tácticos
+Bombardieri a lungo raggio ¦ Long-range bombers ¦ Bombarderos de largo alcance
+Corazze composite ¦ Composite armour ¦ Blindaje compuesto
+Automazione ¦ Automation ¦ Automatización
+Energia atomica ¦ Atomic energy ¦ Energía atómica
+volano fino a 2 regioni di distanza e attaccano con 1 dado in più ¦ fly up to 2 regions away and attack with 1 extra die ¦ vuelan hasta 2 regiones de distancia y atacan con 1 dado más
+percorre 2 territori, se il primo è amico ¦ covers 2 territories, if the first is friendly ¦ recorre 2 territorios, si el primero es amigo
+arrivano dal round 4 e superano le trincee ¦ arrive from round 4 and overcome trenches ¦ llegan desde la ronda 4 y superan las trincheras
+# vantaggi nazionali
+Guerra di popolo ¦ People’s war ¦ Guerra popular
+Aiuti da nord ¦ Aid from the north ¦ Ayuda del norte
+Cunicoli ¦ Tunnels ¦ Túneles
+Cavalleria dell’aria ¦ Air cavalry ¦ Caballería aérea
+Settima Flotta ¦ Seventh Fleet ¦ Séptima Flota
+Milizie locali ¦ Local militias ¦ Milicias locales
+Divisione Tigre ¦ Tiger Division ¦ División Tigre
+Punta corazzata ¦ Armoured spearhead ¦ Punta acorazada
+Assalto di massa ¦ Mass assault ¦ Asalto en masa
+Perimetro di Busan ¦ Busan perimeter ¦ Perímetro de Busan
+Dal mare ¦ From the sea ¦ Desde el mar
+Squadra navale ¦ Naval squadron ¦ Escuadra naval
+Artiglieria pesante ¦ Heavy artillery ¦ Artillería pesada
+Guerra sottomarina ¦ Submarine warfare ¦ Guerra submarina
+Fortezze alpine ¦ Alpine fortresses ¦ Fortalezas alpinas
+Gallipoli ¦ Gallipoli ¦ Galípoli
+Non passeranno ¦ They shall not pass ¦ No pasarán
+Grande Flotta ¦ Grand Fleet ¦ Gran Flota
+Leva di massa ¦ Mass conscription ¦ Leva en masa
+Linea del Piave ¦ Piave line ¦ Línea del Piave
+Comando strategico ¦ Strategic command ¦ Mando estratégico
+Varco del Nord ¦ Northern gap ¦ Paso del Norte
+Forza d’urto ¦ Strike force ¦ Fuerza de choque
+Guardie corazzate ¦ Guards armour ¦ Guardias acorazadas
+Flotta sottomarina ¦ Submarine fleet ¦ Flota submarina
+Esercito di leva ¦ Conscript army ¦ Ejército de reemplazo
+Esercito popolare ¦ People’s army ¦ Ejército popular
++2 dadi quando difende i propri territori originari. ¦ +2 dice when defending its own original territories. ¦ +2 dados al defender sus territorios originales.
+1 ferro e 1 provvista in più a ogni round. ¦ 1 extra iron and 1 extra supply every round. ¦ 1 de hierro y 1 suministro más en cada ronda.
++2 dadi quando difende il Triangolo di Ferro o i santuari cambogiani. ¦ +2 dice when defending the Iron Triangle or the Cambodian sanctuaries. ¦ +2 dados al defender el Triángulo de Hierro o los santuarios camboyanos.
++2 dadi quando attacca con almeno 2 squadre in elicottero. ¦ +2 dice when attacking with at least 2 helicopter squads. ¦ +2 dados al atacar con al menos 2 escuadras en helicóptero.
++2 dadi nelle battaglie navali. ¦ +2 dice in naval battles. ¦ +2 dados en las batallas navales.
+nei round pari, {0} gratuita {1@}. ¦ in even rounds, {0} free {1}. ¦ en las rondas pares, {0} gratis {1}.
+nei round pari, {0} gratuite {1@}. ¦ in even rounds, {0} free {1}. ¦ en las rondas pares, {0} gratis {1}.
++2 dadi quando difende un territorio. ¦ +2 dice when defending a territory. ¦ +2 dados al defender un territorio.
++2 dadi quando attacca con almeno 2 corazzati. ¦ +2 dice when attacking with at least 2 tanks. ¦ +2 dados al atacar con al menos 2 blindados.
++3 dadi quando difende Busan o Taegu. ¦ +3 dice when defending Busan or Taegu. ¦ +3 dados al defender Busan o Taegu.
++2 dadi negli sbarchi. ¦ +2 dice in landings. ¦ +2 dados en los desembarcos.
++2 dadi quando attacca con almeno 3 artiglierie. ¦ +2 dice when attacking with at least 3 artillery. ¦ +2 dados al atacar con al menos 3 artillerías.
+ogni sommergibile lancia due dadi contro i convogli. ¦ each submarine rolls two dice against convoys. ¦ cada submarino tira dos dados contra los convoyes.
+ogni sottomarino lancia due dadi contro i convogli. ¦ each submarine rolls two dice against convoys. ¦ cada submarino tira dos dados contra los convoyes.
++2 dadi quando difende il Tirolo-Trentino o la Croazia-Bosnia. ¦ +2 dice when defending Tyrol-Trentino or Croatia-Bosnia. ¦ +2 dados al defender el Tirol-Trentino o Croacia-Bosnia.
++3 dadi quando difende Costantinopoli. ¦ +3 dice when defending Constantinople. ¦ +3 dados al defender Constantinopla.
++2 dadi quando difende il Veneto o Milano-Torino. ¦ +2 dice when defending Veneto or Milan-Turin. ¦ +2 dados al defender el Véneto o Milán-Turín.
++2 dadi quando attacca con almeno 2 bombardieri strategici. ¦ +2 dice when attacking with at least 2 strategic bombers. ¦ +2 dados al atacar con al menos 2 bombarderos estratégicos.
++2 dadi nelle battaglie navali dell’Atlantico del Nord, del Mare del Nord e del Mare di Norvegia. ¦ +2 dice in naval battles in the North Atlantic, the North Sea and the Norwegian Sea. ¦ +2 dados en las batallas navales del Atlántico Norte, el Mar del Norte y el Mar de Noruega.
++2 dadi quando attacca con almeno 3 carri armati. ¦ +2 dice when attacking with at least 3 tanks. ¦ +2 dados al atacar con al menos 3 carros de combate.
+trincee ¦ trenches ¦ trincheras
+colpo di Inchon ¦ Inchon strike ¦ golpe de Inchon
+# comandanti
+Vicemaresciallo ¦ Vice Marshal ¦ Vicemariscal
+Prima della guerra insegnava storia. Nel 1954 vinse a Dien Bien Phu e mise fine al dominio francese in Indocina. ¦ Before the war he taught history. In 1954 he won at Dien Bien Phu and ended French rule in Indochina. ¦ Antes de la guerra enseñaba historia. En 1954 venció en Dien Bien Phu y puso fin al dominio francés en Indochina.
+Comandò le forze che combattevano attorno a Saigon. Nel 1975 fu tra i capi dell’offensiva finale sulla città. ¦ He commanded the forces fighting around Saigon. In 1975 he was among the leaders of the final offensive on the city. ¦ Mandó las fuerzas que combatían alrededor de Saigón. En 1975 fue uno de los jefes de la ofensiva final sobre la ciudad.
+Comandò le truppe americane in Vietnam dal 1964 al 1968, poi diventò capo di stato maggiore dell’esercito. ¦ He commanded American troops in Vietnam from 1964 to 1968, then became Chief of Staff of the Army. ¦ Mandó las tropas estadounidenses en Vietnam de 1964 a 1968 y luego fue jefe del Estado Mayor del ejército.
+Nel 1972 fermò l’offensiva del Nord davanti a Hue e riconquistò Quang Tri. ¦ In 1972 he stopped the North’s offensive outside Hue and retook Quang Tri. ¦ En 1972 detuvo la ofensiva del Norte ante Hue y reconquistó Quang Tri.
+Fu il primo comandante delle truppe sudcoreane in Vietnam. Volle essere sepolto accanto ai suoi soldati semplici. ¦ He was the first commander of South Korean troops in Vietnam. He asked to be buried beside his private soldiers. ¦ Fue el primer comandante de las tropas surcoreanas en Vietnam. Quiso ser enterrado junto a sus soldados rasos.
+Fu ministro della difesa della Corea del Nord dal 1948 al 1957. Nel settembre 1950 guidò la difesa di Seoul. ¦ He was North Korea’s defence minister from 1948 to 1957. In September 1950 he led the defence of Seoul. ¦ Fue ministro de Defensa de Corea del Norte de 1948 a 1957. En septiembre de 1950 dirigió la defensa de Seúl.
+Guidò i volontari cinesi in Corea dall’autunno del 1950. Nel 1953 firmò l’armistizio. ¦ He led the Chinese volunteers in Korea from the autumn of 1950. In 1953 he signed the armistice. ¦ Dirigió a los voluntarios chinos en Corea desde el otoño de 1950. En 1953 firmó el armisticio.
+Nell’agosto 1950 la sua divisione tenne la linea davanti a Taegu. Nel 1953 diventò il primo generale a quattro stelle del suo paese. ¦ In August 1950 his division held the line outside Taegu. In 1953 he became his country’s first four-star general. ¦ En agosto de 1950 su división mantuvo la línea ante Taegu. En 1953 fue el primer general de cuatro estrellas de su país.
+Prese il comando dell’Ottava Armata in ritirata e la riportò all’attacco. Nel 1951 sostituì MacArthur. ¦ He took over the retreating Eighth Army and brought it back on the attack. In 1951 he replaced MacArthur. ¦ Tomó el mando del Octavo Ejército en retirada y lo devolvió al ataque. En 1951 sustituyó a MacArthur.
+Dal 1951 comandò la divisione del Commonwealth in Corea, formata da soldati di cinque paesi. ¦ From 1951 he commanded the Commonwealth division in Korea, made up of soldiers from five countries. ¦ Desde 1951 mandó la división de la Commonwealth en Corea, formada por soldados de cinco países.
+Era già in pensione quando, nel 1914, lo richiamarono: vinse a Tannenberg. Nel 1925 fu eletto presidente della Germania. ¦ He was already retired when he was recalled in 1914: he won at Tannenberg. In 1925 he was elected president of Germany. ¦ Ya estaba retirado cuando lo llamaron en 1914: venció en Tannenberg. En 1925 fue elegido presidente de Alemania.
+Capo di stato maggiore dell’esercito austro-ungarico fino al 1917. Progettava grandi manovre, spesso troppo grandi per i suoi mezzi. ¦ Chief of Staff of the Austro-Hungarian army until 1917. He planned great manoeuvres, often too great for his means. ¦ Jefe del Estado Mayor del ejército austrohúngaro hasta 1917. Planeaba grandes maniobras, a menudo demasiado grandes para sus medios.
+Nel 1915 fermò gli Alleati a Gallipoli. Nel 1923 fondò la Repubblica di Turchia e ne fu il primo presidente. ¦ In 1915 he stopped the Allies at Gallipoli. In 1923 he founded the Republic of Turkey and was its first president. ¦ En 1915 detuvo a los Aliados en Galípoli. En 1923 fundó la República de Turquía y fue su primer presidente.
+Nel 1918 coordinò tutti gli eserciti dell’Intesa sul fronte occidentale. L’11 novembre firmò l’armistizio nel suo vagone ferroviario. ¦ In 1918 he coordinated all the Entente armies on the Western Front. On 11 November he signed the armistice in his railway carriage. ¦ En 1918 coordinó todos los ejércitos de la Entente en el frente occidental. El 11 de noviembre firmó el armisticio en su vagón de tren.
+Comandò l’esercito britannico in Francia dalla fine del 1915. Guidò la Somme, costata moltissime vite, e le vittorie del 1918. ¦ He commanded the British army in France from the end of 1915. He led the Somme, which cost a great many lives, and the victories of 1918. ¦ Mandó el ejército británico en Francia desde finales de 1915. Dirigió el Somme, que costó muchísimas vidas, y las victorias de 1918.
+Nell’estate del 1916 sfondò il fronte austro-ungarico attaccando in molti punti insieme. ¦ In the summer of 1916 he broke the Austro-Hungarian front by attacking at many points at once. ¦ En el verano de 1916 rompió el frente austrohúngaro atacando en muchos puntos a la vez.
+Dopo Caporetto riorganizzò l’esercito, tenne il Piave e nel 1918 vinse a Vittorio Veneto. ¦ After Caporetto he reorganised the army, held the Piave and in 1918 won at Vittorio Veneto. ¦ Tras Caporetto reorganizó el ejército, mantuvo el Piave y en 1918 venció en Vittorio Veneto.
+Generale d’aviazione, comandò le forze della NATO in Europa dal 1956 all’inizio del 1963. ¦ An air force general, he commanded NATO forces in Europe from 1956 to early 1963. ¦ General de aviación, mandó las fuerzas de la OTAN en Europa desde 1956 hasta principios de 1963.
+Fu il capo delle forze armate britanniche dal 1959 al 1965. Nella seconda guerra mondiale aveva comandato gli Alleati nel Sud-est asiatico. ¦ He was head of the British armed forces from 1959 to 1965. In the Second World War he had commanded the Allies in South-East Asia. ¦ Fue el jefe de las fuerzas armadas británicas de 1959 a 1965. En la Segunda Guerra Mundial había mandado a los Aliados en el Sudeste Asiático.
+Diresse la prima prova atomica francese, nel 1960. Due anni dopo diventò capo di stato maggiore delle forze armate. ¦ He directed the first French atomic test, in 1960. Two years later he became Chief of Staff of the armed forces. ¦ Dirigió la primera prueba atómica francesa, en 1960. Dos años después fue jefe del Estado Mayor de las fuerzas armadas.
+Nel 1945 le sue armate entrarono a Budapest e a Vienna. Fu ministro della difesa sovietico dal 1957 al 1967. ¦ In 1945 his armies entered Budapest and Vienna. He was Soviet defence minister from 1957 to 1967. ¦ En 1945 sus ejércitos entraron en Budapest y en Viena. Fue ministro de Defensa soviético de 1957 a 1967.
+Architetto di mestiere, fu ministro della difesa polacco dal 1956 al 1968. ¦ An architect by trade, he was Polish defence minister from 1956 to 1968. ¦ Arquitecto de profesión, fue ministro de Defensa polaco de 1956 a 1968.
+Fu tra i fondatori dell’Esercito popolare di liberazione e lo comandò durante la guerra civile. ¦ He was among the founders of the People’s Liberation Army and commanded it during the civil war. ¦ Fue uno de los fundadores del Ejército Popular de Liberación y lo mandó durante la guerra civil.
+# abilità
+Lunga marcia ¦ Long march ¦ Larga marcha
+Imboscata ¦ Ambush ¦ Emboscada
+Ricerca e distruzione ¦ Search and destroy ¦ Búsqueda y destrucción
+Difesa di Hue ¦ Defence of Hue ¦ Defensa de Hue
+Basi di compagnia ¦ Company bases ¦ Bases de compañía
+Guerra lampo ¦ Lightning war ¦ Guerra relámpago
+Attacco notturno ¦ Night attack ¦ Ataque nocturno
+In prima linea ¦ On the front line ¦ En primera línea
+Tritacarne ¦ Meat grinder ¦ Picadora de carne
+Cinque bandiere ¦ Five flags ¦ Cinco banderas
+Tannenberg ¦ Tannenberg ¦ Tannenberg
+Grande manovra ¦ Grand manoeuvre ¦ Gran maniobra
+Non vi ordino di attaccare ¦ I do not order you to attack ¦ No os ordeno atacar
+Attacco a oltranza ¦ Attack to the limit ¦ Ataque a ultranza
+Logoramento ¦ Attrition ¦ Desgaste
+Resistere ¦ Hold on ¦ Resistir
+Scudo e spada ¦ Shield and sword ¦ Escudo y espada
+Signore dei mari ¦ Lord of the seas ¦ Señor de los mares
+Autonomia ¦ Autonomy ¦ Autonomía
+Operazione in profondità ¦ Deep operation ¦ Operación en profundidad
+Linee interne ¦ Interior lines ¦ Líneas interiores
+Mare di popolo ¦ Sea of people ¦ Mar de pueblo
++2 dadi quando attacca con almeno 2 artiglierie ¦ +2 dice when attacking with at least 2 artillery ¦ +2 dados al atacar con al menos 2 artillerías
++2 dadi quando ha almeno tante unità quante il nemico ¦ +2 dice when it has at least as many units as the enemy ¦ +2 dados cuando tiene al menos tantas unidades como el enemigo
++2 dadi quando attacca con almeno 2 aerei o elicotteri ¦ +2 dice when attacking with at least 2 aircraft or helicopters ¦ +2 dados al atacar con al menos 2 aviones o helicópteros
++2 dadi quando difende una città chiave ¦ +2 dice when defending a key city ¦ +2 dados al defender una ciudad clave
++2 dadi quando attacca con almeno 3 fanterie o marines ¦ +2 dice when attacking with at least 3 infantry or marines ¦ +2 dados al atacar con al menos 3 infanterías o marines
++2 dadi quando attacca, fino al round 3 ¦ +2 dice when attacking, until round 3 ¦ +2 dados al atacar, hasta la ronda 3
++2 dadi quando attacca con almeno 5 unità di terra ¦ +2 dice when attacking with at least 5 land units ¦ +2 dados al atacar con al menos 5 unidades terrestres
++2 dadi quando difende con almeno 3 fanterie ¦ +2 dice when defending with at least 3 infantry ¦ +2 dados al defender con al menos 3 infanterías
++2 dadi quando attacca con almeno 2 artiglierie e un corazzato ¦ +2 dice when attacking with at least 2 artillery and a tank ¦ +2 dados al atacar con al menos 2 artillerías y un blindado
++2 dadi quando combatte insieme a un alleato ¦ +2 dice when fighting alongside an ally ¦ +2 dados al combatir junto a un aliado
++2 dadi quando difende un territorio tedesco ¦ +2 dice when defending a German territory ¦ +2 dados al defender un territorio alemán
++2 dadi quando attacca con almeno 6 unità ¦ +2 dice when attacking with at least 6 units ¦ +2 dados al atacar con al menos 6 unidades
++2 dadi quando difende un territorio affacciato sul mare ¦ +2 dice when defending a coastal territory ¦ +2 dados al defender un territorio costero
++2 dadi quando attacca un territorio francese ¦ +2 dice when attacking a French territory ¦ +2 dados al atacar un territorio francés
++2 dadi quando attacca con almeno 3 artiglierie ¦ +2 dice when attacking with at least 3 artillery ¦ +2 dados al atacar con al menos 3 artillerías
++2 dadi quando attacca con almeno 4 fanterie ¦ +2 dice when attacking with at least 4 infantry ¦ +2 dados al atacar con al menos 4 infanterías
++2 dadi quando difende con almeno 2 artiglierie ¦ +2 dice when defending with at least 2 artillery ¦ +2 dados al defender con al menos 2 artillerías
++2 dadi quando difende insieme a un alleato ¦ +2 dice when defending alongside an ally ¦ +2 dados al defender junto a un aliado
++2 dadi nelle battaglie navali con almeno 3 navi ¦ +2 dice in naval battles with at least 3 ships ¦ +2 dados en las batallas navales con al menos 3 buques
++2 dadi quando combatte senza alleati ¦ +2 dice when fighting without allies ¦ +2 dados al combatir sin aliados
++2 dadi quando attacca con almeno 2 carri e un aereo ¦ +2 dice when attacking with at least 2 tanks and an aircraft ¦ +2 dados al atacar con al menos 2 carros y un avión
++2 dadi quando difende con un corazzato ¦ +2 dice when defending with a tank ¦ +2 dados al defender con un blindado
++2 dadi quando difende un territorio cinese ¦ +2 dice when defending a Chinese territory ¦ +2 dados al defender un territorio chino
+# stile e battute
+Porta i cannoni dove nessuno li aspetta. ¦ Brings the guns where no one expects them. ¦ Lleva los cañones donde nadie los espera.
+Abbiamo più tempo di voi. ¦ We have more time than you. ¦ Tenemos más tiempo que vosotros.
+Un pezzo alla volta, a spalla, fin quassù. ¦ One piece at a time, on our shoulders, all the way up here. ¦ Pieza a pieza, a hombros, hasta aquí arriba.
+La strada era impossibile. Per questo l’abbiamo presa. ¦ The road was impossible. That is why we took it. ¦ El camino era imposible. Por eso lo tomamos.
+La giungla ricresce. Anche noi. ¦ The jungle grows back. So do we. ¦ La selva vuelve a crecer. Nosotros también.
+Una sconfitta è una lezione, se la si studia. ¦ A defeat is a lesson, if you study it. ¦ Una derrota es una lección, si se estudia.
+La pazienza è un’arma. La più lunga. ¦ Patience is a weapon. The longest one. ¦ La paciencia es un arma. La más larga.
+Abbiamo avuto fretta: non era da noi. ¦ We were in a hurry: that was not like us. ¦ Tuvimos prisa: no era propio de nosotros.
+La storia prende nota di chi rompe la parola. ¦ History takes note of those who break their word. ¦ La historia toma nota de quien falta a su palabra.
+Colpisce dove il nemico è debole, poi sparisce. ¦ Strikes where the enemy is weak, then vanishes. ¦ Golpea donde el enemigo es débil y luego desaparece.
+Ci cercate ovunque. Siamo già dietro di voi. ¦ You look for us everywhere. We are already behind you. ¦ Nos buscáis por todas partes. Ya estamos detrás de vosotros.
+Di giorno è vostra. Di notte, no. ¦ By day it is yours. By night, it is not. ¦ De día es vuestra. De noche, no.
+Eravamo qui da settimane. ¦ We had been here for weeks. ¦ Llevábamos semanas aquí.
+Le gallerie sono profonde. ¦ The tunnels run deep. ¦ Los túneles son profundos.
+Ci disperdiamo. Domani ci ritrovate. ¦ We scatter. Tomorrow you will find us again. ¦ Nos dispersamos. Mañana nos volveréis a encontrar.
+Il villaggio ha scelto. ¦ The village has chosen. ¦ La aldea ha elegido.
+Siamo usciti allo scoperto troppo presto. ¦ We came into the open too soon. ¦ Salimos al descubierto demasiado pronto.
+Nella giungla le voci corrono. ¦ In the jungle, word travels fast. ¦ En la selva, los rumores corren.
+Conta sulla potenza di fuoco e sugli elicotteri. ¦ Relies on firepower and helicopters. ¦ Confía en la potencia de fuego y en los helicópteros.
+Abbiamo i mezzi. Ci serve il tempo. ¦ We have the means. We need the time. ¦ Tenemos los medios. Nos falta tiempo.
+Zona di atterraggio sicura. ¦ Landing zone secure. ¦ Zona de aterrizaje segura.
+Obiettivo raggiunto. Ora bisogna tenerlo. ¦ Objective taken. Now we have to hold it. ¦ Objetivo alcanzado. Ahora hay que conservarlo.
+Rientrano gli elicotteri. Ci riproviamo. ¦ The helicopters are coming back. We will try again. ¦ Vuelven los helicópteros. Lo intentaremos de nuevo.
+Mi servono altri uomini. ¦ I need more men. ¦ Necesito más hombres.
+Vedevo la luce in fondo al tunnel. ¦ I could see the light at the end of the tunnel. ¦ Veía la luz al final del túnel.
+A casa nessuno voleva più saperne. ¦ Back home, no one wanted to hear about it any more. ¦ En casa ya nadie quería saber nada.
+Washington non la prenderà bene. ¦ Washington will not take this well. ¦ A Washington no le va a gustar.
+Tiene le città e risparmia i suoi soldati. ¦ Holds the cities and spares his soldiers. ¦ Mantiene las ciudades y protege a sus soldados.
+Questa è casa nostra. Si resta. ¦ This is our home. We stay. ¦ Esta es nuestra casa. Nos quedamos.
+Casa per casa, è di nuovo nostra. ¦ House by house, it is ours again. ¦ Casa por casa, vuelve a ser nuestra.
+I miei reparti hanno fatto la loro parte. ¦ My units have done their part. ¦ Mis unidades han cumplido.
+Difenderemo la prossima linea. ¦ We will defend the next line. ¦ Defenderemos la próxima línea.
+La gente è in fuga: proteggete le strade. ¦ People are fleeing: protect the roads. ¦ La gente huye: proteged las carreteras.
+Il Sud è ancora in piedi. ¦ The South is still standing. ¦ El Sur sigue en pie.
+Abbiamo resistito finché gli altri ci hanno creduto. ¦ We held out for as long as the others believed in it. ¦ Resistimos mientras los demás creyeron en ello.
+Da voi non me lo aspettavo. ¦ I did not expect this from you. ¦ De vosotros no me lo esperaba.
+Avanza a piccoli passi, senza lasciare vuoti. ¦ Advances in small steps, leaving no gaps. ¦ Avanza a pequeños pasos, sin dejar huecos.
+Proteggere cento civili vale più di un nemico. ¦ Protecting a hundred civilians is worth more than one enemy. ¦ Proteger a cien civiles vale más que un enemigo.
+Rastrellamento finito. La valle è tranquilla. ¦ Sweep complete. The valley is quiet. ¦ Rastreo terminado. El valle está tranquilo.
+Un passo alla volta, ma nessuno indietro. ¦ One step at a time, but no one goes back. ¦ Paso a paso, pero nadie retrocede.
+Le tigri si leccano le ferite. ¦ The tigers are licking their wounds. ¦ Los tigres se lamen las heridas.
+Riprendiamo fiato e torniamo. ¦ We catch our breath and we come back. ¦ Recuperamos el aliento y volvemos.
+I miei uomini hanno mantenuto la promessa. ¦ My men have kept their promise. ¦ Mis hombres han cumplido su promesa.
+Riporto a casa i miei soldati. ¦ I am taking my soldiers home. ¦ Me llevo a casa a mis soldados.
+La parola di un soldato non si vende. ¦ A soldier’s word is not for sale. ¦ La palabra de un soldado no se vende.
+Punta tutto sui primi giorni. ¦ Stakes everything on the first days. ¦ Se lo juega todo en los primeros días.
+In un mese sarà finita. ¦ It will be over in a month. ¦ En un mes habrá terminado.
+Avanti, prima che si riprendano! ¦ Forward, before they recover! ¦ ¡Adelante, antes de que se recuperen!
+La strada verso sud è aperta. ¦ The road south is open. ¦ El camino hacia el sur está abierto.
+Ritirata a nord: il fiume ci protegge. ¦ Retreat north: the river protects us. ¦ Retirada al norte: el río nos protege.
+Ci serve aiuto da oltre lo Yalu. ¦ We need help from across the Yalu. ¦ Necesitamos ayuda del otro lado del Yalu.
+Un colpo solo, ma giusto. ¦ A single blow, but the right one. ¦ Un solo golpe, pero el correcto.
+Ci siamo allungati troppo. ¦ We stretched ourselves too far. ¦ Nos estiramos demasiado.
+Risponderemo nel modo che capite. ¦ We will answer in a way you understand. ¦ Responderemos de la forma que entendéis.
+Attacca in massa, di notte, senza farsi vedere. ¦ Attacks in mass, at night, unseen. ¦ Ataca en masa, de noche, sin dejarse ver.
+Avete visto solo i primi. Gli altri sono in marcia. ¦ You have seen only the first ones. The others are on the march. ¦ Solo habéis visto a los primeros. Los demás están en marcha.
+Trombe e fischietti: è il segnale. ¦ Bugles and whistles: that is the signal. ¦ Cornetas y silbatos: es la señal.
+Marciamo di notte. Di giorno, solo neve. ¦ We march by night. By day, only snow. ¦ Marchamos de noche. De día, solo nieve.
+Quel che manca è il pane, non il coraggio. ¦ What we lack is bread, not courage. ¦ Lo que falta es pan, no valor.
+Le retrovie sono lontane. ¦ The rear is far away. ¦ La retaguardia está lejos.
+Siamo venuti a piedi, e siamo arrivati. ¦ We came on foot, and we got here. ¦ Vinimos a pie, y llegamos.
+Senza aerei, il coraggio non basta. ¦ Without aircraft, courage is not enough. ¦ Sin aviones, el valor no basta.
+Un vicino così non serve. ¦ We have no use for a neighbour like that. ¦ Un vecino así no hace falta.
+Resiste dove gli altri si ritirerebbero. ¦ Holds where others would fall back. ¦ Resiste donde otros se retirarían.
+Se indietreggio, sparatemi. ¦ If I turn back, shoot me. ¦ Si retrocedo, disparadme.
+Torniamo a casa, un paese alla volta. ¦ We are going home, one village at a time. ¦ Volvemos a casa, pueblo a pueblo.
+I miei ragazzi hanno vent’anni. E hanno vinto. ¦ My lads are twenty years old. And they have won. ¦ Mis muchachos tienen veinte años. Y han vencido.
+Dietro di noi c’è il mare: basta passi indietro. ¦ Behind us is the sea: no more steps back. ¦ Detrás de nosotros está el mar: ni un paso atrás más.
+La linea si piega, non si spezza. ¦ The line bends, it does not break. ¦ La línea se dobla, no se rompe.
+Il paese è salvo. Ora va ricostruito. ¦ The country is saved. Now it must be rebuilt. ¦ El país está a salvo. Ahora hay que reconstruirlo.
+Non avevamo più terra da cedere. ¦ We had no more ground to give. ¦ Ya no teníamos más tierra que ceder.
+Ho visto troppi tradimenti per stupirmi. ¦ I have seen too many betrayals to be surprised. ¦ He visto demasiadas traiciones para sorprenderme.
+Prima il fuoco, poi la fanteria. ¦ First the fire, then the infantry. ¦ Primero el fuego, luego la infantería.
+Non chiedo di prendere terreno. Chiedo di vincere. ¦ I am not asking for ground. I am asking you to win. ¦ No pido ganar terreno. Pido ganar.
+Colpiti, fissati, battuti. ¦ Hit, pinned, beaten. ¦ Golpeados, fijados, vencidos.
+L’armata è tornata a camminare in avanti. ¦ The army is walking forward again. ¦ El ejército vuelve a caminar hacia delante.
+Ritirata ordinata, reparto per reparto. ¦ Orderly withdrawal, unit by unit. ¦ Retirada ordenada, unidad por unidad.
+Trovatemi una linea da tenere. ¦ Find me a line to hold. ¦ Buscadme una línea que mantener.
+Un esercito si rialza prima dentro, poi fuori. ¦ An army gets back up inside first, then outside. ¦ Un ejército se levanta primero por dentro y luego por fuera.
+Non sono arrivato in tempo. ¦ I did not get here in time. ¦ No llegué a tiempo.
+Una bomba a mano sul petto ricorda di chi fidarsi. ¦ A grenade on your chest reminds you whom to trust. ¦ Una granada en el pecho recuerda de quién fiarse.
+Copre i fianchi degli alleati. ¦ Covers the allies’ flanks. ¦ Cubre los flancos de los aliados.
+Cinque accenti diversi, un solo ordine. ¦ Five different accents, a single order. ¦ Cinco acentos distintos, una sola orden.
+Il fianco è coperto. Prego, avanti. ¦ The flank is covered. After you, please. ¦ El flanco está cubierto. Adelante, por favor.
+Un tè, e poi la collina successiva. ¦ A cup of tea, and then the next hill. ¦ Un té, y luego la siguiente colina.
+Situazione un po’ delicata, direi. ¦ A slightly delicate situation, I would say. ¦ Una situación algo delicada, diría yo.
+Teniamo il fiume ancora una notte. ¦ We hold the river one more night. ¦ Mantenemos el río una noche más.
+Bel lavoro. Ora, a casa. ¦ Good work. Now, home. ¦ Buen trabajo. Ahora, a casa.
+Abbiamo fatto quello che si poteva. ¦ We did what could be done. ¦ Hicimos lo que se podía.
+Non è così che si gioca. ¦ That is not how the game is played. ¦ Así no se juega.
+Lascia venire avanti il nemico, poi lo accerchia. ¦ Lets the enemy come forward, then encircles them. ¦ Deja avanzar al enemigo y luego lo cerca.
+Mi hanno richiamato dalla pensione. Facciamo in fretta. ¦ They called me out of retirement. Let us be quick. ¦ Me han sacado de la jubilación. Démonos prisa.
+Accerchiati. Proprio come nei piani. ¦ Encircled. Just as in the plans. ¦ Cercados. Tal como en los planes.
+Le ferrovie valgono dieci divisioni. ¦ The railways are worth ten divisions. ¦ Los ferrocarriles valen diez divisiones.
+Ci ritiriamo su linee più solide. ¦ We are withdrawing to stronger lines. ¦ Nos retiramos a líneas más sólidas.
+Due fronti sono uno di troppo. ¦ Two fronts are one too many. ¦ Dos frentes son uno de más.
+Il vecchio ce l’ha fatta. ¦ The old man did it. ¦ El viejo lo ha conseguido.
+Avevamo fame, a casa e in trincea. ¦ We were hungry, at home and in the trenches. ¦ Teníamos hambre, en casa y en las trincheras.
+Un trattato è carta. La carta brucia. ¦ A treaty is paper. Paper burns. ¦ Un tratado es papel. El papel arde.
+Disegna piani enormi. ¦ Draws up enormous plans. ¦ Dibuja planes enormes.
+Sulla carta è perfetto. ¦ On paper it is perfect. ¦ Sobre el papel es perfecto.
+Il piano ha funzionato. Quasi tutto. ¦ The plan worked. Almost all of it. ¦ El plan ha funcionado. Casi todo.
+Undici lingue, un solo assalto. ¦ Eleven languages, a single assault. ¦ Once lenguas, un solo asalto.
+Le montagne erano più alte che sulla mappa. ¦ The mountains were taller than on the map. ¦ Las montañas eran más altas que en el mapa.
+Berlino ci deve un aiuto. ¦ Berlin owes us some help. ¦ Berlín nos debe una ayuda.
+Vienna può tornare a ballare. ¦ Vienna can dance again. ¦ Viena puede volver a bailar.
+L’Impero era più fragile dei miei piani. ¦ The Empire was more fragile than my plans. ¦ El Imperio era más frágil que mis planes.
+Ci avevo pensato anch’io. ¦ I had thought of it too. ¦ Yo también lo había pensado.
+Difende le coste a ogni costo. ¦ Defends the coast at any cost. ¦ Defiende las costas a toda costa.
+Il mare è vostro. La costa, mai. ¦ The sea is yours. The coast, never. ¦ El mar es vuestro. La costa, jamás.
+L’altura è nostra, e con lei lo Stretto. ¦ The heights are ours, and the Strait with them. ¦ La cima es nuestra, y con ella el Estrecho.
+Nel deserto vince chi conosce i pozzi. ¦ In the desert, those who know the wells win. ¦ En el desierto gana quien conoce los pozos.
+Difendiamo la collina dietro questa. ¦ We will defend the hill behind this one. ¦ Defendemos la colina de detrás.
+L’Impero è malato, i soldati no. ¦ The Empire is sick, the soldiers are not. ¦ El Imperio está enfermo, los soldados no.
+Da qui può nascere un paese nuovo. ¦ From here a new country can be born. ¦ De aquí puede nacer un país nuevo.
+È la fine di un impero. Non di un popolo. ¦ It is the end of an empire. Not of a people. ¦ Es el fin de un imperio. No de un pueblo.
+Chi tradisce una volta trova la porta chiusa. ¦ Betray once, and you find the door closed. ¦ Quien traiciona una vez encuentra la puerta cerrada.
+Contrattacca sempre, soprattutto in casa. ¦ Always counter-attacks, above all at home. ¦ Siempre contraataca, sobre todo en casa.
+Il centro cede, la destra arretra: situazione eccellente, attacco. ¦ My centre is giving way, my right is falling back: situation excellent, I attack. ¦ El centro cede, la derecha retrocede: situación excelente, ataco.
+Un altro metro di Francia. ¦ Another metre of France. ¦ Otro metro de Francia.
+Avanti, tutti insieme. ¦ Forward, all together. ¦ Adelante, todos juntos.
+Contrattaccheremo stanotte. ¦ We will counter-attack tonight. ¦ Contraatacaremos esta noche.
+Da qui non ci si muove più. ¦ From here, no one moves again. ¦ De aquí ya nadie se mueve.
+Fermiamo i cannoni. È finita. ¦ Silence the guns. It is over. ¦ Paremos los cañones. Se acabó.
+Abbiamo dato tutto quello che avevamo. ¦ We gave everything we had. ¦ Dimos todo lo que teníamos.
+Non dimenticheremo. ¦ We will not forget. ¦ No olvidaremos.
+Bombarda a lungo, poi avanza. ¦ Shells for a long time, then advances. ¦ Bombardea durante mucho tiempo y luego avanza.
+Ancora una spinta, e il fronte cede. ¦ One more push, and the front gives way. ¦ Un empujón más, y el frente cede.
+Sette giorni di fuoco, poi la fanteria. ¦ Seven days of fire, then the infantry. ¦ Siete días de fuego, luego la infantería.
+I carri hanno passato la trincea. ¦ The tanks have crossed the trench. ¦ Los carros han cruzado la trinchera.
+Un’altra lista di nomi. Troppo lunga. ¦ Another list of names. Too long. ¦ Otra lista de nombres. Demasiado larga.
+Il fango ha fermato tutto. ¦ The mud stopped everything. ¦ El barro lo ha parado todo.
+Cento giorni, e il fronte si è aperto. ¦ A hundred days, and the front opened. ¦ Cien días, y el frente se abrió.
+Il prezzo era troppo alto. ¦ The price was too high. ¦ El precio era demasiado alto.
+Molto deludente. ¦ Most disappointing. ¦ Muy decepcionante.
+Colpisce in più punti insieme. ¦ Strikes at several points at once. ¦ Golpea en varios puntos a la vez.
+Attaccherò dappertutto. Indovinate dove sul serio. ¦ I will attack everywhere. Guess where I mean it. ¦ Atacaré por todas partes. Adivinad dónde va en serio.
+Il fronte si è aperto in quattro punti. ¦ The front has opened at four points. ¦ El frente se ha abierto en cuatro puntos.
+Poche granate, ma nel posto giusto. ¦ Few shells, but in the right place. ¦ Pocas granadas, pero en el sitio justo.
+Mancano fucili, non uomini. ¦ We lack rifles, not men. ¦ Faltan fusiles, no hombres.
+La Russia è stanca. ¦ Russia is tired. ¦ Rusia está cansada.
+Nessuno ci credeva. Neanche lo Stato maggiore. ¦ No one believed in it. Not even the General Staff. ¦ Nadie lo creía. Ni siquiera el Estado Mayor.
+La rivoluzione è arrivata prima della vittoria. ¦ The revolution came before victory. ¦ La revolución llegó antes que la victoria.
+A Pietrogrado se ne ricorderanno. ¦ In Petrograd they will remember this. ¦ En Petrogrado se acordarán.
+Tiene la linea e aspetta il momento. ¦ Holds the line and waits for the right moment. ¦ Mantiene la línea y espera el momento.
+Dal fiume non si passa. ¦ No one crosses the river. ¦ Por el río no se pasa.
+Il Piave è alle spalle, finalmente. ¦ The Piave is behind us at last. ¦ El Piave ha quedado atrás, por fin.
+Rancio caldo e cannoni: si vince così. ¦ Hot rations and guns: that is how you win. ¦ Rancho caliente y cañones: así se gana.
+Fermiamoci dietro il fiume. ¦ Let us stop behind the river. ¦ Detengámonos detrás del río.
+Riposo ai reparti, poi si riparte. ¦ Rest for the units, then we set off again. ¦ Descanso para las unidades, y luego seguimos.
+Hanno disceso le valli. Ora tocca a noi risalirle. ¦ They came down the valleys. Now it is our turn to climb them. ¦ Bajaron por los valles. Ahora nos toca subirlos.
+La montagna ci ha tolto troppi ragazzi. ¦ The mountains took too many lads from us. ¦ La montaña nos quitó demasiados muchachos.
+Me lo segno. ¦ I am making a note of that. ¦ Tomo nota.
+Tiene unita l’Alleanza. ¦ Keeps the Alliance together. ¦ Mantiene unida la Alianza.
+L’Alleanza è una sola. Provate a dividerla. ¦ The Alliance is one. Try to divide it. ¦ La Alianza es una sola. Intentad dividirla.
+Radar puliti. Avanzate. ¦ Radars clear. Advance. ¦ Radares limpios. Avanzad.
+Ponte aereo aperto. ¦ Airlift open. ¦ Puente aéreo abierto.
+Allerta su tutte le basi. ¦ Alert at all bases. ¦ Alerta en todas las bases.
+Calma: nessuno tocchi quel telefono. ¦ Calm down: no one touch that telephone. ¦ Calma: que nadie toque ese teléfono.
+Abbiamo vinto senza premere quel pulsante. ¦ We won without pressing that button. ¦ Vencimos sin apretar ese botón.
+Ho risposto troppo tardi. ¦ I answered too late. ¦ Respondí demasiado tarde.
+Questo cambia il livello di allerta. ¦ This changes the alert level. ¦ Esto cambia el nivel de alerta.
+Controlla le rotte, poi il resto. ¦ Controls the sea lanes, then everything else. ¦ Controla las rutas y luego lo demás.
+Una flotta in mare vale più di dieci discorsi. ¦ A fleet at sea is worth more than ten speeches. ¦ Una flota en el mar vale más que diez discursos.
+Rotta libera, a tutta forza. ¦ Course clear, full speed ahead. ¦ Ruta libre, a toda máquina.
+Segnalate alla flotta: ben fatto. ¦ Signal the fleet: well done. ¦ Señal a la flota: bien hecho.
+Fumo a poppa, ma si naviga. ¦ Smoke astern, but still under way. ¦ Humo a popa, pero navegamos.
+Porteremo le navi in porto sicuro. ¦ We will bring the ships to a safe harbour. ¦ Llevaremos los buques a puerto seguro.
+Il mare ha deciso, come sempre. ¦ The sea has decided, as always. ¦ El mar ha decidido, como siempre.
+Avevo chiesto altre navi. ¦ I had asked for more ships. ¦ Había pedido más buques.
+In mare un gesto simile non si perdona. ¦ At sea, such an act is not forgiven. ¦ En el mar, un gesto así no se perdona.
+Decide da sola, anche quando non conviene. ¦ Decides alone, even when it does not pay. ¦ Decide sola, incluso cuando no conviene.
+La Francia non chiede il permesso. ¦ France does not ask permission. ¦ Francia no pide permiso.
+Fatto. E da soli. ¦ Done. And on our own. ¦ Hecho. Y solos.
+Parigi può dormire tranquilla. ¦ Paris can sleep soundly. ¦ París puede dormir tranquila.
+Terremo il Reno, con o senza gli altri. ¦ We will hold the Rhine, with or without the others. ¦ Mantendremos el Rin, con o sin los demás.
+Annotate chi c’era e chi no. ¦ Write down who was here and who was not. ¦ Anotad quién estaba y quién no.
+L’indipendenza ha un costo. Ne valeva la pena. ¦ Independence has a price. It was worth it. ¦ La independencia tiene un coste. Valía la pena.
+Forse da soli non bastava. ¦ Perhaps alone was not enough. ¦ Quizá solos no bastaba.
+Una nazione non ha amici, solo interessi. ¦ A nation has no friends, only interests. ¦ Una nación no tiene amigos, solo intereses.
+Sfonda e non si ferma alla prima linea. ¦ Breaks through and does not stop at the first line. ¦ Rompe el frente y no se detiene en la primera línea.
+Diecimila carri scaldano i motori. ¦ Ten thousand tanks are warming their engines. ¦ Diez mil carros calientan motores.
+La prima linea è passata. Avanti la seconda. ¦ The first line is through. Second line, forward. ¦ La primera línea ha pasado. Adelante la segunda.
+Colonne in marcia verso ovest. ¦ Columns marching west. ¦ Columnas en marcha hacia el oeste.
+Lo spazio è dalla nostra parte. ¦ Space is on our side. ¦ El espacio está de nuestro lado.
+Mandate le riserve dagli Urali. ¦ Send the reserves from the Urals. ¦ Mandad las reservas de los Urales.
+Abbiamo mostrato la forza senza usarla tutta. ¦ We showed our strength without using all of it. ¦ Mostramos la fuerza sin usarla toda.
+Le colonne erano troppo lunghe. ¦ The columns were too long. ¦ Las columnas eran demasiado largas.
+Il telefono rosso resterà muto. ¦ The red telephone will stay silent. ¦ El teléfono rojo seguirá mudo.
+Fortifica e aspetta i rinforzi. ¦ Fortifies and waits for reinforcements. ¦ Fortifica y espera los refuerzos.
+Una buona difesa si progetta, come un ponte. ¦ A good defence is designed, like a bridge. ¦ Una buena defensa se proyecta, como un puente.
+Fondamenta solide. ¦ Solid foundations. ¦ Cimientos sólidos.
+Il Patto ha tenuto. ¦ The Pact held. ¦ El Pacto ha aguantado.
+Bisogna ricostruire la linea. ¦ The line must be rebuilt. ¦ Hay que reconstruir la línea.
+Mosca manda rinforzi, dicono. ¦ Moscow is sending reinforcements, they say. ¦ Moscú manda refuerzos, dicen.
+Il progetto era giusto. ¦ The design was right. ¦ El proyecto era correcto.
+I muri non bastano, se dietro mancano le persone. ¦ Walls are not enough, if there are no people behind them. ¦ Los muros no bastan si detrás faltan las personas.
+Avevamo firmato in due. ¦ Two of us signed. ¦ Firmamos los dos.
+Assorbe il colpo, poi avanza. ¦ Absorbs the blow, then advances. ¦ Absorbe el golpe y luego avanza.
+Il nemico avanza, noi arretriamo. Il nemico si ferma, noi lo tormentiamo. ¦ The enemy advances, we retreat. The enemy halts, we harass them. ¦ El enemigo avanza, retrocedemos. El enemigo se detiene, lo hostigamos.
+La campagna circonda la città. ¦ The countryside surrounds the city. ¦ El campo rodea la ciudad.
+Un altro passo della lunga marcia. ¦ Another step of the long march. ¦ Otro paso de la larga marcha.
+Cediamo una città, non la strada. ¦ We give up a city, not the road. ¦ Cedemos una ciudad, no el camino.
+Il paese è grande. ¦ The country is large. ¦ El país es grande.
+La strada era lunga. L’abbiamo fatta a piedi. ¦ The road was long. We walked it. ¦ El camino era largo. Lo hicimos a pie.
+Abbiamo contato troppo sul numero. ¦ We relied too much on numbers. ¦ Contamos demasiado con el número.
+Un vaso rotto non torna intero. ¦ A broken vase is never whole again. ¦ Un jarrón roto no vuelve a estar entero.
+# scenari
+Grande Guerra 1914 ¦ Great War 1914 ¦ Gran Guerra 1914
+Vietnam 1965 ¦ Vietnam 1965 ¦ Vietnam 1965
+Corea 1950 ¦ Korea 1950 ¦ Corea 1950
+Guerra fredda 1962 ¦ Cold War 1962 ¦ Guerra fría 1962
+Doveva finire entro Natale. Trincee, gas e cavalleria, dal Belgio al Caucaso. ¦ It was supposed to be over by Christmas. Trenches, gas and cavalry, from Belgium to the Caucasus. ¦ Tenía que acabar antes de Navidad. Trincheras, gas y caballería, de Bélgica al Cáucaso.
+Imperi centrali: due tra Parigi, Londra, Pietrogrado e Roma. Intesa: Berlino e Vienna. ¦ Central Powers: two of Paris, London, Petrograd and Rome. Entente: Berlin and Vienna. ¦ Imperios centrales: dos entre París, Londres, Petrogrado y Roma. Entente: Berlín y Viena.
+chi difende un territorio tenuto da almeno 2 round lancia 2 dadi in più, se non lo attaccano almeno 2 carri d’assalto. ¦ anyone defending a territory held for at least 2 rounds rolls 2 extra dice, unless at least 2 assault tanks attack it. ¦ quien defiende un territorio que ocupa desde hace al menos 2 rondas tira 2 dados más, salvo que lo ataquen al menos 2 carros de asalto.
+si possono costruire dal round 4. ¦ can be built from round 4. ¦ se pueden construir desde la ronda 4.
+L’Impero ottomano entra in guerra al round 2, l’Italia al round 3. ¦ The Ottoman Empire enters the war in round 2, Italy in round 3. ¦ El Imperio otomano entra en guerra en la ronda 2, Italia en la ronda 3.
+Aiuti americani ¦ American aid ¦ Ayuda estadounidense
+dal round 6 Francia e Inghilterra ricevono 1 petrolio, 1 ferro e 2 provviste a round. ¦ from round 6 France and England receive 1 oil, 1 iron and 2 supplies per round. ¦ desde la ronda 6 Francia e Inglaterra reciben 1 de petróleo, 1 de hierro y 2 suministros por ronda.
+Porta d’Occidente: Belgio e Piccardia ¦ Gateway to the West: Belgium and Picardy ¦ Puerta de Occidente: Bélgica y Picardía
+Marcia a est: Varsavia e Riga ¦ March east: Warsaw and Riga ¦ Marcha al este: Varsovia y Riga
+Serbia sconfitta ¦ Serbia defeated ¦ Serbia derrotada
+Galizia sicura ¦ Galicia secure ¦ Galitzia segura
+Caucaso ottomano ¦ Ottoman Caucasus ¦ Cáucaso otomano
+Alsazia-Lorena francese ¦ French Alsace-Lorraine ¦ Alsacia-Lorena francesa
+Fronte occidentale intatto: Piccardia, Verdun e Belgio ¦ Western Front intact: Picardy, Verdun and Belgium ¦ Frente occidental intacto: Picardía, Verdún y Bélgica
+Mare del Nord libero da navi nemiche ¦ North Sea free of enemy ships ¦ Mar del Norte libre de buques enemigos
+Gerusalemme o Mesopotamia ¦ Jerusalem or Mesopotamia ¦ Jerusalén o Mesopotamia
+Galizia o Prussia orientale ¦ Galicia or East Prussia ¦ Galitzia o Prusia Oriental
+Terre irredente: Tirolo-Trentino o Croazia-Bosnia ¦ Unredeemed lands: Tyrol-Trentino or Croatia-Bosnia ¦ Tierras irredentas: Tirol-Trentino o Croacia-Bosnia
+Giungla, elicotteri e un sentiero che nessuno riesce a chiudere. Chi resiste più a lungo vince. ¦ Jungle, helicopters and a trail no one can close. Whoever holds out longest wins. ¦ Selva, helicópteros y una ruta que nadie logra cerrar. Gana quien resiste más tiempo.
+Nord: Saigon e Da Nang. Sud: Hanoi. ¦ North: Saigon and Da Nang. South: Hanoi. ¦ Norte: Saigón y Da Nang. Sur: Hanói.
+Sentiero di Ho Chi Minh ¦ Ho Chi Minh trail ¦ Ruta Ho Chi Minh
+ogni regione del sentiero libera da nemici (Tchepone, Bolovens, Ratanakiri, santuari cambogiani) dà ai Viet Cong 1 provvista a round. ¦ each region of the trail free of enemies (Tchepone, Bolaven, Ratanakiri, Cambodian sanctuaries) gives the Viet Cong 1 supply per round. ¦ cada región de la ruta libre de enemigos (Tchepone, Bolaven, Ratanakiri, santuarios camboyanos) da al Viet Cong 1 suministro por ronda.
+Guerriglia ¦ Guerrilla ¦ Guerrilla
+dal round 2, a ogni round 1 fanteria dei Viet Cong nasce nella regione del Sud meno difesa. ¦ from round 2, each round 1 Viet Cong infantry appears in the least defended region of the South. ¦ desde la ronda 2, en cada ronda aparece 1 infantería del Viet Cong en la región del Sur menos defendida.
+Fronte interno ¦ Home front ¦ Frente interno
+dal round 5 gli Stati Uniti ricevono 1 stress a round, dal round 8 ne ricevono 2. ¦ from round 5 the United States receive 1 stress per round, from round 8 they receive 2. ¦ desde la ronda 5 Estados Unidos recibe 1 de estrés por ronda, y 2 desde la ronda 8.
+Ponte del Pacifico ¦ Pacific bridge ¦ Puente del Pacífico
+gli Stati Uniti ricevono 2 petrolio, 3 ferro e 2 provviste a round finché tengono Da Nang o Cam Ranh. ¦ the United States receive 2 oil, 3 iron and 2 supplies per round as long as they hold Da Nang or Cam Ranh. ¦ Estados Unidos recibe 2 de petróleo, 3 de hierro y 2 suministros por ronda mientras conserve Da Nang o Cam Ranh.
+Aiuti cinesi ¦ Chinese aid ¦ Ayuda china
+la prima volta che il Vietnam del Nord perde un suo territorio originario, ad Hanoi arrivano 3 fanterie e 1 artiglieria. ¦ the first time North Vietnam loses one of its original territories, 3 infantry and 1 artillery arrive in Hanoi. ¦ la primera vez que Vietnam del Norte pierde un territorio original, llegan a Hanói 3 infanterías y 1 artillería.
+Oltre il 17° parallelo: Hue o Da Nang ¦ Beyond the 17th parallel: Hue or Da Nang ¦ Más allá del paralelo 17: Hue o Da Nang
+Patria intatta: Hanoi, Haiphong e Vinh ¦ Homeland intact: Hanoi, Haiphong and Vinh ¦ Patria intacta: Hanói, Haiphong y Vinh
+Il sentiero è aperto: Tchepone, Bolovens e Ratanakiri ¦ The trail is open: Tchepone, Bolaven and Ratanakiri ¦ La ruta está abierta: Tchepone, Bolaven y Ratanakiri
+Il riso del Delta: Delta del Mekong o Saigon ¦ The rice of the Delta: Mekong Delta or Saigon ¦ El arroz del Delta: Delta del Mekong o Saigón
+Taglia il sentiero: una tra Tchepone, Bolovens e Ratanakiri ¦ Cut the trail: one of Tchepone, Bolaven and Ratanakiri ¦ Corta la ruta: una entre Tchepone, Bolaven y Ratanakiri
+Coste libere da navi nemiche ¦ Coasts free of enemy ships ¦ Costas libres de buques enemigos
+Il Sud unito: Hue, Altipiani, Saigon e Delta ¦ The South united: Hue, the Highlands, Saigon and the Delta ¦ El Sur unido: Hue, las Tierras Altas, Saigón y el Delta
+Costa sicura: Qui Nhon, Cam Ranh e Altipiani ¦ Coast secure: Qui Nhon, Cam Ranh and the Highlands ¦ Costa segura: Qui Nhon, Cam Ranh y las Tierras Altas
+Guerriglia {0@}: nasce 1 fanteria dei Viet Cong. ¦ Guerrilla {0}: 1 Viet Cong infantry appears. ¦ Guerrilla {0}: aparece 1 infantería del Viet Cong.
+Proteste contro la guerra: +{0#} stress per gli Stati Uniti. ¦ Protests against the war: +{0} stress for the United States. ¦ Protestas contra la guerra: +{0} de estrés para Estados Unidos.
+Aiuti cinesi: 3 fanterie e 1 artiglieria ad Hanoi. ¦ Chinese aid: 3 infantry and 1 artillery in Hanoi. ¦ Ayuda china: 3 infanterías y 1 artillería en Hanói.
+In tre giorni cade Seoul. Resisti a Busan, sbarca a Inchon e tieni d’occhio il fiume Yalu. ¦ Seoul falls in three days. Hold out at Busan, land at Inchon and keep an eye on the Yalu river. ¦ Seúl cae en tres días. Resiste en Busan, desembarca en Inchon y vigila el río Yalu.
+Nord: Busan e Seoul. Nazioni Unite: Pyongyang e Sinuiju. ¦ North: Busan and Seoul. United Nations: Pyongyang and Sinuiju. ¦ Norte: Busan y Seúl. Naciones Unidas: Pyongyang y Sinuiju.
+Volontari cinesi ¦ Chinese volunteers ¦ Voluntarios chinos
+la Cina entra in guerra al round 4, o subito se le Nazioni Unite prendono Pyongyang o una regione a nord. ¦ China enters the war in round 4, or at once if the United Nations take Pyongyang or a region to the north. ¦ China entra en guerra en la ronda 4, o de inmediato si las Naciones Unidas toman Pyongyang o una región al norte.
+dal round 3, il primo sbarco delle Nazioni Unite in Corea ha 4 dadi in più. ¦ from round 3, the first United Nations landing in Korea gets 4 extra dice. ¦ desde la ronda 3, el primer desembarco de las Naciones Unidas en Corea tiene 4 dados más.
+Ponte dal Giappone ¦ Bridge from Japan ¦ Puente desde Japón
+gli Stati Uniti ricevono 1 petrolio, 2 ferro e 2 provviste a round finché tengono Kyushu. ¦ the United States receive 1 oil, 2 iron and 2 supplies per round as long as they hold Kyushu. ¦ Estados Unidos recibe 1 de petróleo, 2 de hierro y 2 suministros por ronda mientras conserve Kyushu.
+Seoul e Taejon ¦ Seoul and Taejon ¦ Seúl y Taejon
+Tutto il Sud tranne Busan: Taegu e Jeolla ¦ All the South except Busan: Taegu and Jeolla ¦ Todo el Sur salvo Busan: Taegu y Jeolla
+Lo Yalu è sicuro: Sinuiju, Kanggye e Hyesan ¦ The Yalu is safe: Sinuiju, Kanggye and Hyesan ¦ El Yalu está seguro: Sinuiju, Kanggye y Hyesan
+Seoul libera ¦ Seoul free ¦ Seúl libre
+Oltre il 38° parallelo: Pyongyang o Wonsan ¦ Beyond the 38th parallel: Pyongyang or Wonsan ¦ Más allá del paralelo 38: Pyongyang o Wonsan
+Mari sotto controllo ¦ Seas under control ¦ Mares bajo control
+Costa occidentale: Seoul e Jeolla ¦ West coast: Seoul and Jeolla ¦ Costa occidental: Seúl y Jeolla
+{0} entra in guerra: il nemico è troppo vicino al confine. ¦ {0} enters the war: the enemy is too close to the border. ¦ {0} entra en guerra: el enemigo está demasiado cerca de la frontera.
+I missili sono a Cuba e il mondo trattiene il fiato. Vinci senza far scattare l’allarme atomico. ¦ The missiles are in Cuba and the world is holding its breath. Win without setting off the atomic alert. ¦ Los misiles están en Cuba y el mundo contiene la respiración. Gana sin disparar la alerta atómica.
+Blocco orientale: due tra Parigi, Londra e Tokyo. Occidente: Berlino, Varsavia e una tra Mosca e Pechino. ¦ Eastern Bloc: two of Paris, London and Tokyo. West: Berlin, Warsaw and one of Moscow and Beijing. ¦ Bloque oriental: dos entre París, Londres y Tokio. Occidente: Berlín, Varsovia y una entre Moscú y Pekín.
+parte da 5. Scende di 1 in ogni round in cui qualcuno conquista una città chiave che a inizio guerra era del nemico, altrimenti risale di 1. ¦ starts at 5. It drops by 1 in every round in which someone captures a key city that belonged to the enemy at the start of the war, otherwise it rises by 1. ¦ empieza en 5. Baja 1 en cada ronda en la que alguien conquista una ciudad clave que al inicio de la guerra era del enemigo; si no, sube 1.
+A 1 scoppia la guerra atomica e perde chi ha fatto più conquiste di questo tipo: bisogna sapersi fermare. ¦ At 1 atomic war breaks out and the side with more captures of this kind loses: you have to know when to stop. ¦ En 1 estalla la guerra atómica y pierde quien haya hecho más conquistas de este tipo: hay que saber parar.
+La Cina entra in guerra al round 3. ¦ China enters the war in round 3. ¦ China entra en guerra en la ronda 3.
+Quarantena: Cuba ¦ Quarantine: Cuba ¦ Cuarentena: Cuba
+Alleati in Asia: Corea del Sud, Taiwan e Giappone ¦ Allies in Asia: South Korea, Taiwan and Japan ¦ Aliados en Asia: Corea del Sur, Taiwán y Japón
+Rotte aperte: Atlantico e Mare del Nord senza navi nemiche ¦ Open sea lanes: Atlantic and North Sea without enemy ships ¦ Rutas abiertas: Atlántico y Mar del Norte sin buques enemigos
+Mediterraneo: Italia, Maghreb e Grecia ¦ Mediterranean: Italy, the Maghreb and Greece ¦ Mediterráneo: Italia, el Magreb y Grecia
+Una sola Germania ¦ One Germany ¦ Una sola Alemania
+Base nei Caraibi: Cuba ¦ Caribbean base: Cuba ¦ Base en el Caribe: Cuba
+Scudo dell’est: Polonia, Cecoslovacchia e Romania ¦ Eastern shield: Poland, Czechoslovakia and Romania ¦ Escudo del este: Polonia, Checoslovaquia y Rumanía
+Penisole d’Asia: Corea del Sud o Indocina ¦ Asian peninsulas: South Korea or Indochina ¦ Penínsulas de Asia: Corea del Sur o Indochina
+Allarme atomico: sale la tensione, livello {0#}. ¦ Atomic alert: tension rises, level {0}. ¦ Alerta atómica: sube la tensión, nivel {0}.
+Allarme atomico: la tensione cala, livello {0#}. ¦ Atomic alert: tension eases, level {0}. ¦ Alerta atómica: baja la tensión, nivel {0}.
+guerra atomica, provocata dal nemico ¦ atomic war, provoked by the enemy ¦ guerra atómica, provocada por el enemigo
+# carriera
+Oltre la giungla ¦ Beyond the jungle ¦ Más allá de la selva
+Vinci in Vietnam ¦ Win in Vietnam ¦ Gana en Vietnam
+Trentottesimo parallelo ¦ Thirty-eighth parallel ¦ Paralelo treinta y ocho
+Vinci in Corea ¦ Win in Korea ¦ Gana en Corea
+Fuori dalla trincea ¦ Out of the trench ¦ Fuera de la trinchera
+Vinci la Grande Guerra ¦ Win the Great War ¦ Gana la Gran Guerra
+Disgelo ¦ Thaw ¦ Deshielo
+Vinci la guerra fredda del 1962 ¦ Win the Cold War of 1962 ¦ Gana la guerra fría de 1962
+Trincee ¦ Trenches ¦ Trincheras
+Carri d’assalto ¦ Assault tanks ¦ Carros de asalto
+Colpo di Inchon ¦ Inchon strike ¦ Golpe de Inchon
+Võ Nguyên Giáp ¦ Võ Nguyên Giáp ¦ Võ Nguyên Giáp
+Trần Văn Trà ¦ Trần Văn Trà ¦ Trần Văn Trà
+William Westmoreland ¦ William Westmoreland ¦ William Westmoreland
+Ngô Quang Trưởng ¦ Ngô Quang Trưởng ¦ Ngô Quang Trưởng
+Chae Myung-shin ¦ Chae Myung-shin ¦ Chae Myung-shin
+Choe Yong-gon ¦ Choe Yong-gon ¦ Choe Yong-gon
+Peng Dehuai ¦ Peng Dehuai ¦ Peng Dehuai
+Paik Sun-yup ¦ Paik Sun-yup ¦ Paik Sun-yup
+Matthew Ridgway ¦ Matthew Ridgway ¦ Matthew Ridgway
+James Cassels ¦ James Cassels ¦ James Cassels
+Paul von Hindenburg ¦ Paul von Hindenburg ¦ Paul von Hindenburg
+Conrad von Hötzendorf ¦ Conrad von Hötzendorf ¦ Conrad von Hötzendorf
+Mustafa Kemal ¦ Mustafa Kemal ¦ Mustafa Kemal
+Ferdinand Foch ¦ Ferdinand Foch ¦ Ferdinand Foch
+Douglas Haig ¦ Douglas Haig ¦ Douglas Haig
+Armando Diaz ¦ Armando Diaz ¦ Armando Diaz
+Lauris Norstad ¦ Lauris Norstad ¦ Lauris Norstad
+Louis Mountbatten ¦ Louis Mountbatten ¦ Louis Mountbatten
+Charles Ailleret ¦ Charles Ailleret ¦ Charles Ailleret
+Marian Spychalski ¦ Marian Spychalski ¦ Marian Spychalski
+Zhu De ¦ Zhu De ¦ Zhu De
+Aleksej Brusilov ¦ Aleksei Brusilov ¦ Alekséi Brusílov
+Rodion Malinovskij ¦ Rodion Malinovsky ¦ Rodión Malinovski
+Fino a 9 ordini (6 per {0}), massimo 8 unità ciascuno, di una sola categoria. ¦ Up to 9 orders (6 for {0}), at most 8 units each, all of one category. ¦ Hasta 9 órdenes (6 para {0}), máximo 8 unidades cada una, de una sola categoría.
+Fino a 9 ordini, massimo 8 unità ciascuno, di una sola categoria. ¦ Up to 9 orders, at most 8 units each, all of one category. ¦ Hasta 9 órdenes, máximo 8 unidades cada una, de una sola categoría.
+assalto dall’aria ¦ air assault ¦ asalto aéreo
+La tradizione dei giochi di strategia da tavolo. ¦ The tradition of strategy board games. ¦ La tradición de los juegos de estrategia de mesa.
+Sette Fronti è un gioco indipendente, non collegato ad alcun editore o ad altri giochi. ¦ Seven Fronts is an independent game, not connected with any publisher or with other games. ¦ Siete Frentes es un juego independiente, sin relación con ninguna editorial ni con otros juegos.
+Le loro abilità e l’andamento delle partite sono immaginari. ¦ Their abilities and the course of the games are imaginary. ¦ Sus habilidades y el curso de las partidas son imaginarios.
+Le frasi sono scritte per il gioco: alcune riecheggiano parole loro attribuite. ¦ Their lines were written for the game: some echo words attributed to them. ¦ Las frases se escribieron para el juego: algunas evocan palabras que se les atribuyen.
+Programma ¦ Software ¦ Programa

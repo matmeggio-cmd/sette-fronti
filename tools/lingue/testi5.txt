@@ -1,0 +1,100 @@
+# introduzione e menu
+Il mondo è in guerra. ¦ The world is at war. ¦ El mundo está en guerra.
+Sette nazioni. Sette comandanti. ¦ Seven nations. Seven commanders. ¦ Siete naciones. Siete comandantes.
+Gli ordini restano segreti, fino all’ultimo. ¦ Orders stay secret until the last moment. ¦ Las órdenes son secretas hasta el final.
+Tocca per iniziare ¦ Tap to start ¦ Toca para empezar
+Gioca ¦ Play ¦ Jugar
+Scegli scenario e nazione ¦ Choose a scenario and nation ¦ Elige escenario y nación
+Amici ¦ Friends ¦ Amigos
+Con gli amici ¦ With friends ¦ Con amigos
+Carriera ¦ Career ¦ Carrera
+Carriera: {0} ¦ Career: {0} ¦ Carrera: {0}
+Impara ¦ Learn ¦ Aprender
+Impostazioni ¦ Settings ¦ Ajustes
+Lezione guidata, circa 3 minuti ¦ Guided lesson, about 3 minutes ¦ Lección guiada, unos 3 minutos
+Sette nazioni scrivono i piani di nascosto, poi li svelano tutte insieme sulla stessa mappa. Da soli contro l’IA, oppure con gli amici. ¦ Seven nations write their plans in secret, then reveal them all together on the same map. Play alone against the AI or with friends. ¦ Siete naciones escriben sus planes en secreto y luego los revelan a la vez en el mismo mapa. A solas contra la IA o con amigos.
+# comandanti, amici, impara
+Cambia nome ¦ Change name ¦ Cambiar nombre
+Gioca con questa nazione ¦ Play as this nation ¦ Jugar con esta nación
+Le abilità e le frasi sono invenzioni del gioco; le note storiche no. ¦ Abilities and quotes are inventions of the game; the historical notes are not. ¦ Las habilidades y las frases son invenciones del juego; las notas históricas no.
+La TV mostra il tabellone. Ogni telefono è una stanza segreta. Senza server, senza internet. ¦ The TV shows the board. Every phone is a secret room. No server, no internet. ¦ La TV muestra el tablero. Cada teléfono es una sala secreta. Sin servidor y sin internet.
+Apri una partita ¦ Host a game ¦ Crear una partida
+Scegli lo scenario, poi invita gli altri ¦ Choose the scenario, then invite the others ¦ Elige el escenario e invita a los demás
+Unisciti ¦ Join ¦ Unirse
+Entra nella partita di chi ha aperto il tavolo ¦ Enter a game someone else is hosting ¦ Entra en la partida que ha creado otro jugador
+Mostra la mappa comune su uno schermo grande ¦ Show the shared map on a big screen ¦ Muestra el mapa común en una pantalla grande
+Un solo dispositivo ¦ One device ¦ Un solo dispositivo
+Passatevelo a turno: gli ordini restano nascosti ¦ Pass it around: orders stay hidden ¦ Pasáoslo por turnos: las órdenes quedan ocultas
+La prima battaglia ¦ The first battle ¦ La primera batalla
+Tutte le regole, spiegate in breve ¦ All the rules, briefly explained ¦ Todas las reglas, explicadas en breve
+Rivedi l’introduzione ¦ Watch the intro again ¦ Volver a ver la introducción
+La copertina animata del gioco ¦ The game’s animated cover ¦ La portada animada del juego
+# preparazione
+Inizia la guerra ¦ Start the war ¦ Empezar la guerra
+Apri agli amici ¦ Open to friends ¦ Abrir a amigos
+Invita gli amici ¦ Invite friends ¦ Invitar a amigos
+Regole e dadi ¦ Rules and dice ¦ Reglas y dados
+{0#} regole aggiuntive attive. ¦ {0} extra rules on. ¦ {0} reglas adicionales activas.
+# carriera
+Sottotenente ¦ Second Lieutenant ¦ Alférez
+Tenente ¦ Lieutenant ¦ Teniente
+Capitano ¦ Captain ¦ Capitán
+Maggiore ¦ Major ¦ Comandante
+Colonnello ¦ Colonel ¦ Coronel
+Generale di brigata ¦ Brigadier General ¦ General de brigada
+Generale di divisione ¦ Major General ¦ General de división
+Generale d’armata ¦ Army General ¦ General de ejército
+punti gloria ¦ glory points ¦ puntos de gloria
++{0#} punti gloria ¦ +{0} glory points ¦ +{0} puntos de gloria
+Ancora {0#} per diventare {1} ¦ {0} more to become {1} ¦ Faltan {0} para ser {1}
+Hai raggiunto il grado più alto ¦ You have reached the highest rank ¦ Has alcanzado el rango más alto
+Partite finite ¦ Games finished ¦ Partidas acabadas
+Vittorie ¦ Victories ¦ Victorias
+Sfide superate ¦ Challenges won ¦ Desafíos superados
+Stelle ¦ Stars ¦ Estrellas
+Onorificenze ¦ Decorations ¦ Condecoraciones
+{0#} su {1#}. Ognuna vale 50 punti gloria. ¦ {0} of {1}. Each is worth 50 glory points. ¦ {0} de {1}. Cada una vale 50 puntos de gloria.
+{0#} su {1#} ¦ {0} of {1} ¦ {0} de {1}
+Gradi ¦ Ranks ¦ Rangos
+Promozione ¦ Promotion ¦ Ascenso
+Nuova onorificenza ¦ New decoration ¦ Nueva condecoración
+Battesimo del fuoco ¦ Baptism of fire ¦ Bautismo de fuego
+Completa la prima battaglia guidata ¦ Complete the guided first battle ¦ Completa la primera batalla guiada
+Prima vittoria ¦ First victory ¦ Primera victoria
+Vinci una partita ¦ Win a game ¦ Gana una partida
+Da entrambe le parti ¦ On both sides ¦ En ambos bandos
+Vinci con l’Asse e con gli Alleati ¦ Win as the Axis and as the Allies ¦ Gana con el Eje y con los Aliados
+Sette bandiere ¦ Seven flags ¦ Siete banderas
+Vinci almeno una volta con ogni nazione ¦ Win at least once with every nation ¦ Gana al menos una vez con cada nación
+Giro del mondo ¦ Around the world ¦ La vuelta al mundo
+Vinci in ogni scenario ¦ Win in every scenario ¦ Gana en todos los escenarios
+Contro i migliori ¦ Against the best ¦ Contra los mejores
+Vinci al livello più difficile ¦ Win at the hardest level ¦ Gana en el nivel más difícil
+Campagna lampo ¦ Lightning campaign ¦ Campaña relámpago
+Vinci entro 5 round ¦ Win within 5 rounds ¦ Gana en 5 rondas o menos
+Parola d’onore ¦ Word of honour ¦ Palabra de honor
+Rispetta un patto segreto fino in fondo ¦ Honour a secret pact to the end ¦ Respeta un pacto secreto hasta el final
+Doppio gioco ¦ Double game ¦ Doble juego
+Vinci una partita in cui hai tradito ¦ Win a game in which you betrayed someone ¦ Gana una partida en la que hayas traicionado
+Rivincita ¦ Payback ¦ Revancha
+Vinci dopo essere stato tradito ¦ Win after being betrayed ¦ Gana tras sufrir una traición
+Stesso tavolo ¦ Same table ¦ Misma mesa
+Finisci una partita con altri giocatori ¦ Finish a game with other players ¦ Termina una partida con otros jugadores
+Ordine perfetto ¦ Perfect order ¦ Orden perfecta
+Ottieni 3 stelle in una sfida del giorno ¦ Earn 3 stars in a daily challenge ¦ Consigue 3 estrellas en un desafío del día
+Una settimana al fronte ¦ A week at the front ¦ Una semana en el frente
+Gioca la sfida per 7 giorni di fila ¦ Play the challenge 7 days in a row ¦ Juega el desafío 7 días seguidos
+Supera 15 sfide del giorno ¦ Win 15 daily challenges ¦ Supera 15 desafíos del día
+# riconoscimenti
+Informazioni ¦ About ¦ Información
+Riconoscimenti ¦ Credits ¦ Créditos
+Chi e che cosa c’è dietro Sette Fronti ¦ Who and what is behind Seven Fronts ¦ Quién y qué hay detrás de Siete Frentes
+Illustrazioni, mappa, musica e suoni ¦ Artwork, map, music and sound ¦ Ilustraciones, mapa, música y sonido
+Originali, creati per il gioco. ¦ Original, created for the game. ¦ Originales, creados para el juego.
+Geografia ¦ Geography ¦ Geografía
+Caratteri ¦ Typefaces ¦ Tipografías
+Ispirazione ¦ Inspiration ¦ Inspiración
+I grandi giochi da tavolo sulla seconda guerra mondiale e la loro comunità di appassionati. Sette Fronti non è collegato ad alcun editore. ¦ The great board games about the Second World War and their community of fans. Seven Fronts is not affiliated with any publisher. ¦ Los grandes juegos de mesa sobre la Segunda Guerra Mundial y su comunidad de aficionados. Siete Frentes no está vinculado a ninguna editorial.
+Nota storica ¦ Historical note ¦ Nota histórica
+I comandanti sono esistiti davvero. ¦ The commanders really existed. ¦ Los comandantes existieron de verdad.
+Il gioco racconta la strategia di guerre che costarono milioni di vite, senza celebrarne nessuna parte. ¦ The game tells the strategy of wars that cost millions of lives, without celebrating any side. ¦ El juego cuenta la estrategia de guerras que costaron millones de vidas, sin celebrar a ningún bando.

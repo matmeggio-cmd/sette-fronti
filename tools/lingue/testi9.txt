@@ -1,0 +1,69 @@
+Serata breve ¦ Short evening ¦ Partida corta
+Guerra intera ¦ Full war ¦ Guerra completa
+Di solito da 1 a 2 ore; una guerra combattuta può durarne 4. ¦ Usually 1 to 2 hours; a hard-fought war can last 4. ¦ Normalmente de 1 a 2 horas; una guerra reñida puede durar 4.
+Di solito da 1 a 2 ore; una guerra combattuta può durarne 3. ¦ Usually 1 to 2 hours; a hard-fought war can last 3. ¦ Normalmente de 1 a 2 horas; una guerra reñida puede durar 3.
+Di solito da 1 a 2 ore. ¦ Usually 1 to 2 hours. ¦ Normalmente de 1 a 2 horas.
+Di solito meno di un’ora, a volte fino a 2 ore. ¦ Usually under an hour, sometimes up to 2 hours. ¦ Normalmente menos de una hora, a veces hasta 2 horas.
+Di solito meno di un’ora, a volte un’ora e mezza. ¦ Usually under an hour, sometimes an hour and a half. ¦ Normalmente menos de una hora, a veces una hora y media.
+Di solito tra 20 minuti e un’ora. ¦ Usually between 20 minutes and an hour. ¦ Normalmente entre 20 minutos y una hora.
+Partita molto lunga: anche più di 3 ore. ¦ Very long game: it can take more than 3 hours. ¦ Partida muy larga: puede superar las 3 horas.
+La media delle tue partite: {0#} minuti. ¦ Your games average {0} minutes. ¦ La media de tus partidas: {0} minutos.
+La media delle tue partite: {0#} minuto. ¦ Your games average {0} minute. ¦ La media de tus partidas: {0} minuto.
+La media delle tue partite: {0#} h {1#} min. ¦ Your games average {0} h {1} min. ¦ La media de tus partidas: {0} h {1} min.
+Tempo di gioco: {0#} minuti. ¦ Playing time: {0} minutes. ¦ Tiempo de juego: {0} minutos.
+Tempo di gioco: {0#} minuto. ¦ Playing time: {0} minute. ¦ Tiempo de juego: {0} minuto.
+Tempo di gioco: {0#} h {1#} min. ¦ Playing time: {0} h {1} min. ¦ Tiempo de juego: {0} h {1} min.
+{0#} round, poi si contano i punti. ¦ {0} rounds, then points are counted. ¦ {0} rondas y después se cuentan los puntos.
+Ogni territorio conquistato e tenuto vale il suo valore strategico, più {0#} se è una città chiave e {1#} se è una capitale. ¦ Every territory you take and hold is worth its strategic value, plus {0} if it is a key city and {1} if it is a capital. ¦ Cada territorio conquistado y conservado suma su valor estratégico, más {0} si es una ciudad clave y {1} si es una capital.
+Per equilibrare, {0}: {1#} punti già alla partenza. ¦ For balance, {0}: {1} points from the start. ¦ Para equilibrar, {0}: {1} puntos ya desde el inicio.
+Punteggio ¦ Score ¦ Puntuación
+Punti ¦ Points ¦ Puntos
+punti ¦ points ¦ puntos
+Punti di partenza ¦ Starting points ¦ Puntos iniciales
+Altri territori ¦ Other territories ¦ Otros territorios
+Nessun territorio conquistato ¦ No territory taken ¦ Ningún territorio conquistado
+punteggio finale {0#} a {1#} ¦ final score {0} to {1} ¦ puntuación final {0} a {1}
+{0#} punti pari, meno unità perse ¦ tied at {0} points, fewer units lost ¦ empate a {0} puntos, menos unidades perdidas
+Nelle prossime partite ¦ In your next games ¦ En las próximas partidas
+Regola nuova ¦ New rule ¦ Regla nueva
+Regole nuove ¦ New rules ¦ Reglas nuevas
+Un passo alla volta ¦ One step at a time ¦ Paso a paso
+In questo scenario non ci sono regole nuove: la prossima arriva alla fine della partita. ¦ There are no new rules in this scenario: the next one arrives when the game ends. ¦ En este escenario no hay reglas nuevas: la próxima llega al terminar la partida.
+La tua prima partita ¦ Your first game ¦ Tu primera partida
+Solo le regole di base. ¦ Basic rules only. ¦ Solo las reglas básicas.
+Le altre arrivano un po’ alla volta, a ogni partita finita. ¦ The rest arrive little by little, with every game you finish. ¦ Las demás llegan poco a poco, con cada partida terminada.
+Mostra subito tutte le regole ¦ Show all the rules now ¦ Mostrar ya todas las reglas
+Le regole avanzate si aprono da sole, partita dopo partita. ¦ Advanced rules unlock on their own, game after game. ¦ Las reglas avanzadas se abren solas, partida tras partida.
+Si apre alla partita numero {0#}. ¦ Unlocks with game number {0}. ¦ Se abre en la partida número {0}.
+Lettura e tatto ¦ Reading and touch ¦ Lectura y tacto
+Dimensione del testo ¦ Text size ¦ Tamaño del texto
+Grande ¦ Large ¦ Grande
+Molto grande ¦ Extra large ¦ Muy grande
+Colori facili da distinguere ¦ Easy-to-tell colours ¦ Colores fáciles de distinguir
+Per chi è daltonico: tinte calde e righe per uno schieramento, tinte fredde per l’altro, segni sui dadi colorati. ¦ For colour-blind players: warm shades and stripes for one side, cool shades for the other, symbols on the coloured dice. ¦ Para personas daltónicas: tonos cálidos y rayas para un bando, tonos fríos para el otro, símbolos en los dados de colores.
+Vibrazione ¦ Vibration ¦ Vibración
+Un tocco leggero quando lanci i dadi e quando un colpo va a segno. ¦ A light tap when you roll the dice and when a shot hits. ¦ Un toque ligero al lanzar los dados y cuando un disparo acierta.
+Azzurro: sicuro. ¦ Light blue: safe. ¦ Azul claro: seguro.
+Giallo: forze pari. ¦ Yellow: even forces. ¦ Amarillo: fuerzas igualadas.
+Marrone scuro: il nemico vicino è più forte ¦ Dark brown: the enemy nearby is stronger ¦ Marrón oscuro: el enemigo cercano es más fuerte
+Salvataggi ¦ Saved data ¦ Partidas guardadas
+Partita in corso, carriera e trofei restano solo su questo dispositivo: se cancelli i dati del browser, spariscono. ¦ Your current game, career and trophies stay on this device only: if you clear the browser’s data, they are gone. ¦ La partida en curso, la carrera y los trofeos están solo en este dispositivo: si borras los datos del navegador, desaparecen.
+Un file li mette al sicuro o li porta su un altro dispositivo. ¦ A file keeps them safe or takes them to another device. ¦ Un archivo los pone a salvo o los lleva a otro dispositivo.
+Esporta salvataggio ¦ Export saved data ¦ Exportar datos
+Importa salvataggio ¦ Import saved data ¦ Importar datos
+Salvataggio scaricato: conserva il file in un posto sicuro ¦ Saved data downloaded: keep the file somewhere safe ¦ Datos descargados: guarda el archivo en un lugar seguro
+Il file è troppo grande per essere un salvataggio. ¦ The file is too large to be saved data. ¦ El archivo es demasiado grande para ser una copia del juego.
+Questo file non è un salvataggio di Sette Fronti. ¦ This file is not Seven Fronts saved data. ¦ Este archivo no es una copia de Siete Frentes.
+Il file viene da una versione più recente del gioco: aggiorna Sette Fronti e riprova. ¦ The file comes from a newer version of the game: update Seven Fronts and try again. ¦ El archivo viene de una versión más reciente del juego: actualiza Siete Frentes e inténtalo de nuevo.
+Il file è rovinato o incompleto: usa un’altra copia. ¦ The file is damaged or incomplete: use another copy. ¦ El archivo está dañado o incompleto: usa otra copia.
+Copia del ¦ Copy from ¦ Copia del
+Qui ¦ Here ¦ Aquí
+Nel file ¦ In the file ¦ En el archivo
+Partita in corso ¦ Current game ¦ Partida en curso
+Nessuna ¦ None ¦ Ninguna
+Punti gloria ¦ Glory points ¦ Puntos de gloria
+La partita in corso nel file non è leggibile: verrà importato tutto il resto. ¦ The current game in the file cannot be read: everything else will be imported. ¦ La partida en curso del archivo no se puede leer: se importará todo lo demás.
+Ciò che c’è nel file prende il posto di ciò che c’è qui. ¦ What is in the file replaces what is here. ¦ Lo que hay en el archivo sustituye a lo que hay aquí.
+Se ti serve, prima esporta il salvataggio attuale. ¦ If you need it, export the current data first. ¦ Si lo necesitas, exporta antes los datos actuales.
+Sostituisci ¦ Replace ¦ Sustituir
+Non c’è abbastanza spazio: salvataggio non importato ¦ Not enough space: saved data not imported ¦ No hay espacio suficiente: datos no importados

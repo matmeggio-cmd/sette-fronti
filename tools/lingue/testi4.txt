@@ -1,0 +1,251 @@
+# comandanti: abilità, stile, battute
+Riserve profonde ¦ Deep reserves ¦ Reservas profundas
+Volpe del deserto ¦ Desert fox ¦ Zorro del desierto
+Preparazione ¦ Preparation ¦ Preparación
+Ostinazione ¦ Stubbornness ¦ Obstinación
+Colpo a sorpresa ¦ Surprise strike ¦ Golpe por sorpresa
+Trappola ¦ Trap ¦ Trampa
+Coalizione ¦ Coalition ¦ Coalición
+: +2 dadi quando attacca con almeno 6 unità di terra. ¦ : +2 dice when attacking with at least 6 land units. ¦ : +2 dados al atacar con al menos 6 unidades terrestres.
+: +2 dadi quando attacca con almeno 2 corazzati. ¦ : +2 dice when attacking with at least 2 tanks. ¦ : +2 dados al atacar con al menos 2 blindados.
+: +2 dadi quando attacca con il doppio delle unità nemiche. ¦ : +2 dice when attacking with twice the enemy’s units. ¦ : +2 dados al atacar con el doble de unidades que el enemigo.
+: +2 dadi quando difende un territorio. ¦ : +2 dice when defending a territory. ¦ : +2 dados al defender un territorio.
+: +2 dadi nelle battaglie navali con una portaerei. ¦ : +2 dice in naval battles with an aircraft carrier. ¦ : +2 dados en las batallas navales con un portaaviones.
+: +2 dadi quando difende un territorio cinese. ¦ : +2 dice when defending a Chinese territory. ¦ : +2 dados al defender un territorio chino.
+: +2 dadi negli sbarchi e quando attacca insieme a un alleato. ¦ : +2 dice in landings and when attacking alongside an ally. ¦ : +2 dados en los desembarcos y al atacar junto a un aliado.
+Accumula, poi colpisce in massa. ¦ Builds up, then strikes in force. ¦ Acumula fuerzas y luego golpea en masa.
+Rischia: attacca appena può. ¦ Takes risks: attacks at the first chance. ¦ Se arriesga: ataca en cuanto puede.
+Aspetta di essere più forte, poi non lascia scampo. ¦ Waits until stronger, then leaves no way out. ¦ Espera a ser más fuerte y luego no da escapatoria.
+Tiene le posizioni e contrattacca di rado. ¦ Holds the line and rarely counterattacks. ¦ Mantiene las posiciones y rara vez contraataca.
+Cerca la battaglia decisiva sul mare. ¦ Seeks the decisive battle at sea. ¦ Busca la batalla decisiva en el mar.
+Cede spazio e aspetta il momento giusto. ¦ Gives ground and waits for the right moment. ¦ Cede terreno y espera el momento justo.
+Coordina gli alleati e prepara gli sbarchi. ¦ Coordinates the allies and prepares landings. ¦ Coordina a los aliados y prepara los desembarcos.
+Contro di te: {0#} vinta, {1#} persa. ¦ Against you: {0} won, {1} lost. ¦ Contra ti: {0} ganada, {1} perdida.
+Contro di te: {0#} vinta, {1#} perse. ¦ Against you: {0} won, {1} lost. ¦ Contra ti: {0} ganada, {1} perdidas.
+Contro di te: {0#} vinte, {1#} persa. ¦ Against you: {0} won, {1} lost. ¦ Contra ti: {0} ganadas, {1} perdida.
+Contro di te: {0#} vinte, {1#} perse. ¦ Against you: {0} won, {1} lost. ¦ Contra ti: {0} ganadas, {1} perdidas.
+Abilità e battute sono scritte per il gioco. ¦ Abilities and lines were written for the game. ¦ Las habilidades y las frases se escribieron para el juego.
+La Russia è grande, e io ho pazienza. ¦ Russia is vast, and I am patient. ¦ Rusia es grande, y yo tengo paciencia.
+Non ci fermiamo: avanti le riserve! ¦ We’re not stopping: send in the reserves! ¦ No nos detenemos: ¡adelante las reservas!
+Un altro passo verso Berlino. ¦ One more step towards Berlin. ¦ Otro paso hacia Berlín.
+Terreno perso, tempo guadagnato. ¦ Ground lost, time gained. ¦ Terreno perdido, tiempo ganado.
+Lo riprenderemo in inverno. ¦ We’ll take it back in winter. ¦ Lo recuperaremos en invierno.
+Ve l’avevo detto: era solo questione di tempo. ¦ I told you: it was only a matter of time. ¦ Ya os lo dije: solo era cuestión de tiempo.
+Le mie riserve erano profonde, ma non infinite. ¦ My reserves were deep, but not endless. ¦ Mis reservas eran profundas, pero no infinitas.
+Un patto con me si rompe una volta sola. ¦ You only break a pact with me once. ¦ Un pacto conmigo se rompe una sola vez.
+Chi aspetta ha già perso. ¦ Those who wait have already lost. ¦ Quien espera ya ha perdido.
+Troppo lenti: eravamo già passati. ¦ Too slow: we were already through. ¦ Demasiado lentos: ya habíamos pasado.
+I carri non aspettano nessuno. ¦ Tanks wait for no one. ¦ Los carros no esperan a nadie.
+Mi avete sorpreso. Non succederà due volte. ¦ You surprised me. It won’t happen twice. ¦ Me habéis sorprendido. No pasará dos veces.
+Un passo indietro, per prendere la rincorsa. ¦ One step back, to get a running start. ¦ Un paso atrás, para tomar impulso.
+La velocità batte i numeri. ¦ Speed beats numbers. ¦ La velocidad vence al número.
+Senza carburante, anche una volpe si ferma. ¦ Without fuel, even a fox stops. ¦ Sin combustible, hasta un zorro se detiene.
+Bel colpo. Al posto vostro avrei fatto lo stesso. ¦ Nice move. In your place I’d have done the same. ¦ Buen golpe. En vuestro lugar habría hecho lo mismo.
+Quando attaccherò, sarà tutto pronto. ¦ When I attack, everything will be ready. ¦ Cuando ataque, todo estará listo.
+Esattamente come previsto dal piano. ¦ Exactly according to plan. ¦ Exactamente según el plan.
+Un lavoro ordinato, signori. ¦ A tidy piece of work, gentlemen. ¦ Un trabajo ordenado, señores.
+Il piano resta valido. Cambia solo la data. ¦ The plan still stands. Only the date changes. ¦ El plan sigue en pie. Solo cambia la fecha.
+Prendete nota: qui si torna. ¦ Take note: we’ll be back here. ¦ Tomad nota: aquí volveremos.
+La preparazione vince le guerre. ¦ Preparation wins wars. ¦ La preparación gana las guerras.
+Mi serviva ancora una settimana. ¦ I needed one more week. ¦ Me hacía falta una semana más.
+Un gentiluomo mantiene la parola. Voi no. ¦ A gentleman keeps his word. You don’t. ¦ Un caballero cumple su palabra. Vosotros no.
+Abbiamo poco, ma qui non si passa. ¦ We have little, but no one gets through here. ¦ Tenemos poco, pero por aquí no se pasa.
+Con quello che avevamo, un miracolo. ¦ With what we had, a miracle. ¦ Con lo que teníamos, un milagro.
+I miei ragazzi meritano una medaglia. ¦ My boys deserve a medal. ¦ Mis muchachos merecen una medalla.
+Abbiamo resistito finché si poteva. ¦ We held as long as we could. ¦ Resistimos hasta donde se pudo.
+Ci costa caro, ma non è finita. ¦ It cost us dearly, but it’s not over. ¦ Nos cuesta caro, pero no ha terminado.
+Nessuno avrebbe scommesso su di noi. ¦ No one would have bet on us. ¦ Nadie habría apostado por nosotros.
+Gli uomini hanno dato tutto. I mezzi non c’erano. ¦ The men gave everything. The equipment wasn’t there. ¦ Los hombres lo dieron todo. No había medios.
+Mi fidavo. Errore mio. ¦ I trusted you. My mistake. ¦ Me fiaba. Error mío.
+L’oceano è vasto. Non saprete da dove arrivo. ¦ The ocean is vast. You won’t know where I’m coming from. ¦ El océano es inmenso. No sabréis por dónde llego.
+Il mare ci ha aperto la strada. ¦ The sea opened the way for us. ¦ El mar nos abrió el camino.
+Un’altra isola, un’altra base. ¦ Another island, another base. ¦ Otra isla, otra base.
+Conosco la vostra industria: la temevo. ¦ I know your industry: I feared it. ¦ Conozco vuestra industria: la temía.
+La marea cambia sempre. ¦ The tide always turns. ¦ La marea siempre cambia.
+La sorpresa vale una flotta. ¦ Surprise is worth a fleet. ¦ La sorpresa vale una flota.
+Avevamo svegliato un avversario troppo grande. ¦ We had woken too great an opponent. ¦ Habíamos despertado a un rival demasiado grande.
+Anche la sorpresa ha un prezzo. Lo pagherete. ¦ Even surprise has a price. You will pay it. ¦ También la sorpresa tiene un precio. Lo pagaréis.
+Venite pure avanti. Il paese è grande. ¦ Come on in. It’s a big country. ¦ Venid, venid. El país es grande.
+La trappola si è chiusa. ¦ The trap has closed. ¦ La trampa se ha cerrado.
+Questa terra torna a casa. ¦ This land is coming home. ¦ Esta tierra vuelve a casa.
+Più avanzate, più siete lontani da casa. ¦ The further you advance, the further you are from home. ¦ Cuanto más avanzáis, más lejos estáis de casa.
+Perdiamo una città, non la guerra. ¦ We lose a city, not the war. ¦ Perdemos una ciudad, no la guerra.
+Chi sa aspettare vince. ¦ Those who can wait win. ¦ Quien sabe esperar gana.
+Abbiamo ceduto troppo spazio. ¦ We gave up too much ground. ¦ Cedimos demasiado terreno.
+Le promesse rotte si ricordano a lungo. ¦ Broken promises are long remembered. ¦ Las promesas rotas se recuerdan mucho tiempo.
+Insieme siamo più forti. Vedrete. ¦ Together we are stronger. You’ll see. ¦ Juntos somos más fuertes. Ya veréis.
+Testa di ponte sicura. Avanti gli altri. ¦ Beachhead secured. Send in the rest. ¦ Cabeza de playa segura. Que pasen los demás.
+Ottimo lavoro di squadra. ¦ Excellent teamwork. ¦ Excelente trabajo en equipo.
+Ci riorganizziamo e torniamo. ¦ We’ll regroup and come back. ¦ Nos reorganizamos y volvemos.
+Un porto perso, non la rotta. ¦ We’ve lost a port, not our course. ¦ Hemos perdido un puerto, no el rumbo.
+Nessuno di noi ce l’avrebbe fatta da solo. ¦ None of us could have done it alone. ¦ Ninguno de nosotros lo habría logrado solo.
+La responsabilità della sconfitta è soltanto mia. ¦ Responsibility for the defeat is mine alone. ¦ La responsabilidad de la derrota es solo mía.
+Il mondo saprà che cosa vale la vostra firma. ¦ The world will know what your signature is worth. ¦ El mundo sabrá lo que vale vuestra firma.
+# patti segreti
+Patti segreti ¦ Secret pacts ¦ Pactos secretos
+Diplomazia segreta ¦ Secret diplomacy ¦ Diplomacia secreta
+Non siete in guerra ¦ You are not at war ¦ No estáis en guerra
+Hai già un patto in corso ¦ You already have a pact ¦ Ya tienes un pacto en vigor
+Una sola proposta per round ¦ Only one proposal per round ¦ Una sola propuesta por ronda
+Patto con {0} ¦ Pact with {0} ¦ Pacto con {0}
+Proposta {0@} ¦ Proposal from {0:the} ¦ Propuesta {0}
+Tregua fino al round {0#}. Attaccare per primo è un tradimento: +{1#} stress e −{2#} medaglie. ¦ Truce until round {0}. Attacking first is a betrayal: +{1} stress and −{2} medals. ¦ Tregua hasta la ronda {0}. Atacar primero es una traición: +{1} de estrés y −{2} medallas.
+Tregua di {0#} round. Lo saprete solo voi due. ¦ {0}-round truce. Only the two of you will know. ¦ Tregua de {0} rondas. Solo lo sabréis los dos.
+Rifiuta ¦ Refuse ¦ Rechazar
+Accetta ¦ Accept ¦ Aceptar
+Hai accettato: la tregua comincia al prossimo round. ¦ You accepted: the truce starts next round. ¦ Has aceptado: la tregua empieza en la próxima ronda.
+Proposta inviata: {0}. Risposta al prossimo round. ¦ Proposal sent: {0}. Reply next round. ¦ Propuesta enviada: {0}. Respuesta en la próxima ronda.
+Ritira ¦ Withdraw ¦ Retirar
+A chi proponi una tregua di {0#} round? ¦ Who do you offer a {0}-round truce? ¦ ¿A quién propones una tregua de {0} rondas?
+ha già tradito ¦ has betrayed before ¦ ya ha traicionado
+Proponi una tregua segreta ¦ Propose a secret truce ¦ Proponer una tregua secreta
+Stai per tradire: {0}. ¦ You are about to betray: {0}. ¦ Estás a punto de traicionar: {0}.
+Il patto segreto si rompe: +{0#} stress e −{1#} medaglie. Domani lo sapranno tutti. ¦ The secret pact is broken: +{0} stress and −{1} medals. Tomorrow everyone will know. ¦ El pacto secreto se rompe: +{0} de estrés y −{1} medallas. Mañana lo sabrán todos.
+Tradimento! ¦ Betrayal! ¦ ¡Traición!
+{0} [rompe|rompono] il patto segreto con {1}. ¦ {0} breaks the secret pact with {1}. ¦ {0} rompe el pacto secreto con {1}.
+Tradimento: {0} [rompe|rompono] il patto segreto con {1}. ¦ Betrayal: {0} breaks the secret pact with {1}. ¦ Traición: {0} rompe el pacto secreto con {1}.
+Patto con {0} rispettato fino in fondo: +1 medaglia. ¦ Pact with {0} honoured to the end: +1 medal. ¦ Pacto con {0} respetado hasta el final: +1 medalla.
+{0} [rifiuta|rifiutano] la tregua. ¦ {0} refuses the truce. ¦ {0} rechaza la tregua.
+Patto segreto con {0}: tregua fino al round {1#}. ¦ Secret pact with {0}: truce until round {1}. ¦ Pacto secreto con {0}: tregua hasta la ronda {1}.
+Nessuna risposta alla proposta di tregua: {0}. ¦ No reply to the truce proposal: {0}. ¦ Sin respuesta a la propuesta de tregua: {0}.
+# regole
+Comandanti ¦ Commanders ¦ Comandantes
+Con la regola «Carattere dei comandanti» ognuno ha un’abilità, che vale in battaglia, e un modo di giocare, che segue quando lo guida l’IA. ¦ With the “Commanders’ character” rule each one has an ability, which counts in battle, and a style of play, which they follow when the AI leads them. ¦ Con la regla «Carácter de los comandantes» cada uno tiene una habilidad, que cuenta en batalla, y una forma de jugar, que sigue cuando lo dirige la IA.
+Carattere dei comandanti ¦ Commanders’ character ¦ Carácter de los comandantes
+Durante la pianificazione puoi proporre a un nemico una tregua di {0#} round. La risposta arriva all’inizio del round dopo e la conoscete solo voi due, nemmeno i tuoi alleati. Si può avere un solo patto alla volta. ¦ During planning you can offer an enemy a {0}-round truce. The reply comes at the start of the next round and only the two of you know it, not even your allies. You can have only one pact at a time. ¦ Durante la planificación puedes proponer a un enemigo una tregua de {0} rondas. La respuesta llega al inicio de la ronda siguiente y solo la conocéis los dos, ni siquiera tus aliados. Solo se puede tener un pacto a la vez.
+Chi rispetta il patto fino in fondo riceve 1 medaglia. Chi attacca il firmatario tradisce: +{0#} stress e −{1#} medaglie, il tradito ne riceve {2#} e il giornale racconta tutto. L’IA non si fida più di chi ha tradito, ma può tradire anche lei. ¦ Whoever honours the pact to the end receives 1 medal. Attacking the other signatory is a betrayal: +{0} stress and −{1} medals, the betrayed side receives {2} and the newspaper tells all. The AI never again trusts a traitor, but it can betray too. ¦ Quien respeta el pacto hasta el final recibe 1 medalla. Quien ataca al otro firmante traiciona: +{0} de estrés y −{1} medallas, el traicionado recibe {2} y el periódico lo cuenta todo. La IA no vuelve a fiarse de quien ha traicionado, pero también puede traicionar.
+# benvenuto e tutorial
+Un tabellone in comune, ordini segreti ¦ One shared board, secret orders ¦ Un tablero común, órdenes secretas
+Un tabellone in comune, ordini segreti. ¦ One shared board, secret orders. ¦ Un tablero común, órdenes secretas.
+Sette nazioni scrivono i piani di nascosto, poi li svelano tutte insieme sulla stessa mappa. Da soli contro l’IA, oppure con gli amici: la TV fa da tabellone e ogni telefono è una stanza segreta. ¦ Seven nations write their plans in secret, then reveal them all together on the same map. Play alone against the AI or with friends: the TV is the board and every phone is a secret room. ¦ Siete naciones escriben sus planes en secreto y luego los revelan todas a la vez en el mismo mapa. A solas contra la IA o con amigos: la TV es el tablero y cada teléfono es una sala secreta.
+Comincia: la tua prima battaglia ¦ Start: your first battle ¦ Empezar: tu primera batalla
+Dura circa 3 minuti. La trovi anche nel menu, se vorrai rifarla. ¦ It takes about 3 minutes. It’s also in the menu if you want to replay it. ¦ Dura unos 3 minutos. También está en el menú, por si quieres repetirla.
+Salta, vado al menu ¦ Skip to the menu ¦ Saltar e ir al menú
+Imparare ¦ Learn ¦ Aprender
+Rifai la prima battaglia guidata ¦ Replay the guided first battle ¦ Repetir la primera batalla guiada
+Prima battaglia ¦ First battle ¦ Primera batalla
+Montgomery contro Rommel. ¦ Montgomery against Rommel. ¦ Montgomery contra Rommel.
+Egitto, autunno 1942 ¦ Egypt, autumn 1942 ¦ Egipto, otoño de 1942
+La tua prima battaglia ¦ Your first battle ¦ Tu primera batalla
+Le truppe di Rommel sono in Libia, a corto di carburante. Tu sei il generale Montgomery: hai uomini, carri e un piano. ¦ Rommel’s troops are in Libya, short of fuel. You are General Montgomery: you have men, tanks and a plan. ¦ Las tropas de Rommel están en Libia, escasas de combustible. Tú eres el general Montgomery: tienes hombres, carros y un plan.
+Salta ¦ Skip ¦ Saltar
+Il giornale racconta la tua guerra a ogni round. Questa prima pagina è tutta per te. ¦ The newspaper tells the story of your war every round. This front page is all yours. ¦ El periódico cuenta tu guerra en cada ronda. Esta portada es toda para ti.
+Il nemico resiste. In una partita vera potresti fermarti; oggi continuiamo. ¦ The enemy holds. In a real game you could stop; today we press on. ¦ El enemigo resiste. En una partida real podrías parar; hoy seguimos.
+Metti il dito sui dadi, trascinali e lanciali. Ogni unità colpisce con un numero pari o inferiore al suo valore. ¦ Put your finger on the dice, drag and throw them. Each unit hits with a number equal to or lower than its value. ¦ Pon el dedo en los dados, arrástralos y lánzalos. Cada unidad acierta con un número igual o inferior a su valor.
+I dadi segnati sono colpi a segno. Guarda chi cade, poi vai avanti. ¦ The marked dice are hits. See who falls, then carry on. ¦ Los dados marcados son impactos. Mira quién cae y luego sigue.
+La Libia è tua! Torna alla mappa. ¦ Libya is yours! Back to the map. ¦ ¡Libia es tuya! Vuelve al mapa.
+Hai più del doppio delle truppe: l’abilità di Montgomery ti dà 2 dadi in più. Tocca «Combatti». ¦ You have more than twice the troops: Montgomery’s ability gives you 2 extra dice. Tap “Fight”. ¦ Tienes más del doble de tropas: la habilidad de Montgomery te da 2 dados más. Toca «Combatir».
+Ecco le forze in campo. Quando sei pronto, tocca «Combatti». ¦ These are the forces in the field. When you’re ready, tap “Fight”. ¦ Estas son las fuerzas en combate. Cuando estés listo, toca «Combatir».
+Ora tira il nemico: chi difende risponde sempre al fuoco. ¦ Now the enemy rolls: defenders always return fire. ¦ Ahora tira el enemigo: quien defiende siempre responde al fuego.
+Qui vedi le probabilità prima di decidere. Sono buone: attacca! ¦ Here you see the odds before deciding. They’re good: attack! ¦ Aquí ves las probabilidades antes de decidir. Son buenas: ¡ataca!
+L’ordine è scritto, e il nemico non lo vede. Confermalo. ¦ The order is written, and the enemy can’t see it. Confirm it. ¦ La orden está escrita y el enemigo no la ve. Confírmala.
+Le tue truppe sono pronte. Tocca la Libia, il territorio evidenziato a ovest. ¦ Your troops are ready. Tap Libya, the highlighted territory to the west. ¦ Tus tropas están listas. Toca Libia, el territorio resaltado al oeste.
+Sei Montgomery, in Egitto. Rommel è in Libia, qui accanto. Tocca l’Egitto per scegliere le truppe. ¦ You are Montgomery, in Egypt. Rommel is in Libya, right next door. Tap Egypt to choose your troops. ¦ Eres Montgomery, en Egipto. Rommel está en Libia, aquí al lado. Toca Egipto para elegir las tropas.
+Lezione finita ¦ Lesson complete ¦ Lección terminada
+Hai vinto la tua prima battaglia ¦ You won your first battle ¦ Has ganado tu primera batalla
+Il resto si impara giocando. Tre cose da sapere prima della guerra vera: ¦ The rest you learn by playing. Three things to know before the real war: ¦ El resto se aprende jugando. Tres cosas que debes saber antes de la guerra de verdad:
+A ogni round scrivi più ordini, tutti segreti. Poi le nazioni muovono una dopo l’altra. ¦ Each round you write several orders, all secret. Then the nations move one after another. ¦ En cada ronda escribes varias órdenes, todas secretas. Luego las naciones mueven una tras otra.
+I territori rendono risorse. Le spendi nelle fabbriche per costruire nuove unità. ¦ Territories yield resources. You spend them in factories to build new units. ¦ Los territorios dan recursos. Los gastas en las fábricas para construir nuevas unidades.
+Vince chi controlla abbastanza città. Dal pulsante ≡ vedi sempre a che punto sei. ¦ Whoever controls enough cities wins. The ≡ button always shows where you stand. ¦ Gana quien controla suficientes ciudades. Con el botón ≡ ves siempre cómo vas.
+Ti consigliamo di cominciare dal Fronte orientale: una mappa sola, due nazioni, partita breve. ¦ We suggest starting with the Eastern Front: a single map, two nations, a short game. ¦ Te aconsejamos empezar por el Frente oriental: un solo mapa, dos naciones, partida breve.
+Vai al menu ¦ Go to the menu ¦ Ir al menú
+Prepara il Fronte orientale ¦ Set up the Eastern Front ¦ Preparar el Frente oriental
+# sfida del giorno
+Sfida del giorno ¦ Daily challenge ¦ Desafío del día
+Sfida del giorno n. {0#} ¦ Daily challenge no. {0} ¦ Desafío del día n.º {0}
+Sfida del giorno n. {0#}: {1} ¦ Daily challenge no. {0}: {1} ¦ Desafío del día n.º {0}: {1}
+Sette Fronti, sfida n. {0#}: {1} ¦ Seven Fronts, challenge no. {0}: {1} ¦ Siete Frentes, desafío n.º {0}: {1}
+Sfida n. {0#} riuscita: {1#} punti ¦ Challenge no. {0} completed: {1} points ¦ Desafío n.º {0} superado: {1} puntos
+Sfida n. {0#}: {1#} punti ¦ Challenge no. {0}: {1} points ¦ Desafío n.º {0}: {1} puntos
+Round {0#} di {1#} ¦ Round {0} of {1} ¦ Ronda {0} de {1}
+{0#} giorni di fila ¦ {0} days in a row ¦ {0} días seguidos
+{0#} giorni di fila. ¦ {0} days in a row. ¦ {0} días seguidos.
+{0#} punti ¦ {0} points ¦ {0} puntos
+0 stelle su 3 ¦ 0 stars out of 3 ¦ 0 estrellas de 3
+1 stella su 3 ¦ 1 star out of 3 ¦ 1 estrella de 3
+{0#} stelle su 3 ¦ {0} stars out of 3 ¦ {0} estrellas de 3
+Tieni: {0} ¦ Hold: {0} ¦ Conserva: {0}
+Conquista: {0} ¦ Capture: {0} ¦ Conquista: {0}
+{0#} round, fino a {1#} ordini per nazione. Tutti partono dalla stessa situazione: conta il primo tentativo della giornata. ¦ {0} rounds, up to {1} orders per nation. Everyone starts from the same situation: the first attempt of the day counts. ¦ {0} rondas, hasta {1} órdenes por nación. Todos parten de la misma situación: cuenta el primer intento del día.
+Il tuo risultato di oggi: {0#} punti. Puoi rigiocare per allenarti. ¦ Your result today: {0} points. You can replay for practice. ¦ Tu resultado de hoy: {0} puntos. Puedes volver a jugar para entrenar.
+Allenati ¦ Practise ¦ Entrenar
+Accetta la sfida ¦ Accept the challenge ¦ Aceptar el desafío
+Obiettivo raggiunto ¦ Objective achieved ¦ Objetivo cumplido
+Il nemico resiste ¦ The enemy holds out ¦ El enemigo resiste
+{0} resiste! ¦ {0:bare} holds! ¦ ¡{0:bare} resiste!
+punti su 1000 ¦ points out of 1000 ¦ puntos de 1000
+Nessuna zona contesa ¦ No contested areas ¦ Ninguna zona disputada
+Rapidità ¦ Speed ¦ Rapidez
+Efficienza: {0#} unità nemiche distrutte, {1#} perse ¦ Efficiency: {0} enemy units destroyed, {1} lost ¦ Eficiencia: {0} unidades enemigas destruidas, {1} perdidas
+Domani ti aspetta una nuova situazione. ¦ A new situation awaits you tomorrow. ¦ Mañana te espera una nueva situación.
+Allenamento: vale il primo risultato, {0#} punti. ¦ Practice: the first result stands, {0} points. ¦ Entrenamiento: vale el primer resultado, {0} puntos.
+Condividi il risultato ¦ Share the result ¦ Compartir el resultado
+Risultato copiato: incollalo dove vuoi ¦ Result copied: paste it anywhere ¦ Resultado copiado: pégalo donde quieras
+Riprova ¦ Try again ¦ Reintentar
+Prima pagina ¦ Front page ¦ Portada
+El Alamein ¦ El Alamein ¦ El Alamein
+Egitto, ottobre 1942 ¦ Egypt, October 1942 ¦ Egipto, octubre de 1942
+Rommel ha poco carburante e le linee troppo lunghe. Caccialo dalla Libia prima che riceva rinforzi. ¦ Rommel is low on fuel and his lines are too long. Drive him out of Libya before reinforcements arrive. ¦ Rommel tiene poco combustible y líneas demasiado largas. Échalo de Libia antes de que reciba refuerzos.
+Operazione Urano ¦ Operation Uranus ¦ Operación Urano
+Stalingrado, novembre 1942 ¦ Stalingrad, November 1942 ¦ Stalingrado, noviembre de 1942
+La città è contesa casa per casa. Libera Stalingrado e taglia fuori il nemico riprendendo l’Ucraina. ¦ The city is being fought over house by house. Free Stalingrad and cut off the enemy by retaking Ukraine. ¦ Se lucha por la ciudad casa por casa. Libera Stalingrado y aísla al enemigo recuperando Ucrania.
+Sbarco in Normandia ¦ Normandy landings ¦ Desembarco de Normandía
+Manica, giugno 1944 ¦ English Channel, June 1944 ¦ Canal de la Mancha, junio de 1944
+Le navi sono già davanti alla costa. Comandi americani e inglesi: conquista la Francia e tieni la testa di ponte. ¦ The ships are already off the coast. You command the Americans and the British: capture France and hold the beachhead. ¦ Los barcos ya están frente a la costa. Mandas a estadounidenses e ingleses: conquista Francia y conserva la cabeza de playa.
+Alle porte di Mosca ¦ At the gates of Moscow ¦ A las puertas de Moscú
+Mosca, dicembre 1941 ¦ Moscow, December 1941 ¦ Moscú, diciembre de 1941
+I tedeschi sono a pochi chilometri. Tieni la capitale per tre round, anche a costo di cedere terreno altrove. ¦ The Germans are only kilometres away. Hold the capital for three rounds, even if you must give ground elsewhere. ¦ Los alemanes están a pocos kilómetros. Conserva la capital durante tres rondas, aunque tengas que ceder terreno en otros lugares.
+Midway ¦ Midway ¦ Midway
+Pacifico, giugno 1942 ¦ Pacific, June 1942 ¦ Pacífico, junio de 1942
+I decifratori hanno scoperto il piano nemico. Raggiungi Midway con la flotta e resta padrone di quelle acque. ¦ The codebreakers have uncovered the enemy plan. Reach Midway with the fleet and remain master of those waters. ¦ Los descifradores han descubierto el plan enemigo. Llega a Midway con la flota y quédate dueño de esas aguas.
+Verso Roma ¦ Road to Rome ¦ Hacia Roma
+Tirreno, gennaio 1944 ¦ Tyrrhenian Sea, January 1944 ¦ Mar Tirreno, enero de 1944
+La strada per Roma passa dal mare. Sbarca con americani e inglesi e prendi l’Italia. ¦ The road to Rome runs through the sea. Land with the Americans and the British and take Italy. ¦ El camino a Roma pasa por el mar. Desembarca con estadounidenses e ingleses y toma Italia.
+Changsha ¦ Changsha ¦ Changsha
+Cina, dicembre 1941 ¦ China, December 1941 ¦ China, diciembre de 1941
+Due attacchi sono già falliti, il terzo è alle porte. Tieni la Cina meridionale e Chongqing per tre round. ¦ Two attacks have already failed, the third is at the gates. Hold Southern China and Chongqing for three rounds. ¦ Dos ataques ya han fracasado, el tercero está a las puertas. Conserva el sur de China y Chongqing durante tres rondas.
+Operazione Bagration ¦ Operation Bagration ¦ Operación Bagration
+Bielorussia, giugno 1944 ¦ Belarus, June 1944 ¦ Bielorrusia, junio de 1944
+Il fronte tedesco è sottile e lungo. Sfondalo e arriva in Polonia entro tre round. ¦ The German front is long and thin. Break through and reach Poland within three rounds. ¦ El frente alemán es largo y delgado. Rómpelo y llega a Polonia en tres rondas.
+La strada della Birmania ¦ The Burma Road ¦ La carretera de Birmania
+Imphal, marzo 1944 ¦ Imphal, March 1944 ¦ Imphal, marzo de 1944
+Il nemico sta per attaccare l’India. Fermalo e poi riprendi la Birmania. ¦ The enemy is about to attack India. Stop them, then retake Burma. ¦ El enemigo está a punto de atacar la India. Detenlo y luego recupera Birmania.
+Tempesta d’agosto ¦ August Storm ¦ Tormenta de agosto
+Manciuria, agosto 1945 ¦ Manchuria, August 1945 ¦ Manchuria, agosto de 1945
+Attacco su tutto il fronte: Manciuria e Corea devono cadere entro tre round. ¦ Attack along the whole front: Manchuria and Korea must fall within three rounds. ¦ Ataque en todo el frente: Manchuria y Corea deben caer en tres rondas.
+Ritorno nelle Filippine ¦ Return to the Philippines ¦ Regreso a Filipinas
+Leyte, ottobre 1944 ¦ Leyte, October 1944 ¦ Leyte, octubre de 1944
+La flotta giapponese gioca tutto. Vinci la battaglia sul mare, poi porta a terra le truppe. ¦ The Japanese fleet is staking everything. Win the battle at sea, then bring the troops ashore. ¦ La flota japonesa se lo juega todo. Gana la batalla en el mar y luego lleva las tropas a tierra.
+Gazala ¦ Gazala ¦ Gazala
+Libia, maggio 1942 ¦ Libya, May 1942 ¦ Libia, mayo de 1942
+Questa volta comandi Rommel e Messe. Sfonda verso l’Egitto prima che gli inglesi si riorganizzino. ¦ This time you command Rommel and Messe. Break through to Egypt before the British regroup. ¦ Esta vez mandas a Rommel y a Messe. Ábrete paso hacia Egipto antes de que los ingleses se reorganicen.
+Guadalcanal ¦ Guadalcanal ¦ Guadalcanal
+Isole Salomone, agosto 1942 ¦ Solomon Islands, August 1942 ¦ Islas Salomón, agosto de 1942
+Una pista d’atterraggio nella giungla vale una flotta. Prendi le isole e difendi il mare intorno. ¦ An airstrip in the jungle is worth a fleet. Take the islands and defend the surrounding sea. ¦ Una pista de aterrizaje en la jungla vale una flota. Toma las islas y defiende el mar que las rodea.
+Berlino ¦ Berlin ¦ Berlín
+Oder, aprile 1945 ¦ Oder, April 1945 ¦ Óder, abril de 1945
+L’ultima battaglia in Europa. La capitale è una fortezza: colpiscila insieme, da tutte le direzioni. ¦ The last battle in Europe. The capital is a fortress: strike it together, from every direction. ¦ La última batalla en Europa. La capital es una fortaleza: golpéala a la vez, desde todas las direcciones.
+Attraverso le Ardenne ¦ Through the Ardennes ¦ A través de las Ardenas
+Mosa, maggio 1940 ¦ Meuse, May 1940 ¦ Mosa, mayo de 1940
+Nessuno si aspetta i carri nella foresta. Occupa la Francia in tre round. ¦ Nobody expects tanks in the forest. Occupy France in three rounds. ¦ Nadie espera carros en el bosque. Ocupa Francia en tres rondas.
+# prima pagina da condividere
+Crea la prima pagina da condividere ¦ Create a front page to share ¦ Crear la portada para compartir
+La tua prima pagina ¦ Your front page ¦ Tu portada
+Vado in stampa… ¦ Going to press… ¦ Imprimiendo…
+Questo dispositivo non riesce a creare l’immagine. ¦ This device can’t create the image. ¦ Este dispositivo no puede crear la imagen.
+Prima pagina della tua guerra ¦ Front page of your war ¦ Portada de tu guerra
+Per salvarla puoi anche tenere premuto sull’immagine. ¦ To save it you can also press and hold the image. ¦ Para guardarla también puedes mantener pulsada la imagen.
+Scarica ¦ Download ¦ Descargar
+Condivisione non riuscita: tieni premuto sull’immagine ¦ Sharing failed: press and hold the image ¦ No se pudo compartir: mantén pulsada la imagen
+Edizione straordinaria ¦ Special edition ¦ Edición extraordinaria
+La mappa a fine guerra ¦ The map at war’s end ¦ El mapa al final de la guerra
+Il comandante ¦ The commander ¦ El comandante
+vincitore ¦ victorious ¦ vencedor
+sconfitto ¦ defeated ¦ derrotado
+Battaglia decisiva: {0}, round {1#} ¦ Decisive battle: {0}, round {1} ¦ Batalla decisiva: {0}, ronda {1}
+Vittoria: {0}, dopo {1#} round ¦ Victory: {0}, after {1} rounds ¦ Victoria: {0}, tras {1} rondas
+{0*} prende {1} ¦ {0} takes {1} ¦ {0} toma {1}
+Ogni comandante ha un’abilità, un modo di giocare e le sue battute. ¦ Every commander has an ability, a style of play and lines of their own. ¦ Cada comandante tiene una habilidad, una forma de jugar y sus propias frases.
+Tregue private tra nemici. Romperle conviene, ma ha un prezzo. ¦ Private truces between enemies. Breaking them pays, but at a price. ¦ Treguas privadas entre enemigos. Romperlas conviene, pero tiene un precio.
+5 min ¦ 5 min ¦ 5 min
+Menu ¦ Menu ¦ Menú
