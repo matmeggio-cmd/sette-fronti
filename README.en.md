@@ -47,7 +47,7 @@ There is also a **daily challenge**: one short battle, the same for everyone, wi
 
 ## With friends
 
-<img src="docs/immagini/tv-en.jpg" align="right" width="34%" alt="The TV shows the shared map, the phone shows secret orders">
+<img src="docs/immagini/tv-en.jpg" align="right" width="22%" alt="The TV shows the shared map, the phone shows secret orders">
 
 Everyone plays on their own phone, and a computer connected to the TV can show the board to all. No accounts needed.
 

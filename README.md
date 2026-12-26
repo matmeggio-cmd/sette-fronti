@@ -47,7 +47,7 @@ C'è anche la **sfida del giorno**: una battaglia breve, la stessa per tutti, co
 
 ## Con gli amici
 
-<img src="docs/immagini/tv-it.jpg" align="right" width="34%" alt="La TV mostra la mappa comune, il telefono gli ordini segreti">
+<img src="docs/immagini/tv-it.jpg" align="right" width="22%" alt="La TV mostra la mappa comune, il telefono gli ordini segreti">
 
 Ognuno gioca dal proprio telefono, e un computer collegato alla TV può mostrare a tutti il tabellone. Non servono account.
 
