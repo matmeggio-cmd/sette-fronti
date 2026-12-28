@@ -256,6 +256,10 @@ const applyStances=(b,q)=>{const left=JSON.parse(JSON.stringify(b.st[q]));for(co
 const row=(b,x)=>(b.sea?ST.S:ST.L)[x.t][x.s];
 export const dice=(b,q,st)=>{let n=0;for(const x of b.B[q])if(!x.dead&&!x.esc)n+=val(b,x,st);if(st!=='air'&&b.sea&&b.port[q]&&b.B[q].some(x=>U[x.t].k==='N'&&!x.dead))n+=2;if(st!=='air'&&b.bon&&n)n+=b.bon[q];return Math.max(0,Math.min(30,n))};
 const teched=(b,x)=>(b.tech?.[x.n]||[]).some(t=>TECH[t][2].includes(x.t));
+// valori mostrati quando si compra, gli stessi usati in battaglia: attacco, difesa, contraerea (solo dadi colorati), regioni a round
+export function valori(g,n,t){const p=(g.tech?.[n]||[]).some(x=>TECH[x][2].includes(t))?1:0,k=U[t].k,m=k==='A'?2+(t==='b29'?1:0)+Z.serbatoi(n):k==='N'?2:t==='bun'?0:has(g,'units')&&['arm','mec','par'].includes(t)?2:1;
+  if(g.cfg.combat!=='dcol')return{a:U[t].a+p,d:U[t].d+p,m};
+  const s=Object.values(ST[k==='N'?'S':'L'][t]),z=j=>Math.max(...s.map(x=>x[j])),v=j=>z(j)&&z(j)+p;return{a:v(2),d:z(3),c:v(1),m}}
 const val=(b,x,st)=>{const v=row(b,x)[st==='air'?1:2];return v&&teched(b,x)?v+1:v};
 export const preview=(b,q,st)=>{applyStances(b,q);return dice(b,q,st)};
 const nt=(b,q)=>new Set(b.B[q].filter(x=>U[x.t].k!=='A'&&!x.dead).map(x=>x.t)).size;
