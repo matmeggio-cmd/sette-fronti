@@ -19,6 +19,11 @@ def inv(x,y):
     for a,b,r,m in LENTI[::-1]:
         t=np.linspace(0,1,2001);d=np.hypot(x-a,y-b);n=np.where(d<r,np.interp(np.minimum(d/r,1),g(t,m),t)*r,d);k=np.where(d>1e-6,n/np.maximum(d,1e-6),1/m);x,y=a+(x-a)*k,b+(y-b)*k
     return x/KX+LO,LA-y/KY
+def dens(l,st):
+    o=[l[0]]
+    for a,b in zip(l,l[1:]):
+        k=max(1,int(math.hypot(b[0]-a[0],b[1]-a[1])/st));o+=[(a[0]+(b[0]-a[0])*q/k,a[1]+(b[1]-a[1])*q/k) for q in range(1,k+1)]
+    return o
 # quote
 n=2**Z;yy,xx=np.mgrid[0:H,0:W].astype(np.float64);lon,lat=inv(xx,yy);px=(lon+180)/360*n;py=(1-np.arcsinh(np.tan(np.radians(lat)))/math.pi)/2*n
 X0,X1,Y0,Y1=int(px.min()),int(px.max()),int(py.min()),int(py.max());M=np.zeros(((Y1-Y0+1)*256,(X1-X0+1)*256),np.float32)
@@ -53,6 +58,16 @@ if C.get('costa'):
             for b in range(int(v.min()),int(v.max())+1):
                 e=np.asarray(Image.open(f"{DEM}/{q['zoom']}-{a}_{b}.png").convert('RGB')).astype(np.float32);e=e[...,0]*256+e[...,1]+e[...,2]/256-32768;w=(u.astype(int)==a)&(v.astype(int)==b);o[w]=nd.map_coordinates(e,[(v[w]-b)*256,(u[w]-a)*256],order=1,mode='nearest')
         MARE&=~m;E[m]=np.maximum(o,1)*q.get('alt',1)
+# costa lunga e senza isole: la terraferma di Natural Earth (dove le quote scendono sotto il mare anche nell'interno)
+if C.get('costa_ne'):
+    from PIL import ImageDraw
+    m=Image.new('1',(W,H));d=ImageDraw.Draw(m)
+    for ft in json.load(open(f'{GEO}/ne_10m_land.json'))['features']:
+        G=ft['geometry']
+        for p in([G['coordinates']] if G['type']=='Polygon' else G['coordinates']):
+            q=[tuple(c[:2]) for c in p[0]]
+            if min(o for o,_ in q)<LO+W/KX and max(o for o,_ in q)>LO and min(l for _,l in q)<LA and max(l for _,l in q)>LA-H/KY:d.polygon([P(*c) for c in dens(q,.01)],fill=1)
+    MARE=nd.gaussian_filter((~np.array(m)).astype(np.float32),C['costa_ne'])>.5
 E[MARE]=0
 # fiumi: da Natural Earth per nome, oppure a mano e portati sul fondovalle
 NE={}
@@ -78,11 +93,6 @@ def valle(a,b):
 def liscio(l,k=2):
     for _ in range(k):l=[l[0]]+[q for a,b in zip(l,l[1:]) for q in((a[0]*.75+b[0]*.25,a[1]*.75+b[1]*.25),(a[0]*.25+b[0]*.75,a[1]*.25+b[1]*.75))]+[l[-1]]
     return l
-def dens(l,st):
-    o=[l[0]]
-    for a,b in zip(l,l[1:]):
-        k=max(1,int(math.hypot(b[0]-a[0],b[1]-a[1])/st));o+=[(a[0]+(b[0]-a[0])*q/k,a[1]+(b[1]-a[1])*q/k) for q in range(1,k+1)]
-    return o
 dentro=lambda p:-60<p[0]<W+60 and -60<p[1]<H+60
 FI=[];costo=np.ones((H,W),np.float32)
 for f in C['fiumi']:
@@ -114,16 +124,25 @@ for i,k in enumerate(nomi):
     for q in C['zone'][k]:
         x,y=P(*q[:2]);x,y=int(x),int(y);x=min(W-1,max(0,x));y=min(H-1,max(0,y));d=-(q[2] if len(q)>2 else 0)
         dist[y,x]=d;lab[y,x]=i;Q.append((d,y,x,i))
+def poligono(l):
+    from PIL import ImageDraw
+    m=Image.new('1',(W,H));ImageDraw.Draw(m).polygon([tuple(p) for p in l],fill=1);return np.asarray(m)
+# depressione: tutto il fondo sotto una certa quota, piu' cio' che sta oltre, in un contorno dato, e' di una zona sola
+CHIUSO=MARE;DEP=None
+if 'depressione' in C:
+    q=C['depressione'];DEP=nomi.index(q['zona']);m=(nd.gaussian_filter(E,3)<q['quota'])&~MARE&(yy>q['da']);L,k=nd.label(m);m=L==1+int(np.argmax(nd.sum(m,L,range(1,k+1))));m=nd.binary_closing(m,iterations=6)|poligono(q['oltre'])
+    dist[m]=1e18;lab[m]=-1;Q=[v for v in Q if v[3]!=DEP];CHIUSO=MARE|m
 heapq.heapify(Q);cost[MARE]=1e9;cl=cost.tolist()
 while Q:
     d,y,x,i=heapq.heappop(Q)
     if d>dist[y,x]:continue
     for a,b,k in((1,0,1),(-1,0,1),(0,1,1),(0,-1,1),(1,1,1.414),(1,-1,1.414),(-1,1,1.414),(-1,-1,1.414)):
         v,u=y+a,x+b
-        if 0<=v<H and 0<=u<W and not MARE[v,u]:
+        if 0<=v<H and 0<=u<W and not CHIUSO[v,u]:
             e=d+k*cl[v][u]
             if e<dist[v,u]-1e-9:dist[v,u]=e;lab[v,u]=i;heapq.heappush(Q,(e,v,u,i))
 lab[lab<0]=-1
+if DEP is not None:lab[(lab<0)&~MARE]=DEP
 # niente isolotti: ogni zona e' il suo pezzo piu' grande, il resto va ai vicini
 for _ in range(2):
     buchi=np.zeros((H,W),bool)

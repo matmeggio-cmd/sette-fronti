@@ -36,6 +36,10 @@ export const NAZ={
   PAU:{n:'Austria-Ungheria',a:'l’',c:'#b98a8a',th:8,cap:'dtri',el:'cap',ag:'austro-ungarica',no:'bb cv mar bmb ss arm htk tac par',mx:{inf:6,art:3,ftr:.5,mec:.5,bun:.3,dd:.1}},
   PIT:{n:'Italia',a:'l’',c:'#5a9a76',th:9,cap:'dpad',el:'USA',ag:'italiana',no:'bb cv dd cr mar bmb ss arm htk tac par',asciutta:1,mx:{inf:6,art:3,ftr:.6,mec:.4,bun:1}},
   PTE:{n:'Terza Armata',a:'la',c:'#5d8bab',th:8,cap:'dven',el:'USA',ag:'italiana',no:'bb cv mar bmb ss arm htk tac par',mx:{inf:6,art:3,ftr:.5,mec:.5,bun:1,cr:.1}},
+  HGE:{n:'Germania',a:'la',c:'#66707f',th:9,cap:'omat',el:'GER',ag:'tedesca',no:'bb cv cr dd mar bmb ss',asciutta:1,mx:{inf:3,art:2.5,arm:3,ftr:.8,mec:1.4,bun:.5,htk:.2,tac:.6}},
+  HIT:{n:'Italia',a:'l’',c:'#8f8a4a',th:7,cap:'ofuk',el:'ITA',ag:'italiana',no:'bb cv cr dd mar bmb ss htk',asciutta:1,mx:{inf:5,art:2,arm:1.2,ftr:.5,par:.6,mec:.6,bun:.6}},
+  HUK:{n:'Inghilterra',a:'l’',c:'#c9925a',th:8,cap:'oale',el:'UK',ag:'inglese',no:'bb cv cr dd mar ss htk',asciutta:1,mx:{inf:4,art:3,arm:3,ftr:1,mec:.8,tac:.6,bmb:.3}},
+  HAN:{n:'Australia e Nuova Zelanda',a:'l’',c:'#a8553f',th:8,cap:'oami',el:'UK',ag:'australiana',no:'bb cv cr dd mar ss htk bmb',asciutta:1,mx:{inf:6,art:3,arm:1,ftr:.4,mec:1.2}},
   SGE:{n:'Germania',a:'la',c:'#66707f',th:9,cap:'jmor',el:'GER',ag:'tedesca',no:'bb cv cr dd mar bmb ss',asciutta:1,mx:{inf:4,art:2.5,arm:2.2,ftr:.8,mec:.9,bun:.8,htk:.3,tac:.4}},
   SRO:{n:'Romania',a:'la',c:'#c3a548',th:5,cap:'jcer',el:'cap',ag:'romena',no:'bb cv cr dd mar bmb ss htk',asciutta:1,mx:{inf:6,art:2,arm:.6,ftr:.3,bun:.6}},
   SVA:{n:'Fronte del Don',a:'il',c:'#a8443b',th:8,cap:'jfro',el:'GER',ag:'sovietica',no:'bb cv cr dd mar ss htk',asciutta:1,mx:{inf:6,art:3,arm:3,ftr:.8,mec:.8,tac:.5}},
@@ -44,7 +48,7 @@ export const NAZ={
 export const ARTI={la:'wgeo dvas lgia tchm kjeo gren gbay gals gpru gsle gboe ggal gist gtra gsir gmes gpic gbre gsco gbie gfin gser gsar glib gdan gsve gsvi gspa grou gbul ggre fgro fgbr ffra fbdr fddr fpol fcec frob fjug fgre fspa fnor fsve ffin ftur fsib fyak fkam fman fmon fnko fsko fsia fbir flib','l’':'wasc wpeb wwed lbol tsud gbud gana garm galg girl gegi gola fala farc fisl faus fita fucr fkaz find fira fara fegi',il:'dcad vbac vtay vmek cstu gtir gcau gdon fcau kkyu kjil gbel gven fcan fcao fcau fsic fgia fvnn fpak fmeo fmag',gli:'vkon fwas fsou fcal fura',i:'ccon jsar',le:'fmid ffil jfab',lo:'fxin'};
 export const NEL='wasc wpeb wwed gtir gcau gdon fcau vtay vmek vbac cstu lbol tsud lgia farc'.split(' '); // «nel Delta del Mekong», non «in Delta»
 // come si chiamano le unità in ogni teatro: [nome, singolare, plurale, suggerimento, figura]
-export const VESTI={ww:{},no:{},st:{},
+export const VESTI={ww:{},no:{},st:{},al:{},
   vn:{par:['Aviotruppe in elicottero','squadra in elicottero','squadre in elicottero','volano fino a 2 regioni di distanza e attaccano con 1 dado in più','eli'],mec:['Truppe su M113','reparto su M113','reparti su M113','percorrono 2 territori, se il primo è amico','m113'],tac:['Elicotteri d’attacco','elicottero d’attacco','elicotteri d’attacco','i più efficaci contro terra e navi','cobra'],ftr:['Caccia a reazione','caccia a reazione','caccia a reazione','','jet'],cf:['Jet imbarcati','jet imbarcato','jet imbarcati','','jet'],bmb:['Bombardieri strategici','bombardiere strategico','bombardieri strategici','','b52'],arm:['Carri armati','carro armato','carri armati','','carro'],bun:['Gallerie','galleria','gallerie','non si muovono, ma sono molto forti in difesa','bun']},
   kr:{ftr:['Caccia a reazione','caccia a reazione','caccia a reazione','','jet'],cf:['Jet imbarcati','jet imbarcato','jet imbarcati','','jet'],bmb:['Superfortezze','Superfortezza','Superfortezze','','bmb'],tac:['Cacciabombardieri','cacciabombardiere','cacciabombardieri','i più efficaci contro terra e navi','tac']},
   gg:{mec:['Cavalleria','squadrone di cavalleria','squadroni di cavalleria','percorre 2 territori, se il primo è amico','cav'],ftr:['Biplani','biplano','biplani','','bip'],bmb:['Dirigibili','dirigibile','dirigibili','','zep'],arm:['Carri d’assalto','carro d’assalto','carri d’assalto','arrivano dal round 4 e superano le trincee','mk4'],bun:['Fortini','fortino','fortini','non si muovono, ma sono molto forti in difesa','bun'],dd:['Torpediniere','torpediniera','torpediniere','impediscono ai sommergibili di immergersi','dd']},
@@ -76,6 +80,9 @@ export const TEATRI={
   cp:{n:'Caporetto e il Piave',ord:['PGE','PAU','PIT','PTE'],via:['nuc','alc','pat'],on:['units'],no:['htk','arm','tac','bmb','mar','par','cv','ss','bb'],inv:null,res:'AX',col:['#3a6468','#223f44'],terra:'#8b8a72',
     ev:{inverno:null,tempesta:null,nebbia:W('Nebbia nelle valli','Gli aerei possono muoversi di una sola regione.'),oro:W('Treni dalle retrovie','Ogni nazione riceve 2 petrolio.'),partigiani:W('Strade intasate','Le ferrovie di un territorio degli Imperi centrali sono fuori uso per questo round.'),fervore:W('Lettere dal fronte','La nazione più provata riceve 2 medaglie.'),sciopero:W('Tessera del pane','Ogni nazione perde 1 provvista.')},
     tech:{jet:W('Mitragliatrice sincronizzata','+1 dado ai biplani'),sub:null,hvb:null,pan:null,raz:W('Fuoco di sbarramento','+1 dado all’artiglieria'),ind:W('Economia di guerra','1 unità in più per ogni fabbrica'),syn:W('Carbone razionato','+2 petrolio a round')}},
+  al:{n:'El Alamein',ord:['HGE','HIT','HUK','HAN'],via:['nuc','alc','pat'],on:['units'],no:['ss'],inv:null,res:'AX',col:['#3a6468','#223f44'],terra:'#a58f62',
+    ev:{inverno:null,tempesta:null,nebbia:W('Tempesta di sabbia','Gli aerei possono muoversi di una sola regione.'),oro:W('Cisterne arrivate','Ogni nazione riceve 2 petrolio.'),partigiani:null},
+    tech:{sub:null}},
   st:{n:'Stalingrado',ord:['SGE','SRO','SVA','SST'],via:['nuc','alc','pat'],on:['units'],no:['ss'],inv:{who:['SVA','SST'],foto:'jcen'},res:'AX',col:['#3a6468','#223f44'],terra:'#8b8a72',
     ev:{inverno:W('Gelo sulla steppa','In ogni battaglia l’Asse lancia 3 dadi in meno.'),tempesta:null,nebbia:W('Bufera di neve','Gli aerei possono muoversi di una sola regione.'),oro:W('Treni di carburante','Ogni nazione riceve 2 petrolio.'),partigiani:W('Partigiani sulle ferrovie','Le ferrovie di un territorio dell’Asse sono fuori uso per questo round.')},
     tech:{sub:null}}};
@@ -114,6 +121,7 @@ export const DOTI={
   PAU:[v('Trincee del Carso: +2 dadi quando difende Trieste, Aidussina o Idria.','def',{r:['dtri','dais','didr'],d:2})],
   PIT:[v('Cannoni sulle cime: +2 dadi quando difende Monte Grappa o Montello.','def',{r:['dgra','dmtb'],d:2})],
   PTE:[v('Marinai dell’Arsenale: nei round pari, 1 fanteria gratuita a Venezia.','inf',{r:'dven',m:1})],
+  HGE:[v('Cannoni da 88: +2 dadi quando difende con almeno 2 artiglierie.','def',{d:2})],HIT:[v('Folgore: +2 dadi quando difende.','def',{r:['okal','oqtr','otaq'],d:2})],HUK:[v('Mille cannoni: +2 dadi quando attacca con almeno 3 artiglierie.','atk',{u:'art',m:3,d:2})],HAN:[v('Di notte: +2 dadi quando attacca con almeno 3 fanterie.','atk',{u:'inf',m:3,d:2})],
   SGE:[v('Casa per casa: +2 dadi quando difende Stalingrado o le Fabbriche.','def',{r:['jcen','jfab'],d:2})],
   SRO:[v('Trincee sul Don: +2 dadi quando difende Bokovskaja, Černyševskaja o Perelazovskij.','def',{r:['jbok','jcer','jper'],d:2})],
   SVA:[v('Pugno corazzato: +2 dadi quando attacca con almeno 3 corazzati.','atk',{u:'arm',m:3,d:2})],

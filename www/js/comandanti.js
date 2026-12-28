@@ -32,6 +32,7 @@ export const CHI={
   PAU:['Svetozar Boroević','Feldmaresciallo','Tenne la linea dell’Isonzo per undici battaglie. Nato in Croazia da famiglia serba, fu uno dei migliori generali di difesa dell’Impero.'],
   PIT:['Armando Diaz','Generale','Prese il comando l’8 novembre 1917, con l’esercito in ritirata. Fermò il nemico sul Piave e sul Grappa, e curò il vitto e il riposo dei soldati.'],
   PTE:['Emanuele Filiberto d’Aosta','Tenente generale','Cugino del re, comandava la Terza Armata sul Carso. La riportò in ordine fino al Piave e difese l’ultimo tratto del fiume, fino al mare.'],
+  HGE:['Erwin Rommel','Feldmaresciallo',''],HIT:['Enrico Frattini','Generale',''],HUK:['Bernard Montgomery','Generale',''],HAN:['Bernard Freyberg','Generale',''],
   SGE:['Friedrich Paulus','Generale','Comandava la Sesta Armata, chiusa nella sacca di Stalingrado. Si arrese il 31 gennaio 1943, il giorno dopo la nomina a feldmaresciallo.'],
   SRO:['Petre Dumitrescu','Generale','Comandava la Terza Armata romena sul Don. Chiese più volte cannoni contro i carri, ma ne arrivarono pochi. Il 19 novembre 1942 l’attacco sovietico colpì proprio lì.'],
   SVA:['Konstantin Rokossovskij','Generale','Comandava il Fronte del Don, che chiuse e poi sconfisse la sacca di Stalingrado. Prima della guerra era stato in carcere per quasi tre anni, durante le purghe.'],
