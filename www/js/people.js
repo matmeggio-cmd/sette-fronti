@@ -49,6 +49,8 @@ const F={
     +p('M34 76L50 90L40 99L27 83Z','#7f7c52')+p('M66 76L50 90L60 99L73 83Z','#625f3a')+p('M42 79L50 88L58 79L55 77L50 81L45 77Z','#c9bd8d')+p('M47.400 86L50 83.500L52.600 86L53 100H47Z','#4b4a30')+[0,1,2,3,4].map(k=>star(14+4.6*Math.cos(k*1.2566-1.57),92+4.6*Math.sin(k*1.2566-1.57),2.5,'#fff')).join('')+rib(66,90,['#b3261b','#fff','#2c5fa8','#e5c25a','#2f8a4a','#b3261b'])};
 Object.assign(F,ritratti({p,l,o,star,bust,rib,cap}));
 const ray=Array.from({length:12},(_,k)=>{const a=k*Math.PI/6,b=a+Math.PI/12,q=(z)=>`${(50+110*Math.cos(z)).toFixed(0)} ${(58+110*Math.sin(z)).toFixed(0)}`;return`M50 58L${q(a)}L${q(b)}Z`}).join('');
+// solo la figura, senza lo sfondo a raggi
+export const busto=n=>`<svg viewBox="0 0 100 100">${F[n]}</svg>`;
 export const portrait=n=>`<rect width="100" height="100" fill="${NAT[n].c}"/>${p(ray,'#fff3')}${p('M0 0H100V100H0Z','#0000001c')}<g stroke="#17201f" stroke-width="0">${F[n]}</g>`;
 if(globalThis.document){const d=document.createElement('div');d.innerHTML=`<svg width="0" height="0" style="position:absolute" aria-hidden="true">${Object.keys(F).map(n=>`<symbol id="fc-${n}" viewBox="0 0 100 100">${portrait(n)}</symbol>`).join('')}</svg>`;document.body.prepend(d.firstChild)}
 export const face=(n,c='')=>F[n]?`<svg class="face ${c}" viewBox="14 5 72 72" aria-hidden="true"><use href="#fc-${n}" width="100" height="100"/></svg>`:'';

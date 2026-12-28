@@ -112,3 +112,9 @@ export const durata=(scen,v)=>DU[v==='sera'?5:v==='cap'&&!SCEN[scen].max?6:{'194
 export const mods4=(id,m={})=>{const t=TEATRI[SCEN[id]?.th||'ww'],o={...m};for(const k of t.via||[])delete o[k];for(const k of t.on||[])o[k]=1;return o};
 export const has=(g,m)=>!!g.cfg.mods?.[m];
 export const inPlay=(g,i)=>{if(g.reg&&!(i in g.reg))return false;const p=SCEN[g.cfg.scen]?.play;return !p||p.includes(i)};
+// le epoche del menu: ogni scenario sta in una sola, in ordine di data. v: due comandanti rivali, m: mappa di sfondo
+export const EPOCHE={
+  gg:{n:'Grande Guerra',y:'1914–1918',d:'Trincee, gas e cavalleria.',c:'#7a5a3a',v:['WGE','WFR'],m:'1914',s:['1914']},
+  ww:{n:'Seconda guerra mondiale',y:'1939–1945',d:'Dalla Polonia alle isole del Pacifico.',c:'#9c3226',v:['GER','UK'],m:'1942',s:['1939','east','1942','pac','1943','normandia']},
+  gf:{n:'Guerra fredda',y:'1946–1975',d:'Corea, Cuba, Vietnam. E l’allarme atomico.',c:'#2c6b8a',v:['CSU','CUS'],m:'fredda',s:['1946','corea','fredda','viet']}};
+export const epoca=k=>Object.keys(EPOCHE).find(e=>EPOCHE[e].s.includes(k));

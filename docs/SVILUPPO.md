@@ -310,6 +310,7 @@ Ogni guerra ha mappa, nazioni, comandanti, insegne, unità, eventi, scoperte, ob
 
 - `tools/teatri/*.mjs`: definizione delle mappe (dati geografici Natural Earth, pubblico dominio; per la Normandia vedi sotto). `npm run mappe` le rigenera, poi `node tools/rails.mjs vn|kr|gg|gf` ricalcola le ferrovie.
 - `www/js/teatri.js`: nazioni, nomi delle unità, eventi, scoperte e vantaggi. `guerre.js`: scenari e obiettivi. `regole.js`: trincee, sentiero di Ho Chi Minh, volontari cinesi, allarme atomico. `comandanti.js`: comandanti e ritratti. `vesti.js`: figure e icone d'epoca.
+- `EPOCHE` in `www/js/modes.js`: le epoche del menu (Gioca, epoca, mappa, preparazione). Uno scenario nuovo va aggiunto a una sola epoca, in ordine di data: una prova lo controlla. L'inquadratura della miniatura sta in `QU` in `www/js/casa.js`. Chi arriva da «Comandanti», dalla lezione o alla prima partita va dritto alla preparazione.
 - `setScenario(id)` cambia teatro: gli elenchi `IDS`, `ORDER`, `VC` di `data.js` valgono sempre per la mappa in uso.
 - Prove: `test/teatri.test.mjs` (dati e regole) e `node test/teatri.mjs [cartella] [lingua]` (nel browser, tabellone compreso).
 - Note storiche dei comandanti reali; battute e abilità inventate.

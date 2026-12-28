@@ -116,3 +116,12 @@ Fuoco dal mare ¦ Fire from the sea ¦ Fuego desde el mar
 colonne corazzate ¦ armoured columns ¦ columnas blindadas
 Colonne corazzate ¦ Armoured columns ¦ Columnas blindadas
 : +2 dadi quando attacca con almeno 3 corazzati. ¦ : +2 dice when attacking with at least 3 tanks. ¦ : +2 dados al atacar con al menos 3 blindados.
+Scegli epoca, mappa e nazione ¦ Choose era, map and nation ¦ Elige época, mapa y nación
+Scegli l’epoca ¦ Choose the era ¦ Elige la época
+Trincee, gas e cavalleria. ¦ Trenches, gas and cavalry. ¦ Trincheras, gas y caballería.
+Dalla Polonia alle isole del Pacifico. ¦ From Poland to the Pacific islands. ¦ De Polonia a las islas del Pacífico.
+Corea, Cuba, Vietnam. E l’allarme atomico. ¦ Korea, Cuba, Vietnam. And the nuclear alert. ¦ Corea, Cuba, Vietnam. Y la alarma nuclear.
+1 mappa ¦ 1 map ¦ 1 mapa
+{0#} mappe ¦ {0} maps ¦ {0} mapas
+{0}, {1#} nazioni ¦ {0}, {1} nations ¦ {0}, {1} naciones
+Cambia ¦ Change ¦ Cambiar

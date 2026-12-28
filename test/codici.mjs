@@ -1,4 +1,5 @@
 // I due codici tra dispositivi diversi: un PC ospita, un Android entra dal link, un iPhone inquadra i QR (fotocamera simulata), un tablet incolla.
+import {mappa} from './avvio.mjs';
 // Uso: node test/codici.mjs [cartella] [lingua]
 import {createRequire} from 'node:module';import {createServer} from 'node:http';import {readFile} from 'node:fs/promises';
 const {chromium,devices}=createRequire(import.meta.url)('playwright'),root=new URL('../www/',import.meta.url).pathname,mt={html:'text/html',js:'text/javascript',css:'text/css'},D=process.argv[2],LG=process.argv[3]||'it-IT';
@@ -16,7 +17,7 @@ const collegati=(H,k)=>H.waitForFunction(k=>SF.hub.peers.filter(p=>p.l).length==
 const qr=(p,id)=>p.waitForSelector(`#${id} svg`,{state:'attached'}).then(()=>p.evaluate(id=>document.querySelector('#'+id).innerHTML.replace('<svg','<svg xmlns="http://www.w3.org/2000/svg" width="420" height="420"'),id));
 try{
   // PC con il mouse
-  const H=await apri('pc',{viewport:{width:1280,height:800}});await H.waitForSelector('[data-a=insieme]');await H.waitForTimeout(500);await H.click('[data-a=insieme]');await H.click('[data-a=host]');await H.waitForSelector('#full [data-a=host]');await H.waitForTimeout(400);await H.click('#full [data-a=host]');await H.waitForSelector('#dlg #nome');await nome(H,'Marta');
+  const H=await apri('pc',{viewport:{width:1280,height:800}});await H.waitForSelector('[data-a=insieme]');await H.waitForTimeout(500);await H.click('[data-a=insieme]');await H.click('[data-a=host]');await mappa(H);await H.waitForSelector('#full [data-a=host]');await H.waitForTimeout(400);await H.click('#full [data-a=host]');await H.waitForSelector('#dlg #nome');await nome(H,'Marta');
   // 1. Android, mai aperto prima: tocca il link
   await c(H,'inv');await H.waitForSelector('#cin');await qr(H,'qin');const link=await H.inputValue('#cin');ok(link.startsWith(U+'#SFI'),'il link non apre il gioco: '+link.slice(0,40));await giusto(H,'invito pc');await shot(H,'pc-invito');
   const A=await apri('android',devices['Pixel 7'],link,true);await A.waitForSelector('#cinv',{state:'attached'});ok(!await A.evaluate(()=>location.hash),'il codice resta nell’indirizzo');await nome(A,'Luca');await shot(A,'android-dal-link');await giusto(A,'link');await c(A,'code');await A.waitForSelector('#crep');await qr(A,'qrep');await giusto(A,'risposta');await shot(A,'android-risposta');
