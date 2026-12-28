@@ -1,4 +1,4 @@
-// Carte nazionali degli altri teatri: Grande Guerra, Corea, Vietnam, Guerra fredda, Normandia, Stalingrado. Sei carte per nazione, coerenti con lo scenario.
+// Carte nazionali degli altri teatri: Grande Guerra, Corea, Vietnam, Guerra fredda, Normandia, Caporetto, Stalingrado. Sei carte per nazione, coerenti con lo scenario.
 // Gli effetti comuni arrivano da carte.js (K); fx = effetto speciale già previsto dal motore; ia = come l'IA valuta la carta.
 import {freddo,SENT} from './regole.js';
 export default K=>{const {R,U,E,S,num,terra,mine,miei,costa,nemico,occupati,binari,dai,arriva,esposti,amico,rg,land,taglio,fiacca,calma,distendi,spedisci,affonda,colpisci,fabbrica,trappola}=K;
@@ -198,6 +198,35 @@ P('OUS',{
   autocolonna:{t:'Camion giorno e notte',d:'Fino a 3 fanterie passano subito da Portland a un altro tuo territorio.',...spedisci('zpld',(g,n,i)=>mine(g,n,i))},
   codice:{t:'Messaggi in codice',d:'Scegli un territorio nemico: '+DA.ferma,...sab(()=>1)},
   grilli:{t:'Grilli di latta',d:'+3 dadi quando attacchi con almeno 1 reparto di paracadutisti.',...att(3,con(1,'par'))}});
+// ---------- Caporetto e il Piave ----------
+P('PGE',{
+  conca:{t:'Gas nella conca',d:'Scegli un territorio nemico confinante con il tuo: '+DA.mira,...mira((g,n,i)=>R[i].adj.some(j=>mine(g,n,j)))},
+  fondovalle:{t:'Per il fondovalle',d:DA.pochi,...att(3,pochi)},
+  cresta:{t:'Di cresta in cresta',d:'+4 dadi quando attacchi Caporetto, Cividale, Gemona o Monte Grappa.',...att(4,qui(['dcap','dciv','dgem','dgra']))},
+  bocche:{t:'Mille bocche da fuoco',d:DA.art3,...att(3,con(3,'art'))},
+  zaini:{t:'Zaini leggeri',d:'+3 dadi quando attacchi con almeno 4 fanterie.',...att(3,con(4,'inf'))},
+  magazzini:{t:'I magazzini abbandonati',d:'Ricevi subito 2 petrolio, 1 ferro e 2 provviste.',...dono([2,1,2])}});
+P('PAU',{
+  doline:{t:'Doline e caverne',d:'+4 dadi quando difendi Trieste, Aidussina o Idria.',...dif(4,qui(['dtri','dais','didr']))},
+  barconi:{t:'Ponte di barche',d:'+4 dadi quando attacchi Montello, Treviso o Musile.',...att(4,qui(['dmtb','dtre','dsdo']))},
+  obici:{t:'Obici in quota',d:'+3 dadi quando attacchi con almeno 2 artiglierie.',...att(3,con(2,'art'))},
+  tradotte:{t:'Tradotte da Trieste',d:'Fino a 3 fanterie passano subito da Trieste a un altro tuo territorio.',...spedisci('dtri',(g,n,i)=>mine(g,n,i))},
+  dueimperi:{t:'Due imperi, un attacco',...insieme},
+  lubiana:{t:'Riserve da Lubiana',d:DA.ris,...rin(null,'inf',3)}});
+P('PIT',{
+  classe:{t:'Diciottenni al fronte',d:'3 fanterie arrivano subito a Padova, a Vicenza o a Treviso.',...rin(['dpad','dvic','dtre'],'inf',3)},
+  cpalpini:{t:'Alpini sul Grappa',d:'+4 dadi quando difendi Monte Grappa, Asiago o Feltre.',...dif(4,qui(['dgra','dasi','dfel']))},
+  saltaponti:{t:'I ponti saltano',d:'Un nemico a tua scelta perde fino a 2 ferro e 2 provviste.',...taglio([0,2,2])},
+  fiamme:{t:'Fiamme nere',d:'+4 dadi quando chi attacca ha meno unità di terra di chi difende.',...att(4,x=>terra(x.mio).length>0&&terra(x.en).length>terra(x.L).length)},
+  posta:{t:'Posta da casa',d:DA.calma,...calma(4)},
+  salvati:{t:'Cannoni salvati',d:DA.art1,...dif(3,con(1,'art'))}});
+P('PTE',{
+  retroguardia:{t:'Retroguardia',d:'+4 dadi quando difendi un territorio con non più di 4 tue unità di terra.',...dif(4,pochi)},
+  lancieri:{t:'La carica dei lancieri',d:'+3 dadi quando attacchi con almeno 1 squadrone di cavalleria.',...att(3,con(1,'mec'))},
+  canneto:{t:'Marinai nel canneto',d:'+4 dadi quando difendi Venezia, Musile o Treviso.',...dif(4,qui(['dven','dsdo','dtre']))},
+  pontoni:{t:'Cannoni sui pontoni',d:'+4 dadi quando attacchi Conegliano, Motta, Portogruaro o Latisana.',...att(4,qui(['dcon','dmot','dgru','dlat']))},
+  cpcolonna:{t:'Una colonna nella pioggia',d:'Fino a 3 fanterie passano subito da Gorizia a un altro tuo territorio.',...spedisci('dgor',(g,n,i)=>mine(g,n,i))},
+  argine:{t:'Fianco a fianco sull’argine',d:DA.dife,...dif(3,ally)}});
 // ---------- Stalingrado ----------
 P('SGE',{
   trasporti:{t:'Trimotori nella neve',d:'Ricevi subito 2 petrolio, 1 ferro e 2 provviste.',...dono([2,1,2])},
