@@ -1,0 +1,118 @@
+# Normandia 1944
+Normandia ¦ Normandy ¦ Normandía
+Normandia 1944 ¦ Normandy 1944 ¦ Normandía 1944
+Una sola battaglia ¦ A single battle ¦ Una sola batalla
+Cinque spiagge, una sola notte per prepararsi. Sbarca, unisci le teste di ponte e apriti la strada tra le siepi. ¦ Five beaches, one night to get ready. Land, link up the beachheads and break out through the hedgerows. ¦ Cinco playas, una sola noche para prepararse. Desembarca, une las cabezas de playa y ábrete paso entre los setos.
+Alleati: Cherbourg, Saint-Lô e Avranches insieme entro {0#} round. Asse: tutte e cinque le spiagge, dal round 3, oppure resistere fino alla fine. ¦ Allies: Cherbourg, Saint-Lô and Avranches together within {0} rounds. Axis: all five beaches, from round 3, or hold out to the end. ¦ Aliados: Cherburgo, Saint-Lô y Avranches a la vez en {0} rondas. Eje: las cinco playas, desde la ronda 3, o resistir hasta el final.
+Costa inglese: è disegnata fuori scala. Da Portland e Portsmouth partono le nuove truppe alleate: un round per imbarcarsi, uno per sbarcare. ¦ English coast: it is not drawn to scale. New Allied troops leave from Portland and Portsmouth: one round to embark, one to land. ¦ Costa inglesa: no está dibujada a escala. Las nuevas tropas aliadas salen de Portland y Portsmouth: una ronda para embarcar y otra para desembarcar.
+Sorpresa: nel round 1 la Germania può dare al massimo 4 ordini. ¦ Surprise: in round 1 Germany can give at most 4 orders. ¦ Sorpresa: en la ronda 1 Alemania puede dar como máximo 4 órdenes.
+Batterie costiere: chi sbarca a Cherbourg, Deauville o Le Havre lancia 4 dadi in meno. ¦ Coastal batteries: anyone landing at Cherbourg, Deauville or Le Havre rolls 4 fewer dice. ¦ Baterías costeras: quien desembarca en Cherburgo, Deauville o Le Havre lanza 4 dados menos.
+Riserve corazzate: nei round 2, 3 e 4 arrivano 2 corazzati e 1 fanteria tedeschi a Bernay, o ad Argentan se Bernay è caduta. ¦ Armoured reserves: in rounds 2, 3 and 4, 2 German tanks and 1 infantry arrive at Bernay, or at Argentan if Bernay has fallen. ¦ Reservas blindadas: en las rondas 2, 3 y 4 llegan 2 blindados y 1 infantería alemanes a Bernay, o a Argentan si Bernay ha caído.
+Porti artificiali: dal round 3 Stati Uniti e Inghilterra ricevono 1 ferro e 2 provviste a round finché gli Alleati tengono Omaha Beach e Gold Beach. ¦ Artificial harbours: from round 3 the United States and England each receive 1 iron and 2 supplies per round while the Allies hold Omaha Beach and Gold Beach. ¦ Puertos artificiales: desde la ronda 3 Estados Unidos e Inglaterra reciben 1 de hierro y 2 de provisiones por ronda mientras los Aliados conserven Omaha Beach y Gold Beach.
+Rifornimenti: ogni nazione riceve risorse a ogni round dalle retrovie, la Germania finché tiene Bernay o Argentan. ¦ Supplies: every nation receives resources from the rear each round, Germany as long as it holds Bernay or Argentan. ¦ Suministros: cada nación recibe recursos de la retaguardia en cada ronda, Alemania mientras conserve Bernay o Argentan.
+Siepi del bocage: +2 dadi quando difende Saint-Lô, Caumont, Vire o Villers-Bocage. ¦ Bocage hedgerows: +2 dice when defending Saint-Lô, Caumont, Vire or Villers-Bocage. ¦ Setos del bocage: +2 dados al defender Saint-Lô, Caumont, Vire o Villers-Bocage.
+Fuoco dal mare: +2 dadi negli sbarchi. ¦ Fire from the sea: +2 dice in landings. ¦ Fuego desde el mar: +2 dados en los desembarcos.
+Colonne corazzate: +2 dadi quando attacca con almeno 3 corazzati. ¦ Armoured columns: +2 dice when attacking with at least 3 tanks. ¦ Columnas blindadas: +2 dados al atacar con al menos 3 blindados.
+Gerd von Rundstedt ¦ Gerd von Rundstedt ¦ Gerd von Rundstedt
+Miles Dempsey ¦ Miles Dempsey ¦ Miles Dempsey
+Omar Bradley ¦ Omar Bradley ¦ Omar Bradley
+Nel 1944, a sessantotto anni, comandava tutte le truppe tedesche in Occidente. Perse il posto poche settimane dopo lo sbarco, e a settembre lo richiamarono. ¦ In 1944, aged sixty-eight, he commanded all German troops in the West. He lost his post a few weeks after the landings, and was called back in September. ¦ En 1944, con sesenta y ocho años, mandaba todas las tropas alemanas en Occidente. Perdió el cargo pocas semanas después del desembarco, y en septiembre lo llamaron de nuevo.
+Comandò la Seconda Armata britannica dallo sbarco fino alla fine della guerra. Alle sue truppe toccarono Gold, Juno e Sword. ¦ He commanded the British Second Army from the landings to the end of the war. His troops were given Gold, Juno and Sword. ¦ Mandó el Segundo Ejército británico desde el desembarco hasta el final de la guerra. A sus tropas les tocaron Gold, Juno y Sword.
+Guidò la Prima Armata americana nello sbarco. Da agosto 1944 comandò il più grande gruppo di armate americano della guerra. ¦ He led the US First Army in the landings. From August 1944 he commanded the largest American army group of the war. ¦ Dirigió el Primer Ejército estadounidense en el desembarco. Desde agosto de 1944 mandó el mayor grupo de ejércitos estadounidense de la guerra.
+Ributtateli in mare ¦ Throw them back into the sea ¦ Devolvedlos al mar
++2 dadi quando attacca un territorio affacciato sul mare ¦ +2 dice when attacking a coastal territory ¦ +2 dados al atacar un territorio costero
+Tiene i carri in riserva, poi colpisce le spiagge. ¦ Keeps the tanks in reserve, then strikes the beaches. ¦ Guarda los carros en reserva y luego golpea las playas.
+Arriveranno. La domanda è dove. ¦ They will come. The question is where. ¦ Vendrán. La pregunta es dónde.
+La spiaggia è di nuovo nostra. ¦ The beach is ours again. ¦ La playa vuelve a ser nuestra.
+I carri sono arrivati in tempo, per una volta. ¦ The tanks arrived in time, for once. ¦ Los carros han llegado a tiempo, por una vez.
+Mi servono le riserve, e mi rispondono di aspettare. ¦ I need the reserves, and they tell me to wait. ¦ Necesito las reservas, y me contestan que espere.
+Dietro ogni siepe ce n’è un’altra. ¦ Behind every hedge there is another. ¦ Detrás de cada seto hay otro.
+Il mare ha ripreso ciò che aveva portato. ¦ The sea has taken back what it brought. ¦ El mar se ha llevado lo que había traído.
+Troppi aerei, troppe navi, troppo poco tempo. ¦ Too many planes, too many ships, too little time. ¦ Demasiados aviones, demasiados barcos, muy poco tiempo.
+Alla mia età le sorprese stancano. ¦ At my age, surprises are tiring. ¦ A mi edad las sorpresas cansan.
+Respinti in mare: almeno tre delle cinque spiagge ¦ Driven into the sea: at least three of the five beaches ¦ Rechazados al mar: al menos tres de las cinco playas
+La porta del Cotentin: Cherbourg e Carentan ¦ The gate to the Cotentin: Cherbourg and Carentan ¦ La puerta del Cotentin: Cherburgo y Carentan
+Grande bombardamento ¦ Heavy bombardment ¦ Gran bombardeo
++2 dadi quando attacca con almeno 1 aereo e 1 corazzato ¦ +2 dice when attacking with at least 1 aircraft and 1 tank ¦ +2 dados al atacar con al menos 1 avión y 1 blindado
+Prepara il colpo, poi manda avanti i carri. ¦ Prepares the blow, then sends the tanks forward. ¦ Prepara el golpe y luego manda los carros por delante.
+Poche parole. C’è una spiaggia da prendere. ¦ Few words. There is a beach to take. ¦ Pocas palabras. Hay una playa que tomar.
+Strada libera. Avanti con ordine. ¦ The road is clear. Forward, in good order. ¦ Camino libre. Adelante, con orden.
+Bel lavoro, e senza rumore. ¦ Good work, and no fuss. ¦ Buen trabajo, y sin ruido.
+Caen può aspettare un giorno. Non due. ¦ Caen can wait a day. Not two. ¦ Caen puede esperar un día. No dos.
+Riproviamo da un altro lato. ¦ Let’s try again from another side. ¦ Probemos otra vez por otro lado.
+Mi basta che i miei uomini tornino a casa. ¦ All I ask is that my men go home. ¦ Me basta con que mis hombres vuelvan a casa.
+Il piano era buono. Il terreno, meno. ¦ The plan was good. The ground, less so. ¦ El plan era bueno. El terreno, menos.
+Preferisco i nemici che si vedono. ¦ I prefer enemies I can see. ¦ Prefiero los enemigos que se ven.
+Un solo fronte: Bayeux e Ponte Pegasus ¦ A single front: Bayeux and Pegasus Bridge ¦ Un solo frente: Bayeux y el Puente Pegasus
+La pianura verso Parigi: Caen o Falaise ¦ The plain towards Paris: Caen or Falaise ¦ La llanura hacia París: Caen o Falaise
+Il generale dei soldati ¦ The soldiers’ general ¦ El general de los soldados
++2 dadi quando attacca con almeno 3 fanterie e 1 corazzato ¦ +2 dice when attacking with at least 3 infantry and 1 tank ¦ +2 dados al atacar con al menos 3 infanterías y 1 blindado
+Avanza con la fanteria e i carri insieme. ¦ Advances with infantry and tanks together. ¦ Avanza con la infantería y los carros juntos.
+Pensate agli uomini. Al resto pensano i camion. ¦ Look after the men. The trucks will see to the rest. ¦ Pensad en los hombres. Del resto se encargan los camiones.
+Un’altra siepe. Un altro campo. Avanti. ¦ Another hedge. Another field. Forward. ¦ Otro seto. Otro campo. Adelante.
+Il porto è nostro: ora arriva tutto. ¦ The port is ours: now everything can come in. ¦ El puerto es nuestro: ahora llegará todo.
+Restiamo sulla spiaggia. Da qui non si torna indietro. ¦ We stay on the beach. There is no going back from here. ¦ Nos quedamos en la playa. De aquí no se vuelve atrás.
+Contiamo gli uomini, poi ripartiamo. ¦ We count the men, then move on. ¦ Contamos a los hombres y seguimos.
+Hanno vinto i soldati. Io ho solo indicato la strada. ¦ The soldiers won. I only pointed the way. ¦ Han ganado los soldados. Yo solo señalé el camino.
+Ho chiesto troppo a chi aveva già dato tutto. ¦ I asked too much of men who had already given everything. ¦ Pedí demasiado a quienes ya lo habían dado todo.
+Un soldato semplice avrebbe più onore. ¦ A private would have more honour. ¦ Un soldado raso tendría más honor.
+Un grande porto: Cherbourg ¦ A great port: Cherbourg ¦ Un gran puerto: Cherburgo
+Cotentin isolato: Carentan e La Haye-du-Puits ¦ Cotentin cut off: Carentan and La Haye-du-Puits ¦ Cotentin aislado: Carentan y La Haye-du-Puits
+Colonne dalla riserva ¦ Columns from the reserve ¦ Columnas de la reserva
+2 corazzati arrivano subito a Bernay, ad Argentan o a Falaise. ¦ 2 tanks arrive at once at Bernay, Argentan or Falaise. ¦ 2 blindados llegan de inmediato a Bernay, Argentan o Falaise.
+Dietro ogni siepe ¦ Behind every hedge ¦ Detrás de cada seto
+Pali nei campi ¦ Poles in the fields ¦ Estacas en los campos
++4 dadi quando difendi un territorio da uno sbarco o dai paracadutisti. ¦ +4 dice when you defend a territory against a landing or paratroopers. ¦ +4 dados cuando defiendes un territorio de un desembarco o de los paracaidistas.
+In marcia solo di notte ¦ Marching only by night ¦ En marcha solo de noche
+Canna lunga ¦ Long barrel ¦ Cañón largo
+Campi allagati ¦ Flooded fields ¦ Campos inundados
+Chi attacca Carentan, Sainte-Mère-Église, Isigny o Ponte Pegasus mentre li difendi lancia 3 dadi in meno. ¦ Anyone attacking Carentan, Sainte-Mère-Église, Isigny or Pegasus Bridge while you defend them rolls 3 fewer dice. ¦ Quien ataca Carentan, Sainte-Mère-Église, Isigny o el Puente Pegasus mientras los defiendes lanza 3 dados menos.
+Un porto a pezzi ¦ A harbour in pieces ¦ Un puerto por piezas
+Ricevi subito 1 petrolio, 2 ferro e 2 provviste. ¦ You receive 1 oil, 2 iron and 2 supplies at once. ¦ Recibes de inmediato 1 de petróleo, 2 de hierro y 2 de provisiones.
+Carri bizzarri ¦ Odd tanks ¦ Carros estrafalarios
++4 dadi quando attacchi un territorio affacciato sul mare con almeno 1 corazzato. ¦ +4 dice when you attack a coastal territory with at least 1 tank. ¦ +4 dados cuando atacas un territorio costero con al menos 1 blindado.
+Alianti nel buio ¦ Gliders in the dark ¦ Planeadores en la oscuridad
+2 reparti di paracadutisti arrivano subito a Ponte Pegasus o a Portsmouth. ¦ 2 paratroop units arrive at once at Pegasus Bridge or Portsmouth. ¦ 2 unidades de paracaidistas llegan de inmediato al Puente Pegasus o a Portsmouth.
+Bordata dal largo ¦ Broadside from offshore ¦ Andanada desde alta mar
+La cornamusa sul ponte ¦ The bagpipes on the bridge ¦ La gaita en el puente
+Notte di bombardieri ¦ Night of the bombers ¦ Noche de bombarderos
+Il varco ¦ The gap ¦ La brecha
+Denti contro le siepi ¦ Teeth against the hedges ¦ Dientes contra los setos
++3 dadi quando attacchi con almeno 2 corazzati. ¦ +3 dice when you attack with at least 2 tanks. ¦ +3 dados cuando atacas con al menos 2 blindados.
+Corde sulla scogliera ¦ Ropes on the cliff ¦ Cuerdas en el acantilado
+Camion giorno e notte ¦ Trucks day and night ¦ Camiones día y noche
+Fino a 3 fanterie passano subito da Portland a un altro tuo territorio. ¦ Up to 3 infantry move at once from Portland to another of your territories. ¦ Hasta 3 infanterías pasan de inmediato de Portland a otro de tus territorios.
+Messaggi in codice ¦ Coded messages ¦ Mensajes en clave
+Scegli un territorio nemico: le ferrovie si fermano e chi lo difende lancia 2 dadi in meno, per questo round. ¦ Choose an enemy territory: its railways stop and its defenders roll 2 fewer dice this round. ¦ Elige un territorio enemigo: sus ferrocarriles se detienen y quien lo defiende lanza 2 dados menos en esta ronda.
+Grilli di latta ¦ Tin crickets ¦ Grillos de hojalata
++3 dadi quando attacchi con almeno 1 reparto di paracadutisti. ¦ +3 dice when you attack with at least 1 paratroop unit. ¦ +3 dados cuando atacas con al menos 1 unidad de paracaidistas.
+Nubi basse ¦ Low clouds ¦ Nubes bajas
+Oleodotto sotto la Manica ¦ Pipeline under the Channel ¦ Oleoducto bajo el Canal
+La Resistenza ¦ The Resistance ¦ La Resistencia
+Le ferrovie di un territorio tedesco sono fuori uso per questo round. ¦ The railways of one German-held territory are out of action this round. ¦ Los ferrocarriles de un territorio alemán quedan fuera de servicio en esta ronda.
+Testa di ponte ¦ Beachhead ¦ Cabeza de playa
+Vinci in Normandia ¦ Win in Normandy ¦ Gana en Normandía
+batterie costiere ¦ coastal batteries ¦ baterías costeras
+Riserve corazzate: 2 corazzati e 1 fanteria {0}. ¦ Armoured reserves: 2 tanks and 1 infantry {0:a}. ¦ Reservas blindadas: 2 blindados y 1 infantería {0:a}.
+l’attacco si è fermato dopo {0#} round ¦ the attack stalled after {0} rounds ¦ el ataque se detuvo tras {0} rondas
+# Le stesse regole, divise in titolo e testo nelle pagine delle regole, e i nomi nei dadi di battaglia
+Costa inglese ¦ English coast ¦ Costa inglesa
+: È disegnata fuori scala. Da Portland e Portsmouth partono le nuove truppe alleate: un round per imbarcarsi, uno per sbarcare. ¦ : It is not drawn to scale. New Allied troops leave from Portland and Portsmouth: one round to embark, one to land. ¦ : No está dibujada a escala. Las nuevas tropas aliadas salen de Portland y Portsmouth: una ronda para embarcar y otra para desembarcar.
+Sorpresa ¦ Surprise ¦ Sorpresa
+: Nel round 1 la Germania può dare al massimo 4 ordini. ¦ : In round 1 Germany can give at most 4 orders. ¦ : En la ronda 1 Alemania puede dar como máximo 4 órdenes.
+: Chi sbarca a Cherbourg, Deauville o Le Havre lancia 4 dadi in meno. ¦ : Anyone landing at Cherbourg, Deauville or Le Havre rolls 4 fewer dice. ¦ : Quien desembarca en Cherburgo, Deauville o Le Havre lanza 4 dados menos.
+Riserve corazzate ¦ Armoured reserves ¦ Reservas blindadas
+: Nei round 2, 3 e 4 arrivano 2 corazzati e 1 fanteria tedeschi a Bernay, o ad Argentan se Bernay è caduta. ¦ : In rounds 2, 3 and 4, 2 German tanks and 1 infantry arrive at Bernay, or at Argentan if Bernay has fallen. ¦ : En las rondas 2, 3 y 4 llegan 2 blindados y 1 infantería alemanes a Bernay, o a Argentan si Bernay ha caído.
+Porti artificiali ¦ Artificial harbours ¦ Puertos artificiales
+: Dal round 3 Stati Uniti e Inghilterra ricevono 1 ferro e 2 provviste a round finché gli Alleati tengono Omaha Beach e Gold Beach. ¦ : From round 3 the United States and England each receive 1 iron and 2 supplies per round while the Allies hold Omaha Beach and Gold Beach. ¦ : Desde la ronda 3 Estados Unidos e Inglaterra reciben 1 de hierro y 2 de provisiones por ronda mientras los Aliados conserven Omaha Beach y Gold Beach.
+Rifornimenti ¦ Supplies ¦ Suministros
+: Ogni nazione riceve risorse a ogni round dalle retrovie, la Germania finché tiene Bernay o Argentan. ¦ : Every nation receives resources from the rear each round, Germany as long as it holds Bernay or Argentan. ¦ : Cada nación recibe recursos de la retaguardia en cada ronda, Alemania mientras conserve Bernay o Argentan.
+siepi del bocage ¦ bocage hedgerows ¦ setos del bocage
+Siepi del bocage ¦ Bocage hedgerows ¦ Setos del bocage
+: +2 dadi quando difende Saint-Lô, Caumont, Vire o Villers-Bocage. ¦ : +2 dice when defending Saint-Lô, Caumont, Vire or Villers-Bocage. ¦ : +2 dados al defender Saint-Lô, Caumont, Vire o Villers-Bocage.
+fuoco dal mare ¦ fire from the sea ¦ fuego desde el mar
+Fuoco dal mare ¦ Fire from the sea ¦ Fuego desde el mar
+: +2 dadi negli sbarchi. ¦ : +2 dice in landings. ¦ : +2 dados en los desembarcos.
+colonne corazzate ¦ armoured columns ¦ columnas blindadas
+Colonne corazzate ¦ Armoured columns ¦ Columnas blindadas
+: +2 dadi quando attacca con almeno 3 corazzati. ¦ : +2 dice when attacking with at least 3 tanks. ¦ : +2 dados al atacar con al menos 3 blindados.

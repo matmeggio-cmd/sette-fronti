@@ -1,6 +1,6 @@
 // La guerra sulla mappa: tutto ciò che si muove dipende dallo stato della partita, e solo da ciò che è pubblico.
 // low: sotto le pedine (mare, fronti, convogli, conquiste). hi: sopra (fumo, aerei, bandiere, meteo).
-import {MAP,R,IDS,NAT,U,onMap} from './data.js';import {freddo} from './regole.js';import * as E from './engine.js';import {inPlay} from './modes.js';import {Rail,badge} from './rail.js';import {CARTE,gela} from './carte.js';
+import {MAP,R,IDS,NAT,U,onMap} from './data.js';import {freddo} from './regole.js';import * as E from './engine.js';import {inPlay} from './modes.js';import * as K from './carta.js';import {Rail,badge} from './rail.js';import {CARTE,gela} from './carte.js';
 const S=4;let W,H,cell,SEA,waves,clouds,fog,RUS,memo;const TC={};
 // punti campione dentro ogni regione, dalla griglia di tocco
 const celle=()=>{const cell={};for(const i of IDS)cell[i]=[];let p=0;for(let k=0;k<MAP.rle.length;k+=2){const v=MAP.rle[k],n=MAP.rle[k+1];if(v>=0)for(let q=p;q<p+n;q+=3)cell[IDS[v]].push([(q%MAP.hw)*S+2,(q/MAP.hw|0)*S+2]);p+=n}return cell};
@@ -29,7 +29,7 @@ export class War{constructor(m){this.m=m;this.rail=new Rail();this.k='';this.F=[
     // creste d'onda
     if(on){c.lineWidth=1.3;c.lineCap='round';for(const [x,y,a,b] of waves){const f=(t/5200+a)%1,[X,Y]=m.scr(x+f*14,y);if(X<-20||Y<-20||X>m.w+20||Y>m.h+20)continue;c.strokeStyle=`rgba(214,238,236,${(.34*Math.sin(f*Math.PI)).toFixed(2)})`;const s=(5+b*4)*Math.min(1.5,Math.max(.7,z));c.beginPath();c.arc(X-s,Y,s,Math.PI*1.15,Math.PI*1.85);c.arc(X+s,Y,s,Math.PI*1.15,Math.PI*1.85);c.stroke()}}
     // linee del fronte: più truppe a contatto, più la linea brucia
-    m.each(c,()=>{c.lineJoin=c.lineCap='round';for(const f of this.F){const h=Math.min(1,f.n/16),p=on?.5+.5*Math.sin(t/650+f.n):.6;c.beginPath();line(c,f.l);c.strokeStyle=`rgba(255,122,48,${(.14+.3*h*p).toFixed(2)})`;c.lineWidth=(9+7*h)/z;c.stroke();c.strokeStyle='#1a0f0c';c.lineWidth=(3.6+h)/z;c.stroke();c.strokeStyle='#ff5a36';c.lineWidth=(1.8+h)/z;c.setLineDash([7/z,5/z]);c.lineDashOffset=on?-t/90/z:0;c.stroke();c.setLineDash([])}});
+    m.each(c,()=>{c.lineJoin=c.lineCap='round';for(const f of this.F){const h=Math.min(1,f.n/16),p=on?.5+.5*Math.sin(t/650+f.n):.6;c.beginPath();line(c,f.l);c.strokeStyle=`rgba(255,122,48,${(.14+.3*h*p).toFixed(2)})`;c.lineWidth=(9+7*h)*(K.on()?.55:1)/z;c.stroke();c.strokeStyle='#1a0f0c';c.lineWidth=(3.6+h)*(K.on()?.7:1)/z;c.stroke();c.strokeStyle='#ff5a36';c.lineWidth=(1.8+h)*(K.on()?.7:1)/z;c.setLineDash([7/z,5/z]);c.lineDashOffset=on?-t/90/z:0;c.stroke();c.setLineDash([])}});
     if(on)for(let j=0;j<this.F.length;j++){const f=this.F[j],N=Math.min(5,1+f.n/6|0);if(!f.n)continue;for(let q=0;q<N;q++){const T=t/760+hash(j,q)*9,sl=Math.floor(T),e=T-sl;if(hash(sl,j*7+q)>.5||e>.3)continue;const [x,y]=f.p[hash(sl+q,j)*f.p.length|0],[X,Y]=m.scr(x,y),s=(7+9*hash(sl,q))*(1-e*2)*Math.min(1.6,Math.max(.8,z));c.drawImage(HOT,X-s,Y-s,s*2,s*2)}}
     if(on&&m.lens==='pol')m.each(c,()=>this.rail.trains(c,t,z,PALE));
     // convogli
@@ -43,9 +43,10 @@ export class War{constructor(m){this.m=m;this.rail=new Rail();this.k='';this.F=[
       if(m.sel){c.strokeStyle='#fff';c.lineWidth=6/z;c.stroke(m.P[m.sel]);c.strokeStyle='#c42d22';c.lineWidth=3/z;c.setLineDash([10/z,6/z]);c.lineDashOffset=on?-t/45/z:0;c.stroke(m.P[m.sel]);c.setLineDash([])}});}
   hi(c,t,on){const m=this.m,g=m.g,z=m.z,k=Math.max(.72,Math.min(1.35,z*.85))*(m.big||1);if(!g)return;const inn=(X,Y,q=60)=>X>-q&&Y>-q&&X<m.w+q&&Y<m.h+q;
     for(const i in m.hl)if(m.hl[i]==='ferrovia'){const [X,Y]=m.scr(R[i].x,R[i].y);if(inn(X,Y))badge(c,X-28*k,Y,9.5*k)}
+    if(K.on())K.fumo(c,m,t,DARK,PALE);
     if(on){
       // ciminiere: chiare se l'industria lavora, nere se è stata bombardata
-      if(z>.7)for(const i of this.ind){const [X,Y]=m.scr(R[i].x,R[i].y),b=g.reg[i].bomb||0;if(!inn(X,Y))continue;for(let q=0;q<(b?5:3);q++){const e=(t/(b?2600:3800)+q/(b?5:3)+hash(R[i].x,q))%1,s=(4+13*e)*k;c.globalAlpha=(b?.6:.3)*Math.sin(e*Math.PI);const [fx]=m.fpos(i,X,Y,k);c.drawImage(b?DARK:PALE,fx+3*k+e*13*k-s,Y-7*k-e*32*k-s,s*2,s*2)}}
+      if(z>.7)for(const i of this.ind){const [X,Y]=m.scr(R[i].x,R[i].y),b=g.reg[i].bomb||0;if(!inn(X,Y))continue;for(let q=0;q<(b?5:3);q++){const e=(t/(b?2600:3800)+q/(b?5:3)+hash(R[i].x,q))%1,s=(4+13*e)*k;c.globalAlpha=(b?.6:.3)*Math.sin(e*Math.PI);const fx=K.on()?X-(24+R[i].sv*4.4)*k:m.fpos(i,X,Y,k)[0];c.drawImage(b?DARK:PALE,fx+3*k+e*13*k-s,Y-(K.on()?20:7)*k-e*32*k-s,s*2,s*2)}}
       // regioni contese: incendi, fumo, esplosioni
       for(const i of this.hot){const [X,Y]=m.scr(R[i].x,R[i].y);if(!inn(X,Y,90))continue;for(let q=0;q<7;q++){const e=(t/3000+q/7)%1,a=hash(q,R[i].y),s=(7+22*e)*k;c.globalAlpha=.62*(1-e);c.drawImage(DARK,X+(a-.5)*46*k+e*20*k-s,Y+4*k-e*58*k-s,s*2,s*2)}
         for(let q=0;q<4;q++){const f=.6+.4*Math.sin(t/90+q*2),s=8*k*f;c.globalAlpha=.85;c.drawImage(FIRE,X+(hash(q,R[i].y)-.5)*50*k-s,Y+6*k-s*1.4,s*2,s*2.4)}const sl=Math.floor(t/420),e=t/420-sl;if(e<.4){const s=20*k*(1-e);c.globalAlpha=1;c.drawImage(HOT,X+(hash(sl,R[i].x)-.5)*60*k-s,Y+(hash(R[i].x,sl)-.5)*34*k-s,s*2,s*2)}}
@@ -54,8 +55,8 @@ export class War{constructor(m){this.m=m;this.rail=new Rail();this.k='';this.F=[
       if(z>.62&&g.ev!=='nebbia')for(const i of this.wing){const [X,Y]=m.scr(R[i].x,R[i].y);if(!inn(X,Y))continue;const n=Object.keys(g.reg[i].u).find(n=>air(g.reg[i].u[n])||g.reg[i].u[n].cv),u=g.reg[i].u[n],ty=u.bmb||u.b29||u.tac?'bmb':'ftr',a=t/2300*(hash(R[i].x,1)>.5?1:-1)+hash(R[i].x,2)*6.28,dir=hash(R[i].x,1)>.5?1:-1,rx=38*k,ry=21*k;m.plane(c,ty,X+Math.cos(a)*rx,Y-4*k+Math.sin(a)*ry,Math.atan2(Math.cos(a)*ry*dir,-Math.sin(a)*rx*dir)+Math.PI/2,14*k)}
       for(const q of[g.sab,...Object.values(g.car||{}).filter(x=>CARTE[x.k]?.sab).map(x=>x.t)])if(R[q]){const [X,Y]=m.scr(R[q].x,R[q].y),sl=Math.floor(t/1500),e=t/1500-sl;if(e<.25){const s=26*k*(1-e*2);c.drawImage(FIRE,X-30*k-s,Y+12*k-s,s*2,s*2)}}}
     // bandiere delle capitali: a mezz'asta quando il fronte interno cede
-    if(z>.6)for(const i of this.caps){const [X,Y]=m.scr(R[i].x,R[i].y);if(!inn(X,Y))continue;const n=g.reg[i].own,low=(g.nat[n]?.zone||0)>=3,h=(z>.75?26:13)*k,w=25*k,fh=15*k,x0=X-9*k,y0=Y-h-18*k+(low?8*k:0);c.strokeStyle='#13211f';c.lineWidth=2.6*k;c.lineCap='round';c.beginPath();c.moveTo(x0,Y-h+4*k);c.lineTo(x0,Y-h-20*k);c.stroke();
-      const wv=x=>on?Math.sin(t/260-x*3.4)*2.1*k*x:0;c.beginPath();for(let q=0;q<=8;q++)c.lineTo(x0+w*q/8,y0+wv(q/8));for(let q=8;q>=0;q--)c.lineTo(x0+w*q/8,y0+fh+wv(q/8));c.closePath();c.fillStyle=NAT[n].c;c.fill();c.lineWidth=1.6*k;c.stroke();m.round(c,n,x0+w*.5,y0+fh/2+wv(.5),5.6*k)}
+    if(z>.6)for(const i of this.caps){const [X,Y]=m.scr(R[i].x,R[i].y);if(!inn(X,Y))continue;const n=g.reg[i].own,low=(g.nat[n]?.zone||0)>=3,h=(z>.75?26:13)*k,w=25*k,fh=15*k,x0=X+(K.on()?33:-9)*k,y0=Y-h-18*k+(low?8*k:0);c.strokeStyle='#13211f';c.lineWidth=2.6*k;c.lineCap='round';c.beginPath();c.moveTo(x0,Y-h+4*k);c.lineTo(x0,Y-h-20*k);c.stroke();
+      const wv=x=>on?Math.sin(t/260-x*3.4)*2.1*k*x:0;c.beginPath();for(let q=0;q<=8;q++)c.lineTo(x0+w*q/8,y0+wv(q/8));for(let q=8;q>=0;q--)c.lineTo(x0+w*q/8,y0+fh+wv(q/8));c.closePath();c.fillStyle=K.nc(n);c.fill();c.lineWidth=1.6*k;c.stroke();m.round(c,n,x0+w*.5,y0+fh/2+wv(.5),5.6*k)}
     if(!on)return;
     // meteo del round
     const ev=g.phase>1?g.ev:'';

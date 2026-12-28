@@ -16,3 +16,14 @@ test('Grande Guerra: le trincee nascono dopo due round e i carri arrivano dal qu
 test('Corea: la Cina entra in guerra se cade Pyongyang',()=>{const g=g0('corea');assert.ok(E.atPeace(g,'KRC'));Z.preso(g,'knpy','KRA','KRN');assert.ok(!E.atPeace(g,'KRC'))});
 test('Guerra fredda: a 1 perde chi ha conquistato di più',()=>{const g=g0('fredda');assert.equal(g.sp.def.v,5);let r=null;for(let k=0;k<4;k++){Z.preso(g,'fddr','CUS','CPW');r=Z.fine(g)}assert.equal(g.sp.def.v,1);assert.equal(r.w,'AX');const h=g0('fredda');h.sp.def.v=3;Z.fine(h);assert.equal(h.sp.def.v,4)});
 test('Vietnam: guerriglia, sentiero e proteste',()=>{const g=g0('viet'),a=g.nat.VNC.mat;Z.round(g);assert.equal(g.nat.VNC.mat-a,Z.SENT.length);g.round=5;const s=g.nat.VNA.stress;Z.round(g);assert.equal(g.nat.VNA.stress,s+1);assert.ok(g.log.some(l=>/Guerriglia/.test(l.t)))});
+test('Normandia: sorpresa, riserve, porti artificiali e batterie',()=>{const g=g0('normandia');assert.equal(E.maxOrders(g,'OGE'),4);assert.equal(E.maxOrders(g,'OUS'),9);
+  assert.ok(!Object.values(E.dests(g,'OGE','zche','L',{inf:1})).includes('imbarco'));assert.ok(Object.values(E.dests(g,'OUK','zpsm','L',{inf:1})).includes('imbarco'));assert.equal(E.dests(g,'OUS','yut','L',{inf:1}).zuta,'sbarco');
+  assert.deepEqual(R.zpld.adj.filter(i=>R[i].sea).sort(),['yma','yut']);assert.deepEqual(R.zpsm.adj.filter(i=>R[i].sea).sort(),['yma','yse']);
+  // da ogni porto inglese gli aerei arrivano alle spiagge
+  assert.ok(E.dests(g,'OUS','zpld','A',{ftr:1}).zoma);assert.ok(E.dests(g,'OUK','zpsm','A',{ftr:1}).zswo);
+  g.round=2;assert.equal(E.maxOrders(g,'OGE'),9);const a=g.reg.zber.u.OGE.arm;Z.round(g);assert.equal(g.reg.zber.u.OGE.arm,a+2);
+  const m=()=>g.nat.OUS.mat;g.round=6;let x=m();Z.round(g);assert.equal(m(),x);for(const i of['zoma','zgol']){g.reg[i].own='OUS';g.reg[i].u={OUS:{inf:1}}}x=m();Z.round(g);assert.equal(m(),x+2);
+  E.add(g,'zhav','OUK','inf',3);g.landed={zhav:{yse:1}};assert.ok(E.createBattle(g,'zhav').notes.some(t=>/-4 dadi: batterie costiere/.test(t)))});
+test('Normandia: a tempo scaduto con gli obiettivi vince chi difende; la Resistenza colpisce solo i tedeschi',()=>{const g=g0('normandia',{victory:'cap'});g.round=10;g.phase=7;assert.equal(E.endRound(g),'AX');
+  for(let s=1;s<60;s++){const h=g0('normandia',{seed:s,mods:{ev:1}});h.nx='partigiani';h.phase=7;h.round=2;E.endRound(h);if(h.ev==='partigiani'&&h.sab)for(const i of Object.keys(h.sab))assert.equal(h.reg[i].own,'OGE')}});
+test('Normandia: crateri dove si combatte',()=>{const g=g0('normandia');const n=Object.keys(g.sp.cr).length;playRound(g);assert.ok(Object.keys(g.sp.cr).length>n);for(const v of Object.values(viewFor(g,[]).sp.cr))assert.ok(v[0]<=6)});

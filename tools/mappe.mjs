@@ -7,7 +7,7 @@ const clip=(op,subj,cl)=>{const c=new CL.Clipper();c.AddPaths(subj.map(toI),CL.P
 const orient=p=>p.map((r,i)=>{const o=CL.Clipper.Orientation(toI(r));return o===(i===0)?r:[...r].reverse()});
 // allarga e restringe di un pixel: chiude le fessure tra province arrotondate
 const grow=(polys,d)=>{const o=new CL.ClipperOffset(2,.5);for(const p of polys)for(const r of p)o.AddPath(toI(r),CL.JoinType.jtMiter,CL.EndType.etClosedPolygon);const t=new CL.PolyTree();o.Execute(t,d*Z);return CL.JS.PolyTreeToExPolygons(t).map(e=>[toF(e.outer),...e.holes.map(toF)])};
-export async function build(id){const M=await import(`./teatri/${id}.mjs`),{T,S,W,H,DEAD}=M,P=c=>M.proj(c[0],c[1]).map(v=>+v.toFixed(1)),STR=M.STRAITS||[];
+export async function build(id){const M=await import(`./teatri/${id}.mjs`),{T,S,W,H,DEAD}=M,P=c=>M.proj(c[0],c[1]).map(v=>+v.toFixed(1)),STR=M.STRAITS||[];if(M.PV)Object.assign(PV,M.PV);
   const box=[[-40,-40],[W+40,-40],[W+40,H+40],[-40,H+40]],frame=M.CLIP||box;
   const dens=r=>{const o=[];for(let k=0;k+1<r.length;k+=2){const a=[r[k],r[k+1]],j=k+2<r.length?k+2:0,b=[r[j],r[j+1]];let dx=b[0]-a[0];if(Math.abs(dx)>180)dx=0;const n=Math.max(1,Math.ceil(Math.max(Math.abs(dx),Math.abs(b[1]-a[1]))/1.5));for(let q=0;q<n;q++)o.push(P([a[0]+dx*q/n,a[1]+(b[1]-a[1])*q/n]))}return o};
   const inb=p=>p[0].some(([x,y])=>x>-40&&x<W+40&&y>-40&&y<H+40);

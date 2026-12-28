@@ -122,7 +122,7 @@ Misure storiche, precedenti alla difesa della capitale: i valori attuali sono in
 Le modalità «Capitali» e «6 round» del 1942 non sono state riequilibrate.
 
 ## Carte nazionali
-Regola facoltativa `crt` (`carte.js` e `carte2.js` le regole, `mazzo.js` e `mazzo2.js` i disegni), per tutte le 30 nazioni dei cinque teatri: 181 carte. Ogni nazione ha un mazzo segreto di 6 carte (7 per l'URSS se c'è il Giappone): due in mano all'inizio, una pescata ogni due round. In pianificazione se ne gioca una coperta con gli ordini; alla fine tutte si scoprono in ordine di turno, su telefoni e TV, e valgono per quel round. Ogni carta si usa una volta.
+Regola facoltativa `crt` (`carte.js` e `carte2.js` le regole, `mazzo.js` e `mazzo2.js` i disegni), per tutte le 33 nazioni dei sei teatri: 199 carte. Ogni nazione ha un mazzo segreto di 6 carte (7 per l'URSS se c'è il Giappone): due in mano all'inizio, una pescata ogni due round. In pianificazione se ne gioca una coperta con gli ordini; alla fine tutte si scoprono in ordine di turno, su telefoni e TV, e valgono per quel round. Ogni carta si usa una volta.
 - Nello stesso teatro nessuna carta ha lo stesso testo di un'altra (`test/carte.test.mjs`). Resistenza: 3 fanterie in un territorio europeo liberato (`g.lib`), altrimenti sabotaggio. Lunga gittata: un sommergibile si sacrifica e affonda la nave migliore, corazzate escluse. Due spiagge, una notte: +2 dadi e un secondo sbarco senza difensori. Trattato di non aggressione: 4 fanterie se il Giappone attacca, altrimenti la carta torna in mano; decade se attacca prima l'URSS (`g.tra`). Vittorie dell'Asse prima e dopo la modifica, 240 partite per caso: Pacifico 50 e 48% con i dadi con i numeri, 45 e 50% con i dadi colorati.
 - Con le carte attive partigiani, discorso alla radio e inverno (o gli eventi equivalenti del teatro) escono dagli eventi comuni. Meteo, mercato e vantaggi nazionali restano.
 - Mano, mazzo e carta scelta li riceve solo chi comanda la nazione (`view.js`); l'ordine del mazzo non lascia mai chi ospita.
@@ -308,8 +308,18 @@ Riparazione industrie: 9 ferro per togliere 1 bomba, una per round.
 ## Teatri: Vietnam, Corea, Grande Guerra, Guerra fredda
 Ogni guerra ha mappa, nazioni, comandanti, insegne, unità, eventi, scoperte, obiettivi e regole proprie. Mappe, valori e testi sono originali.
 
-- `tools/teatri/*.mjs`: definizione delle mappe (dati geografici Natural Earth, pubblico dominio). `npm run mappe` le rigenera, poi `node tools/rails.mjs vn|kr|gg|gf` ricalcola le ferrovie.
+- `tools/teatri/*.mjs`: definizione delle mappe (dati geografici Natural Earth, pubblico dominio; per la Normandia vedi sotto). `npm run mappe` le rigenera, poi `node tools/rails.mjs vn|kr|gg|gf` ricalcola le ferrovie.
 - `www/js/teatri.js`: nazioni, nomi delle unità, eventi, scoperte e vantaggi. `guerre.js`: scenari e obiettivi. `regole.js`: trincee, sentiero di Ho Chi Minh, volontari cinesi, allarme atomico. `comandanti.js`: comandanti e ritratti. `vesti.js`: figure e icone d'epoca.
 - `setScenario(id)` cambia teatro: gli elenchi `IDS`, `ORDER`, `VC` di `data.js` valgono sempre per la mappa in uso.
 - Prove: `test/teatri.test.mjs` (dati e regole) e `node test/teatri.mjs [cartella] [lingua]` (nel browser, tabellone compreso).
 - Note storiche dei comandanti reali; battute e abilità inventate.
+
+## Normandia 1944: una battaglia sola
+
+Primo scenario che racconta una battaglia invece di una guerra: 35 zone di terra (33 in Normandia, 2 porti inglesi) e 5 mari, con le stesse regole, costi e dadi degli altri.
+
+- Mappa: `tools/teatri/no.mjs` raggruppa i comuni di `tools/teatri/comuni.json.gz` (IGN Admin Express 2018, Licence Ouverte 2.0). `node tools/mappe.mjs no && node tools/rails.mjs no` la rigenera. La costa inglese è un riquadro fuori scala; il suo bordo alto deve restare sopra la mappa, altrimenti nasce una striscia di mare che tocca entrambi i porti (c'è un test).
+- Disegno: `www/js/carta.js`, solo per questo teatro. Fiumi e paludi in `mappe/no-terra.js`, ombre leggere delle colline in `img-no.webp` (quote dai Terrain Tiles di Mapzen). La luce dell'alba c'è nel primo round; crateri e fumo nascono dalle battaglie vere (`g.sp.cr`).
+- Regole proprie (`regole.js`): sorpresa (4 ordini tedeschi nel round 1), batterie costiere (-4 dadi sbarcando a Cherbourg, Deauville, Le Havre), riserve corazzate (round 2-4), porti artificiali (dal round 3). La Germania non imbarca truppe (`asciutta` in `teatri.js`).
+- `tempo:'AX'` nello scenario: con la vittoria a obiettivi, se gli Alleati non finiscono entro il round 10 vince chi difende.
+- Equilibrio IA contro IA, vittorie dell'Asse su 200 partite per caso, con 0, 2, 4 e tutte le regole: dadi con i numeri 53, 40, 43, 44% (città) e 52, 46, 48, 49% (obiettivi); dadi colorati 50, 54, 57, 57% e 44, 50, 57, 53%. I rinforzi iniziali (`bid`) dipendono da quante regole sono accese.

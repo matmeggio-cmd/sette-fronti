@@ -51,7 +51,7 @@ export const straitOpen=(g,s,z)=>z[2].every(t=>{const o=g.reg[t].own;return o!==
 export const seaAdj=(g,s,i)=>{const o=R[i].adj.filter(j=>R[j].sea&&inPlay(g,j));for(const z of MAP.straits){if((z[0]===i||z[1]===i)&&inPlay(g,z[0])&&inPlay(g,z[1])&&straitOpen(g,s,z))o.push(z[0]===i?z[1]:z[0])}return o};
 const airAdj=i=>{const o=[...R[i].adj];for(const z of MAP.straits){if(z[0]===i)o.push(z[1]);if(z[1]===i)o.push(z[0])}return o};
 export const airReach=(i,d=2)=>{const o={[i]:0};let f=[i];for(let k=1;k<=d;k++){const nx=[];for(const a of f)for(const b of airAdj(a))if(!(b in o)){o[b]=k;nx.push(b)}f=nx}return o};
-export const maxOrders=(g,n)=>g.cfg.mo||(NAT[n].max||9)-(g.nat[n].zone>=3?3:0);
+export const maxOrders=(g,n)=>g.cfg.mo||(NAT[n].max||9)-(g.nat[n].zone>=3?3:0)-Z.sorpresa(g,n);
 const railOk=(g,n,i)=>friendlyTerr(g,n,i)&&!g.reg[i].bomb&&!C.sabotato(g,i)&&g.nat[g.reg[i].own].zone<2&&!R[i].isl;
 export function railReach(g,n,from){ // la ferrovia non entra dove ci sono unità terrestri nemiche
   const o=new Set();if(!railOk(g,n,from))return o;const q=[from];const seen=new Set(q);
@@ -59,7 +59,7 @@ export function railReach(g,n,from){ // la ferrovia non entra dove ci sono unit�
   return o}
 // Patti e dottrina di Stalin
 export function allowed(g,n,i,k){if(!inPlay(g,i))return false;if(!R[i].sea){const o=g.reg[i].own;if(o!=='NEU'&&side(o)!==side(n)&&(atPeace(g,n)||atPeace(g,o)))return false}
-  if(R[i].sea)return !(NAT[n].mil&&k!=='A');const o=g.reg[i].own,w=R[i].w;
+  if(R[i].sea)return k==='A'||!NAT[n].mil&&!(NAT[n].asciutta&&k==='L');const o=g.reg[i].own,w=R[i].w;
   if(g.pact&&((n==='USSR'&&o==='JAP')||(n==='JAP'&&o==='USSR')))return false;
   if(k==='L'){const ax=Object.keys(g.reg[i].u).some(m=>side(m)==='AX'&&cnt(g.reg[i].u[m],'L'));
     if(g.stalin&&(n==='UK'||n==='USA')&&w==='USSR'&&o==='USSR'&&!ax)return false;
@@ -107,7 +107,7 @@ function roundMods(g){delete g.sab;for(const n in g.peace)if(g.round>=g.peace[n]
   if(has(g,'ev')){g.ev=g.round===1?'calmo':g.nx||drawEvent(g,g.ev);if(g.ev==='inverno'&&!Z.gelo(g))g.ev='calmo';g.nx=g.round>=lastRound(g)?null:drawEvent(g,g.ev);const al=ORDER.filter(n=>g.nat[n].alive);
     if(g.ev==='oro')for(const n of al)if(!NAT[n].mil)g.nat[n].oil+=2;if(g.ev==='sciopero')for(const n of al)g.nat[n].mat=Math.max(0,g.nat[n].mat-1);
     if(g.ev==='fervore'){const n=al.sort((a,b)=>g.nat[b].zone*10+g.nat[b].stress-g.nat[a].zone*10-g.nat[a].stress)[0];g.nat[n].medals+=2;g.evn=n}else delete g.evn;
-    if(g.ev==='partigiani'){const c=IDS.filter(i=>{const o=g.reg[i].own;return !R[i].sea&&o!=='NEU'&&R[i].w!=='NEU'&&side(o)!==side(R[i].w)&&R[i].adj.some(j=>!R[j].sea)});if(c.length)g.sab=c[Math.floor(rnd(g)*c.length)];else g.ev='calmo'}
+    if(g.ev==='partigiani'){const c=IDS.filter(i=>{const o=g.reg[i].own;if(TH().res)return!R[i].sea&&o!=='NEU'&&side(o)===TH().res;return !R[i].sea&&o!=='NEU'&&R[i].w!=='NEU'&&side(o)!==side(R[i].w)&&R[i].adj.some(j=>!R[j].sea)});if(c.length)g.sab=c[Math.floor(rnd(g)*c.length)];else g.ev='calmo'}
     if(g.ev!=='calmo')log(g,`Evento: ${EVENTS[g.ev][0]}${g.sab?' ('+R[g.sab].n+')':g.evn?' ('+NAT[g.evn].n+')':''}. ${EVENTS[g.ev][1]}`,g.sab)}
   C.round(g);if(has(g,'alc'))alcRound(g);morning(g);
   if(g.nuk)nukeSupply(g);
@@ -426,6 +426,7 @@ export function endRound(g){for(const n of ORDER){const N=g.nat[n];delete N.mobd
   // a pari punti vince chi ha perso meno unità; se sono pari anche quelle, chi partiva in svantaggio
   if(!w&&g.cfg.victory==='sera'){if(g.round>=SERA.round){const p=punti(g),l={AX:0,AL:0};for(const n in g.loss)if(NAT[n])l[side(n)]+=g.loss[n];const d=p.AX-p.AL||l.AL-l.AX||g.sera.h[0]-g.sera.h[1]||-1;w=d>0?'AX':'AL';why=p.AX===p.AL?`${p.AX} punti pari, meno unità perse`:`punteggio finale ${Math.max(p.AX,p.AL)} a ${Math.min(p.AX,p.AL)}`}}
   else if(!w&&sc.goal&&g.cfg.victory==='vc'&&g.round>=sc.max){const np=s=>Object.keys(g.nuk||{}).some(n=>side(n)===s&&nukePower(g,n))?1:0;v.AX+=np('AX')-np('AL');w=v.AX>=sc.goal?'AX':'AL';why=`${v.AX} città chiave su ${sc.goal} richieste all’attaccante dopo ${sc.max} round`}
+  else if(!w&&sc.tempo&&g.cfg.victory==='cap'&&g.round>=sc.max){w=sc.tempo;why=`l’attacco si è fermato dopo ${sc.max} round`}
   else if(!w&&sc.max&&g.round>=sc.max){const n=svSum(g),d=s=>n[s]-g.sv0[s];w=d('AX')>d('AL')?'AX':'AL';why=`più valore strategico guadagnato in ${sc.max} round`}
   if(!w&&g.cfg.victory==='lim'&&g.round>=6){const z=s=>ORDER.filter(n=>side(n)===s).reduce((a,n)=>a+(g.nat[n].alive?g.nat[n].zone:6)+(g.nat[n].stress-g.nat[n].medals)/100,0);w=z('AX')<z('AL')?'AX':'AL';why='minor stress dopo 6 round'}
   snap(g,g.round);if(w){g.over={w,why};log(g,`Vittoria: ${SIDE[w]}. ${Up(why)}.`)}g.round++;g.phase=1;return w}

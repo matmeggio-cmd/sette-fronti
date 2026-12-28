@@ -1,6 +1,6 @@
 import {MAP,R,IDS,NAT,U,RES,RATE} from './data.js';
 import * as E from './engine.js';
-import {has,TECH,NUC} from './modes.js';import {freddo,gelo,cauto} from './regole.js';import {IND} from './indole.js';import {loyal,bound} from './patti.js';import * as CA from './carte.js';
+import {has,TECH,NUC} from './modes.js';import {freddo,gelo,cauto,BATT} from './regole.js';import {IND} from './indole.js';import {loyal,bound} from './patti.js';import * as CA from './carte.js';
 const {side,cnt,units,foes,mates,friendlyTerr,rnd}=E;
 const PW={inf:2,art:3,arm:5.5,ftr:5,bmb:5,ss:3,cr:6,cv:9,bb:11,cf:5,mec:3,mar:2.6,par:2.6,htk:8,bun:4,tac:6,dd:4,b29:6,sce:4,tdk:4,gen:6,esc:2.5,shb:17};
 const pw=(u,k)=>{let s=0;for(const t in u)if(!k||U[t].k===k)s+=u[t]*PW[t];return s};
@@ -90,6 +90,8 @@ export function planWith(g,n,P){const N=g.nat[n],max=E.maxOrders(g,n),S=side(n),
   const sd=seaDist(g,n);
   for(const i of own.filter(i=>R[i].sea)){let u=fr(i,'L');if(!cnt(u))continue;const p=pw(u);const d=E.dests(g,n,i,'L');const blocked=foes(g,i,n,'N')>mates(g,i,n,'N');
     const tg=Object.keys(d).filter(j=>!R[j].sea).map(j=>{if(enemyT(g,n,j))return blocked||cauto(g,n,j)?null:[j,worth(g,n,j)*Math.min(2,(p+matP(g,j,n))/(foeP(g,j,n)+2))-((p+matP(g,j,n))<foeP(g,j,n)*.9?99:0)];if(friendlyTerr(g,n,j)&&isFront(g,n,j)&&!R[j].isl)return[j,3+threat(g,n,j)/10];return null}).filter(x=>x&&x[1]>0).sort((a,b)=>b[1]-a[1]);
+    // sbarco su più spiagge insieme: a ognuna la forza che serve, l’eccesso alla prima
+    if(tg[0]&&MAP.th==='no'){tg.sort((a,b)=>BATT.includes(a[0])-BATT.includes(b[0]));for(const [j] of tg.slice(0,4)){u=fr(i,'L');if(!cnt(u))break;const f=foeP(g,j,n);go(i,j,take(u,f?Math.ceil((f*1.5+4-matP(g,j,n))/2.6):3))}u=fr(i,'L');if(cnt(u))go(i,tg[0][0],take(u,8));continue}
     if(tg[0]){go(i,tg[0][0],take(u,8));continue}
     const s=Object.keys(d).filter(j=>R[j].sea&&sd[j]!=null&&foes(g,j,n,'N')<=mates(g,j,n,'N')).sort((a,b)=>sd[a]-sd[b])[0];if(s&&sd[s]<(sd[i]??99)){if(go(i,s,take(u,8))){const nv=fr(i,'N');if(cnt(nv))go(i,s,take(nv,8))}}
     else{const f=Object.keys(d).find(j=>friendlyTerr(g,n,j));if(f&&blocked)go(i,f,take(u,8))}}

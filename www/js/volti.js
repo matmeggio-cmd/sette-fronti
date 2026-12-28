@@ -106,4 +106,10 @@ export const VOLTI={
   // intellettuale: viso ovale, montatura squadrata, labbra strette
   CPW:k('ch',{t:16.6,z:15.4,j:9.6,jy:66,m:5,c:77,n:9,or:1.2,h:'#8b8378',oy:46.5,g:8,a:3.4,o:2.1,bo:1,sb:1.6,arc:1,cb:'#6b6256',ir:'#5b7a86',nx:3.8,ny:60,gob:1.1,my:68.5,mw:5.4,lb:.35,nl:1.3,zc:.35,x:occh('#2b211b',5.6,1,8.4)+lati('#a39b8e',16.6,50)}),
   // anziano contadino: pelle segnata, naso largo, sorriso buono
-  CCN:k('br',{t:16.6,z:19,j:13,jy:66,m:7.6,c:75.5,n:12,or:1.2,h:'#77706a',oy:46.5,g:8.8,a:4.1,o:1.7,pl:.4,inc:-1,bo:2,sb:2.6,ab:-1.6,arc:2.2,cb:'#4a4340',nx:6,ny:58,pa:1.4,my:66,mw:8,mc:1.8,lb:1.1,nl:2.2,lin:1,x:lati('#77706a',16.6,46)})};
+  CCN:k('br',{t:16.6,z:19,j:13,jy:66,m:7.6,c:75.5,n:12,or:1.2,h:'#77706a',oy:46.5,g:8.8,a:4.1,o:1.7,pl:.4,inc:-1,bo:2,sb:2.6,ab:-1.6,arc:2.2,cb:'#4a4340',nx:6,ny:58,pa:1.4,my:66,mw:8,mc:1.8,lb:1.1,nl:2.2,lin:1,x:lati('#77706a',16.6,46)}),
+  // anziano, viso lungo e scavato, naso aquilino, occhi pesanti
+  OGE:k('ch',{t:16,z:16,j:9.8,jy:67,m:5,c:78,n:10,or:1.3,h:'#b9b2a6',oy:46,g:7.4,a:3.7,o:1.7,pl:1,bo:2.2,sb:2.2,ab:.9,arc:1.2,cb:'#a29a8c',ir:'#6d8a98',nx:3.3,ny:60.500,gob:2.2,my:69,mw:5.8,mc:-1,lb:.35,nl:2.6,lin:1,fro:2,zc:.7,x:lati('#b9b2a6',16,47)}),
+  // magro e discreto, fronte alta, baffetti radi, sguardo mite
+  OUK:k('ro',{t:16,z:15.4,j:10.4,jy:66,m:5,c:76.500,n:9,or:1.1,h:'#6b5138',oy:46.500,g:7.6,a:4,o:2.3,sb:1.8,arc:1.8,cb:'#6b5138',ir:'#5b7f86',nx:3.4,ny:59.500,gob:.8,my:68,mw:5.2,mc:.4,lb:.5,nl:1,x:baf('#6b5138',5.6,62.400,2.200)+lati('#6b5138',16,48)}),
+  // maestro di campagna: viso largo e segnato, mento forte, bocca dritta e buona
+  OUS:k('ab',{t:17,z:17.400,j:14.4,jy:68,m:8.4,c:78,n:12,or:1.2,h:'#a59c8e',oy:46.500,g:8,a:3.7,o:1.9,pl:.5,bo:1.4,sb:2,ab:-.5,arc:1.4,cb:'#8f8678',ir:'#5b7f9a',nx:4.6,ny:60,pa:.7,my:69.500,mw:7.6,mc:.5,lb:.45,nl:2.2,lin:1,fos:1,x:lati('#a59c8e',17,48)})};

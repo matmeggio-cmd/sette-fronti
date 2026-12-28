@@ -1,29 +1,35 @@
 // Regole speciali dei teatri: vantaggi nazionali descritti in teatri.js e regole proprie di ogni scenario. Le chiama il motore.
 import {R,IDS,NAT,RES,U,na,rg,uq,Up,SIDE,ORDER,TH,MAP} from './data.js';import * as E from './engine.js';import {SCEN,has} from './modes.js';import {DOTI} from './teatri.js';
 const S=g=>SCEN[g.cfg.scen],al=(g,n)=>!!g.nat[n]?.alive;
-export const SENT=['lpan','lbol','cstu','ccon'];
+export const SENT=['lpan','lbol','cstu','ccon'],BATT=['zche','zdea','zhav'];
+// ordini in meno nel primo giorno: in Normandia i tedeschi vengono sorpresi
+export const sorpresa=(g,n)=>MAP.th==='no'&&n==='OGE'&&g.round===1?5:0;
 const calma=(g,i,q)=>g.reg[i].own!=='NEU'&&E.side(g.reg[i].own)===q&&!E.embattled(g,i);
 // ---------- inverno ----------
 export const freddo=i=>{const v=TH().inv;return!!v&&!R[i].sea&&(!v.w||v.w.includes(R[i].w))&&(!v.nor||R[i].cl==='nor')&&!(v.not||[]).includes(i)};
 export const gelo=g=>{const v=TH().inv;return v&&v.who.some(n=>al(g,n))?E.side(v.who[0]):null}; // schieramento a suo agio nel gelo
 // ---------- inizio partita e inizio round ----------
-export function start(g){if(MAP.th==='gf')g.sp={def:{v:5,AX:0,AL:0,c:0}};else if(MAP.th!=='ww')g.sp={}}
+export function start(g){if(MAP.th==='no')g.sp={cr:{zsme:[2,1],zpeg:[2,1]}};else if(MAP.th==='gf')g.sp={def:{v:5,AX:0,AL:0,c:0}};else if(MAP.th!=='ww')g.sp={}}
 export const oltremare=(g,n)=>{const x=S(g).inc?.[n];return x&&x.r.some(i=>calma(g,i,E.side(n)))?x.v:null};
 export function round(g){const s=S(g),k=MAP.th;
   if(has(g,'adv'))for(const n of ORDER)if(al(g,n)&&!E.atPeace(g,n))for(const x of DOTI[n]||[]){if(x.k==='res')RES.forEach((r,j)=>g.nat[n][r]+=x.v[j]);if(x.k==='inf'&&g.round%2===0&&g.reg[x.r].own===n)E.add(g,x.r,n,'inf',x.m)}
   if(k==='vn'){if(al(g,'VNC'))g.nat.VNC.mat+=SENT.filter(i=>calma(g,i,'AX')).length;
     if(al(g,'VNC')&&g.round>1){const L=IDS.filter(i=>!R[i].sea&&i!=='vsai'&&R[i].w==='VNS'&&g.reg[i].own!=='NEU'&&E.side(g.reg[i].own)==='AL').map(i=>[i,E.mates(g,i,'VNS','L')+E.rnd(g)]).sort((a,b)=>a[1]-b[1])[0];if(L){E.add(g,L[0],'VNC','inf',1);E.log(g,`Guerriglia ${rg(L[0],'in')}: nasce 1 fanteria dei Viet Cong.`,L[0])}}
     if(al(g,'VNA')&&g.round>=5){const x=g.round>=8?2:1;g.nat.VNA.stress+=x;E.log(g,`Proteste contro la guerra: +${x} stress per gli Stati Uniti.`)}}
+  if(k==='no'){if(g.round>1&&g.round<5&&al(g,'OGE')){const i=['zber','zarg'].find(i=>calma(g,i,'AX'));if(i){E.add(g,i,'OGE','arm',2);E.add(g,i,'OGE','inf',1);E.log(g,`Riserve corazzate: 2 corazzati e 1 fanteria ${rg(i,'a')}.`,i)}}
+    if(g.round>2&&['zoma','zgol'].every(i=>calma(g,i,'AL')))for(const n of['OUK','OUS'])if(al(g,n)){g.nat[n].iron+=1;g.nat[n].mat+=2}}
   if(k==='gg'&&g.round>=6)for(const n of['WFR','WUK'])if(al(g,n))[1,1,2].forEach((v,j)=>g.nat[n][RES[j]]+=v)}
 // ---------- battaglie ----------
 export function bonus(g,b,give,h){const i=b.reg;
   if(has(g,'adv'))for(const q of['AX','AL'])for(const n of ORDER)if(h(q,n))for(const x of DOTI[n]||[]){const t=()=>x.t.split(':')[0].toLowerCase(),def=!b.sea&&b.att!==q,here=(!x.r||x.r.includes(i))&&(!x.w||R[i].w===n);
     if(x.k==='def'&&def&&here||x.k==='sea'&&b.sea&&here||x.k==='lan'&&!b.sea&&b.att===q&&g.landed[i]||x.k==='atk'&&!b.sea&&b.att===q&&b.B[q].filter(y=>y.n===n&&y.t===x.u).length>=x.m)give(q,x.d,t())}
   if(MAP.th==='gg'&&!b.sea&&trincee(g,i)&&b.B[b.att].filter(x=>x.t==='arm').length<2)give(E.foe(b.att),2,'trincee');
+  if(MAP.th==='no'&&BATT.includes(i)&&b.att==='AL'&&g.landed[i])give('AL',-4,'batterie costiere');
   if(MAP.th==='kr'&&!b.sea&&b.att==='AL'&&g.round>=3&&g.landed[i]&&!g.sp.inc)give('AL',4,'colpo di Inchon')}
 export const trincee=(g,i)=>MAP.th==='gg'&&!R[i].sea&&g.reg[i].own!=='NEU'&&g.round-(g.sp?.da?.[i]||1)>=2;
 export const doppi=n=>(DOTI[n]||[]).some(x=>x.k==='conv');
-export function dopo(g,b){if(MAP.th==='kr'&&b.notes.some(t=>/colpo di Inchon/.test(t)))g.sp.inc=1}
+// cr: quante battaglie in ogni territorio e quando è stata l’ultima; serve a disegnare crateri e fumo
+export function dopo(g,b){if(g.sp?.cr&&!b.sea)g.sp.cr[b.reg]=[Math.min(6,(g.sp.cr[b.reg]?.[0]||0)+2),g.round];if(MAP.th==='kr'&&b.notes.some(t=>/colpo di Inchon/.test(t)))g.sp.inc=1}
 const patria=i=>NAT[R[i].w]?.s; // schieramento a cui una regione apparteneva a inizio guerra
 // ---------- conquiste ----------
 export function preso(g,i,n,old){const s=S(g),q=E.side(n);if(!g.sp)return;(g.sp.da=g.sp.da||{})[i]=g.round;

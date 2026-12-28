@@ -1,4 +1,4 @@
-// Carte nazionali degli altri teatri: Grande Guerra, Corea, Vietnam, Guerra fredda. Sei carte per nazione, coerenti con lo scenario.
+// Carte nazionali degli altri teatri: Grande Guerra, Corea, Vietnam, Guerra fredda, Normandia. Sei carte per nazione, coerenti con lo scenario.
 // Gli effetti comuni arrivano da carte.js (K); fx = effetto speciale già previsto dal motore; ia = come l'IA valuta la carta.
 import {freddo,SENT} from './regole.js';
 export default K=>{const {R,U,E,S,num,terra,mine,miei,costa,nemico,occupati,binari,dai,arriva,esposti,amico,rg,land,taglio,fiacca,calma,distendi,spedisci,affonda,colpisci,fabbrica,trappola}=K;
@@ -176,4 +176,26 @@ P('CCN',{
   massa:{t:'Avanzata di massa',d:'+4 dadi quando attacchi con almeno 5 fanterie.',...att(4,con(5,'inf'))},
   forni:{t:'Forni nei cortili',d:'Ricevi subito 3 ferro e 1 provvista.',...dono([0,3,1])},
   pista:{t:'Pista nella giungla',d:'Scegli un territorio nemico tra Thailandia-Indocina, Corea del Sud e Birmania: '+DA.ferma,...sab(i=>['fsia','fsko','fbir'].includes(i))}});
+// ---------- Normandia ----------
+P('OGE',{
+  riserva:{t:'Colonne dalla riserva',d:'2 corazzati arrivano subito a Bernay, ad Argentan o a Falaise.',...rin(['zber','zarg','zfal'],'arm',2)},
+  siepi:{t:'Dietro ogni siepe',d:DA.inf3,...dif(3,con(3,'inf'))},
+  pali:{t:'Pali nei campi',d:'+4 dadi quando difendi un territorio da uno sbarco o dai paracadutisti.',...dif(4,x=>sbarco(x)||x.en.some(y=>y.t==='par'))},
+  buio:{t:'In marcia solo di notte',d:DA.cifra,...cifra},
+  cannalunga:{t:'Canna lunga',d:DA.art1,...dif(3,con(1,'art'))},
+  allagati:{t:'Campi allagati',d:'Chi attacca Carentan, Sainte-Mère-Église, Isigny o Ponte Pegasus mentre li difendi lancia 3 dadi in meno.',...dif(-3,qui(['zcar','zsme','zisi','zpeg']))}});
+P('OUK',{
+  portopezzi:{t:'Un porto a pezzi',d:'Ricevi subito 1 petrolio, 2 ferro e 2 provviste.',...dono([1,2,2])},
+  bizzarri:{t:'Carri bizzarri',d:'+4 dadi quando attacchi un territorio affacciato sul mare con almeno 1 corazzato.',...att(4,x=>con(1,'arm')(x)&&costa(x.i))},
+  alianti:{t:'Alianti nel buio',d:'2 reparti di paracadutisti arrivano subito a Ponte Pegasus o a Portsmouth.',...rin(['zpeg','zpsm'],'par',2)},
+  bordata:{t:'Bordata dal largo',d:'+3 dadi nelle battaglie di terra accanto a un mare con tue navi.',...pari(3,x=>R[x.i].adj.some(j=>R[j].sea&&E.cnt(E.units(x.g,j,x.n),'N')))},
+  cornamusa:{t:'La cornamusa sul ponte',...insieme},
+  millebomb:{t:'Notte di bombardieri',d:'Scegli un territorio nemico entro 2 regioni da un tuo aereo: '+DA.mira,...mira(vicino(2,'ftr','bmb','tac'))}});
+P('OUS',{
+  varco:{t:'Il varco',d:DA.sfonda,fx:'sfonda',ia:'sfonda'},
+  denti:{t:'Denti contro le siepi',d:'+3 dadi quando attacchi con almeno 2 corazzati.',...att(3,con(2,'arm'))},
+  corde:{t:'Corde sulla scogliera',d:'+3 dadi in ogni tuo sbarco.',...att(3,sbarco)},
+  autocolonna:{t:'Camion giorno e notte',d:'Fino a 3 fanterie passano subito da Portland a un altro tuo territorio.',...spedisci('zpld',(g,n,i)=>mine(g,n,i))},
+  codice:{t:'Messaggi in codice',d:'Scegli un territorio nemico: '+DA.ferma,...sab(()=>1)},
+  grilli:{t:'Grilli di latta',d:'+3 dadi quando attacchi con almeno 1 reparto di paracadutisti.',...att(3,con(1,'par'))}});
 return C};

@@ -24,11 +24,11 @@ Nobody waits for anyone else's turn. Everyone plans at the same moment, in secre
 
 - **Secret orders.** Everyone's plans are revealed together. Reading the others matters as much as playing well yourself.
 - **Pacts and betrayals.** Offer the enemy a secret truce. Keep it and earn a medal. Break it, and everyone will read about it in the paper.
-- **National cards.** Every nation has a secret deck: 181 cards in all, played face down along with your orders.
+- **National cards.** Every nation has a secret deck: 199 cards in all, played face down along with your orders.
 - **Commanders with character.** Each has an ability, a way of fighting and something to say.
 - **End-of-game trophies.** They reward how you played and how you treated the others.
 
-## Ten scenarios
+## Eleven scenarios
 
 | Scenario | What it is about |
 |---|---|
@@ -38,6 +38,7 @@ Nobody waits for anyone else's turn. Everyone plans at the same moment, in secre
 | **Early 1943** | The turning point: fighting inside Stalingrad |
 | **Eastern Front** | A quick duel between Germany and the Soviet Union |
 | **War in the Pacific** | Carriers, islands and jungle |
+| **Normandy 1944** | A single battle, in 35 zones: land, link up the beaches, break out through the hedgerows |
 | **Cold War 1946** | Alternative history: what if peace did not hold? |
 | **Korea 1950** | Hold Busan, land at Inchon |
 | **Cold War 1962** | The missiles are in Cuba. Win without setting off the nuclear alert |

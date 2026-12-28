@@ -1,6 +1,6 @@
-import {MAP as MONDO} from './mapdata.js';import {RAIL,FERRY} from './raildata.js';import vn from './mappe/vn.js';import kr from './mappe/kr.js';import gg from './mappe/gg.js';import gf from './mappe/gf.js';import {NAZ,ARTI,NEL,VESTI,TEATRI} from './teatri.js';
+import {MAP as MONDO} from './mapdata.js';import {RAIL,FERRY} from './raildata.js';import vn from './mappe/vn.js';import kr from './mappe/kr.js';import gg from './mappe/gg.js';import gf from './mappe/gf.js';import no from './mappe/no.js';import {NAZ,ARTI,NEL,VESTI,TEATRI} from './teatri.js';
 // MAP, IDS, ORDER e VC descrivono il teatro in uso e cambiano sul posto; R e NAT contengono tutti i teatri (gli id non si ripetono)
-export const MAPPE={ww:{...MONDO,th:'ww',wrap:1,rail:RAIL,ferry:FERRY},vn,kr,gg,gf};
+export const MAPPE={ww:{...MONDO,th:'ww',wrap:1,rail:RAIL,ferry:FERRY},vn,kr,gg,gf,no};
 export const MAP={...MAPPE.ww};
 export const R=Object.assign({},...Object.values(MAPPE).map(m=>m.reg)), IDS=[...MAP.ids];
 export const ORDER=[...TEATRI.ww.ord];
@@ -52,7 +52,7 @@ export const uq=(t,c)=>`${c} ${c===1?SG[t]:PL[t]||U[t].n.toLowerCase()}`;
 // ---------- italiano: articoli e preposizioni articolate per nazioni, territori e mari ----------
 const ART={la:'la ger fra pol nor fin bie gre lib sib gbr nzl gui cor man cis mal bir tur spa sve mon gro ven','l’':'ita ucr alg kaz est egi ira ind afe afo auo aue ala ics ara afg arg',il:'can cao meo saf sud con mad mes bra gia',i:'blc',gli:'ura use usc usw',le:'haw ido fil car mar sal',lo:'cno'},AN={GER:'la',ITA:'l’',JAP:'il',USSR:'l’',UK:'l’',USA:'gli',CHN:'la',NEU:'i'};
 for(const n in NAZ)AN[n]=NAZ[n].a;const LA={};for(const A of[ART,ARTI])for(const a in A)for(const i of A[a].split(' '))LA[i]=a;
-const mare=n=>/^(Mar|Mare|Golfo|Capo|Canale|Stretto|Mediterraneo|Pacifico)\b/.test(n)?'il':/^(Atlantico|Oceano)/.test(n)?'l’':/^Approcci/.test(n)?'gli':/^(Acque|Bocche)/.test(n)?'le':'la';
+const mare=n=>/^(Mar|Mare|Largo|Golfo|Capo|Canale|Stretto|Mediterraneo|Pacifico)\b/.test(n)?'il':/^(Atlantico|Oceano)/.test(n)?'l’':/^Approcci/.test(n)?'gli':/^(Acque|Bocche)/.test(n)?'le':'la';
 const RAD={di:'de',a:'a',da:'da',in:'ne',su:'su'},COD={la:'lla ','l’':'ll’',il:'l ',i:'i ',gli:'gli ',le:'lle ',lo:'llo '};
 export const uni=(a,p,n)=>!a?(p?(p==='in'?'a':p)+' ':'')+n:!p?a+(a==='l’'?'':' ')+n:RAD[p]?RAD[p]+COD[a]+n:`${p} ${a}${a==='l’'?'':' '}${n}`;
 // na('GER','di') → «della Germania»; rg('mos','in') → «a Mosca»; rg('fra','in') → «in Francia»

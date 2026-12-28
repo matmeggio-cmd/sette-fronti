@@ -1,5 +1,5 @@
 // Ferrovie: dove passano, quali tratte sono aperte (lo decide il motore di regole) e come si disegnano binari e treni.
-import {R,IDS,NAT,MAP,onMap} from './data.js';import * as E from './engine.js';import {inPlay} from './modes.js';import {sabotato} from './carte.js';
+import {R,IDS,NAT,MAP,onMap} from './data.js';import * as E from './engine.js';import {inPlay} from './modes.js';import * as K from './carta.js';import {sabotato} from './carte.js';
 let T;const TC={},memo=new Map();
 const rete=()=>{const T={},RAIL=MAP.rail,FERRY=MAP.ferry;for(const k in RAIL){const [a,b]=k.split('-'),q=RAIL[k],c=[];for(let j=0;j<q.length;j+=2)c.push([q[j],q[j+1]]);
   // curva morbida: archi tra i punti medi
@@ -25,12 +25,12 @@ export function train(c,t,s,u,col,dir=1,t0=0,puffs=null){const n=4;c.lineCap='bu
 export class Rail{constructor(){this.k='';this.N=[]}
   read(g,k){if(k!==this.k){this.k=k;this.N=net(g);this.run=this.N.filter(e=>e.s==='ok'&&!e.t.f&&e.t.n>44).sort((a,b)=>b.t.n-a.t.n).slice(0,22)}return this.N}
   // binari: massicciata scura e traversine chiare; spenti se non collegati; croce dove sono interrotti
-  tracks(c,z,big=1){const a=Math.min(1,(z-.45)/.25);if(a<=0)return;const w=Math.max(1.5,Math.min(2.6,3.1/Math.sqrt(z)))*big;c.lineCap='butt';c.lineJoin='round';for(const {t,s} of this.N){c.globalAlpha=a*(s==='ok'?1:s==='cut'?.8:.28);if(t.f){c.strokeStyle='#f3f5f1';c.lineWidth=w*.5;c.setLineDash([1.2,3.4]);c.stroke(t.p);c.setLineDash([]);continue}
+  tracks(c,z,big=1){if(K.on())return K.binari(c,this.N,z);const a=Math.min(1,(z-.45)/.25);if(a<=0)return;const w=Math.max(1.5,Math.min(2.6,3.1/Math.sqrt(z)))*big;c.lineCap='butt';c.lineJoin='round';for(const {t,s} of this.N){c.globalAlpha=a*(s==='ok'?1:s==='cut'?.8:.28);if(t.f){c.strokeStyle='#f3f5f1';c.lineWidth=w*.5;c.setLineDash([1.2,3.4]);c.stroke(t.p);c.setLineDash([]);continue}
       if(s==='off'){c.strokeStyle='#13211f';c.lineWidth=w*.5;c.setLineDash([2.2,2.6]);c.stroke(t.p);c.setLineDash([]);continue}
       c.strokeStyle='#1b2422';c.lineWidth=w;c.stroke(t.p);c.strokeStyle=s==='ok'?'#f6f3e6':'#8d6a5c';c.lineWidth=w*.56;c.setLineDash([3.4,3.4]);c.stroke(t.p);c.setLineDash([])}
     for(const {t,s,w:i} of this.N)if(s==='cut'&&!t.f&&i){const [x,y]=pt(t,t.n*(i===t.a?.36:.64)),q=4.2*big;c.globalAlpha=a;for(const [f,l] of[['#fffdf2',3.8],['#b3261b',2]]){c.strokeStyle=f;c.lineWidth=l*big;c.lineCap='round';c.beginPath();c.moveTo(x-q,y-q);c.lineTo(x+q,y+q);c.moveTo(x+q,y-q);c.lineTo(x-q,y+q);c.stroke()}}c.globalAlpha=1}
   // treni in servizio sulle tratte aperte
-  trains(c,t,z,puffs){if(z<.72)return;const u=Math.min(5.4,5.6/Math.sqrt(z));this.run.forEach((e,j)=>{const L=e.t.n,P=L*2+150,q=((t/1000*13+j*97)%P),go=q<L+30?q:q>L+75&&q<2*L+105?2*L+105-q:-1;if(go<0)return;train(c,e.t,go,u,NAT[e.n].c,q<L+30?1:-1,t+j*300,puffs)})}
+  trains(c,t,z,puffs){if(z<.72)return;const u=Math.min(5.4,5.6/Math.sqrt(z));this.run.filter(e=>!K.on()||K.LINEE.has(e.t.k)).forEach((e,j)=>{const L=e.t.n,P=L*2+150,q=((t/1000*13+j*97)%P),go=q<L+30?q:q>L+75&&q<2*L+105?2*L+105-q:-1;if(go<0)return;train(c,e.t,go,u,NAT[e.n].c,q<L+30?1:-1,t+j*300,puffs)})}
   // linee raggiungibili dalle truppe scelte
   glow(c,t,z,sel,hl,on){const ok=new Set(Object.keys(hl).filter(i=>hl[i]==='ferrovia'||hl[i]==='terra'));if(![...ok].some(i=>hl[i]==='ferrovia'))return;ok.add(sel);c.lineJoin=c.lineCap='round';for(const {t:e,s} of this.N)if(s==='ok'&&ok.has(e.a)&&ok.has(e.b)){c.strokeStyle='#1b2422';c.lineWidth=5.4/z;c.stroke(e.p);c.strokeStyle='#ffc93c';c.lineWidth=3.2/z;c.setLineDash([9/z,5/z]);c.lineDashOffset=on?-t/60/z:0;c.stroke(e.p);c.setLineDash([])}}
 }
