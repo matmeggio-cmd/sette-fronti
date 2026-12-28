@@ -34,12 +34,24 @@ const varco=(g,i)=>MAP.th==='cp'&&g.round===1&&VARCO.includes(i);
 // quanto pesa la regola nella stima dell'IA, in forza del difensore
 export const peso=(g,n,i)=>MAP.th!=='cp'?0:(guado(g,i,E.side(n))?4:0)-(n==='PGE'&&varco(g,i)?4:0);
 const calma=(g,i,q)=>g.reg[i].own!=='NEU'&&E.side(g.reg[i].own)===q&&!E.embattled(g,i);
+// ---------- Falkland/Malvine ----------
+// basi lontane dalle isole: nessuno può sbarcarci né bombardarle
+export const RETRO=['wcom','wsju','wgal','wgra','wasc'],MISSILI=4;
+export const fuoriTiro=(g,n,i)=>MAP.th==='fa'&&RETRO.includes(i)&&g.reg[i].own!=='NEU'&&E.side(g.reg[i].own)!==E.side(n);
+// blocco navale: navi britanniche davanti a Stanley e nessuna nave argentina
+export const blocco=g=>{if(MAP.th!=='fa')return false;const c=q=>ORDER.reduce((s,n)=>s+(E.side(n)===q?E.cnt(E.units(g,'rest',n),'N'):0),0);return c('AL')>0&&!c('AX')};
+// i jet dell'aviazione tornano sempre sulla costa: le piste delle isole sono troppo corte
+export const pista=(n,i)=>MAP.th!=='fa'||n!=='FAV'||RETRO.includes(i);
+// rifornimento in volo: gli aerei delle basi lontane arrivano una regione più in là
+export const serbatoi=n=>MAP.th==='fa'&&(n==='FAV'||n==='FFL')?1:0;
+export const missili=g=>MAP.th==='fa'?g.sp?.mis||0:0;
+const lanciatori=(b,n)=>b.B.AX.some(x=>x.n===n&&(x.t==='ftr'||x.t==='tac')),nemici=(b,q,k)=>b.B[q].filter(x=>U[x.t].k===k).length;
 // ---------- inverno ----------
 export const freddo=i=>{const v=TH().inv;return!!v&&!R[i].sea&&(!v.w||v.w.includes(R[i].w))&&(!v.nor||R[i].cl==='nor')&&!(v.not||[]).includes(i)};
 export const gelo=g=>{const v=TH().inv;return v&&v.who.some(n=>al(g,n))?E.side(v.who[0]):null}; // schieramento a suo agio nel gelo
 // ---------- inizio partita e inizio round ----------
-export function start(g){if(MAP.th==='st')g.sp={cr:{jfab:[5,1],jcen:[5,1]},sac:{}};else if(MAP.th==='cp')g.sp={cr:{dgor:[4,1],dbai:[4,1],dmon:[4,1]}};else if(MAP.th==='no')g.sp={cr:{zsme:[2,1],zpeg:[2,1]}};else if(MAP.th==='gf')g.sp={def:{v:5,AX:0,AL:0,c:0}};else if(MAP.th!=='ww')g.sp={}}
-export const oltremare=(g,n)=>{const x=S(g).inc?.[n];return x&&x.r.some(i=>calma(g,i,E.side(n)))?x.v:null};
+export function start(g){if(MAP.th==='st')g.sp={cr:{jfab:[5,1],jcen:[5,1]},sac:{}};else if(MAP.th==='cp')g.sp={cr:{dgor:[4,1],dbai:[4,1],dmon:[4,1]}};else if(MAP.th==='fa')g.sp={cr:{wsta:[2,1],wgoo:[2,1]},mis:MISSILI};else if(MAP.th==='no')g.sp={cr:{zsme:[2,1],zpeg:[2,1]}};else if(MAP.th==='gf')g.sp={def:{v:5,AX:0,AL:0,c:0}};else if(MAP.th!=='ww')g.sp={}}
+export const oltremare=(g,n)=>{const x=S(g).inc?.[n];if(!x||!x.r.some(i=>calma(g,i,E.side(n))))return null;return n==='FAR'&&blocco(g)?x.v.map(v=>v>>1):x.v};
 export function round(g){const s=S(g),k=MAP.th;
   if(has(g,'adv'))for(const n of ORDER)if(al(g,n)&&!E.atPeace(g,n))for(const x of DOTI[n]||[]){if(x.k==='res')RES.forEach((r,j)=>g.nat[n][r]+=x.v[j]);if(x.k==='inf'&&g.round%2===0&&g.reg[x.r].own===n)E.add(g,x.r,n,'inf',x.m)}
   if(k==='vn'){if(al(g,'VNC'))g.nat.VNC.mat+=SENT.filter(i=>calma(g,i,'AX')).length;
@@ -61,11 +73,14 @@ export function bonus(g,b,give,h){const i=b.reg;
   if(MAP.th==='no'&&BATT.includes(i)&&b.att==='AL'&&g.landed[i])give('AL',-4,'batterie costiere');
   if(MAP.th==='st'&&b.att==='AL'&&fame(g,i))give('AX',-fame(g,i),'accerchiati');
   if(MAP.th==='cp'&&!b.sea&&b.att){if(b.att==='AX'&&varco(g,i)&&h('AX','PGE'))give('AX',3,'sfondamento');if(guado(g,i,b.att))give(b.att,-FIUME,'attraversa il Piave')}
+  if(MAP.th==='fa'){if(b.sea&&g.sp.mis>0&&h('AX','FAV')&&lanciatori(b,'FAV')&&nemici(b,'AL','N'))give('AX',4,'missili contro le navi');
+    if(!b.sea&&h('AX','FAV'))give('AX',-2,'aerei al limite');
+    if(!b.sea&&b.att==='AL'&&g.landed[i]&&!g.sp.tds&&nemici(b,'AX','L')<3)give('AL',4,'testa di sbarco')}
   if(MAP.th==='kr'&&!b.sea&&b.att==='AL'&&g.round>=3&&g.landed[i]&&!g.sp.inc)give('AL',4,'colpo di Inchon')}
 export const trincee=(g,i)=>MAP.th==='gg'&&!R[i].sea&&g.reg[i].own!=='NEU'&&g.round-(g.sp?.da?.[i]||1)>=2;
 export const doppi=n=>(DOTI[n]||[]).some(x=>x.k==='conv');
 // cr: quante battaglie in ogni territorio e quando è stata l’ultima; serve a disegnare crateri e fumo
-export function dopo(g,b){if(g.sp?.cr&&!b.sea)g.sp.cr[b.reg]=[Math.min(6,(g.sp.cr[b.reg]?.[0]||0)+2),g.round];if(MAP.th==='kr'&&b.notes.some(t=>/colpo di Inchon/.test(t)))g.sp.inc=1}
+export function dopo(g,b){if(g.sp?.cr&&!b.sea)g.sp.cr[b.reg]=[Math.min(6,(g.sp.cr[b.reg]?.[0]||0)+2),g.round];if(MAP.th==='kr'&&b.notes.some(t=>/colpo di Inchon/.test(t)))g.sp.inc=1;if(MAP.th==='fa'){if(b.notes.some(t=>/missili contro le navi/.test(t))){g.sp.mis--;E.log(g,g.sp.mis?`Missili contro le navi: all’Aviazione argentina ne restano ${g.sp.mis}.`:'Missili contro le navi: l’Aviazione argentina li ha finiti.',b.reg)}if(b.notes.some(t=>/testa di sbarco/.test(t)))g.sp.tds=1}}
 const patria=i=>NAT[R[i].w]?.s; // schieramento a cui una regione apparteneva a inizio guerra
 // ---------- conquiste ----------
 export function preso(g,i,n,old){const s=S(g),q=E.side(n);if(!g.sp)return;(g.sp.da=g.sp.da||{})[i]=g.round;

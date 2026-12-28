@@ -1,6 +1,6 @@
 import {MAP,R,IDS,NAT,U,RES,RATE} from './data.js';
 import * as E from './engine.js';
-import {has,TECH,NUC} from './modes.js';import {freddo,gelo,cauto,BATT,pregio,presidio,peso,riva} from './regole.js';import {IND} from './indole.js';import {loyal,bound} from './patti.js';import * as CA from './carte.js';
+import {has,TECH,NUC} from './modes.js';import {freddo,gelo,cauto,BATT,pregio,presidio,peso,riva,missili,RETRO,serbatoi} from './regole.js';import {IND} from './indole.js';import {loyal,bound} from './patti.js';import * as CA from './carte.js';
 const {side,cnt,units,foes,mates,friendlyTerr,rnd}=E;
 const PW={inf:2,art:3,arm:5.5,ftr:5,bmb:5,ss:3,cr:6,cv:9,bb:11,cf:5,mec:3,mar:2.6,par:2.6,htk:8,bun:4,tac:6,dd:4,b29:6,sce:4,tdk:4,gen:6,esc:2.5,shb:17};
 const pw=(u,k)=>{let s=0;for(const t in u)if(!k||U[t].k===k)s+=u[t]*PW[t];return s};
@@ -61,6 +61,9 @@ export function stima(g,n,k,S){const K=CA.CARTE[k],N=g.nat[n],T=CA.mete(g,n,k),t
     case'bruciata':return[S.filter(s=>!s.x.att&&!s.x.sea&&R[s.x.i].w===n).length*1.1];case'quota':return[N.orders.some(o=>(o.u.bmb||o.u.b29)&&!o.nuke&&!R[o.to].sea&&E.ind(g,o.to))?3:0];
     case'indie':return[1.5*['ido','mal','fil'].filter(i=>friendlyTerr(g,n,i)).length];case'caminetto':return[N.stress>1||N.zone?3+Math.min(2,N.stress/2):1]}
   return[K.volo||K.navi?0:K.do?4:0]}
+// aerei argentini che dalla costa arrivano su un mare
+const aria=(g,j)=>{const d=E.airReach(j,3);return RETRO.reduce((s,i)=>s+(i in d?pw(units(g,i,'FAV')):0),0)};
+const flotta=(g,n,j)=>R[j].sea?foeP(g,j,n,'N')+foes(g,j,n,'L')*3:foeP(g,j,n,'L')*.8+(R[j].vc?6:0)+(E.embattled(g,j)?4:0);
 function carta(g,n,l){const M=CA.mano(g,n).filter(k=>!CA.err(g,n,k));if(!M.length)return;if(l==='easy'){if(rnd(g)<.4){const k=M[Math.floor(rnd(g)*M.length)],t=CA.mete(g,n,k);CA.scegli(g,n,k,t?t[Math.floor(rnd(g)*t.length)]:null)}return}
   const S=scontri(g,n),b=M.map(k=>[k,...stima(g,n,k,S)]).sort((a,b)=>b[1]-a[1])[0];if(b[1]>=(CA.mano(g,n).length>3?1.6:2.4))CA.scegli(g,n,b[0],b[2]??null)}
 // un round intero giocato dall'IA, senza interfaccia (serve a prevedere l'effetto di un piano)
@@ -91,7 +94,7 @@ export function planWith(g,n,P){const N=g.nat[n],max=E.maxOrders(g,n),S=side(n),
   for(const i of own.filter(i=>R[i].sea)){let u=fr(i,'L');if(!cnt(u))continue;const p=pw(u);const d=E.dests(g,n,i,'L');const blocked=foes(g,i,n,'N')>mates(g,i,n,'N');
     const tg=Object.keys(d).filter(j=>!R[j].sea).map(j=>{if(enemyT(g,n,j))return blocked||cauto(g,n,j)?null:[j,worth(g,n,j)*Math.min(2,(p+matP(g,j,n))/(foeP(g,j,n)+2))-((p+matP(g,j,n))<foeP(g,j,n)*.9?99:0)];if(friendlyTerr(g,n,j)&&isFront(g,n,j)&&!R[j].isl)return[j,3+threat(g,n,j)/10];return null}).filter(x=>x&&x[1]>0).sort((a,b)=>b[1]-a[1]);
     // sbarco su più spiagge insieme: a ognuna la forza che serve, l’eccesso alla prima
-    if(tg[0]&&MAP.th==='no'){tg.sort((a,b)=>BATT.includes(a[0])-BATT.includes(b[0]));for(const [j] of tg.slice(0,4)){u=fr(i,'L');if(!cnt(u))break;const f=foeP(g,j,n);go(i,j,take(u,f?Math.ceil((f*1.5+4-matP(g,j,n))/2.6):3))}u=fr(i,'L');if(cnt(u))go(i,tg[0][0],take(u,8));continue}
+    if(tg[0]&&(MAP.th==='no'||MAP.th==='fa')){tg.sort((a,b)=>BATT.includes(a[0])-BATT.includes(b[0]));for(const [j] of tg.slice(0,4)){u=fr(i,'L');if(!cnt(u))break;const f=foeP(g,j,n);go(i,j,take(u,f?Math.ceil((f*1.5+4-matP(g,j,n))/2.6):3))}u=fr(i,'L');if(cnt(u))go(i,tg[0][0],take(u,8));continue}
     if(tg[0]){go(i,tg[0][0],take(u,8));continue}
     const s=Object.keys(d).filter(j=>R[j].sea&&sd[j]!=null&&foes(g,j,n,'N')<=mates(g,j,n,'N')).sort((a,b)=>sd[a]-sd[b])[0];if(s&&sd[s]<(sd[i]??99)){if(go(i,s,take(u,8))){const nv=fr(i,'N');if(cnt(nv))go(i,s,take(nv,8))}}
     else{const f=Object.keys(d).find(j=>friendlyTerr(g,n,j));if(f&&blocked)go(i,f,take(u,8))}}
@@ -106,17 +109,20 @@ export function planWith(g,n,P){const N=g.nat[n],max=E.maxOrders(g,n),S=side(n),
   // 1d. un alleato ha chiesto aiuto (N.ask): la difesa si serve subito, l'attacco abbassa la prudenza sull'obiettivo indicato
   const want=N.ask,wa=i=>want?.k==='att'&&want.r===i;if(want?.k==='def'&&friendlyTerr(g,n,want.r)){let no=0;for(const i of own.filter(i=>i!==want.r&&!R[i].sea).sort((a,b)=>pw(fr(b,'L'))-pw(fr(a,'L')))){if(no>=2||N.orders.length>=max-1)break;if(!E.dests(g,n,i,'L')[want.r])continue;const u=take(fr(i,'L'),5,1),pin=Math.max(0,foes(g,i,n,'L')-(mates(g,i,n,'L')-cnt(u)));if(cnt(u)>pin&&go(i,want.r,u))no++}}
   // 2. attacchi terrestri coordinati con l'aviazione
-  const air=own.filter(i=>cnt(units(g,i,n),'A')).map(i=>({i,d:E.airReach(i,(g.ev==='nebbia'?1:2)+CA.volo(g,n,i))}));
+  const air=own.filter(i=>cnt(units(g,i,n),'A')).map(i=>({i,d:E.airReach(i,(g.ev==='nebbia'?1:2)+CA.volo(g,n,i)+serbatoi(n))}));
   const tg=IDS.filter(i=>!R[i].sea&&(enemyT(g,n,i)||(friendlyTerr(g,n,i)&&foes(g,i,n,'L')&&E.allowed(g,n,i,'L')))).map(i=>{const src=R[i].adj.filter(j=>!R[j].sea&&g.reg[j].u[n]);let a=matP(g,i,n);const def=foeP(g,i,n)*(g.reg[i].own!==n?1:.9)+(R[i].isl?1:0)+peso(g,n,i);let l=0;for(const j of src)l+=pw(fr(j,'L'));let ar=0;for(const x of air)if(x.d[i]!=null)ar+=pw(fr(x.i,'A'));return{i,src,def,a,l,ar,r:wint(i)*(a+l*.85+Math.min(ar,l))/(def+1.5)}})
     .filter(t=>!hit[t.i]&&!cauto(g,n,t.i)&&!bound(g,n,t.i)&&t.l>0&&t.r>(E.embattled(g,t.i)?.56*P.atk:wa(t.i)?.7*P.atk:P.atk)).sort((x,y)=>wa(y.i)-wa(x.i)||worth(g,n,y.i)*Math.min(y.r,2.5)-worth(g,n,x.i)*Math.min(x.r,2.5));
   for(const t of tg){if(N.orders.length>=max-1)break;let need=t.def*P.need+4-t.a,sent=0,no=0;
     for(const j of t.src.sort((a,b)=>pw(fr(b,'L'))-pw(fr(a,'L')))){if(sent>=need||no>=4)break;const th=threat(g,n,j)-foeP(g,t.i,n,'L')*.8;const keep=R[j].cap?Math.min(4,Math.ceil(th/5)):th>4&&matP(g,j,n,'L')<th+6?1:0;const u=take(fr(j,'L'),Math.ceil((need-sent)/2.6),keep);const pin=Math.max(0,foes(g,j,n,'L')-(mates(g,j,n,'L')-cnt(u)));if(cnt(u)>pin&&go(j,t.i,u)){sent+=pw(u);no++}}
     if(sent&&t.def>3)for(const x of air){if(sent>need*1.3||no>=6||N.orders.length>=max)break;if(x.i===t.i||x.d[t.i]==null)continue;const u=take(fr(x.i,'A'),4);if(go(x.i,t.i,u)){sent+=pw(u);no++}}}
+  // Falkland/Malvine: l'aviazione cerca le navi, più volentieri quelle con le truppe a bordo, poi le truppe sbarcate
+  if(MAP.th==='fa'&&(n==='FAV'||n==='FFL')){const L={};for(const x of air)for(const j in x.d)if(x.d[j]&&(R[j].sea?n==='FAV'&&foes(g,j,n,'N'):foes(g,j,n,'L')&&E.allowed(g,n,j,'A')))(L[j]??=[]).push(x);
+    for(const [j,l] of Object.entries(L).sort((a,b)=>flotta(g,n,b[0])-flotta(g,n,a[0]))){const f=foeP(g,j,n),tot=l.reduce((s,x)=>s+pw(fr(x.i,'A')),0)+matP(g,j,n)+(R[j].sea&&missili(g)?5:0);if(tot<f*(R[j].sea?.55:.9)*P.atk+2)continue;let m=0;for(const x of l){if(N.orders.length>=max||m>f*1.7+4)break;const u=take(fr(x.i,'A'),6);if(cnt(u)&&go(x.i,j,u))m+=pw(u)}}}
   // paracadutisti e sfondamenti su obiettivi scoperti
   if(has(g,'units'))for(const i of own){if(R[i].sea||N.orders.length>=max)continue;const f=fr(i,'L');for(const set of[['par'],['arm','mec']]){const u={};let c=0;for(const t of set)if(f[t]){u[t]=Math.min(f[t],8-c);c+=u[t]}if(!c)continue;const p=pw(u);const d=E.dests(g,n,i,'L',u);const b=Object.keys(d).filter(j=>(d[j]==='lancio'||d[j]==='sfondamento')&&enemyT(g,n,j)&&!hit[j]&&!cauto(g,n,j)&&p+matP(g,j,n)>foeP(g,j,n)*1.8+1.5&&(R[j].cap||threat(g,n,j)-foeP(g,j,n,'L')*.8<(p+matP(g,j,n))*1.5)&&!(d[j]==='sfondamento'&&threat(g,n,NAT[n].cap)>12&&!R[j].vc)).sort((x,y)=>worth(g,n,y)-worth(g,n,x))[0];if(b)go(i,b,u)}}
   // 3. marina: attacca flotte deboli, scorta, incursioni sui convogli
   for(const i of own.filter(i=>R[i].sea)){const u=fr(i,'N');if(!cnt(u)||N.orders.length>=max)continue;const p=pw(u);if(units(g,i,n)&&cnt(units(g,i,n),'L')&&cnt(fr(i,'L')))continue;const d=E.dests(g,n,i,'N',u);const here=foeP(g,i,n,'N');
-    const val=j=>{const e=foeP(g,j,n,'N')+foeP(g,j,n,'A'),f=matP(g,j,n,'N')-(j===i?p:0);let v=0;if(e)v+=p+f>e*1.25?8+e/2:-(e-p-f)-4;if(!e||p+f>e*1.25)for(const c of E.convoysAt(g,j,S))v+=(c[2]+c[3]+c[4])*(now==='tempesta'?.2:nx==='tempesta'?1.3:1);v+=mates(g,j,n,'L')?4:0;if(sd[j]!=null&&!u.ss)v+=Math.max(0,4-sd[j]);const near=R[j].adj.filter(k=>R[k].sea).reduce((s,k)=>s+foeP(g,k,n,'N'),0);v-=near>p+f?3:0;for(const k of R[j].adj)if(!R[k].sea&&g.reg[k].own===n&&R[k].cap&&near)v+=4;return v+rnd(g)};
+    const val=j=>{const e=foeP(g,j,n,'N')+foeP(g,j,n,'A'),f=matP(g,j,n,'N')-(j===i?p:0);let v=0;if(e)v+=p+f>e*1.25?8+e/2:-(e-p-f)-4;if(!e||p+f>e*1.25)for(const c of E.convoysAt(g,j,S))v+=(c[2]+c[3]+c[4])*(now==='tempesta'?.2:nx==='tempesta'?1.3:1);v+=mates(g,j,n,'L')?4:0;if(sd[j]!=null&&!u.ss)v+=Math.max(0,4-sd[j]);const near=R[j].adj.filter(k=>R[k].sea).reduce((s,k)=>s+foeP(g,k,n,'N'),0);v-=near>p+f?3:0;for(const k of R[j].adj)if(!R[k].sea&&g.reg[k].own===n&&R[k].cap&&near)v+=4;if(MAP.th==='fa'&&S==='AL')v+=(j==='rest'?5:j==='rnea'?2:0)-aria(g,j)*.12;return v+rnd(g)};
     const b=Object.keys(d).sort((x,y)=>cache(y)-cache(x))[0];function cache(j){return(val.m=val.m||{})[j]??(val.m[j]=val(j))}
     if(b&&cache(b)>cache(i)+2&&!(here&&here<p))go(i,b,take(u,8))}
   // 4. rinforzi al fronte (ferrovia) 5. imbarchi; se è annunciata la nebbia gli aerei si avvicinano prima di tutto
@@ -132,7 +138,7 @@ export function planWith(g,n,P){const N=g.nat[n],max=E.maxOrders(g,n),S=side(n),
     go(i,f.i,u);f.w-=pw(u)}}
   rear_();
   // aerei nelle retrovie verso il fronte
-  function planes(){for(const x of air){if(N.orders.length>=max)break;if(R[x.i].sea||isFront(g,n,x.i))continue;const u=take(fr(x.i,'A'),4);const f=front.filter(y=>x.d[y.i]&&matP(g,y.i,n,'L')>4).sort((a,b)=>b.w-a.w)[0];if(cnt(u)&&f&&E.allowed(g,n,f.i,'A')&&!(g.stalin&&(n==='UK'||n==='USA')&&R[f.i].w==='USSR'))go(x.i,f.i,u)}}
+  function planes(){if(MAP.th==='fa'&&n==='FAV')return;for(const x of air){if(N.orders.length>=max)break;if(R[x.i].sea||isFront(g,n,x.i))continue;const u=take(fr(x.i,'A'),4);const f=front.filter(y=>x.d[y.i]&&matP(g,y.i,n,'L')>4).sort((a,b)=>b.w-a.w)[0];if(cnt(u)&&f&&E.allowed(g,n,f.i,'A')&&!(g.stalin&&(n==='UK'||n==='USA')&&R[f.i].w==='USSR'))go(x.i,f.i,u)}}
   planes();
   N.bid=NAT[n].mil?0:Math.min(Math.max(0,N.oil-3),Math.floor(rnd(g)*3)+(nx==='oro'?2:0));N.pref=tg.length?'first':'last'}
 const MIX={GER:{inf:4,art:3,arm:4,ftr:2,bmb:.7,ss:.8},ITA:{inf:4,art:2,arm:2,ftr:1,cr:.4},JAP:{inf:4,art:2,arm:1.5,ftr:1.5,ss:.5,cr:.8,cv:.5},USSR:{inf:6,art:3,arm:3,ftr:1},UK:{inf:3,art:2,arm:2,ftr:2,bmb:.8,cr:1,ss:.4},USA:{inf:3,art:2,arm:2.5,ftr:1.5,bmb:1,cr:1,cv:.5,bb:.3},CHN:{inf:2,art:1}};

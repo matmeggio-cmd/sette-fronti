@@ -30,7 +30,30 @@ E=nd.map_coordinates(M,[(py-Y0)*256,(px-X0)*256],order=1,mode='nearest');print('
 def dentroPoli(L):
     from PIL import ImageDraw
     m=Image.new('1',(W,H));ImageDraw.Draw(m).polygon([P(*p) for p in L],fill=1);return np.asarray(m)
-MARE=dentroPoli(C['mare']) if 'mare' in C else np.zeros((H,W),bool);E[MARE]=0
+MARE=dentroPoli(C['mare']) if 'mare' in C else np.zeros((H,W),bool)
+# isole: la costa viene dalle quote; "terre" aggiunge coste disegnate a mano, in punti della mappa, per le basi lontane fuori scala
+if C.get('costa'):
+    MARE=nd.gaussian_filter((E>.5).astype(np.float32),C['costa'])<.46
+    # riquadri: terre lontane in un'altra scala (basi di partenza), con coste e quote vere
+    from PIL import ImageDraw
+    GT=json.load(open(f'{GEO}/ne_10m_land.json'))['features'] if C.get('riquadri') else []
+    for q in C.get('riquadri',[]):
+        x0,y0,x1,y1=q['box'];m=Image.new('1',(W,H));d=ImageDraw.Draw(m)
+        for ft in GT:
+            G=ft['geometry']
+            for p in([G['coordinates']] if G['type']=='Polygon' else G['coordinates']):
+                a=np.array([c[:2] for c in p[0]]);a=np.c_[(a[:,0]-q['lon'])*q['kx']+x0,(q['lat']-a[:,1])*q['ky']+y0]
+                if a[:,0].max()<x0 or a[:,0].min()>x1 or a[:,1].max()<y0 or a[:,1].min()>y1:continue
+                d.polygon([tuple(c) for c in a],fill=1)
+        m=np.array(m);t=np.zeros((H,W),bool);t[max(0,y0):y1,max(0,x0):x1]=1;m&=t
+        if q.get('liscia'):m=nd.gaussian_filter(m.astype(np.float32),q['liscia'],mode='nearest')>.5
+        k=2**q['zoom'];lo=(xx-x0)/q['kx']+q['lon'];la=q['lat']-(yy-y0)/q['ky'];u=(lo[m]+180)/360*k;v=(1-np.arcsinh(np.tan(np.radians(la[m])))/math.pi)/2*k
+        o=np.zeros(u.shape,np.float32)
+        for a in range(int(u.min()),int(u.max())+1):
+            for b in range(int(v.min()),int(v.max())+1):
+                e=np.asarray(Image.open(f"{DEM}/{q['zoom']}-{a}_{b}.png").convert('RGB')).astype(np.float32);e=e[...,0]*256+e[...,1]+e[...,2]/256-32768;w=(u.astype(int)==a)&(v.astype(int)==b);o[w]=nd.map_coordinates(e,[(v[w]-b)*256,(u[w]-a)*256],order=1,mode='nearest')
+        MARE&=~m;E[m]=np.maximum(o,1)*q.get('alt',1)
+E[MARE]=0
 # fiumi: da Natural Earth per nome, oppure a mano e portati sul fondovalle
 NE={}
 for f in('ne_10m_rivers_lake_centerlines','ne_10m_rivers_europe'):
@@ -100,6 +123,7 @@ while Q:
         if 0<=v<H and 0<=u<W and not MARE[v,u]:
             e=d+k*cl[v][u]
             if e<dist[v,u]-1e-9:dist[v,u]=e;lab[v,u]=i;heapq.heappush(Q,(e,v,u,i))
+lab[lab<0]=-1
 # niente isolotti: ogni zona e' il suo pezzo piu' grande, il resto va ai vicini
 for _ in range(2):
     buchi=np.zeros((H,W),bool)

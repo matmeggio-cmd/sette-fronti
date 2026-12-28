@@ -108,6 +108,10 @@ export const VOLTI={
   // anziano contadino: pelle segnata, naso largo, sorriso buono
   CCN:k('br',{t:16.6,z:19,j:13,jy:66,m:7.6,c:75.5,n:12,or:1.2,h:'#77706a',oy:46.5,g:8.8,a:4.1,o:1.7,pl:.4,inc:-1,bo:2,sb:2.6,ab:-1.6,arc:2.2,cb:'#4a4340',nx:6,ny:58,pa:1.4,my:66,mw:8,mc:1.8,lb:1.1,nl:2.2,lin:1,x:lati('#77706a',16.6,46)}),
   // alto e magro, viso lungo e teso, naso dritto, guance scavate
+  FAR:k('ol',{t:16.4,z:17,j:12.6,jy:66,m:7,c:75.500,n:11,h:'#3a322b',oy:46,g:8,a:4.1,o:2.2,pl:.5,bo:1.4,sb:2.8,ab:-.3,arc:1.8,ir:'#3b2a1e',nx:4.1,ny:58,gob:.6,my:67.5,mw:5.4,mc:-.3,lb:.8,nl:1.3,x:baf('#4a423a',8.5,61.400,3.200)+lati('#5d554c',16.4,48)}),
+  FAV:k('ab',{t:16.8,z:17.6,j:13.8,jy:66,m:8,c:75,n:12,h:'#4a4038',oy:46,g:8.2,a:4,o:2,pl:.6,sb:3.2,ab:.7,arc:1.1,ir:'#3b2a1e',nx:4.4,ny:57.500,gob:.9,my:66.500,mw:6.2,mc:.2,lb:.7,nl:1.6,lin:1,fos:.6,x:lati('#7a7168',16.8,47)}),
+  FFL:k('ro',{t:16,z:15.6,j:11.2,jy:67,m:6,c:77.500,n:9.5,or:1.15,h:'#b08a56',oy:46,g:7.5,a:4.1,o:2.2,pl:.3,sb:2.2,ab:.3,arc:1.2,cb:'#8f6d42',ir:'#5b86a3',nx:3.5,ny:59,my:68.500,mw:6,mc:.5,lb:.55,nl:1.4,fro:1,x:lati('#b08a56',16,46)}),
+  FBR:k('ro',{t:15.6,z:15.4,j:11,jy:67.5,m:5.8,c:78,n:9,h:'#8a7a66',oy:46.5,g:7.4,a:3.9,o:2.1,pl:.5,bo:1.2,sb:2.6,ab:-.5,arc:1.9,cb:'#7a6a56',ir:'#5b7f6a',nx:3.4,ny:60,gob:1.1,my:69,mw:5.6,mc:.8,lb:.5,nl:1.8,lin:1,x:lati('#9c8f7c',15.6,48)}),
   PGE:k('ro',{t:17.6,z:18.8,j:17,jy:68,m:10,c:77,n:14.5,h:'#a39c90',oy:46,g:8.2,a:3.8,o:1.9,pl:.7,bo:1.6,sb:2.8,ab:.8,arc:1.4,cb:'#8f8779',ir:'#5b7a90',nx:4.4,ny:58,pa:.8,my:68.5,mw:5.6,mc:-.5,lb:.6,nl:1.5,x:baf('#c6bfb1',10.5,61.200,4.2,1.8)+lati('#a39c90',17.600,46)}),
   PAU:k('ol',{t:15.8,z:16.6,j:11.8,jy:66,m:6.6,c:75.500,n:10.5,h:'#33302c',oy:46,g:7.6,a:4,o:2.1,pl:.6,bo:1.8,sb:2.7,ab:.9,arc:1.5,cb:'#3a342e',ir:'#4a3423',nx:3.8,ny:58.500,gob:1.2,my:67.5,mw:4.8,mc:-.4,lb:.6,nl:1.5,zc:.7,x:baf('#4a4640',11.5,60.800,3.4,3.2)+lati('#6a645b',15.800,47)}),
   PIT:k('ol',{t:17,z:18.8,j:15,jy:65,m:8.4,c:73,n:13,dop:5,h:'#2b221d',oy:46,g:8.4,a:4.5,o:2.7,pl:.45,bo:2,sb:3.1,arc:2.6,ir:'#3b2416',nx:4.7,ny:56.5,pa:1.3,my:66.5,mw:5,lb:1.2,nl:.8,x:baf('#2f2520',9.5,60.300,4.2)+lati('#5b524a',17,48)}),

@@ -24,11 +24,11 @@ Nessuno aspetta il turno degli altri: si pianifica nello stesso momento, di nasc
 
 - **Ordini segreti.** I piani di tutti si svelano insieme. Indovinare le mosse altrui conta quanto fare bene le proprie.
 - **Patti e tradimenti.** Proponi una tregua segreta al nemico. Rispettala e guadagni una medaglia. Tradisci, e lo leggeranno tutti sul giornale.
-- **Carte nazionali.** Ogni nazione ha un mazzo segreto: 247 carte in tutto, da giocare coperte insieme agli ordini.
+- **Carte nazionali.** Ogni nazione ha un mazzo segreto: 271 carte in tutto, da giocare coperte insieme agli ordini.
 - **Comandanti con un carattere.** Ognuno ha un'abilità, un modo di combattere e qualcosa da dire.
 - **Trofei a fine partita.** Premiano come hai giocato e come hai trattato gli altri.
 
-## Tredici scenari
+## Quattordici scenari
 
 | Scenario | Di che si tratta |
 |---|---|
@@ -45,6 +45,7 @@ Nessuno aspetta il turno degli altri: si pianifica nello stesso momento, di nasc
 | **Corea 1950** | Resisti a Busan, sbarca a Inchon |
 | **Guerra fredda 1962** | I missili sono a Cuba. Vinci senza far scattare l'allarme atomico |
 | **Vietnam 1965** | Giungla, elicotteri e un sentiero che nessuno riesce a chiudere |
+| **Falkland/Malvine 1982** | Una sola battaglia, in 31 zone: una flotta che viene da lontano, i jet sulla costa, le isole da riprendere |
 
 C'è anche la **sfida del giorno**: una battaglia breve, la stessa per tutti, con tre stelle da conquistare.
 

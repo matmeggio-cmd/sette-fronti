@@ -1,0 +1,173 @@
+# Falkland/Malvine 1982: scenario, regole, comandanti e carte
+Falkland/Malvine 1982 ¦ Falklands/Malvinas 1982 ¦ Malvinas/Falkland 1982
+Falkland/Malvine ¦ Falklands/Malvinas ¦ Malvinas/Falkland
+Un arcipelago in fondo al mondo. Una flotta arriva da lontano, e gli aerei la aspettano nello stretto. ¦ An archipelago at the end of the world. A fleet comes from far away, and the planes wait for it in the sound. ¦ Un archipiélago en el fin del mundo. Una flota llega de muy lejos, y los aviones la esperan en el estrecho.
+Regno Unito: Stanley e Goose Green insieme entro 10 round. Argentina: resistere fino alla fine. ¦ United Kingdom: Stanley and Goose Green together within 10 rounds. Argentina: hold out to the end. ¦ Reino Unido: Stanley y Goose Green a la vez en 10 rondas. Argentina: resistir hasta el final.
+Missili contro le navi: l’Aviazione argentina ne ha 4. Ognuno dà 4 dadi in più in una battaglia navale in cui ha almeno 1 caccia o cacciabombardiere. ¦ Anti-ship missiles: the Argentine Air Force has 4. Each one gives 4 more dice in a naval battle where it has at least 1 fighter or fighter-bomber. ¦ Misiles antibuque: la Aviación argentina tiene 4. Cada uno da 4 dados más en una batalla naval en la que tenga al menos 1 caza o cazabombardero.
+Missili contro le navi ¦ Anti-ship missiles ¦ Misiles antibuque
+: l’Aviazione argentina ne ha 4. Ognuno dà 4 dadi in più in una battaglia navale in cui ha almeno 1 caccia o cacciabombardiere. ¦ : the Argentine Air Force has 4. Each one gives 4 more dice in a naval battle where it has at least 1 fighter or fighter-bomber. ¦ : la Aviación argentina tiene 4. Cada uno da 4 dados más en una batalla naval en la que tenga al menos 1 caza o cazabombardero.
+Rifornimento in volo: gli aerei dell’Aviazione argentina e della Flotta britannica volano fino a 3 regioni. ¦ Air-to-air refuelling: the planes of the Argentine Air Force and the British Fleet fly up to 3 regions. ¦ Reabastecimiento en vuelo: los aviones de la Aviación argentina y de la Flota británica vuelan hasta 3 regiones.
+Rifornimento in volo ¦ Air-to-air refuelling ¦ Reabastecimiento en vuelo
+: gli aerei dell’Aviazione argentina e della Flotta britannica volano fino a 3 regioni. ¦ : the planes of the Argentine Air Force and the British Fleet fly up to 3 regions. ¦ : los aviones de la Aviación argentina y de la Flota británica vuelan hasta 3 regiones.
+Aerei al limite: i jet dell’Aviazione argentina non atterrano sulle isole. Nelle battaglie di terra a cui partecipano, l’Argentina lancia 2 dadi in meno. ¦ Planes at their limit: the jets of the Argentine Air Force do not land on the islands. In land battles they join, Argentina rolls 2 fewer dice. ¦ Aviones al límite: los reactores de la Aviación argentina no aterrizan en las islas. En las batallas terrestres en las que participan, Argentina lanza 2 dados menos.
+Aerei al limite ¦ Planes at their limit ¦ Aviones al límite
+: i jet dell’Aviazione argentina non atterrano sulle isole. Nelle battaglie di terra a cui partecipano, l’Argentina lancia 2 dadi in meno. ¦ : the jets of the Argentine Air Force do not land on the islands. In land battles they join, Argentina rolls 2 fewer dice. ¦ : los reactores de la Aviación argentina no aterrizan en las islas. En las batallas terrestres en las que participan, Argentina lanza 2 dados menos.
+Testa di sbarco: nel primo sbarco contro un territorio difeso da non più di 2 unità di terra, il Regno Unito lancia 4 dadi in più. ¦ Beachhead: in the first landing against a territory defended by no more than 2 land units, the United Kingdom rolls 4 more dice. ¦ Cabeza de playa: en el primer desembarco contra un territorio defendido por no más de 2 unidades de tierra, el Reino Unido lanza 4 dados más.
+Testa di sbarco ¦ Beachhead ¦ Cabeza de playa
+: nel primo sbarco contro un territorio difeso da non più di 2 unità di terra, il Regno Unito lancia 4 dadi in più. ¦ : in the first landing against a territory defended by no more than 2 land units, the United Kingdom rolls 4 more dice. ¦ : en el primer desembarco contra un territorio defendido por no más de 2 unidades de tierra, el Reino Unido lanza 4 dados más.
+Blocco navale: se nelle Acque di Stanley ci sono navi britanniche e nessuna argentina, l’Argentina riceve metà dei rifornimenti. ¦ Naval blockade: if there are British ships and no Argentine ones in the Stanley Waters, Argentina receives half its supplies. ¦ Bloqueo naval: si en las Aguas de Stanley hay barcos británicos y ninguno argentino, Argentina recibe la mitad de los suministros.
+: se nelle Acque di Stanley ci sono navi britanniche e nessuna argentina, l’Argentina riceve metà dei rifornimenti. ¦ : if there are British ships and no Argentine ones in the Stanley Waters, Argentina receives half its supplies. ¦ : si en las Aguas de Stanley hay barcos británicos y ninguno argentino, Argentina recibe la mitad de los suministros.
+Basi lontane: la costa argentina e l’Isola Ascensione non si possono attaccare. ¦ Distant bases: the Argentine coast and Ascension Island cannot be attacked. ¦ Bases lejanas: la costa argentina y la Isla Ascensión no se pueden atacar.
+Basi lontane ¦ Distant bases ¦ Bases lejanas
+: la costa argentina e l’Isola Ascensione non si possono attaccare. ¦ : the Argentine coast and Ascension Island cannot be attacked. ¦ : la costa argentina y la Isla Ascensión no se pueden atacar.
+Niente ferrovie: sulle isole le truppe si spostano di 1 territorio a round. Le truppe elitrasportate volano fino a 2 regioni. ¦ No railways: on the islands troops move 1 territory per round. Heliborne troops fly up to 2 regions. ¦ Sin ferrocarriles: en las islas las tropas se mueven 1 territorio por ronda. Las tropas helitransportadas vuelan hasta 2 regiones.
+Niente ferrovie ¦ No railways ¦ Sin ferrocarriles
+: sulle isole le truppe si spostano di 1 territorio a round. Le truppe elitrasportate volano fino a 2 regioni. ¦ : on the islands troops move 1 territory per round. Heliborne troops fly up to 2 regions. ¦ : en las islas las tropas se mueven 1 territorio por ronda. Las tropas helitransportadas vuelan hasta 2 regiones.
+Base lontana ¦ Distant base ¦ Base lejana
+: non si può attaccare. ¦ : it cannot be attacked. ¦ : no se puede atacar.
+Missili contro le navi rimasti all’Aviazione argentina: {0#} ¦ Anti-ship missiles left to the Argentine Air Force: {0} ¦ Misiles antibuque que le quedan a la Aviación argentina: {0}
+L’Aviazione argentina ha finito i missili contro le navi. ¦ The Argentine Air Force has run out of anti-ship missiles. ¦ La Aviación argentina se ha quedado sin misiles antibuque.
+: attivo, l’Argentina riceve metà dei rifornimenti. ¦ : in force, Argentina receives half its supplies. ¦ : activo, Argentina recibe la mitad de los suministros.
+Qui si decide il blocco navale. ¦ The naval blockade is decided here. ¦ Aquí se decide el bloqueo naval.
+Missili contro le navi: all’Aviazione argentina ne restano {0#}. ¦ Anti-ship missiles: the Argentine Air Force has {0} left. ¦ Misiles antibuque: a la Aviación argentina le quedan {0}.
+Missili contro le navi: l’Aviazione argentina li ha finiti. ¦ Anti-ship missiles: the Argentine Air Force has none left. ¦ Misiles antibuque: la Aviación argentina los ha agotado.
+missili contro le navi ¦ anti-ship missiles ¦ misiles antibuque
+aerei al limite ¦ planes at their limit ¦ aviones al límite
+testa di sbarco ¦ beachhead ¦ cabeza de playa
+Campi minati: +2 dadi quando difende Monte Longdon, Monte Harriet o Stanley. ¦ Minefields: +2 dice when defending Mount Longdon, Mount Harriet or Stanley. ¦ Campos de minas: +2 dados al defender Monte Longdon, Monte Harriet o Stanley.
+Campi minati ¦ Minefields ¦ Campos de minas
+: +2 dadi quando difende Monte Longdon, Monte Harriet o Stanley. ¦ : +2 dice when defending Mount Longdon, Mount Harriet or Stanley. ¦ : +2 dados al defender Monte Longdon, Monte Harriet o Stanley.
+Piloti a pelo d’acqua: +2 dadi nelle battaglie navali dello Stretto di San Carlos e delle Acque a ovest. ¦ Wave-top pilots: +2 dice in naval battles in San Carlos Sound and the Western Waters. ¦ Pilotos a ras del agua: +2 dados en las batallas navales del Estrecho de San Carlos y de las Aguas del Oeste.
+Piloti a pelo d’acqua ¦ Wave-top pilots ¦ Pilotos a ras del agua
+: +2 dadi nelle battaglie navali dello Stretto di San Carlos e delle Acque a ovest. ¦ : +2 dice in naval battles in San Carlos Sound and the Western Waters. ¦ : +2 dados en las batallas navales del Estrecho de San Carlos y de las Aguas del Oeste.
+Schermo di scorta: +2 dadi nelle battaglie navali delle Acque a nord-est e delle Acque di Stanley. ¦ Escort screen: +2 dice in naval battles in the North-Eastern Waters and the Stanley Waters. ¦ Pantalla de escolta: +2 dados en las batallas navales de las Aguas del Nordeste y de las Aguas de Stanley.
+Schermo di scorta ¦ Escort screen ¦ Pantalla de escolta
+: +2 dadi nelle battaglie navali delle Acque a nord-est e delle Acque di Stanley. ¦ : +2 dice in naval battles in the North-Eastern Waters and the Stanley Waters. ¦ : +2 dados en las batallas navales de las Aguas del Nordeste y de las Aguas de Stanley.
+Marcia nella torba: +2 dadi quando attacca con almeno 3 fanterie. ¦ March across the peat: +2 dice when attacking with at least 3 infantry. ¦ Marcha por la turba: +2 dados al atacar con al menos 3 infanterías.
+Marcia nella torba ¦ March across the peat ¦ Marcha por la turba
+: +2 dadi quando attacca con almeno 3 fanterie. ¦ : +2 dice when attacking with at least 3 infantry. ¦ : +2 dados al atacar con al menos 3 infanterías.
+campi minati ¦ minefields ¦ campos de minas
+piloti a pelo d’acqua ¦ wave-top pilots ¦ pilotos a ras del agua
+schermo di scorta ¦ escort screen ¦ pantalla de escolta
+marcia nella torba ¦ march across the peat ¦ marcha por la turba
+Nebbia sull’Atlantico ¦ Fog over the Atlantic ¦ Niebla en el Atlántico
+Petroliere in arrivo ¦ Tankers on the way ¦ Petroleros en camino
+Voci dalla radio ¦ Voices on the radio ¦ Voces de la radio
+Missili a guida termica ¦ Heat-seeking missiles ¦ Misiles de guía térmica
+Siluri filoguidati ¦ Wire-guided torpedoes ¦ Torpedos filoguiados
+Osservatori avanzati ¦ Forward observers ¦ Observadores avanzados
+Bombe a bassa quota ¦ Low-level bombs ¦ Bombas a baja altura
+Navi requisite ¦ Requisitioned ships ¦ Barcos requisados
+Le colline davanti a Stanley: Monte Longdon e Monte Harriet ¦ The hills before Stanley: Mount Longdon and Mount Harriet ¦ Las colinas frente a Stanley: Monte Longdon y Monte Harriet
+Lo stretto è chiuso: San Carlos e Port Howard ¦ The sound is closed: San Carlos and Port Howard ¦ El estrecho está cerrado: San Carlos y Puerto Howard
+La pista di Goose Green ¦ The Goose Green airstrip ¦ La pista de Goose Green
+La costa di San Carlos ¦ The San Carlos shore ¦ La costa de San Carlos
+La strada delle colline: Monte Kent e Fitzroy ¦ The road through the hills: Mount Kent and Fitzroy ¦ El camino de las colinas: Monte Kent y Fitz Roy
+Goose Green è presa ¦ Goose Green is taken ¦ Goose Green ha caído
+Mario Benjamín Menéndez ¦ Mario Benjamín Menéndez ¦ Mario Benjamín Menéndez
+Brigadiere ¦ Brigadier ¦ Brigadier
+Contrammiraglio ¦ Rear Admiral ¦ Contraalmirante
+Fu governatore militare delle isole dal 7 aprile al 14 giugno 1982, quando firmò la resa a Stanley. ¦ Military governor of the islands from 7 April to 14 June 1982, when he signed the surrender at Stanley. ¦ Fue gobernador militar de las islas del 7 de abril al 14 de junio de 1982, cuando firmó la rendición en Stanley.
+Comandava la Forza aerea Sud: decideva dalla costa ogni missione dei jet argentini contro la flotta. ¦ Commanded the Southern Air Force: from the coast he decided every mission of the Argentine jets against the fleet. ¦ Mandaba la Fuerza Aérea Sur: desde la costa decidía cada misión de los reactores argentinos contra la flota.
+Guidava il gruppo delle portaerei Hermes e Invincible. Doveva proteggerle: senza di loro lo sbarco era impossibile. ¦ Led the group of the carriers Hermes and Invincible. He had to protect them: without them the landing was impossible. ¦ Dirigía el grupo de los portaaviones Hermes e Invincible. Debía protegerlos: sin ellos el desembarco era imposible.
+Ufficiale dei Royal Marines, comandò tutte le forze di terra britanniche dalla fine di maggio e ricevette la resa argentina. ¦ A Royal Marines officer, he commanded all British land forces from late May and received the Argentine surrender. ¦ Oficial de los Royal Marines, mandó todas las fuerzas terrestres británicas desde finales de mayo y recibió la rendición argentina.
+Difesa di Stanley ¦ Defence of Stanley ¦ Defensa de Stanley
++2 dadi quando difende con almeno 4 fanterie ¦ +2 dice when defending with at least 4 infantry ¦ +2 dados al defender con al menos 4 infanterías
+Aspetta sulle colline e risparmia le forze. ¦ Waits on the hills and spares its strength. ¦ Espera en las colinas y ahorra fuerzas.
+Le colline sono la nostra unica muraglia. ¦ The hills are our only wall. ¦ Las colinas son nuestra única muralla.
+La posizione è di nuovo nostra. Scavate subito. ¦ The position is ours again. Start digging at once. ¦ La posición vuelve a ser nuestra. Cavad enseguida.
+Una buona notizia da mandare a casa. ¦ Good news to send home. ¦ Una buena noticia para mandar a casa.
+Il freddo pesa più dei cannoni. ¦ The cold weighs more than the guns. ¦ El frío pesa más que los cañones.
+Si ripiega verso la città. ¦ We fall back towards the town. ¦ Nos replegamos hacia la ciudad.
+L’inverno ci ha dato ragione. ¦ Winter proved us right. ¦ El invierno nos dio la razón.
+Ho pensato ai soldati, prima che alla bandiera. ¦ I thought of the soldiers before the flag. ¦ Pensé en los soldados antes que en la bandera.
+Ero solo anche prima. Adesso è scritto. ¦ I was alone before. Now it is in writing. ¦ Ya estaba solo antes. Ahora consta por escrito.
+A volo radente ¦ Skimming the waves ¦ En vuelo rasante
++2 dadi nelle battaglie navali con almeno 3 aerei ¦ +2 dice in naval battles with at least 3 planes ¦ +2 dados en las batallas navales con al menos 3 aviones
+Cerca le navi e rischia molto. ¦ Hunts the ships and takes great risks. ¦ Busca los barcos y arriesga mucho.
+C’è carburante per un solo passaggio. Fatelo contare. ¦ There is fuel for a single pass. Make it count. ¦ Hay combustible para una sola pasada. Que valga la pena.
+Bersaglio colpito. Tornate bassi. ¦ Target hit. Come back low. ¦ Blanco alcanzado. Volved bajo.
+Contateli tutti, al rientro. ¦ Count them all as they come back. ¦ Contadlos a todos al regresar.
+Mancano due aerei all’appello. ¦ Two planes are missing. ¦ Faltan dos aviones.
+Domani, con meno nubi. ¦ Tomorrow, with fewer clouds. ¦ Mañana, con menos nubes.
+Il merito è di chi è salito in cabina. ¦ The credit goes to those who climbed into the cockpit. ¦ El mérito es de quienes subieron a la cabina.
+Abbiamo dato tutto, un metro sopra le onde. ¦ We gave everything, one metre above the waves. ¦ Lo dimos todo, a un metro de las olas.
+In volo ci si fida di chi sta accanto. A terra, meno. ¦ In the air you trust the one beside you. On the ground, less so. ¦ En el aire uno confía en quien vuela al lado. En tierra, menos.
+Scudo delle portaerei ¦ Carrier shield ¦ Escudo de los portaaviones
++2 dadi nelle battaglie navali con almeno 4 navi ¦ +2 dice in naval battles with at least 4 ships ¦ +2 dados en las batallas navales con al menos 4 barcos
+Tiene le portaerei lontane dalla costa. ¦ Keeps the carriers far from the coast. ¦ Mantiene los portaaviones lejos de la costa.
+Se perdo una portaerei, perdiamo la campagna. ¦ If I lose a carrier, we lose the campaign. ¦ Si pierdo un portaaviones, perdemos la campaña.
+Rotta sicura, per stanotte. ¦ A safe course, for tonight. ¦ Rumbo seguro, por esta noche.
+Un cerchio in meno sulla carta. ¦ One circle fewer on the chart. ¦ Un círculo menos en la carta.
+Incendio domato. Si resta in formazione. ¦ Fire under control. We stay in formation. ¦ Incendio controlado. Seguimos en formación.
+Allontaniamoci di cento miglia. ¦ Let us move a hundred miles away. ¦ Alejémonos cien millas.
+Ci siamo riusciti con quello che avevamo. ¦ We did it with what we had. ¦ Lo logramos con lo que teníamos.
+Il mare qui non perdona i ritardi. ¦ The sea here does not forgive delays. ¦ El mar aquí no perdona los retrasos.
+Prendo nota dell’ora e della posizione. ¦ I am noting the time and the position. ¦ Tomo nota de la hora y de la posición.
+Notte e colline ¦ Night and hills ¦ Noche y colinas
++2 dadi quando attacca con almeno 3 fanterie ¦ +2 dice when attacking with at least 3 infantry ¦ +2 dados al atacar con al menos 3 infanterías
+Avanza a piedi e sceglie bene dove colpire. ¦ Advances on foot and chooses carefully where to strike. ¦ Avanza a pie y elige bien dónde golpear.
+Ottanta chilometri di torba. Allacciate bene gli scarponi. ¦ Eighty kilometres of peat. Lace your boots well. ¦ Ochenta kilómetros de turba. Ataos bien las botas.
+Cima raggiunta. Riposo breve. ¦ Summit reached. A short rest. ¦ Cima alcanzada. Un breve descanso.
+Avanti la prossima collina. ¦ On to the next hill. ¦ Vamos a por la siguiente colina.
+Serve un altro giro di elicotteri. ¦ We need another helicopter run. ¦ Hace falta otro viaje de helicópteros.
+Curate i feriti, tutti quanti. ¦ Tend the wounded, all of them. ¦ Atended a los heridos, a todos.
+Ora riportiamo tutti a casa. ¦ Now let us take everyone home. ¦ Ahora llevemos a todos a casa.
+Eravamo a pochi chilometri. ¦ We were a few kilometres away. ¦ Estábamos a pocos kilómetros.
+Le promesse, da queste parti, durano meno del bel tempo. ¦ Around here, promises last less than good weather. ¦ Por aquí, las promesas duran menos que el buen tiempo.
+Mine nella sabbia ¦ Mines in the sand ¦ Minas en la arena
+Buche tra le rocce ¦ Foxholes among the rocks ¦ Pozos entre las rocas
++4 dadi quando difendi Monte Longdon, Monte Harriet o Monte Kent. ¦ +4 dice when you defend Mount Longdon, Mount Harriet or Mount Kent. ¦ +4 dados cuando defiendes Monte Longdon, Monte Harriet o Monte Kent.
+Atterraggio a luci spente ¦ Landing with the lights off ¦ Aterrizaje con las luces apagadas
+3 fanterie arrivano subito a Stanley o a Goose Green. ¦ 3 infantry arrive at once in Stanley or Goose Green. ¦ 3 infanterías llegan de inmediato a Stanley o a Goose Green.
+Obici nella torba ¦ Howitzers in the peat ¦ Obuses en la turba
+Mate caldo in trincea ¦ Hot mate in the trench ¦ Mate caliente en la trinchera
+Contrattacco all’alba ¦ Counter-attack at dawn ¦ Contraataque al amanecer
+Un metro sopra le onde ¦ One metre above the waves ¦ A un metro de las olas
++4 dadi nelle battaglie navali dello Stretto di San Carlos o delle Acque a sud-est. ¦ +4 dice in naval battles in San Carlos Sound or the South-Eastern Waters. ¦ +4 dados en las batallas navales del Estrecho de San Carlos o de las Aguas del Sudeste.
+Un altro missile ¦ One more missile ¦ Otro misil
+Ricevi subito 1 missile contro le navi. ¦ Receive 1 anti-ship missile at once. ¦ Recibes de inmediato 1 misil antibuque.
+Un missile contro le navi in più. ¦ One more anti-ship missile. ¦ Un misil antibuque más.
+Cisterna in quota ¦ Tanker at altitude ¦ Cisterna en altura
+Lastre dal ricognitore ¦ Plates from the scout plane ¦ Placas del avión de reconocimiento
+Officine accese tutta notte ¦ Workshops lit all night ¦ Talleres encendidos toda la noche
+Coppia di scorta ¦ Escort pair ¦ Pareja de escolta
+Il ponte inclinato ¦ The sloping deck ¦ La cubierta inclinada
+Seimila chilometri di notte ¦ Six thousand kilometres by night ¦ Seis mil kilómetros de noche
+Transatlantici in grigio ¦ Liners painted grey ¦ Transatlánticos pintados de gris
+Ricevi subito 2 petrolio, 1 ferro e 3 provviste. ¦ Receive 2 oil, 1 iron and 3 supplies at once. ¦ Recibes de inmediato 2 de petróleo, 1 de hierro y 3 provisiones.
+Nuvola di stagnola ¦ Cloud of foil ¦ Nube de papel de aluminio
+L’Aviazione argentina perde 1 missile contro le navi. ¦ The Argentine Air Force loses 1 anti-ship missile. ¦ La Aviación argentina pierde 1 misil antibuque.
+Un missile contro le navi va a vuoto. ¦ One anti-ship missile misses. ¦ Un misil antibuque falla.
+Cannoni dal largo ¦ Guns from offshore ¦ Cañones desde alta mar
+Ottanta chilometri a piedi ¦ Eighty kilometres on foot ¦ Ochenta kilómetros a pie
+Fino a 3 fanterie passano subito da San Carlos a un altro tuo territorio. ¦ Up to 3 infantry move at once from San Carlos to another territory of yours. ¦ Hasta 3 infanterías pasan de inmediato de San Carlos a otro territorio tuyo.
+Berretti verdi nella nebbia ¦ Green berets in the fog ¦ Boinas verdes en la niebla
+Colline di notte ¦ Hills by night ¦ Colinas de noche
++4 dadi quando attacchi Monte Longdon, Monte Harriet o Monte Kent. ¦ +4 dice when you attack Mount Longdon, Mount Harriet or Mount Kent. ¦ +4 dados cuando atacas Monte Longdon, Monte Harriet o Monte Kent.
+L’elicottero superstite ¦ The surviving helicopter ¦ El helicóptero superviviente
+2 reparti elitrasportati arrivano subito in un tuo territorio. ¦ 2 heliborne units arrive at once in a territory of yours. ¦ 2 unidades helitransportadas llegan de inmediato a un territorio tuyo.
+Bengala e mortai ¦ Flares and mortars ¦ Bengalas y morteros
+Fanteria leggera ¦ Light infantry ¦ Infantería ligera
+In capo all’Atlantico ¦ At the end of the Atlantic ¦ En el confín del Atlántico
+Vinci alle Falkland/Malvine ¦ Win in the Falklands/Malvinas ¦ Gana en las Malvinas/Falkland
+Periscopio all’orizzonte ¦ Periscope on the horizon ¦ Periscopio en el horizonte
+Rifornimenti: ogni nazione riceve risorse a ogni round, finché tiene la sua base. ¦ Supplies: every nation receives resources each round, as long as it holds its base. ¦ Suministros: cada nación recibe recursos en cada ronda, mientras conserve su base.
+: ogni nazione riceve risorse a ogni round, finché tiene la sua base. ¦ : every nation receives resources each round, as long as it holds its base. ¦ : cada nación recibe recursos en cada ronda, mientras conserve su base.
+Ernesto Crespo ¦ Ernesto Crespo ¦ Ernesto Crespo
+Sandy Woodward ¦ Sandy Woodward ¦ Sandy Woodward
+Jeremy Moore ¦ Jeremy Moore ¦ Jeremy Moore
+Scegli un territorio nemico entro 3 regioni da un tuo aereo: chi lo difende lancia 2 dadi in meno, per questo round. ¦ Choose an enemy territory within 3 regions of one of your planes: its defenders roll 2 fewer dice this round. ¦ Elige un territorio enemigo a 3 regiones o menos de un avión tuyo: quien lo defiende lanza 2 dados menos en esta ronda.
+Scegli un territorio nemico entro 3 regioni da un tuo bombardiere: chi lo difende lancia 2 dadi in meno, per questo round. ¦ Choose an enemy territory within 3 regions of one of your bombers: its defenders roll 2 fewer dice this round. ¦ Elige un territorio enemigo a 3 regiones o menos de un bombardero tuyo: quien lo defiende lanza 2 dados menos en esta ronda.
++3 dadi in ogni battaglia in cui hai almeno 1 caccia. ¦ +3 dice in every battle where you have at least 1 fighter. ¦ +3 dados en cada batalla en la que tengas al menos 1 caza.
++4 dadi nelle battaglie navali in cui hai almeno 1 portaerei. ¦ +4 dice in naval battles where you have at least 1 carrier. ¦ +4 dados en las batallas navales en las que tengas al menos 1 portaaviones.
+# Titoli del giornale
+argentina ¦ Argentine ¦ argentina
+in mano argentina ¦ in Argentine hands ¦ en manos argentinas
+{0} in mano argentina ¦ {0} in Argentine hands ¦ {0}, en manos argentinas
+Bandiera argentina {0} ¦ Argentine flag over {0:n} ¦ Bandera argentina {0:in}
+britannica ¦ British ¦ británica
+in mano britannica ¦ in British hands ¦ en manos británicas
+{0} in mano britannica ¦ {0} in British hands ¦ {0}, en manos británicas
+Bandiera britannica {0} ¦ British flag over {0:n} ¦ Bandera británica {0:in}
+Corea, Cuba, Vietnam, Falkland. E l’allarme atomico. ¦ Korea, Cuba, Vietnam, the Falklands. And the nuclear alert. ¦ Corea, Cuba, Vietnam, Malvinas. Y la alarma nuclear.

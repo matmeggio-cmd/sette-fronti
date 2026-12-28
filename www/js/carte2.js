@@ -1,4 +1,4 @@
-// Carte nazionali degli altri teatri: Grande Guerra, Corea, Vietnam, Guerra fredda, Normandia, Caporetto, Stalingrado. Sei carte per nazione, coerenti con lo scenario.
+// Carte nazionali degli altri teatri: Grande Guerra, Corea, Vietnam, Guerra fredda, Normandia, Caporetto, Falkland/Malvine, Stalingrado. Sei carte per nazione, coerenti con lo scenario.
 // Gli effetti comuni arrivano da carte.js (K); fx = effetto speciale già previsto dal motore; ia = come l'IA valuta la carta.
 import {freddo,SENT} from './regole.js';
 export default K=>{const {R,U,E,S,num,terra,mine,miei,costa,nemico,occupati,binari,dai,arriva,esposti,amico,rg,land,taglio,fiacca,calma,distendi,spedisci,affonda,colpisci,fabbrica,trappola}=K;
@@ -161,7 +161,7 @@ P('CSU',{
   millecarri:{t:'Mille carri',d:'+3 dadi quando attacchi con almeno 3 carri armati.',...att(3,con(3,'arm'))},
   cosmo:{t:'Primi nel cosmo',d:'Ricevi subito 1 medaglia, e ogni nemico riceve 1 punto di stress.',ia:'dono',do:(g,n)=>{g.nat[n].medals++;for(const m of K.rivali(g,n))g.nat[m].stress++;return'Una medaglia in più, e il mondo guarda in alto: 1 punto di stress a ogni nemico.'}},
   vertice:{t:'Vertice a sorpresa',d:'Perdi subito fino a 3 punti di stress, e ogni tuo alleato ne perde 1.',...calma(3),do:(g,n)=>{const t=calma(3).do(g,n);for(const m of g.order)if(m!==n&&g.nat[m].alive&&E.side(m)===E.side(n)&&g.nat[m].stress>0)g.nat[m].stress--;return t}},
-  ghiacci:{t:'Sotto i ghiacci',d:'+3 dadi nelle battaglie navali in cui hai almeno 1 sottomarino.',...mar(3,con(1,'ss'))}});
+  ghiacci:{t:'Sotto i ghiacci',d:'+3 dadi nelle battaglie navali in cui hai almeno 1 sommergibile.',...mar(3,con(1,'ss'))}});
 P('CPW',{
   muro:{t:'Un muro in una notte',d:'+4 dadi quando difendi la Germania Est, la Polonia o la Cecoslovacchia-Ungheria.',...dif(4,qui(['fddr','fpol','fcec']))},
   manovre:{t:'Grandi manovre',...insieme},
@@ -198,6 +198,35 @@ P('OUS',{
   autocolonna:{t:'Camion giorno e notte',d:'Fino a 3 fanterie passano subito da Portland a un altro tuo territorio.',...spedisci('zpld',(g,n,i)=>mine(g,n,i))},
   codice:{t:'Messaggi in codice',d:'Scegli un territorio nemico: '+DA.ferma,...sab(()=>1)},
   grilli:{t:'Grilli di latta',d:'+3 dadi quando attacchi con almeno 1 reparto di paracadutisti.',...att(3,con(1,'par'))}});
+// ---------- Falkland/Malvine ----------
+P('FAR',{
+  sabbiamine:{t:'Mine nella sabbia',d:'+4 dadi quando difendi un territorio da uno sbarco.',...dif(4,sbarco)},
+  roccia:{t:'Buche tra le rocce',d:'+4 dadi quando difendi Monte Longdon, Monte Harriet o Monte Kent.',...dif(4,qui(['wlon','whar','wken']))},
+  hercules:{t:'Atterraggio a luci spente',d:'3 fanterie arrivano subito a Stanley o a Goose Green.',...rin(['wsta','wgoo'],'inf',3)},
+  torba:{t:'Obici nella torba',d:DA.art1,...dif(3,con(1,'art'))},
+  mate:{t:'Mate caldo in trincea',d:DA.calma,...calma(4)},
+  contrattacco:{t:'Contrattacco all’alba',d:DA.pochi,...att(3,pochi)}});
+P('FAV',{
+  pelodacqua:{t:'Un metro sopra le onde',d:'+4 dadi nelle battaglie navali dello Stretto di San Carlos o delle Acque a sud-est.',...mar(4,qui(['rsou','rsea']))},
+  ultimomissile:{t:'Un altro missile',d:'Ricevi subito 1 missile contro le navi.',do:g=>{g.sp.mis=(g.sp.mis||0)+1;return'Un missile contro le navi in più.'}},
+  cisterna:{t:'Cisterna in quota',d:DA.volo,volo:()=>1},
+  ricognitore:{t:'Lastre dal ricognitore',d:'Scegli un territorio nemico entro 3 regioni da un tuo aereo: '+DA.mira,...mira(vicino(3,'ftr','bmb','tac'))},
+  hangar:{t:'Officine accese tutta notte',d:'Ricevi subito 2 petrolio, 2 ferro e 1 provvista.',...dono([2,2,1])},
+  scortajet:{t:'Coppia di scorta',d:'+3 dadi in ogni battaglia in cui hai almeno 1 caccia.',dd:3,f:con(1,'ftr')}});
+P('FFL',{
+  periscopio:{t:'Periscopio all’orizzonte',d:'+3 dadi nelle battaglie navali in cui hai almeno 1 sommergibile.',...mar(3,con(1,'ss'))},
+  trampolino:{t:'Il ponte inclinato',d:'+4 dadi nelle battaglie navali in cui hai almeno 1 portaerei.',...mar(4,con(1,'cv'))},
+  lungoraggio:{t:'Seimila chilometri di notte',d:'Scegli un territorio nemico entro 3 regioni da un tuo bombardiere: '+DA.mira,...mira(vicino(3,'bmb'))},
+  requisite:{t:'Transatlantici in grigio',d:'Ricevi subito 2 petrolio, 1 ferro e 3 provviste.',...dono([2,1,3])},
+  stagnola:{t:'Nuvola di stagnola',d:'L’Aviazione argentina perde 1 missile contro le navi.',se:g=>(g.sp?.mis||0)>0,do:g=>{g.sp.mis--;return'Un missile contro le navi va a vuoto.'}},
+  cannoninavali:{t:'Cannoni dal largo',d:'+3 dadi nelle battaglie di terra accanto a un mare con tue navi.',...pari(3,x=>R[x.i].adj.some(j=>R[j].sea&&E.cnt(E.units(x.g,j,x.n),'N')))}});
+P('FBR',{
+  zaino:{t:'Ottanta chilometri a piedi',d:'Fino a 3 fanterie passano subito da San Carlos a un altro tuo territorio.',...spedisci('wsan',(g,n,i)=>mine(g,n,i))},
+  bverdi:{t:'Berretti verdi nella nebbia',d:'+3 dadi in ogni tuo sbarco.',...att(3,sbarco)},
+  baionette:{t:'Colline di notte',d:'+4 dadi quando attacchi Monte Longdon, Monte Harriet o Monte Kent.',...att(4,qui(['wlon','whar','wken']))},
+  superstite:{t:'L’elicottero superstite',d:'2 reparti elitrasportati arrivano subito in un tuo territorio.',...rin(null,'par',2)},
+  bengala:{t:'Bengala e mortai',d:'+3 dadi quando attacchi con almeno 2 artiglierie.',...att(3,con(2,'art'))},
+  fleggera:{t:'Fanteria leggera',d:'+3 dadi quando attacchi con almeno 4 fanterie.',...att(3,con(4,'inf'))}});
 // ---------- Caporetto e il Piave ----------
 P('PGE',{
   conca:{t:'Gas nella conca',d:'Scegli un territorio nemico confinante con il tuo: '+DA.mira,...mira((g,n,i)=>R[i].adj.some(j=>mine(g,n,j)))},

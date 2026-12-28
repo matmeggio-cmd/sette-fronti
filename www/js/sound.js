@@ -9,7 +9,7 @@ export const setSound=v=>{on=v;if(B)B.out.gain.setTargetAtTime(on?1:0,ac.current
 export const setVol=v=>{V={...V,...v};if(!B)return;const t=ac.currentTime;B.m.gain.setTargetAtTime(guest?0:V.m**1.6*1.15,t,.1);B.a.gain.setTargetAtTime(guest?0:V.a**1.6*1.5,t,.1);B.s.gain.setTargetAtTime(V.s**1.6*1.4,t,.05);if(V.m&&want)go()};
 // chi è ospite, o ha un tabellone che suona per tutti, tiene solo gli effetti
 export const setGuest=v=>{if(v!==guest){guest=v;setVol({})}};
-export const teatro=k=>{if(k==='no'||k==='st')k='ww';if(k==='cp')k='gg';if(k&&k!==th){th=k;if(want==='gioco'||want==='battaglia')go()}};
+export const teatro=k=>{if(k==='no'||k==='st')k='ww';if(k==='cp')k='gg';if(k==='fa')k='gf';if(k&&k!==th){th=k;if(want==='gioco'||want==='battaglia')go()}};
 // ---------- catena: musica e luoghi passano da un filtro comune, tutto finisce in un limitatore ----------
 const stanza=c=>{const n=c.sampleRate*1.1|0,b=c.createBuffer(2,n,c.sampleRate);for(let h=0;h<2;h++){const d=b.getChannelData(h);let y=0,e=0;for(let i=0;i<n;i++){const t=i/c.sampleRate,k=.55*Math.exp(-t*3.2)+.05;y+=k*((Rn()*2-1)-y);d[i]=y*Math.exp(-t*5.2)*Math.min(1,t/.012);e+=d[i]*d[i]}e=1/Math.sqrt(e);for(let i=0;i<n;i++)d[i]*=e}return b};
 const monta=()=>{const c=ac,g=(v,to)=>{const x=c.createGain();x.gain.value=v;x.connect(to);return x};const lim=c.createDynamicsCompressor();lim.threshold.value=-9;lim.knee.value=6;lim.ratio.value=14;lim.attack.value=.002;lim.release.value=.16;const tetto=g(.82,c.destination);lim.connect(tetto);const out=g(1,lim),f=c.createBiquadFilter();f.type='lowpass';f.frequency.value=19000;f.Q.value=.3;f.connect(out);const duck=g(1,f);B={out,lim,f,duck,m:g(0,duck),a:g(0,f),s:g(1,out)};

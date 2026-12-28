@@ -19,7 +19,7 @@ export function newGame({human=['GER','ITA'],combat='dcol',victory='cap',seed=Da
   for(const i of IDS){const r=R[i];g.reg[i]={u:{}};if(!r.sea){const o=!inPlay(g,i)?'NEU':sc.own?.[i]||r.o;g.reg[i].own=o!=='NEU'&&!sc.nat.includes(o)?'NEU':o;g.reg[i].bomb=0;const d=sc.neu?.[i]||r.g;if(d&&g.reg[i].own==='NEU'&&inPlay(g,i))g.reg[i].u.NEU={...d}}}
   for(const n in sc.tre||{})RES.forEach((r,k)=>{g.nat[n][r]+=sc.tre[n][k]});
   for(const n in set)for(const i in set[n])g.reg[i].u[n]={...set[n][i]};
-  for(const [n,i,u] of bids(scen,combat,mods))for(const t in u)add(g,i,n,t,u[t]); // puntata: rinforzi iniziali che pareggiano lo scenario
+  for(const [n,i,u] of bids(scen,combat,{...mods,vic:victory}))for(const t in u)add(g,i,n,t,u[t]); // puntata: rinforzi iniziali che pareggiano lo scenario
   if(mods.nuc){g.nuk={};g.nuke={};for(const n of sc.nat)if(n!=='CHN')g.nuk[n]={m:NUC.lab.includes(n)?1:0,st:0,u:0,h:0,b:0};for(const i of NUC.hw)if(inPlay(g,i))g.reg[i].hw=1;
     if(scen==='1946'){Object.assign(g.nuk.USA,{st:NUC.stages,u:2,h:2});g.reg.usc.rea=1;g.reg.usc.hw=1;g.nuk.USSR.st=1}
     if(scen==='pac'){Object.assign(g.nuk.USA,{st:2,u:1,h:1});g.reg.usw.rea=1;g.reg.usw.hw=1;g.nuk.JAP.m=1;g.reg.cor.hw=1;g.reg.gia.hw=1}}
@@ -54,11 +54,11 @@ export const airReach=(i,d=2)=>{const o={[i]:0};let f=[i];for(let k=1;k<=d;k++){
 export const maxOrders=(g,n)=>g.cfg.mo||(NAT[n].max||9)-(g.nat[n].zone>=3?3:0)-Z.sorpresa(g,n);
 const railOk=(g,n,i)=>friendlyTerr(g,n,i)&&!g.reg[i].bomb&&!C.sabotato(g,i)&&g.nat[g.reg[i].own].zone<2&&!R[i].isl;
 export function railReach(g,n,from){ // la ferrovia non entra dove ci sono unità terrestri nemiche
-  const o=new Set();if(!railOk(g,n,from))return o;const q=[from];const seen=new Set(q);
+  const o=new Set();if(MAP.th==='fa'||!railOk(g,n,from))return o;const q=[from];const seen=new Set(q);
   while(q.length){const a=q.shift();for(const b of R[a].adj){if(R[b].sea||seen.has(b)||!railOk(g,n,b)||foes(g,b,n,'L')||!allowed(g,n,b,'L'))continue;seen.add(b);o.add(b);q.push(b)}}
   return o}
 // Patti e dottrina di Stalin
-export function allowed(g,n,i,k){if(!inPlay(g,i))return false;if(!R[i].sea){const o=g.reg[i].own;if(o!=='NEU'&&side(o)!==side(n)&&(atPeace(g,n)||atPeace(g,o)))return false}
+export function allowed(g,n,i,k){if(!inPlay(g,i))return false;if(!R[i].sea){const o=g.reg[i].own;if(o!=='NEU'&&side(o)!==side(n)&&(atPeace(g,n)||atPeace(g,o)||Z.fuoriTiro(g,n,i)))return false}
   if(R[i].sea)return k==='A'||!NAT[n].mil&&!(NAT[n].asciutta&&k==='L');const o=g.reg[i].own,w=R[i].w;
   if(g.pact&&((n==='USSR'&&o==='JAP')||(n==='JAP'&&o==='USSR')))return false;
   if(k==='L'){const ax=Object.keys(g.reg[i].u).some(m=>side(m)==='AX'&&cnt(g.reg[i].u[m],'L'));
@@ -67,7 +67,7 @@ export function allowed(g,n,i,k){if(!inPlay(g,i))return false;if(!R[i].sea){cons
   return true}
 // Destinazioni possibili di una categoria (al momento della pianificazione)
 export function dests(g,n,from,k,u=null){const o={},S=R[from].sea;
-  if(k==='A'){const far=u&&u.b29>0&&!Object.keys(u).some(t=>t!=='b29'&&u[t]>0);const d=airReach(from,(g.ev==='nebbia'?1:2)+(far?1:0)+C.volo(g,n,from));for(const i in d)if(d[i]&&inPlay(g,i)&&(R[i].sea||allowed(g,n,i,'A')))o[i]=d[i]===1?'volo':'volo '+d[i];return o}
+  if(k==='A'){const far=u&&u.b29>0&&!Object.keys(u).some(t=>t!=='b29'&&u[t]>0);const d=airReach(from,(g.ev==='nebbia'?1:2)+(far?1:0)+C.volo(g,n,from)+Z.serbatoi(n));for(const i in d)if(d[i]&&inPlay(g,i)&&(R[i].sea||allowed(g,n,i,'A')))o[i]=d[i]===1?'volo':'volo '+d[i];return o}
   if(k==='N'){for(const a of seaAdj(g,side(n),from)){o[a]='mare';for(const b of seaAdj(g,side(n),a))if(b!==from&&!o[b])o[b]='mare 2'}if(C.tre(g,n,u))for(const b in rotta3(g,n,from))if(!o[b])o[b]='mare 3';return o}
   if(S){for(const a of seaAdj(g,side(n),from)){o[a]='mare';for(const b of seaAdj(g,side(n),a))if(b!==from&&!o[b])o[b]='mare 2'}
     for(const a of R[from].adj)if(!R[a].sea&&allowed(g,n,a,'L'))o[a]='sbarco';return o}
@@ -361,7 +361,7 @@ export const posti=(g,n,i)=>{if(!R[i].sea)return 0;let k=0;for(const m in g.reg[
 export function landings(g){const o=[],senza=[],pr={},libero=(n,i)=>posti(g,n,i)-(pr[i+side(n)]||0);
   for(const i of IDS)for(const n in g.reg[i].u)for(const [ts,rg] of[[['ftr','tac','bmb'],2],[['b29'],3]]){if(n==='NEU')continue;const a={};for(const t of ts)if(g.reg[i].u[n][t])a[t]=g.reg[i].u[n][t];if(!Object.keys(a).length||(friendlyTerr(g,n,i)&&landOk(g,n,i)))continue;
     if(R[i].sea){let sp=posti(g,n,i)+bordo(g,i,n);for(const t of['tac','ftr'])if(a[t]){const c=Math.min(a[t],g.imb?.[i]?.[n]?.[t]||0,Math.max(0,sp));sp-=c;if(!(a[t]-=c))delete a[t]}if(!Object.keys(a).length)continue}
-    const d=airReach(i,rg+C.gittata(g,n)),opt=Object.keys(d).filter(j=>friendlyTerr(g,n,j)&&landOk(g,n,j)).sort((x,y)=>score(y)-score(x)),navi=Object.keys(d).filter(j=>inPlay(g,j)&&posti(g,n,j)>0).sort((x,y)=>d[x]-d[y]);function score(j){return (foes(g,j,n,'L')?-20:0)+Math.min(8,mates(g,j,n,'L'))+(R[j].adj.some(k=>!R[k].sea&&!friendlyTerr(g,n,k)&&g.reg[k].own!=='NEU')?3:0)+(R[j].cap?1:0)-d[j]}
+    const d=airReach(i,rg+C.gittata(g,n)+Z.serbatoi(n)),opt=Object.keys(d).filter(j=>friendlyTerr(g,n,j)&&landOk(g,n,j)).sort((x,y)=>score(y)-score(x)),navi=Object.keys(d).filter(j=>inPlay(g,j)&&posti(g,n,j)>0).sort((x,y)=>d[x]-d[y]);function score(j){return (foes(g,j,n,'L')?-20:0)+Math.min(8,mates(g,j,n,'L'))+(R[j].adj.some(k=>!R[k].sea&&!friendlyTerr(g,n,k)&&g.reg[k].own!=='NEU')?3:0)+(R[j].cap?1:0)-d[j]}
     (opt.length?o:senza).push({reg:i,n,u:a,opt,navi})}
   const L=[];for(const x of senza){for(const j of x.navi){const u={};let k=libero(x.n,j);for(const t of['tac','ftr'])while(x.u[t]&&k>0){u[t]=(u[t]||0)+1;k--;if(!--x.u[t])delete x.u[t]}if(cnt(u)){pr[j+side(x.n)]=(pr[j+side(x.n)]||0)+cnt(u);L.push({reg:x.reg,n:x.n,u,opt:[j]})}}if(cnt(x.u))L.push({reg:x.reg,n:x.n,u:x.u,opt:[]})}
   for(const {navi,...x} of o)L.push(Object.keys(x.u).every(diPonte)?{...x,opt:[...x.opt,...navi.filter(j=>libero(x.n,j)>=cnt(x.u))]}:x);return L}
@@ -373,7 +373,7 @@ export function rientro(g,n,ord=g.nat[n].orders){const h={...g,imb:cl(g.imb||{})
   const x=look();if(!Object.keys(x).length)return[];const via=IDS.filter(i=>!R[i].sea&&!friendlyTerr(g,n,i)&&(ord.some(o=>o.k==='L'&&o.to===i)||mates(g,i,n,'L')));for(const i of via)h.reg[i].own=n;const y=look();
   return Object.keys(x).map(i=>{const persi=y[i]||{},forse={};for(const t in x[i]){const c=x[i][t]-(persi[t]||0);if(c>0)forse[t]=c}const d=airReach(i,4);return{reg:i,persi,forse,via:via.filter(j=>j in d)}})}
 const sbarca=(g,i,n,t,c)=>{const q=g.imb?.[i]?.[n];if(q?.[t])q[t]=Math.max(0,q[t]-c)};
-const landOk=(g,n,i)=>allowed(g,n,i,'A')&&!(g.stalin&&(n==='UK'||n==='USA')&&R[i].w==='USSR')&&!(g.sino&&n==='USSR'&&R[i].w==='CHN');
+const landOk=(g,n,i)=>allowed(g,n,i,'A')&&Z.pista(n,i)&&!(g.stalin&&(n==='UK'||n==='USA')&&R[i].w==='USSR')&&!(g.sino&&n==='USSR'&&R[i].w==='CHN');
 export function land(g,L,to){if(to&&R[to].sea&&posti(g,L.n,to)<cnt(L.u))to=L.opt.find(j=>!R[j].sea);for(const t in L.u){add(g,L.reg,L.n,t,-L.u[t]);if(to){add(g,to,L.n,t,L.u[t]);if(R[to].sea){const q=((g.imb=g.imb||{})[to]=g.imb[to]||{});(q[L.n]=q[L.n]||{})[t]=(q[L.n][t]||0)+L.u[t]}}else casual(g,L.n,t,L.u[t])}if(!to)log(g,`${NAT[L.n].n}: aerei perduti ${rg(L.reg,'in')}, senza una pista o una portaerei dove atterrare.`,L.reg)}
 export const cap=(g,i)=>Math.max(0,R[i].sv-g.reg[i].bomb-(g.reg[i].rad||0)+(g.tech?.[g.reg[i].own]?.includes('ind')?1:0)+(g.reg[i].hi?1:0));
 export function deploy(g){g.phase=5;for(const i in g.nuke||{}){const n=g.nuke[i].n;g.nuk[n].b++;log(g,`${NAT[n].n}: lancio ${rg(i,'su')} annullato, la bomba rientra.`,i)}if(g.nuk)g.nuke={};delete g.imb;for(const i of IDS)if(R[i].sea)for(const n in g.reg[i].u)for(const t in g.reg[i].u[n])if(U[t].k==='A')((g.imb=g.imb||{})[i]=g.imb[i]||{})[n]={...g.imb[i][n],[t]:g.reg[i].u[n][t]};

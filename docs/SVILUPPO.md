@@ -122,7 +122,7 @@ Misure storiche, precedenti alla difesa della capitale: i valori attuali sono in
 Le modalità «Capitali» e «6 round» del 1942 non sono state riequilibrate.
 
 ## Carte nazionali
-Regola facoltativa `crt` (`carte.js` e `carte2.js` le regole, `mazzo.js` e `mazzo2.js` i disegni), per tutte le 41 nazioni degli otto teatri: 247 carte. Ogni nazione ha un mazzo segreto di 6 carte (7 per l'URSS se c'è il Giappone): due in mano all'inizio, una pescata ogni due round. In pianificazione se ne gioca una coperta con gli ordini; alla fine tutte si scoprono in ordine di turno, su telefoni e TV, e valgono per quel round. Ogni carta si usa una volta.
+Regola facoltativa `crt` (`carte.js` e `carte2.js` le regole, `mazzo.js` e `mazzo2.js` i disegni), per tutte le 45 nazioni dei nove teatri: 271 carte. Ogni nazione ha un mazzo segreto di 6 carte (7 per l'URSS se c'è il Giappone): due in mano all'inizio, una pescata ogni due round. In pianificazione se ne gioca una coperta con gli ordini; alla fine tutte si scoprono in ordine di turno, su telefoni e TV, e valgono per quel round. Ogni carta si usa una volta.
 - Nello stesso teatro nessuna carta ha lo stesso testo di un'altra (`test/carte.test.mjs`). Resistenza: 3 fanterie in un territorio europeo liberato (`g.lib`), altrimenti sabotaggio. Lunga gittata: un sommergibile si sacrifica e affonda la nave migliore, corazzate escluse. Due spiagge, una notte: +2 dadi e un secondo sbarco senza difensori. Trattato di non aggressione: 4 fanterie se il Giappone attacca, altrimenti la carta torna in mano; decade se attacca prima l'URSS (`g.tra`). Vittorie dell'Asse prima e dopo la modifica, 240 partite per caso: Pacifico 50 e 48% con i dadi con i numeri, 45 e 50% con i dadi colorati.
 - Con le carte attive partigiani, discorso alla radio e inverno (o gli eventi equivalenti del teatro) escono dagli eventi comuni. Meteo, mercato e vantaggi nazionali restano.
 - Mano, mazzo e carta scelta li riceve solo chi comanda la nazione (`view.js`); l'ordine del mazzo non lascia mai chi ospita.
@@ -348,3 +348,17 @@ Primo scenario che racconta una battaglia invece di una guerra: 35 zone di terra
 - IA: `peso` corregge la stima degli attacchi con fiume e sfondamento; nei primi 3 round gli italiani in pericolo si sganciano verso il Piave e lasciano una retroguardia.
 - Con gli obiettivi vincono gli Imperi centrali se prendono Treviso e Venezia entro il round 10, altrimenti l'Italia (`tempo:'AL'`).
 - Equilibrio IA contro IA, vittorie degli Imperi centrali su 200 partite per caso, con 0, 2, 4 e tutte le regole: dadi con i numeri 50, 57, 52, 50% (città) e 50, 55, 51, 50% (obiettivi); dadi colorati 53, 57, 55, 55% e 48, 51, 44, 45%. Udine cade di solito tra il round 2 e il 3, il Piave si raggiunge verso il 4.
+
+## Falkland/Malvine 1982: la flotta, i jet e le isole
+
+31 zone di terra in gioco e 11 mari (il Cile è grigio, fuori dal gioco), 4 comandanti, unità della guerra fredda senza carri armati, corazzate e bombardamento a tappeto. Le regole valgono solo qui (`th:'fa'`). La costa argentina, l'Isola Ascensione e la Georgia del Sud sono riquadri con le coste vere, più vicini del vero (`riquadri` in `fa-terreno.json`): contano le zone di mare, non le distanze disegnate.
+
+- Missili contro le navi (`g.sp.mis`, 4 all'inizio): 4 dadi in più in una battaglia navale con almeno un caccia o cacciabombardiere dell'Aviazione argentina. Se ne consuma uno per battaglia (`dopo`).
+- Aerei al limite: i jet argentini tornano sempre sulla costa (`pista`); nelle battaglie di terra a cui partecipano, l'Argentina lancia 2 dadi in meno.
+- Rifornimento in volo (`serbatoi`): Aviazione argentina e Flotta britannica volano fino a 3 regioni, altrimenti dalla costa non si raggiungerebbero lo stretto e le acque a nord-est.
+- Testa di sbarco (`g.sp.tds`): 4 dadi in più al primo sbarco britannico contro non più di 2 unità di terra.
+- Blocco navale (`blocco`): navi britanniche e nessuna argentina davanti a Stanley dimezzano i rifornimenti dell'Argentina.
+- Basi lontane (`RETRO`, `fuoriTiro`): non si possono attaccare. Niente ferrovie: `rails.mjs` lascia vuota la rete e `railReach` non dà nulla.
+- IA: l'aviazione cerca prima le navi con le truppe a bordo; la flotta sta lontana dalla costa (`aria`) e cerca il blocco; gli sbarchi si aprono su più spiagge.
+- Con gli obiettivi il Regno Unito vince se tiene Stanley e Goose Green insieme entro il round 10, altrimenti l'Argentina (`tempo:'AX'`). I rinforzi iniziali possono dipendere dalla vittoria scelta (`vic` passato a `bids`).
+- Equilibrio IA contro IA, vittorie dell'Argentina su 350 partite per caso, con 0, 2, 4 e tutte le regole: dadi con i numeri 43, 55, 51, 55% (città) e 48, 51, 51, 53% (obiettivi); dadi colorati 50, 56, 52, 52% e 51, 53, 47, 54%.

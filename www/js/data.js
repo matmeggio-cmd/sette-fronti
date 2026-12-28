@@ -1,6 +1,6 @@
-import {MAP as MONDO} from './mapdata.js';import {RAIL,FERRY} from './raildata.js';import vn from './mappe/vn.js';import kr from './mappe/kr.js';import gg from './mappe/gg.js';import gf from './mappe/gf.js';import no from './mappe/no.js';import st from './mappe/st.js';import cp from './mappe/cp.js';import {NAZ,ARTI,NEL,VESTI,TEATRI} from './teatri.js';
+import {MAP as MONDO} from './mapdata.js';import {RAIL,FERRY} from './raildata.js';import vn from './mappe/vn.js';import kr from './mappe/kr.js';import gg from './mappe/gg.js';import gf from './mappe/gf.js';import no from './mappe/no.js';import st from './mappe/st.js';import cp from './mappe/cp.js';import fa from './mappe/fa.js';import {NAZ,ARTI,NEL,VESTI,TEATRI} from './teatri.js';
 // MAP, IDS, ORDER e VC descrivono il teatro in uso e cambiano sul posto; R e NAT contengono tutti i teatri (gli id non si ripetono)
-export const MAPPE={ww:{...MONDO,th:'ww',wrap:1,rail:RAIL,ferry:FERRY},vn,kr,gg,gf,no,st,cp};
+export const MAPPE={ww:{...MONDO,th:'ww',wrap:1,rail:RAIL,ferry:FERRY},vn,kr,gg,gf,no,st,cp,fa};
 export const MAP={...MAPPE.ww};
 export const R=Object.assign({},...Object.values(MAPPE).map(m=>m.reg)), IDS=[...MAP.ids];
 export const ORDER=[...TEATRI.ww.ord];
@@ -52,19 +52,19 @@ export const uq=(t,c)=>`${c} ${c===1?SG[t]:PL[t]||U[t].n.toLowerCase()}`;
 // ---------- italiano: articoli e preposizioni articolate per nazioni, territori e mari ----------
 const ART={la:'la ger fra pol nor fin bie gre lib sib gbr nzl gui cor man cis mal bir tur spa sve mon gro ven','l’':'ita ucr alg kaz est egi ira ind afe afo auo aue ala ics ara afg arg',il:'can cao meo saf sud con mad mes bra gia',i:'blc',gli:'ura use usc usw',le:'haw ido fil car mar sal',lo:'cno'},AN={GER:'la',ITA:'l’',JAP:'il',USSR:'l’',UK:'l’',USA:'gli',CHN:'la',NEU:'i'};
 for(const n in NAZ)AN[n]=NAZ[n].a;const LA={};for(const A of[ART,ARTI])for(const a in A)for(const i of A[a].split(' '))LA[i]=a;
-const mare=n=>/^(Mar|Mare|Largo|Golfo|Capo|Canale|Stretto|Mediterraneo|Pacifico)\b/.test(n)?'il':/^(Atlantico|Oceano)/.test(n)?'l’':/^Approcci/.test(n)?'gli':/^(Acque|Bocche)/.test(n)?'le':'la';
+const mare=n=>/^(Mar|Mare|Largo|Golfo|Capo|Canale|Mediterraneo|Pacifico)\b/.test(n)?'il':/^Stretto/.test(n)?'lo':/^(Atlantico|Oceano)/.test(n)?'l’':/^Approcci/.test(n)?'gli':/^(Acque|Bocche)/.test(n)?'le':'la';
 const RAD={di:'de',a:'a',da:'da',in:'ne',su:'su'},COD={la:'lla ','l’':'ll’',il:'l ',i:'i ',gli:'gli ',le:'lle ',lo:'llo '};
 export const uni=(a,p,n)=>!a?(p?(p==='in'?'a':p)+' ':'')+n:!p?a+(a==='l’'?'':' ')+n:RAD[p]?RAD[p]+COD[a]+n:`${p} ${a}${a==='l’'?'':' '}${n}`;
 // na('GER','di') → «della Germania»; rg('mos','in') → «a Mosca»; rg('fra','in') → «in Francia»
 export const na=(n,p='')=>n==='NEU'?uni('i',p,'neutrali'):uni(AN[n],p,NAT[n].n);
 export const rg=(i,p='')=>{const x=R[i],a=x.sea?mare(x.n):LA[i]||'';return p==='in'&&!x.sea&&!NEL.includes(i)&&['la','l’','il'].includes(a)?'in '+x.n:uni(a,p,x.n)};
-export const PARTI={Asse:'l’',Occidente:'l’',Alleati:'gli','Blocco orientale':'il',Nord:'il',Sud:'il','Nazioni Unite':'le','Imperi centrali':'gli',Intesa:'l’','Unione Sovietica':'l’',Italia:'l’'};
+export const PARTI={Asse:'l’',Occidente:'l’',Alleati:'gli','Blocco orientale':'il',Nord:'il',Sud:'il','Nazioni Unite':'le','Imperi centrali':'gli',Intesa:'l’','Unione Sovietica':'l’',Italia:'l’',Argentina:'l’','Regno Unito':'il'};
 export const sn=(q,p='')=>{const n=SIDE[q];return uni(PARTI[n]||'il',p,n)};
 // elenco con la «e» prima dell'ultimo
 export const lst=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' e '+a.at(-1);
 export const Up=s=>s[0].toUpperCase()+s.slice(1);
 // verbo al singolare o al plurale secondo il soggetto
-export const nv=(n,s,p)=>AN[n]==='gli'||AN[n]==='i'?p:s,rv=(i,s,p)=>['i','gli','le'].includes(R[i].sea?mare(R[i].n):LA[i])?p:s;
+export const nv=(n,s,p)=>['gli','i','le'].includes(AN[n])?p:s,rv=(i,s,p)=>['i','gli','le'].includes(R[i].sea?mare(R[i].n):LA[i])?p:s;
 
 // ---------- cambio di teatro ----------
 const subs=[];
