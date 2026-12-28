@@ -203,6 +203,19 @@ R=f'{QUI}/../../www';Image.fromarray(np.clip(v*128,0,255).astype(np.uint8)).save
 def corto(l):
     r=rdp([tuple(p) for p in l],.45);return [round(v,1) for p in r for v in p]
 PAL=''.join('M'+'L'.join('%.0f %.0f'%P(*p) for p in l)+'Z' for l in C.get('palude',[])) or 'M0 0'
+# campi minati: file di mine ai due lati del confine fra zone avverse
+if 'mine' in C:
+    A,B=[np.isin(lab,[nomi.index(k) for k in l]) for l in C['mine']];a=nd.gaussian_filter(A.astype(np.float32),6);gy,gx=np.gradient(a);F=[]
+    for y,x in zip(*np.where(nd.binary_dilation(A)&nd.binary_dilation(B))):
+        if all((x-u)**2+(y-v)**2>324 for u,v in F):F.append((x,y))
+    o=[]
+    for x,y in F:
+        n=math.hypot(gx[y,x],gy[y,x])or 1;u,v=gx[y,x]/n,gy[y,x]/n
+        for q,(a,b) in((0,C['mine']),(1,C['mine'][::-1])):
+            for d,t in((11,-5),(17,5)):
+                X,Y=x+(u*d-v*t if q==0 else -u*d-v*t),y+(v*d+u*t if q==0 else -v*d+u*t)
+                if 0<=int(Y)<H and 0<=int(X)<W and lab[int(Y),int(X)]>=0 and nomi[lab[int(Y),int(X)]] in a:o.append([round(float(X)),round(float(Y))])
+    C['disegno']['mine']=o
 TE={'pal':PAL,'fiumi':[[a,b,corto(l)] for a,b,l in FI],'sbarco':[],'porti':[],**C['disegno']}
 open(f'{R}/js/mappe/{ID}-terra.js','w').write(f"// {C['nome']}: fiumi, boschi, ferrovie dell'epoca. Generato da tools/teatri/terreno.py: non modificare a mano\nexport default "+json.dumps(TE,ensure_ascii=False,separators=(',',':'))+';\n')
 ar=np.bincount(lab[lab>=0],minlength=len(nomi));print({k:int(a) for k,a in zip(nomi,ar)})

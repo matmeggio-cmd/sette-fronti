@@ -97,7 +97,7 @@ export function addOrder(g,n,from,to,u,nuke=false){if(nuke===true)nuke='T';const
 // ---------- Fase 1 ----------
 export function income(g,n){const o=[0,0,0];if(!g.nat[n].alive||g.nat[n].zone>=4)return o;
   for(const i in g.reg)if(g.reg[i].own===n)R[i].r.forEach((v,k)=>o[k]+=yieldOf(g,i,k));
-  if(NAT[n].mil)o[0]=0;const x=Z.oltremare(g,n);if(x)x.forEach((v,k)=>o[k]+=v);return o}
+  if(NAT[n].mil)o[0]=0;const x=Z.oltremare(g,n);if(x)x.forEach((v,k)=>o[k]+=v);if(Z.magra(g,n))o[0]>>=1;return o}
 export const yieldOf=(g,i,k)=>{if(C.arso(g,i)||Z.chiuso(g,i))return 0;let v=R[i].r[k];if(g.reg[i].rad&&k===R[i].r.indexOf(Math.max(...R[i].r)))v=Math.max(0,v-g.reg[i].rad);return embattled(g,i)||g.nat[R[i].w]?.gone?Math.floor(v/2):v};
 // Eventi: quello del round successivo è estratto e annunciato con un round di anticipo
 const drawEvent=(g,not)=>{const l=Object.keys(EVENTS).filter(x=>x!=='calmo'&&x!==not&&!(C.on(g)&&['inverno','partigiani','fervore'].includes(x))&&!(x==='inverno'&&!Z.gelo(g)));return l[Math.floor(rnd(g)*l.length)]};

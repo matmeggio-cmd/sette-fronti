@@ -121,7 +121,7 @@ export const DOTI={
   PAU:[v('Trincee del Carso: +2 dadi quando difende Trieste, Aidussina o Idria.','def',{r:['dtri','dais','didr'],d:2})],
   PIT:[v('Cannoni sulle cime: +2 dadi quando difende Monte Grappa o Montello.','def',{r:['dgra','dmtb'],d:2})],
   PTE:[v('Marinai dell’Arsenale: nei round pari, 1 fanteria gratuita a Venezia.','inf',{r:'dven',m:1})],
-  HGE:[v('Cannoni da 88: +2 dadi quando difende con almeno 2 artiglierie.','def',{d:2})],HIT:[v('Folgore: +2 dadi quando difende.','def',{r:['okal','oqtr','otaq'],d:2})],HUK:[v('Mille cannoni: +2 dadi quando attacca con almeno 3 artiglierie.','atk',{u:'art',m:3,d:2})],HAN:[v('Di notte: +2 dadi quando attacca con almeno 3 fanterie.','atk',{u:'inf',m:3,d:2})],
+  HGE:[v('Cannoni da 88: +2 dadi quando difende con almeno 2 artiglierie.','def',{u:'art',m:2,d:2})],HIT:[v('Folgore: +2 dadi quando difende Bab el-Qattara, Jebel Kalakh o El Taqa.','def',{r:['okal','oqtr','otaq'],d:2})],HUK:[v('Cannoni in fila: +2 dadi quando attacca con almeno 3 artiglierie.','atk',{u:'art',m:3,d:2})],HAN:[v('Convogli da Suez: nei round pari, 1 fanteria gratuita ad Amiriya.','inf',{r:'oami',m:1})],
   SGE:[v('Casa per casa: +2 dadi quando difende Stalingrado o le Fabbriche.','def',{r:['jcen','jfab'],d:2})],
   SRO:[v('Trincee sul Don: +2 dadi quando difende Bokovskaja, Černyševskaja o Perelazovskij.','def',{r:['jbok','jcer','jper'],d:2})],
   SVA:[v('Pugno corazzato: +2 dadi quando attacca con almeno 3 corazzati.','atk',{u:'arm',m:3,d:2})],

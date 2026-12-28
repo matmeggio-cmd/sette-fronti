@@ -1,4 +1,4 @@
-// Carte nazionali degli altri teatri: Grande Guerra, Corea, Vietnam, Guerra fredda, Normandia, Caporetto, Falkland/Malvine, Stalingrado. Sei carte per nazione, coerenti con lo scenario.
+// Carte nazionali degli altri teatri: Grande Guerra, Corea, Vietnam, Guerra fredda, Normandia, Caporetto, Falkland/Malvine, El Alamein, Stalingrado. Sei carte per nazione, coerenti con lo scenario.
 // Gli effetti comuni arrivano da carte.js (K); fx = effetto speciale già previsto dal motore; ia = come l'IA valuta la carta.
 import {freddo,SENT} from './regole.js';
 export default K=>{const {R,U,E,S,num,terra,mine,miei,costa,nemico,occupati,binari,dai,arriva,esposti,amico,rg,land,taglio,fiacca,calma,distendi,spedisci,affonda,colpisci,fabbrica,trappola}=K;
@@ -256,6 +256,35 @@ P('PTE',{
   pontoni:{t:'Cannoni sui pontoni',d:'+4 dadi quando attacchi Conegliano, Motta, Portogruaro o Latisana.',...att(4,qui(['dcon','dmot','dgru','dlat']))},
   cpcolonna:{t:'Una colonna nella pioggia',d:'Fino a 3 fanterie passano subito da Gorizia a un altro tuo territorio.',...spedisci('dgor',(g,n,i)=>mine(g,n,i))},
   argine:{t:'Fianco a fianco sull’argine',d:DA.dife,...dif(3,ally)}});
+// ---------- El Alamein ----------
+P('HGE',{
+  polvere:{t:'Polvere all’orizzonte',d:DA.sfonda,fx:'sfonda',ia:'sfonda'},
+  ottantotto:{t:'Canne lunghe nella sabbia',d:'+4 dadi quando difendi con almeno 2 artiglierie.',...dif(4,con(2,'art'))},
+  officinemobili:{t:'Officine mobili di notte',d:'2 corazzati arrivano subito a Marsa Matruh, a El Daba o a Sidi Abd el-Rahman.',...rin(['omat','odab','oabd'],'arm',2)},
+  giardini:{t:'Un giardino di mine',d:'+4 dadi quando difendi Miteirya, Deir el-Shein, Bab el-Qattara o Jebel Kalakh.',...dif(4,qui(['omit','oshe','oqtr','okal']))},
+  picchiatealba:{t:'Dal sole, in picchiata',d:'Scegli un territorio nemico entro 2 regioni da un tuo aereo: '+DA.mira,...mira(vicino(2,'ftr','bmb','tac'))},
+  pozzo:{t:'Un pozzo d’acqua dolce',d:DA.calma,...calma(4)}});
+P('HIT',{
+  buche:{t:'Buche profonde',d:'+4 dadi quando difendi con almeno 1 reparto di paracadutisti.',...dif(4,con(1,'par'))},
+  piume:{t:'Piume al vento',d:DA.pochi,...att(3,pochi)},
+  scatolette:{t:'Carri leggeri, cuori grandi',d:'+4 dadi quando attacchi con almeno 1 corazzato.',...att(4,con(1,'arm'))},
+  petroliera:{t:'La petroliera è passata',d:'Ricevi subito 4 petrolio e 1 provvista.',...dono([4,0,1])},
+  autieri:{t:'Autieri in prima linea',...gemme},
+  unabuca:{t:'Due bandiere, una buca',d:DA.dife,...dif(3,ally)}});
+P('HUK',{
+  millecannoni:{t:'Mille cannoni',d:DA.art3,...att(3,con(3,'art'))},
+  cartapesta:{t:'Carri di cartapesta',d:'Un nemico a tua scelta riceve 2 punti di stress.',...fiacca(2)},
+  aerosiluranti:{t:'Siluri alle petroliere',d:'Un nemico a tua scelta perde fino a 3 petrolio.',...taglio([3,0,0])},
+  crestafort:{t:'La cresta non si lascia',d:'+4 dadi quando difendi Alam Halfa, Ruweisat o El Alamein.',...dif(4,qui(['ohal','oruw','oala']))},
+  dalcapo:{t:'Casse dal Capo di Buona Speranza',d:'2 corazzati arrivano subito ad Alessandria o a Burg el-Arab.',...rin(['oale','obur'],'arm',2)},
+  toporagni:{t:'I topi del deserto',d:'+3 dadi quando attacchi con almeno 2 corazzati.',...att(3,con(2,'arm'))}});
+P('HAN',{
+  haka:{t:'Haka prima dell’assalto',d:'+3 dadi quando attacchi con almeno 4 fanterie.',...att(3,con(4,'inf'))},
+  lunapiena:{t:'Baionette sotto la luna',d:'+4 dadi quando attacchi Miteirya, Deir el-Shein o Tel el-Aqqaqir.',...att(4,qui(['omit','oshe','oaqq']))},
+  sminatori:{t:'Sminatori con la sonda',d:'In questo round i campi minati non tolgono dadi agli Alleati.',ia:'caminetto',do:g=>{g.sp.sm=g.round;return'Gli sminatori aprono la strada agli Alleati.'}},
+  trenodeserto:{t:'Il treno del deserto',d:'Fino a 3 fanterie passano subito da Amiriya a un altro tuo territorio.',...spedisci('oami',(g,n,i)=>mine(g,n,i))},
+  larghetese:{t:'Cappelli a larghe tese',d:DA.ris,...rin(null,'inf',3)},
+  pezzisabbia:{t:'Pezzi sotto le reti',d:DA.art1,...dif(3,con(1,'art'))}});
 // ---------- Stalingrado ----------
 P('SGE',{
   trasporti:{t:'Trimotori nella neve',d:'Ricevi subito 2 petrolio, 1 ferro e 2 provviste.',...dono([2,1,2])},

@@ -1,0 +1,132 @@
+# El Alamein 1942: scenario, regole, comandanti e carte
+El Alamein 1942 ¦ El Alamein 1942 ¦ El Alamein 1942
+Tra il mare e la depressione di Qattara resta una sola porta. Chi ha petrolio la apre. ¦ Between the sea and the Qattara Depression only one door is left. Whoever has oil opens it. ¦ Entre el mar y la depresión de Qattara queda una sola puerta. Quien tiene petróleo la abre.
+Asse: Alessandria entro 10 round. Alleati: El Daba e Fuka, oppure resistere fino alla fine. ¦ Axis: Alexandria within 10 rounds. Allies: El Daba and Fuka, or hold out to the end. ¦ Eje: Alejandría en 10 rondas. Aliados: El Daba y Fuka, o resistir hasta el final.
+Poco petrolio: nei round pari l’Asse riceve metà del petrolio. Se una nazione dell’Asse non ha più petrolio, i suoi corazzati attaccano con 2 dadi in meno. ¦ Little oil: in even rounds the Axis receives half its oil. If an Axis nation has no oil left, its tanks attack with 2 fewer dice. ¦ Poco petróleo: en las rondas pares el Eje recibe la mitad del petróleo. Si una nación del Eje se queda sin petróleo, sus blindados atacan con 2 dados menos.
+Poco petrolio ¦ Little oil ¦ Poco petróleo
+: nei round pari l’Asse riceve metà del petrolio. Se una nazione dell’Asse non ha più petrolio, i suoi corazzati attaccano con 2 dadi in meno. ¦ : in even rounds the Axis receives half its oil. If an Axis nation has no oil left, its tanks attack with 2 fewer dice. ¦ : en las rondas pares el Eje recibe la mitad del petróleo. Si una nación del Eje se queda sin petróleo, sus blindados atacan con 2 dados menos.
+Campi minati: chi attacca una zona minata, segnata sulla mappa, lancia 3 dadi in meno, a meno che abbia almeno 2 artiglierie. ¦ Minefields: whoever attacks a mined area, marked on the map, rolls 3 fewer dice, unless they have at least 2 artillery. ¦ Campos de minas: quien ataca una zona minada, marcada en el mapa, lanza 3 dados menos, salvo que tenga al menos 2 artillerías.
+: chi attacca una zona minata, segnata sulla mappa, lancia 3 dadi in meno, a meno che abbia almeno 2 artiglierie. ¦ : whoever attacks a mined area, marked on the map, rolls 3 fewer dice, unless they have at least 2 artillery. ¦ : quien ataca una zona minada, marcada en el mapa, lanza 3 dados menos, salvo que tenga al menos 2 artillerías.
+Depressione di Qattara: sabbie molli e saline, non ci passa nessuno. ¦ Qattara Depression: soft sand and salt flats, nobody gets through. ¦ Depresión de Qattara: arenas blandas y salinas, por ahí no pasa nadie.
+Depressione di Qattara ¦ Qattara Depression ¦ Depresión de Qattara
+: sabbie molli e saline, non ci passa nessuno. ¦ : soft sand and salt flats, nobody gets through. ¦ : arenas blandas y salinas, por ahí no pasa nadie.
+Carri Sherman: nei round 3 e 4 arrivano 2 corazzati inglesi a Burg el-Arab, o in un’altra base vicina se è caduta. ¦ Sherman tanks: in rounds 3 and 4, 2 English tanks arrive at Burg el-Arab, or at another base nearby if it has fallen. ¦ Carros Sherman: en las rondas 3 y 4 llegan 2 blindados ingleses a Burg el-Arab, o a otra base cercana si ha caído.
+Carri Sherman ¦ Sherman tanks ¦ Carros Sherman
+: nei round 3 e 4 arrivano 2 corazzati inglesi a Burg el-Arab, o in un’altra base vicina se è caduta. ¦ : in rounds 3 and 4, 2 English tanks arrive at Burg el-Arab, or at another base nearby if it has fallen. ¦ : en las rondas 3 y 4 llegan 2 blindados ingleses a Burg el-Arab, o a otra base cercana si ha caído.
+Carri Sherman: 2 corazzati {0}. ¦ Sherman tanks: 2 tanks {0:a}. ¦ Carros Sherman: 2 blindados {0:a}.
+Zona minata ¦ Mined area ¦ Zona minada
+: chi attacca con meno di 2 artiglierie lancia 3 dadi in meno. ¦ : whoever attacks with fewer than 2 artillery rolls 3 fewer dice. ¦ : quien ataca con menos de 2 artillerías lanza 3 dados menos.
+senza petrolio ¦ out of oil ¦ sin petróleo
+Gli sminatori aprono la strada agli Alleati. ¦ The sappers open the way for the Allies. ¦ Los zapadores abren el camino a los Aliados.
+Cannoni da 88: +2 dadi quando difende con almeno 2 artiglierie. ¦ 88 mm guns: +2 dice when defending with at least 2 artillery. ¦ Cañones de 88: +2 dados al defender con al menos 2 artillerías.
+Cannoni da 88 ¦ 88 mm guns ¦ Cañones de 88
+: +2 dadi quando difende con almeno 2 artiglierie. ¦ : +2 dice when defending with at least 2 artillery. ¦ : +2 dados al defender con al menos 2 artillerías.
+Folgore: +2 dadi quando difende Bab el-Qattara, Jebel Kalakh o El Taqa. ¦ Folgore: +2 dice when defending Bab el-Qattara, Jebel Kalakh or El Taqa. ¦ Folgore: +2 dados al defender Bab el-Qattara, Jebel Kalakh o El Taqa.
+Folgore ¦ Folgore ¦ Folgore
+: +2 dadi quando difende Bab el-Qattara, Jebel Kalakh o El Taqa. ¦ : +2 dice when defending Bab el-Qattara, Jebel Kalakh or El Taqa. ¦ : +2 dados al defender Bab el-Qattara, Jebel Kalakh o El Taqa.
+Cannoni in fila: +2 dadi quando attacca con almeno 3 artiglierie. ¦ Guns in line: +2 dice when attacking with at least 3 artillery. ¦ Cañones en fila: +2 dados al atacar con al menos 3 artillerías.
+Cannoni in fila ¦ Guns in line ¦ Cañones en fila
+Convogli da Suez: nei round pari, 1 fanteria gratuita ad Amiriya. ¦ Convoys from Suez: in even rounds, 1 free infantry at Amiriya. ¦ Convoyes de Suez: en las rondas pares, 1 infantería gratis en Amiriya.
+Convogli da Suez ¦ Convoys from Suez ¦ Convoyes de Suez
+: nei round pari, 1 fanteria gratuita ad Amiriya. ¦ : in even rounds, 1 free infantry at Amiriya. ¦ : en las rondas pares, 1 infantería gratis en Amiriya.
+cannoni da 88 ¦ 88 mm guns ¦ cañones de 88
+folgore ¦ Folgore ¦ Folgore
+cannoni in fila ¦ guns in line ¦ cañones en fila
+convogli da Suez ¦ convoys from Suez ¦ convoyes de Suez
+Tempesta di sabbia ¦ Sandstorm ¦ Tormenta de arena
+Cisterne arrivate ¦ Tankers arrived ¦ Han llegado las cisternas
+La porta del deserto: El Alamein o Alam Halfa ¦ The gate of the desert: El Alamein or Alam Halfa ¦ La puerta del desierto: El Alamein o Alam Halfa
+La strada della costa: El Daba e Sidi Abd el-Rahman ¦ The coast road: El Daba and Sidi Abd el-Rahman ¦ La carretera de la costa: El Daba y Sidi Abd el-Rahman
+La linea del sud: Bab el-Qattara e Jebel Kalakh ¦ The southern line: Bab el-Qattara and Jebel Kalakh ¦ La línea del sur: Bab el-Qattara y Jebel Kalakh
+La cresta tiene: Alam Halfa e Ruweisat ¦ The ridge holds: Alam Halfa and Ruweisat Ridge ¦ La cresta resiste: Alam Halfa y Ruweisat
+Il fianco sud: Himeimat e Jebel Kalakh ¦ The southern flank: Himeimat and Jebel Kalakh ¦ El flanco sur: Himeimat y Jebel Kalakh
+Oltre i reticolati: Miteirya o Deir el-Shein ¦ Beyond the wire: Miteirya Ridge or Deir el-Shein ¦ Más allá de las alambradas: Miteirya o Deir el-Shein
+Guidava l’armata corazzata italo-tedesca. Alla fine di agosto del 1942 provò ad aggirare Alam Halfa, ma il petrolio bastava per pochi giorni. ¦ Led the German-Italian panzer army. At the end of August 1942 he tried to go around Alam Halfa, but there was oil for only a few days. ¦ Dirigía el ejército blindado germano-italiano. A finales de agosto de 1942 intentó rodear Alam Halfa, pero el petróleo alcanzaba para pocos días.
+Aggiramento ¦ Outflanking ¦ Maniobra envolvente
+Corre avanti e colpisce dove nessuno lo aspetta. ¦ Races ahead and strikes where nobody expects it. ¦ Corre hacia delante y golpea donde nadie lo espera.
+Il deserto non ha strade. Ne faremo una noi. ¦ The desert has no roads. We will make one. ¦ El desierto no tiene caminos. Haremos uno nosotros.
+Avanti, prima che si riprendano. ¦ Forward, before they recover. ¦ Adelante, antes de que se recuperen.
+La polvere ci ha coperti bene. ¦ The dust covered us well. ¦ El polvo nos ha cubierto bien.
+Datemi benzina e torno indietro. ¦ Give me petrol and I will be back. ¦ Dadme gasolina y volveré.
+I serbatoi sono vuoti, non i cannoni. ¦ The fuel tanks are empty, not the guns. ¦ Los depósitos están vacíos, los cañones no.
+Siamo arrivati in fondo alla strada. ¦ We have reached the end of the road. ¦ Hemos llegado al final del camino.
+Ho perso contro le petroliere affondate. ¦ I lost to the sunken tankers. ¦ He perdido contra los petroleros hundidos.
+Anche questo fianco era scoperto. ¦ This flank was open too. ¦ También este flanco estaba descubierto.
+Enrico Frattini ¦ Enrico Frattini ¦ Enrico Frattini
+Comandava la divisione paracadutisti Folgore, che difese l’estremità sud del fronte senza carri e con poche munizioni. ¦ Commanded the Folgore parachute division, which defended the southern end of the front without tanks and with little ammunition. ¦ Mandaba la división paracaidista Folgore, que defendió el extremo sur del frente sin carros y con poca munición.
+Occhi a filo di sabbia ¦ Eyes level with the sand ¦ Ojos a ras de arena
+Resta nella buca e lascia avvicinare i carri. ¦ Stays in the foxhole and lets the tanks come close. ¦ Se queda en el hoyo y deja que los carros se acerquen.
+Non abbiamo carri. Abbiamo buche profonde. ¦ We have no tanks. We have deep foxholes. ¦ No tenemos carros. Tenemos hoyos profundos.
+La posizione è nostra. Scavate ancora. ¦ The position is ours. Keep digging. ¦ La posición es nuestra. Seguid cavando.
+Dite ai ragazzi che dorme chi può. ¦ Tell the lads to sleep if they can. ¦ Decid a los muchachos que duerma quien pueda.
+L’acqua è finita prima delle munizioni. ¦ The water ran out before the ammunition. ¦ El agua se acabó antes que la munición.
+Indietro, ma con ordine. ¦ Back, but in good order. ¦ Atrás, pero en orden.
+Questa sabbia se la ricorderanno. ¦ They will remember this sand. ¦ De esta arena se acordarán.
+I ragazzi hanno fatto più di quanto si potesse chiedere. ¦ The lads did more than anyone could ask. ¦ Los muchachos han hecho más de lo que se podía pedir.
+Preferivo il nemico di fronte. ¦ I preferred the enemy in front of me. ¦ Prefería al enemigo de frente.
+Prese il comando dell’Ottava Armata a metà agosto del 1942. Aspettò di avere più uomini, cannoni e carri, poi attaccò il 23 ottobre. ¦ Took command of the Eighth Army in mid-August 1942. He waited until he had more men, guns and tanks, then attacked on 23 October. ¦ Tomó el mando del Octavo Ejército a mediados de agosto de 1942. Esperó a tener más hombres, cañones y carros, y atacó el 23 de octubre.
+Prima i preparativi ¦ Preparation first ¦ Primero los preparativos
+Prepara tutto, poi avanza senza fretta. ¦ Prepares everything, then advances without haste. ¦ Lo prepara todo y luego avanza sin prisa.
+Da qui non si torna indietro. Ho bruciato i piani di ritirata. ¦ There is no going back from here. I burned the withdrawal plans. ¦ De aquí no se retrocede. He quemado los planes de retirada.
+Proprio come era scritto. ¦ Exactly as written. ¦ Justo como estaba escrito.
+Consolidate, poi il passo seguente. ¦ Consolidate, then the next step. ¦ Consolidad, y luego el paso siguiente.
+Un contrattempo, non un cambio di piano. ¦ A setback, not a change of plan. ¦ Un contratiempo, no un cambio de plan.
+Riportate avanti i cannoni. ¦ Bring the guns forward again. ¦ Volved a adelantar los cañones.
+Il piano ha funzionato, com’era ovvio. ¦ The plan worked, as was obvious. ¦ El plan ha funcionado, como era obvio.
+Servivano altre due settimane. ¦ We needed two more weeks. ¦ Hacían falta otras dos semanas.
+Me lo segno, con l’ora esatta. ¦ I am writing that down, with the exact time. ¦ Me lo apunto, con la hora exacta.
+Bernard Freyberg ¦ Bernard Freyberg ¦ Bernard Freyberg
+Comandava la divisione neozelandese. Qui guida anche gli australiani, che nella battaglia vera avevano un loro comandante. ¦ Commanded the New Zealand division. Here he also leads the Australians, who in the real battle had their own commander. ¦ Mandaba la división neozelandesa. Aquí dirige también a los australianos, que en la batalla real tenían su propio comandante.
+Attacco di notte ¦ Night attack ¦ Ataque nocturno
+Avanza al buio con la fanteria, sempre in prima linea. ¦ Advances in the dark with the infantry, always in the front line. ¦ Avanza a oscuras con la infantería, siempre en primera línea.
+Si parte con la luna. Baionette pronte. ¦ We leave with the moon. Bayonets ready. ¦ Salimos con la luna. Bayonetas listas.
+Cresta presa, e il tè è ancora caldo. ¦ Ridge taken, and the tea is still hot. ¦ Cresta tomada, y el té sigue caliente.
+Ben fatto. Ora scavate. ¦ Well done. Now dig. ¦ Bien hecho. Ahora, a cavar.
+I carri dovevano arrivare all’alba. ¦ The tanks were due at dawn. ¦ Los carros debían llegar al alba.
+Contate gli uomini e ricominciamo. ¦ Count the men and we start again. ¦ Contad a los hombres y volvemos a empezar.
+Adesso si torna dall’altra parte del mondo. ¦ Now we go home, to the other side of the world. ¦ Ahora volvemos al otro lado del mundo.
+Abbiamo camminato troppo, e da soli. ¦ We walked too far, and alone. ¦ Hemos caminado demasiado, y solos.
+Dalle nostre parti la parola data resta. ¦ Where we come from, a promise is kept. ¦ En nuestra tierra, la palabra dada se cumple.
+Polvere all’orizzonte ¦ Dust on the horizon ¦ Polvo en el horizonte
+Canne lunghe nella sabbia ¦ Long barrels in the sand ¦ Cañones largos en la arena
++4 dadi quando difendi con almeno 2 artiglierie. ¦ +4 dice when you defend with at least 2 artillery. ¦ +4 dados cuando defiendes con al menos 2 artillerías.
+Officine mobili di notte ¦ Mobile workshops at night ¦ Talleres móviles de noche
+2 corazzati arrivano subito a Marsa Matruh, a El Daba o a Sidi Abd el-Rahman. ¦ 2 tanks arrive at once at Mersa Matruh, El Daba or Sidi Abd el-Rahman. ¦ 2 blindados llegan enseguida a Marsa Matruh, El Daba o Sidi Abd el-Rahman.
+Un giardino di mine ¦ A garden of mines ¦ Un jardín de minas
++4 dadi quando difendi Miteirya, Deir el-Shein, Bab el-Qattara o Jebel Kalakh. ¦ +4 dice when you defend Miteirya Ridge, Deir el-Shein, Bab el-Qattara or Jebel Kalakh. ¦ +4 dados cuando defiendes Miteirya, Deir el-Shein, Bab el-Qattara o Jebel Kalakh.
+Dal sole, in picchiata ¦ Diving out of the sun ¦ En picado desde el sol
+Un pozzo d’acqua dolce ¦ A well of sweet water ¦ Un pozo de agua dulce
+Buche profonde ¦ Deep foxholes ¦ Hoyos profundos
++4 dadi quando difendi con almeno 1 reparto di paracadutisti. ¦ +4 dice when you defend with at least 1 paratrooper unit. ¦ +4 dados cuando defiendes con al menos 1 unidad de paracaidistas.
+Piume al vento ¦ Feathers in the wind ¦ Plumas al viento
+Carri leggeri, cuori grandi ¦ Light tanks, big hearts ¦ Carros ligeros, corazones grandes
++4 dadi quando attacchi con almeno 1 corazzato. ¦ +4 dice when you attack with at least 1 tank. ¦ +4 dados cuando atacas con al menos 1 blindado.
+La petroliera è passata ¦ The tanker got through ¦ El petrolero ha pasado
+Ricevi subito 4 petrolio e 1 provvista. ¦ Receive 4 oil and 1 supply at once. ¦ Recibes enseguida 4 de petróleo y 1 de provisiones.
+Autieri in prima linea ¦ Drivers in the front line ¦ Conductores en primera línea
+Due bandiere, una buca ¦ Two flags, one foxhole ¦ Dos banderas, un hoyo
+Mille cannoni ¦ A thousand guns ¦ Mil cañones
+Carri di cartapesta ¦ Papier-mâché tanks ¦ Carros de cartón piedra
+Siluri alle petroliere ¦ Torpedoes for the tankers ¦ Torpedos a los petroleros
+Un nemico a tua scelta perde fino a 3 petrolio. ¦ An enemy of your choice loses up to 3 oil. ¦ Un enemigo a tu elección pierde hasta 3 de petróleo.
+La cresta non si lascia ¦ The ridge will not be given up ¦ La cresta no se abandona
++4 dadi quando difendi Alam Halfa, Ruweisat o El Alamein. ¦ +4 dice when you defend Alam Halfa, Ruweisat Ridge or El Alamein. ¦ +4 dados cuando defiendes Alam Halfa, Ruweisat o El Alamein.
+Casse dal Capo di Buona Speranza ¦ Crates from the Cape of Good Hope ¦ Cajas desde el Cabo de Buena Esperanza
+2 corazzati arrivano subito ad Alessandria o a Burg el-Arab. ¦ 2 tanks arrive at once at Alexandria or Burg el-Arab. ¦ 2 blindados llegan enseguida a Alejandría o a Burg el-Arab.
+I topi del deserto ¦ The desert rats ¦ Las ratas del desierto
+Haka prima dell’assalto ¦ Haka before the assault ¦ Haka antes del asalto
+Baionette sotto la luna ¦ Bayonets under the moon ¦ Bayonetas bajo la luna
++4 dadi quando attacchi Miteirya, Deir el-Shein o Tel el-Aqqaqir. ¦ +4 dice when you attack Miteirya Ridge, Deir el-Shein or Tel el-Aqqaqir. ¦ +4 dados cuando atacas Miteirya, Deir el-Shein o Tel el-Aqqaqir.
+Sminatori con la sonda ¦ Sappers with probes ¦ Zapadores con sonda
+In questo round i campi minati non tolgono dadi agli Alleati. ¦ This round minefields take no dice from the Allies. ¦ En esta ronda los campos de minas no quitan dados a los Aliados.
+Il treno del deserto ¦ The desert train ¦ El tren del desierto
+Fino a 3 fanterie passano subito da Amiriya a un altro tuo territorio. ¦ Up to 3 infantry move at once from Amiriya to another territory of yours. ¦ Hasta 3 infanterías pasan enseguida de Amiriya a otro territorio tuyo.
+Cappelli a larghe tese ¦ Wide-brimmed hats ¦ Sombreros de ala ancha
+Pezzi sotto le reti ¦ Guns under the nets ¦ Piezas bajo las redes
+Oltre la sabbia ¦ Beyond the sand ¦ Más allá de la arena
+Vinci a El Alamein ¦ Win at El Alamein ¦ Gana en El Alamein
+# Titoli del giornale
+australiana ¦ ANZAC ¦ australiana
+in mano australiana ¦ in ANZAC hands ¦ en manos australianas
+{0} in mano australiana ¦ {0} in ANZAC hands ¦ {0}, en manos australianas
+Bandiera australiana {0} ¦ ANZAC flag over {0:n} ¦ Bandera australiana {0:in}

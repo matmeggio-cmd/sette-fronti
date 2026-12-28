@@ -362,3 +362,14 @@ Primo scenario che racconta una battaglia invece di una guerra: 35 zone di terra
 - IA: l'aviazione cerca prima le navi con le truppe a bordo; la flotta sta lontana dalla costa (`aria`) e cerca il blocco; gli sbarchi si aprono su più spiagge.
 - Con gli obiettivi il Regno Unito vince se tiene Stanley e Goose Green insieme entro il round 10, altrimenti l'Argentina (`tempo:'AX'`). I rinforzi iniziali possono dipendere dalla vittoria scelta (`vic` passato a `bids`).
 - Equilibrio IA contro IA, vittorie dell'Argentina su 350 partite per caso, con 0, 2, 4 e tutte le regole: dadi con i numeri 43, 55, 51, 55% (città) e 48, 51, 51, 53% (obiettivi); dadi colorati 50, 56, 52, 52% e 51, 53, 47, 54%.
+
+## El Alamein 1942: petrolio, mine e una sola porta
+
+34 zone di terra e 2 mari, 4 comandanti, 24 carte. La Depressione di Qattara è disegnata ma non si gioca (`depressione` in `al-terreno.json`, zona `oqat` esclusa in `al.mjs`); il nome e le mine sulla mappa vengono da `scritte` e `mine` in `al-terra.js`. Le regole valgono solo qui (`th:'al'`).
+
+- Poco petrolio (`magra`): nei round pari l'Asse riceve metà del petrolio. Una nazione dell'Asse senza petrolio (`asciutti`) attacca con 2 dadi in meno se usa corazzati.
+- Campi minati (`MINE`, `minato`): 9 zone del fronte tolgono 3 dadi a chi attacca con meno di 2 artiglierie. La carta degli sminatori li annulla per gli Alleati in un round (`g.sp.sm`).
+- Carri Sherman: 2 corazzati inglesi nei round 3 e 4.
+- IA: `verso` e `foga` spingono l'Asse verso Alessandria, `peso` tiene conto delle mine. Sulle altre mappe valgono 0 e 1, quindi non cambia nulla.
+- Con gli obiettivi l'Asse vince se prende Alessandria entro il round 10, gli Alleati se prendono El Daba e Fuka; a tempo scaduto vincono gli Alleati (`tempo:'AL'`).
+- Equilibrio IA contro IA, vittorie dell'Asse su 200 partite per caso, con 0, 2, 4 e tutte le regole: dadi con i numeri 52, 55, 48, 48% (città) e 44, 51, 53, 53% (obiettivi); dadi colorati 50, 57, 49, 53% e 52, 40, 48, 53%.

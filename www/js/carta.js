@@ -8,7 +8,7 @@ const rnd=s=>()=>{s=(s*16807)%2147483647;return s/2147483647};
 export const img=new Image();onMap(()=>{if(!on()||TE===TERRE[MAP.th]&&img.src)return;TE=TERRE[MAP.th];img.src=`img-${MAP.th}.webp`;G=mare=null;for(const k in memo)delete memo[k];PAL=new Path2D(TE.pal);FI=TE.fiumi.map(([n,w,l])=>{const p=new Path2D();p.moveTo(l[0],l[1]);for(let k=2;k<l.length;k+=2)p.lineTo(l[k],l[k+1]);return[w,p]});LINEE=new Set(TE.linee.flatMap(k=>[k,k.split('-').reverse().join('-')]))});
 // crateri dove si è combattuto, fumo dove è successo da poco
 const segni=(m,rec)=>{const o={},g=m.g,c=g?.sp?.cr||{};for(const i in c)if(!rec||g.round-c[i][1]<2)o[i]=c[i][0];return o};
-export const firma=m=>on()&&m.g?m.g.round+JSON.stringify(m.g.sp?.cr||0)+img.complete:'';
+export const firma=m=>on()&&m.g?m.g.round+JSON.stringify(m.g.sp?.cr||0)+img.complete+(TE.scritte?T(TE.scritte[0][0]):''):'';
 let G,sea,mask,bosco,PAL,FI=[],mare;
 function prep(){if(G)return;G=new Int16Array(MAP.hw*MAP.hh);let p=0;for(let k=0;k<MAP.rle.length;k+=2){G.fill(MAP.rle[k],p,p+MAP.rle[k+1]);p+=MAP.rle[k+1]}
   sea=(x,y)=>{const a=x/4|0,b=y/4|0;if(a<0||b<0||a>=MAP.hw||b>=MAP.hh)return false;const v=G[b*MAP.hw+a];return v===-1||v>=0&&!!R[IDS[v]].sea};
@@ -29,6 +29,9 @@ function spiagge(c,P){c.lineJoin=c.lineCap='round';for(const i of TE.sbarco)for(
     // cavalli di Frisia in acqua, pali più al largo
     for(let k=3;k<l.length-1;k+=3){const [x,y,u,v]=l[k],h=k%2?4:7.5,a=x+u*h,b=y+v*h;c.strokeStyle='#2b2620';c.lineWidth=.95;c.beginPath();c.moveTo(a-2.2,b+1.5);c.lineTo(a+2.2,b-1.7);c.moveTo(a+2.2,b+1.5);c.lineTo(a-2.2,b-1.7);c.moveTo(a,b+2);c.lineTo(a,b-2.4);c.stroke();if(k%2){c.lineWidth=.8;c.beginPath();c.moveTo(x+u*12,y+v*12+1.6);c.lineTo(x+u*12+.5,y+v*12-1.8);c.stroke()}}
     for(let k=9;k<l.length-5;k+=17){const [x,y,u,v]=l[k],a=x-u*13,b=y-v*13;c.save();c.translate(a,b);c.rotate(Math.atan2(v,u)+Math.PI/2);c.fillStyle='#0c1a1855';c.beginPath();c.ellipse(1,2,7,4.6,0,0,7);c.fill();c.fillStyle='#8f8d84';c.strokeStyle='#26241f';c.lineWidth=.9;c.beginPath();c.moveTo(-6,3.6);c.lineTo(-6,-.5);c.quadraticCurveTo(-5,-4.4,0,-4.4);c.quadraticCurveTo(5,-4.4,6,-.5);c.lineTo(6,3.6);c.closePath();c.fill();c.stroke();c.fillStyle='#c4c1b4';c.fillRect(-4.4,.6,8.8,1.6);c.fillStyle='#14130f';c.fillRect(-3.2,-2.7,6.4,1.5);c.restore()}}}
+// campi minati e nomi delle terre dove non passa nessuno
+function mine(c){for(const [x,y] of TE.mine||[]){c.fillStyle='#0c1a1850';c.beginPath();c.ellipse(x+.7,y+1.1,3,2.1,0,0,7);c.fill();c.fillStyle='#4a4a3a';c.strokeStyle='#1d1f18';c.lineWidth=.7;c.beginPath();c.ellipse(x,y,2.9,2,0,0,7);c.fill();c.stroke();c.fillStyle='#c9402c';c.beginPath();c.arc(x,y-.5,.95,0,7);c.fill()}}
+function scritte(c){for(const [t,x,y,s] of TE.scritte||[]){c.save();c.font=`italic 600 ${s}px BarlowC`;c.textAlign='center';c.fillStyle='#4a3a2299';if('letterSpacing' in c)c.letterSpacing='5px';c.fillText(T(t),x,y);c.restore()}}
 function porti(c){for(let [x,y,s,u,v] of TE.porti){for(let k=0;k<30&&!sea(x,y);k++){x+=u*2;y+=v*2}for(let k=0;k<30&&sea(x-u*2,y-v*2);k++){x-=u*2;y-=v*2}
     c.save();c.translate(x,y);c.scale(s*1.25,s*1.25);c.save();c.rotate(Math.atan2(v,u)+Math.PI/2);c.lineCap='butt';for(const [k,w] of[['#2a241d',5],['#b9a987',3.2]]){c.strokeStyle=k;c.lineWidth=w;c.beginPath();c.moveTo(-15,4);c.lineTo(-15,-13);c.lineTo(-6,-19);c.moveTo(15,4);c.lineTo(15,-13);c.lineTo(8,-18);c.moveTo(-16,1);c.lineTo(16,1);c.moveTo(0,1);c.lineTo(0,-9);c.stroke()}c.restore();
     // gru, sempre dritta
@@ -51,7 +54,7 @@ c.drawImage(largo(LAND),0,0,W,H);for(const [w,f] of MARE.slice(6)){c.strokeStyle
   if(img.complete&&img.naturalWidth){c.globalCompositeOperation='overlay';c.globalAlpha=.36;c.drawImage(img,0,0,W,H);c.globalAlpha=1;c.globalCompositeOperation='source-over'}
   c.lineCap='round';for(const [w,p] of FI){c.strokeStyle='#1f444c';c.lineWidth=w+1.5;c.stroke(p)}for(const [w,p] of FI){c.strokeStyle='#6fa9ad';c.lineWidth=w;c.stroke(p)}c.restore();
   for(const i of IDS)if(!R[i].sea){c.save();c.clip(P[i],'evenodd');c.strokeStyle='#ffffff38';c.lineWidth=7;c.stroke(P[i]);c.restore()}
-  spiagge(c,P);c.strokeStyle='#16282a';c.lineWidth=1.3;c.stroke(LAND);porti(c);crateri(c,segni(m));
+  mine(c);scritte(c);spiagge(c,P);c.strokeStyle='#16282a';c.lineWidth=1.3;c.stroke(LAND);porti(c);crateri(c,segni(m));
   if(agio.cb){c.fillStyle=trama(c);for(const i of IDS)if(!R[i].sea){const o=g?g.reg[i].own:R[i].o;if(o!=='NEU'&&NAT[o].s==='AX')c.fill(P[i],'evenodd')}}
   c.save();c.clip(LAND,'evenodd');c.fillStyle=c.createPattern(GR,'repeat');c.fillRect(0,0,W,H);c.restore();
   // primo turno: luce dell'alba da est
