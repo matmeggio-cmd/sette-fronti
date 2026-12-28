@@ -1,6 +1,6 @@
-import {MAP as MONDO} from './mapdata.js';import {RAIL,FERRY} from './raildata.js';import vn from './mappe/vn.js';import kr from './mappe/kr.js';import gg from './mappe/gg.js';import gf from './mappe/gf.js';import no from './mappe/no.js';import {NAZ,ARTI,NEL,VESTI,TEATRI} from './teatri.js';
+import {MAP as MONDO} from './mapdata.js';import {RAIL,FERRY} from './raildata.js';import vn from './mappe/vn.js';import kr from './mappe/kr.js';import gg from './mappe/gg.js';import gf from './mappe/gf.js';import no from './mappe/no.js';import st from './mappe/st.js';import {NAZ,ARTI,NEL,VESTI,TEATRI} from './teatri.js';
 // MAP, IDS, ORDER e VC descrivono il teatro in uso e cambiano sul posto; R e NAT contengono tutti i teatri (gli id non si ripetono)
-export const MAPPE={ww:{...MONDO,th:'ww',wrap:1,rail:RAIL,ferry:FERRY},vn,kr,gg,gf,no};
+export const MAPPE={ww:{...MONDO,th:'ww',wrap:1,rail:RAIL,ferry:FERRY},vn,kr,gg,gf,no,st};
 export const MAP={...MAPPE.ww};
 export const R=Object.assign({},...Object.values(MAPPE).map(m=>m.reg)), IDS=[...MAP.ids];
 export const ORDER=[...TEATRI.ww.ord];
@@ -58,7 +58,7 @@ export const uni=(a,p,n)=>!a?(p?(p==='in'?'a':p)+' ':'')+n:!p?a+(a==='l’'?'':'
 // na('GER','di') → «della Germania»; rg('mos','in') → «a Mosca»; rg('fra','in') → «in Francia»
 export const na=(n,p='')=>n==='NEU'?uni('i',p,'neutrali'):uni(AN[n],p,NAT[n].n);
 export const rg=(i,p='')=>{const x=R[i],a=x.sea?mare(x.n):LA[i]||'';return p==='in'&&!x.sea&&!NEL.includes(i)&&['la','l’','il'].includes(a)?'in '+x.n:uni(a,p,x.n)};
-export const PARTI={Asse:'l’',Occidente:'l’',Alleati:'gli','Blocco orientale':'il',Nord:'il',Sud:'il','Nazioni Unite':'le','Imperi centrali':'gli',Intesa:'l’'};
+export const PARTI={Asse:'l’',Occidente:'l’',Alleati:'gli','Blocco orientale':'il',Nord:'il',Sud:'il','Nazioni Unite':'le','Imperi centrali':'gli',Intesa:'l’','Unione Sovietica':'l’'};
 export const sn=(q,p='')=>{const n=SIDE[q];return uni(PARTI[n]||'il',p,n)};
 // elenco con la «e» prima dell'ultimo
 export const lst=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' e '+a.at(-1);

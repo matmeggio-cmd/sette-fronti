@@ -24,17 +24,18 @@ Nessuno aspetta il turno degli altri: si pianifica nello stesso momento, di nasc
 
 - **Ordini segreti.** I piani di tutti si svelano insieme. Indovinare le mosse altrui conta quanto fare bene le proprie.
 - **Patti e tradimenti.** Proponi una tregua segreta al nemico. Rispettala e guadagni una medaglia. Tradisci, e lo leggeranno tutti sul giornale.
-- **Carte nazionali.** Ogni nazione ha un mazzo segreto: 199 carte in tutto, da giocare coperte insieme agli ordini.
+- **Carte nazionali.** Ogni nazione ha un mazzo segreto: 223 carte in tutto, da giocare coperte insieme agli ordini.
 - **Comandanti con un carattere.** Ognuno ha un'abilità, un modo di combattere e qualcosa da dire.
 - **Trofei a fine partita.** Premiano come hai giocato e come hai trattato gli altri.
 
-## Undici scenari
+## Dodici scenari
 
 | Scenario | Di che si tratta |
 |---|---|
 | **Grande Guerra 1914** | Trincee, gas e cavalleria, dal Belgio al Caucaso |
 | **Settembre 1939** | La Polonia è sola. URSS e Stati Uniti non sono ancora in guerra |
 | **Primavera 1942** | La guerra al culmine, in tutto il mondo |
+| **Stalingrado 1942** | Una sola battaglia, in 40 zone: chiudi la sacca, o tieni aperta la strada dei rifornimenti |
 | **Inizio 1943** | La svolta: si combatte dentro Stalingrado |
 | **Fronte orientale** | Duello rapido tra Germania e Unione Sovietica |
 | **Guerra nel Pacifico** | Portaerei, isole e giungla |

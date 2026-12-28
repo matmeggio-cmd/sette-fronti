@@ -122,7 +122,7 @@ Misure storiche, precedenti alla difesa della capitale: i valori attuali sono in
 Le modalità «Capitali» e «6 round» del 1942 non sono state riequilibrate.
 
 ## Carte nazionali
-Regola facoltativa `crt` (`carte.js` e `carte2.js` le regole, `mazzo.js` e `mazzo2.js` i disegni), per tutte le 33 nazioni dei sei teatri: 199 carte. Ogni nazione ha un mazzo segreto di 6 carte (7 per l'URSS se c'è il Giappone): due in mano all'inizio, una pescata ogni due round. In pianificazione se ne gioca una coperta con gli ordini; alla fine tutte si scoprono in ordine di turno, su telefoni e TV, e valgono per quel round. Ogni carta si usa una volta.
+Regola facoltativa `crt` (`carte.js` e `carte2.js` le regole, `mazzo.js` e `mazzo2.js` i disegni), per tutte le 37 nazioni dei sette teatri: 223 carte. Ogni nazione ha un mazzo segreto di 6 carte (7 per l'URSS se c'è il Giappone): due in mano all'inizio, una pescata ogni due round. In pianificazione se ne gioca una coperta con gli ordini; alla fine tutte si scoprono in ordine di turno, su telefoni e TV, e valgono per quel round. Ogni carta si usa una volta.
 - Nello stesso teatro nessuna carta ha lo stesso testo di un'altra (`test/carte.test.mjs`). Resistenza: 3 fanterie in un territorio europeo liberato (`g.lib`), altrimenti sabotaggio. Lunga gittata: un sommergibile si sacrifica e affonda la nave migliore, corazzate escluse. Due spiagge, una notte: +2 dadi e un secondo sbarco senza difensori. Trattato di non aggressione: 4 fanterie se il Giappone attacca, altrimenti la carta torna in mano; decade se attacca prima l'URSS (`g.tra`). Vittorie dell'Asse prima e dopo la modifica, 240 partite per caso: Pacifico 50 e 48% con i dadi con i numeri, 45 e 50% con i dadi colorati.
 - Con le carte attive partigiani, discorso alla radio e inverno (o gli eventi equivalenti del teatro) escono dagli eventi comuni. Meteo, mercato e vantaggi nazionali restano.
 - Mano, mazzo e carta scelta li riceve solo chi comanda la nazione (`view.js`); l'ordine del mazzo non lascia mai chi ospita.
@@ -324,3 +324,15 @@ Primo scenario che racconta una battaglia invece di una guerra: 35 zone di terra
 - Regole proprie (`regole.js`): sorpresa (4 ordini tedeschi nel round 1), batterie costiere (-4 dadi sbarcando a Cherbourg, Deauville, Le Havre), riserve corazzate (round 2-4), porti artificiali (dal round 3). La Germania non imbarca truppe (`asciutta` in `teatri.js`).
 - `tempo:'AX'` nello scenario: con la vittoria a obiettivi, se gli Alleati non finiscono entro il round 10 vince chi difende.
 - Equilibrio IA contro IA, vittorie dell'Asse su 200 partite per caso, con 0, 2, 4 e tutte le regole: dadi con i numeri 53, 40, 43, 44% (città) e 52, 46, 48, 49% (obiettivi); dadi colorati 50, 54, 57, 57% e 44, 50, 57, 53%. I rinforzi iniziali (`bid`) dipendono da quante regole sono accese.
+
+## Stalingrado 1942: la sacca
+
+40 zone di terra, nessun mare, 4 comandanti. Le regole valgono solo qui (`th:'st'`); con le altre mappe le partite restano identiche.
+
+- Mappa: `python3 tools/teatri/terreno.py st <cartella quote> <cartella Natural Earth>` legge `st-terreno.json` (fiumi, boschi, linee, semi delle zone, ingrandimento locale della città) e scrive `st-zone.json`, `mappe/st-terra.js` e `img-st.webp`; poi `node tools/mappe.mjs st && node tools/rails.mjs st`. Serve per ogni battaglia nuova. `carta.js` disegna ogni battaglia elencata in `TERRE`.
+- Le sigle dei territori non si possono ripetere tra le mappe, quelle delle carte nemmeno: due prove lo controllano.
+- Accerchiamento (`regole.js`: `sacca`, `chiuso`, `fame`): i territori dell'Asse senza collegamento via terra con Tacinskaja, Morozovsk o Kotel'nikovo non rendono, non producono e difendono con 1 dado in meno per round, fino a 3. Sulla mappa sono più scuri.
+- Ponte aereo (`ponteAereo`), sorpresa nel round 1, colonna di soccorso nei round 4 e 5.
+- IA: `pregio` aumenta il valore dei territori che aprono o chiudono la sacca; `presidio` impedisce alla Germania di svuotare la città.
+- Con gli obiettivi vince l'Unione Sovietica se prende Kalač, Stalingrado e le Fabbriche entro il round 10, altrimenti l'Asse (`tempo:'AX'`).
+- Equilibrio IA contro IA, vittorie dell'Asse con 0, 2, 4 e tutte le regole: dadi con i numeri 50, 56, 55, 58% (città) e 40, 48, 52, 55% (obiettivi), su 200 partite per caso; dadi colorati 44, 49, 44, 54% e 48, 56, 41, 46%, su 100. La sacca si chiude in circa 9 partite su 10.

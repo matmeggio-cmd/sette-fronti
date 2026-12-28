@@ -98,7 +98,7 @@ export function addOrder(g,n,from,to,u,nuke=false){if(nuke===true)nuke='T';const
 export function income(g,n){const o=[0,0,0];if(!g.nat[n].alive||g.nat[n].zone>=4)return o;
   for(const i in g.reg)if(g.reg[i].own===n)R[i].r.forEach((v,k)=>o[k]+=yieldOf(g,i,k));
   if(NAT[n].mil)o[0]=0;const x=Z.oltremare(g,n);if(x)x.forEach((v,k)=>o[k]+=v);return o}
-export const yieldOf=(g,i,k)=>{if(C.arso(g,i))return 0;let v=R[i].r[k];if(g.reg[i].rad&&k===R[i].r.indexOf(Math.max(...R[i].r)))v=Math.max(0,v-g.reg[i].rad);return embattled(g,i)||g.nat[R[i].w]?.gone?Math.floor(v/2):v};
+export const yieldOf=(g,i,k)=>{if(C.arso(g,i)||Z.chiuso(g,i))return 0;let v=R[i].r[k];if(g.reg[i].rad&&k===R[i].r.indexOf(Math.max(...R[i].r)))v=Math.max(0,v-g.reg[i].rad);return embattled(g,i)||g.nat[R[i].w]?.gone?Math.floor(v/2):v};
 // Eventi: quello del round successivo è estratto e annunciato con un round di anticipo
 const drawEvent=(g,not)=>{const l=Object.keys(EVENTS).filter(x=>x!=='calmo'&&x!==not&&!(C.on(g)&&['inverno','partigiani','fervore'].includes(x))&&!(x==='inverno'&&!Z.gelo(g)));return l[Math.floor(rnd(g)*l.length)]};
 export const lastRound=g=>Math.min(SCEN[g.cfg.scen].max||99,g.cfg.victory==='lim'?6:99);
@@ -400,7 +400,7 @@ export function tradeOptions(g,n){const N=g.nat[n];if(NAT[n].mil||N.traded||!N.a
     const ld=R[i].adj.some(j=>!R[j].sea&&g.reg[j].own!=='NEU'&&side(g.reg[j].own)===S&&!embattled(g,j));const se=N.zone<2&&ports(g,i).some(z=>!foes(g,z,n,'N')&&(S==='AL'||r.own!=='NEU'||mates(g,z,n,'N')));return ld||se}).map(i=>({reg:i,get:R[i].tr}))}
 export function trade(g,n,o,give){const N=g.nat[n];if(N.traded||give===o.get||N[give]<RATE[give])return false;N[give]-=RATE[give];N[o.get]+=RATE[o.get];N.traded=true;log(g,`${Up(na(n))} ${nv(n,'commercia','commerciano')} con ${rg(o.reg)}: +${RATE[o.get]} ${RN[o.get].toLowerCase()}.`,undefined,n);return true}
 export const afford=(g,n,t,k=1)=>U[t].cost.every((c,j)=>g.nat[n][RES[j]]>=c*k);
-export function canBuild(g,n,i,t){if(!typesFor(g,n).includes(t))return 'Unità non disponibile';const r=g.reg[i];if(r.own!==n)return 'non controllato';if(U[t].sp===2&&owned(g,n,t)>=limit(n,t))return 'limite raggiunto';const N=g.nat[n];
+export function canBuild(g,n,i,t){if(!typesFor(g,n).includes(t))return 'Unità non disponibile';const r=g.reg[i];if(r.own!==n)return 'non controllato';if(Z.chiuso(g,i))return 'accerchiato: qui non arriva nulla';if(U[t].sp===2&&owned(g,n,t)>=limit(n,t))return 'limite raggiunto';const N=g.nat[n];
   if(NAT[n].mil&&t==='inf'){if(!R[i].mob&&!ind(g,i))return 'non è un centro di reclutamento';if((N.mobd?.[i]||0)>=R[i].sv)return 'limite raggiunto'}
   else{if(!ind(g,i))return 'qui non c’è una fabbrica';if(U[t].k==='N'&&!ports(g,i).length)return 'nessun porto';const b=N.build[i]||{};let s=0;for(const x in b)if(x!=='sea')s+=b[x];if(s>=cap(g,i))return 'capacità industriale esaurita'}
   return afford(g,n,t)?null:'risorse insufficienti'}

@@ -1,4 +1,4 @@
-// Carte nazionali degli altri teatri: Grande Guerra, Corea, Vietnam, Guerra fredda, Normandia. Sei carte per nazione, coerenti con lo scenario.
+// Carte nazionali degli altri teatri: Grande Guerra, Corea, Vietnam, Guerra fredda, Normandia, Stalingrado. Sei carte per nazione, coerenti con lo scenario.
 // Gli effetti comuni arrivano da carte.js (K); fx = effetto speciale già previsto dal motore; ia = come l'IA valuta la carta.
 import {freddo,SENT} from './regole.js';
 export default K=>{const {R,U,E,S,num,terra,mine,miei,costa,nemico,occupati,binari,dai,arriva,esposti,amico,rg,land,taglio,fiacca,calma,distendi,spedisci,affonda,colpisci,fabbrica,trappola}=K;
@@ -198,4 +198,33 @@ P('OUS',{
   autocolonna:{t:'Camion giorno e notte',d:'Fino a 3 fanterie passano subito da Portland a un altro tuo territorio.',...spedisci('zpld',(g,n,i)=>mine(g,n,i))},
   codice:{t:'Messaggi in codice',d:'Scegli un territorio nemico: '+DA.ferma,...sab(()=>1)},
   grilli:{t:'Grilli di latta',d:'+3 dadi quando attacchi con almeno 1 reparto di paracadutisti.',...att(3,con(1,'par'))}});
+// ---------- Stalingrado ----------
+P('SGE',{
+  trasporti:{t:'Trimotori nella neve',d:'Ricevi subito 2 petrolio, 1 ferro e 2 provviste.',...dono([2,1,2])},
+  soccorso:{t:'Colonna di soccorso',d:'2 corazzati arrivano subito a Kotel’nikovo, a Morozovsk o a Nižne-Čirskaja.',...rin(['jkot','jmor','jniz'],'arm',2)},
+  cantine:{t:'Cantina per cantina',d:'+4 dadi quando difendi Stalingrado o le Fabbriche.',...dif(4,qui(['jcen','jfab']))},
+  sirene:{t:'Sirene in picchiata',d:'+3 dadi quando attacchi con almeno 1 aereo.',...att(3,con(1,'ftr','tac'))},
+  riccio:{t:'Difesa a riccio',d:DA.inf3,...dif(3,con(3,'inf'))},
+  allarme:{t:'Cuochi e furieri al fronte',...gemme}});
+P('SRO',{
+  galoppo:{t:'Cavalieri nella steppa',d:DA.pochi,...att(3,pochi)},
+  rifugi:{t:'Rifugi sotto la neve',d:'+4 dadi quando difendi Bokovskaja, Černyševskaja o Perelazovskij.',...dif(4,qui(['jbok','jcer','jper']))},
+  promessi:{t:'I cannoni promessi',d:DA.art1,...dif(3,con(1,'art'))},
+  bucarest:{t:'Tradotta da Bucarest',d:DA.ris,...rin(null,'inf',3)},
+  accanto:{t:'Una linea, due bandiere',d:DA.dife,...dif(3,ally)},
+  polenta:{t:'Polenta calda',d:DA.calma,...calma(4)}});
+P('SVA',{
+  urano:{t:'Operazione Urano',d:'+4 dadi quando attacchi Bokovskaja, Černyševskaja, Perelazovskij o Golubinskaja.',...att(4,qui(['jbok','jcer','jper','jgol']))},
+  nebbiaalba:{t:'Carri nella nebbia',d:DA.sfonda,fx:'sfonda',ia:'sfonda'},
+  cannedorgano:{t:'Organi sulla steppa',d:'Scegli un territorio nemico confinante con il tuo: '+DA.mira,...mira((g,n,i)=>R[i].adj.some(j=>mine(g,n,j)))},
+  ghiacciodon:{t:'Il ponte di ghiaccio',d:DA.cifra,...cifra},
+  bianchi:{t:'Mantelli bianchi',d:'+3 dadi quando attacchi con almeno 4 fanterie.',...att(3,con(4,'inf'))},
+  trenibui:{t:'Treni a luci spente',d:'Fino a 3 fanterie passano subito da Frolovo a un altro tuo territorio.',...spedisci('jfro',(g,n,i)=>mine(g,n,i))}});
+P('SST',{
+  angolo:{t:'La casa sull’angolo',d:'+4 dadi quando difendi un territorio con non più di 4 tue unità di terra.',...dif(4,pochi)},
+  cecchini:{t:'Occhi tra le rovine',d:'+4 dadi quando attacchi Stalingrado o le Fabbriche.',...att(4,qui(['jcen','jfab']))},
+  chiatte:{t:'Chiatte sotto il fuoco',d:'3 fanterie arrivano subito a Beketovka, a Svetlyj Jar o a Stalingrado.',...rin(['jbek','jsve','jcen'],'inf',3)},
+  tela:{t:'Biplani di tela',d:'Scegli un territorio nemico entro 2 regioni da un tuo aereo: '+DA.mira,...mira(vicino(2,'ftr','bmb','tac'))},
+  montaggio:{t:'Dalla catena al fronte',d:'2 corazzati arrivano subito a Srednjaja Achtuba o a Svetlyj Jar.',...rin(['jsre','jsve'],'arm',2)},
+  altoparlanti:{t:'Altoparlanti nella notte',d:'Un nemico a tua scelta riceve 2 punti di stress.',...fiacca(2)}});
 return C};

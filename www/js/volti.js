@@ -107,6 +107,14 @@ export const VOLTI={
   CPW:k('ch',{t:16.6,z:15.4,j:9.6,jy:66,m:5,c:77,n:9,or:1.2,h:'#8b8378',oy:46.5,g:8,a:3.4,o:2.1,bo:1,sb:1.6,arc:1,cb:'#6b6256',ir:'#5b7a86',nx:3.8,ny:60,gob:1.1,my:68.5,mw:5.4,lb:.35,nl:1.3,zc:.35,x:occh('#2b211b',5.6,1,8.4)+lati('#a39b8e',16.6,50)}),
   // anziano contadino: pelle segnata, naso largo, sorriso buono
   CCN:k('br',{t:16.6,z:19,j:13,jy:66,m:7.6,c:75.5,n:12,or:1.2,h:'#77706a',oy:46.5,g:8.8,a:4.1,o:1.7,pl:.4,inc:-1,bo:2,sb:2.6,ab:-1.6,arc:2.2,cb:'#4a4340',nx:6,ny:58,pa:1.4,my:66,mw:8,mc:1.8,lb:1.1,nl:2.2,lin:1,x:lati('#77706a',16.6,46)}),
+  // alto e magro, viso lungo e teso, naso dritto, guance scavate
+  SGE:k('ch',{t:15.6,z:15,j:10.4,jy:67,m:5.4,c:78.500,n:9,or:1.15,h:'#8f8674',oy:46,g:7.4,a:3.9,o:2.2,pl:.3,bo:1.4,sb:1.7,ab:.4,arc:1.3,cb:'#857b69',ir:'#6b8b9c',nx:3.2,ny:60.500,gob:1,my:69,mw:5.4,mc:-.7,lb:.4,nl:1.6,fro:1,zc:.75,x:lati('#8f8674',15.6,48)}),
+  // viso largo e squadrato, baffi corti e grigi, sopracciglia dritte
+  SRO:k('ol',{t:17,z:17.800,j:14.6,jy:66.500,m:8,c:75.500,n:12.5,h:'#5b5148',oy:46.500,g:8.2,a:4,o:2.1,pl:.5,bo:1.6,sb:2.9,ab:.3,arc:1.1,cb:'#4c433b',ir:'#4a3526',nx:4.6,ny:58.500,gob:.5,my:67.500,mw:6.2,mc:-.3,lb:.6,nl:1.7,lin:1,x:baf('#8b8176',5.2,62.200,2.800)+lati('#6f665c',17,48)}),
+  // bel volto regolare, mascella forte, occhi chiari, mezzo sorriso
+  SVA:k('ro',{t:16.800,z:16.800,j:13.4,jy:66.500,m:7,c:77,n:11,h:'#8a6f4c',oy:46,g:7.900,a:4.4,o:2.5,sb:2,arc:1.5,cb:'#7a6242',ir:'#5a94b8',nx:3.7,ny:58.500,my:67,mw:6.6,mc:.8,lb:.9,nl:1,fos:1,x:lati('#8a6f4c',16.800,46)}),
+  // faccia piena e rotonda, naso a patata, occhi stretti, aria testarda
+  SST:k('ro',{t:18,z:19.600,j:17,jy:65,m:9.6,c:74.500,n:14.5,dop:5,h:'#5c4838',oy:46.500,g:8.6,a:3.6,o:1.8,pl:.4,inc:.3,bo:1,sb:2.7,ab:.9,arc:1.2,cb:'#54402f',ir:'#4a5a50',nx:5.4,ny:57,pa:1.7,my:65.500,mw:6.4,mc:.2,lb:.9,nl:1.3}),
   // anziano, viso lungo e scavato, naso aquilino, occhi pesanti
   OGE:k('ch',{t:16,z:16,j:9.8,jy:67,m:5,c:78,n:10,or:1.3,h:'#b9b2a6',oy:46,g:7.4,a:3.7,o:1.7,pl:1,bo:2.2,sb:2.2,ab:.9,arc:1.2,cb:'#a29a8c',ir:'#6d8a98',nx:3.3,ny:60.500,gob:2.2,my:69,mw:5.8,mc:-1,lb:.35,nl:2.6,lin:1,fro:2,zc:.7,x:lati('#b9b2a6',16,47)}),
   // magro e discreto, fronte alta, baffetti radi, sguardo mite

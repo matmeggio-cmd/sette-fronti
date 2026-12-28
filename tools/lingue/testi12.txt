@@ -1,0 +1,146 @@
+# Stalingrado 1942: scenario, regole, comandanti e carte
+Stalingrado 1942 ¦ Stalingrad 1942 ¦ Stalingrado 1942
+La città è quasi presa. Ma sui fianchi, nella nebbia, si preparano due braccia per chiuderla. ¦ The city is almost taken. But on the flanks, in the fog, two arms are getting ready to close around it. ¦ La ciudad está casi tomada. Pero en los flancos, entre la niebla, dos brazos se preparan para cerrarla.
+Unione Sovietica: Kalač, Stalingrado e le Fabbriche insieme entro 10 round. Asse: Srednjaja Achtuba e Leninsk, sulla riva est del Volga, oppure resistere fino alla fine. ¦ Soviet Union: Kalach, Stalingrad and the Factories together within 10 rounds. Axis: Srednyaya Akhtuba and Leninsk, on the east bank of the Volga, or hold out to the end. ¦ Unión Soviética: Kalach, Stalingrado y las Fábricas a la vez en 10 rondas. Eje: Srédniaya Ájtuba y Leninsk, en la orilla este del Volga, o resistir hasta el final.
+Accerchiamento: i territori dell’Asse senza un collegamento via terra con Tacinskaja, Morozovsk o Kotel’nikovo non rendono nulla e non ricevono truppe nuove. Chi li difende lancia 1 dado in meno per ogni round di accerchiamento, fino a 3. ¦ Encirclement: Axis territories with no land link to Tatsinskaya, Morozovsk or Kotelnikovo yield nothing and receive no new troops. Their defenders roll 1 fewer die for each round of encirclement, up to 3. ¦ Cerco: los territorios del Eje sin conexión por tierra con Tatsínskaya, Morozovsk o Kotélnikovo no rinden nada y no reciben tropas nuevas. Quien los defiende lanza 1 dado menos por cada ronda de cerco, hasta 3.
+Accerchiamento ¦ Encirclement ¦ Cerco
+: i territori dell’Asse senza un collegamento via terra con Tacinskaja, Morozovsk o Kotel’nikovo non rendono nulla e non ricevono truppe nuove. Chi li difende lancia 1 dado in meno per ogni round di accerchiamento, fino a 3. ¦ : Axis territories with no land link to Tatsinskaya, Morozovsk or Kotelnikovo yield nothing and receive no new troops. Their defenders roll 1 fewer die for each round of encirclement, up to 3. ¦ : los territorios del Eje sin conexión por tierra con Tatsínskaya, Morozovsk o Kotélnikovo no rinden nada y no reciben tropas nuevas. Quien los defiende lanza 1 dado menos por cada ronda de cerco, hasta 3.
+Ponte aereo: con un aeroporto nella sacca (Pitomnik o Gumrak) e uno fuori (Tacinskaja o Morozovsk), la Germania riceve 1 petrolio e 1 provvista a round e gli accerchiati perdono al massimo 1 dado. ¦ Airlift: with one airfield inside the pocket (Pitomnik or Gumrak) and one outside (Tatsinskaya or Morozovsk), Germany receives 1 oil and 1 supply per round and encircled defenders lose at most 1 die. ¦ Puente aéreo: con un aeródromo dentro de la bolsa (Pitomnik o Gumrak) y otro fuera (Tatsínskaya o Morozovsk), Alemania recibe 1 de petróleo y 1 de provisiones por ronda y los cercados pierden como máximo 1 dado.
+: con un aeroporto nella sacca (Pitomnik o Gumrak) e uno fuori (Tacinskaja o Morozovsk), la Germania riceve 1 petrolio e 1 provvista a round e gli accerchiati perdono al massimo 1 dado. ¦ : with one airfield inside the pocket (Pitomnik or Gumrak) and one outside (Tatsinskaya or Morozovsk), Germany receives 1 oil and 1 supply per round and encircled defenders lose at most 1 die. ¦ : con un aeródromo dentro de la bolsa (Pitomnik o Gumrak) y otro fuera (Tatsínskaya o Morozovsk), Alemania recibe 1 de petróleo y 1 de provisiones por ronda y los cercados pierden como máximo 1 dado.
+Sorpresa: nel round 1 la Germania può dare al massimo 4 ordini, la Romania 3. ¦ Surprise: in round 1 Germany can give at most 4 orders, Romania 3. ¦ Sorpresa: en la ronda 1 Alemania puede dar como máximo 4 órdenes, y Rumanía 3.
+: nel round 1 la Germania può dare al massimo 4 ordini, la Romania 3. ¦ : in round 1 Germany can give at most 4 orders, Romania 3. ¦ : en la ronda 1 Alemania puede dar como máximo 4 órdenes, y Rumanía 3.
+Colonna di soccorso: nei round 4 e 5 arrivano 2 corazzati e 1 fanteria tedeschi a Kotel’nikovo, o a Morozovsk se Kotel’nikovo è caduta. ¦ Relief column: in rounds 4 and 5, 2 German tanks and 1 infantry arrive at Kotelnikovo, or at Morozovsk if Kotelnikovo has fallen. ¦ Columna de socorro: en las rondas 4 y 5 llegan 2 blindados y 1 infantería alemanes a Kotélnikovo, o a Morozovsk si Kotélnikovo ha caído.
+Colonna di soccorso ¦ Relief column ¦ Columna de socorro
+: nei round 4 e 5 arrivano 2 corazzati e 1 fanteria tedeschi a Kotel’nikovo, o a Morozovsk se Kotel’nikovo è caduta. ¦ : in rounds 4 and 5, 2 German tanks and 1 infantry arrive at Kotelnikovo, or at Morozovsk if Kotelnikovo has fallen. ¦ : en las rondas 4 y 5 llegan 2 blindados y 1 infantería alemanes a Kotélnikovo, o a Morozovsk si Kotélnikovo ha caído.
+Rifornimenti: ogni nazione riceve risorse a ogni round dalle retrovie, finché tiene le sue basi. ¦ Supplies: every nation receives resources from the rear each round, as long as it holds its bases. ¦ Suministros: cada nación recibe recursos de la retaguardia en cada ronda, mientras conserve sus bases.
+: ogni nazione riceve risorse a ogni round dalle retrovie, finché tiene le sue basi. ¦ : every nation receives resources from the rear each round, as long as it holds its bases. ¦ : cada nación recibe recursos de la retaguardia en cada ronda, mientras conserve sus bases.
+Casa per casa: +2 dadi quando difende Stalingrado o le Fabbriche. ¦ House to house: +2 dice when defending Stalingrad or the Factories. ¦ Casa por casa: +2 dados al defender Stalingrado o las Fábricas.
+Casa per casa ¦ House to house ¦ Casa por casa
+: +2 dadi quando difende Stalingrado o le Fabbriche. ¦ : +2 dice when defending Stalingrad or the Factories. ¦ : +2 dados al defender Stalingrado o las Fábricas.
+Trincee sul Don: +2 dadi quando difende Bokovskaja, Černyševskaja o Perelazovskij. ¦ Trenches on the Don: +2 dice when defending Bokovskaya, Chernyshevskaya or Perelazovsky. ¦ Trincheras en el Don: +2 dados al defender Bokóvskaya, Chernyshévskaya o Perelazovski.
+Trincee sul Don ¦ Trenches on the Don ¦ Trincheras en el Don
+: +2 dadi quando difende Bokovskaja, Černyševskaja o Perelazovskij. ¦ : +2 dice when defending Bokovskaya, Chernyshevskaya or Perelazovsky. ¦ : +2 dados al defender Bokóvskaya, Chernyshévskaya o Perelazovski.
+Pugno corazzato: +2 dadi quando attacca con almeno 3 corazzati. ¦ Armoured fist: +2 dice when attacking with at least 3 tanks. ¦ Puño blindado: +2 dados al atacar con al menos 3 blindados.
+Pugno corazzato ¦ Armoured fist ¦ Puño blindado
+Traghetti sul Volga: nei round pari, 1 fanteria gratuita a Beketovka. ¦ Ferries on the Volga: in even rounds, 1 free infantry at Beketovka. ¦ Transbordadores del Volga: en las rondas pares, 1 infantería gratuita en Beketóvka.
+Traghetti sul Volga ¦ Ferries on the Volga ¦ Transbordadores del Volga
+: nei round pari, 1 fanteria gratuita a Beketovka. ¦ : in even rounds, 1 free infantry at Beketovka. ¦ : en las rondas pares, 1 infantería gratuita en Beketóvka.
+casa per casa ¦ house to house ¦ casa por casa
+trincee sul Don ¦ trenches on the Don ¦ trincheras en el Don
+pugno corazzato ¦ armoured fist ¦ puño blindado
+traghetti sul Volga ¦ ferries on the Volga ¦ transbordadores del Volga
+Friedrich Paulus ¦ Friedrich Paulus ¦ Friedrich Paulus
+Comandava la Sesta Armata, chiusa nella sacca di Stalingrado. Si arrese il 31 gennaio 1943, il giorno dopo la nomina a feldmaresciallo. ¦ Commanded the Sixth Army, trapped in the Stalingrad pocket. Surrendered on 31 January 1943, the day after being promoted to field marshal. ¦ Mandaba el Sexto Ejército, encerrado en la bolsa de Stalingrado. Se rindió el 31 de enero de 1943, al día siguiente de su ascenso a mariscal de campo.
+Metodo e pazienza ¦ Method and patience ¦ Método y paciencia
+Studia ogni mossa e cede terreno malvolentieri. ¦ Studies every move and hates giving ground. ¦ Estudia cada movimiento y cede terreno de mala gana.
+Prima i calcoli, poi gli ordini. ¦ First the calculations, then the orders. ¦ Primero los cálculos, después las órdenes.
+La posizione è presa, come previsto. ¦ The position is taken, as planned. ¦ La posición está tomada, según lo previsto.
+Un altro isolato. Un altro rapporto. ¦ Another block. Another report. ¦ Otra manzana. Otro informe.
+Le scorte bastano per pochi giorni. ¦ The supplies will last only a few days. ¦ Las reservas alcanzan para pocos días.
+Ho chiesto il permesso di ritirarmi. Aspetto. ¦ I have asked permission to withdraw. I am waiting. ¦ He pedido permiso para retirarme. Espero.
+I conti, alla fine, tornavano. ¦ In the end, the sums added up. ¦ Al final, las cuentas cuadraban.
+Ho obbedito troppo a lungo. ¦ I obeyed for too long. ¦ Obedecí durante demasiado tiempo.
+Questo non era previsto da nessun piano. ¦ No plan allowed for this. ¦ Esto no lo preveía ningún plan.
+La città sul Volga: Stalingrado e le Fabbriche ¦ The city on the Volga: Stalingrad and the Factories ¦ La ciudad del Volga: Stalingrado y las Fábricas
+Il ponte sul Don: Kalač ¦ The bridge over the Don: Kalach ¦ El puente sobre el Don: Kalach
+Petre Dumitrescu ¦ Petre Dumitrescu ¦ Petre Dumitrescu
+Comandava la Terza Armata romena sul Don. Chiese più volte cannoni contro i carri, ma ne arrivarono pochi. Il 19 novembre 1942 l’attacco sovietico colpì proprio lì. ¦ Commanded the Romanian Third Army on the Don. Repeatedly asked for anti-tank guns, but few arrived. On 19 November 1942 the Soviet attack struck right there. ¦ Mandaba el Tercer Ejército rumano en el Don. Pidió varias veces cañones contra los carros, pero llegaron pocos. El 19 de noviembre de 1942 el ataque soviético golpeó justo allí.
+Spalla a spalla ¦ Shoulder to shoulder ¦ Hombro con hombro
+Tiene la linea, ma vuole un alleato accanto. ¦ Holds the line, but wants an ally alongside. ¦ Mantiene la línea, pero quiere un aliado al lado.
+La linea è lunga, e noi siamo pochi. ¦ The line is long, and we are few. ¦ La línea es larga y nosotros somos pocos.
+Abbiamo tenuto, contro ogni previsione. ¦ We held, against all expectations. ¦ Hemos resistido, contra todo pronóstico.
+Una collina in più da difendere. ¦ One more hill to defend. ¦ Una colina más que defender.
+Avevo chiesto cannoni. Mi hanno risposto di avere fiducia. ¦ I asked for guns. They told me to have faith. ¦ Pedí cañones. Me respondieron que tuviera confianza.
+I carri sono passati nella nebbia. ¦ The tanks came through in the fog. ¦ Los carros pasaron entre la niebla.
+I miei soldati meritavano questo giorno. ¦ My soldiers deserved this day. ¦ Mis soldados merecían este día.
+Lo avevo scritto in ogni rapporto. ¦ I wrote it in every report. ¦ Lo escribí en todos los informes.
+Da un alleato me lo aspettavo ancora meno. ¦ From an ally I expected it even less. ¦ De un aliado me lo esperaba aún menos.
+La linea del Don: Bokovskaja, Černyševskaja e Perelazovskij ¦ The Don line: Bokovskaya, Chernyshevskaya and Perelazovsky ¦ La línea del Don: Bokóvskaya, Chernyshévskaya y Perelazovski
+Konstantin Rokossovskij ¦ Konstantin Rokossovsky ¦ Konstantín Rokossovski
+Comandava il Fronte del Don, che chiuse e poi sconfisse la sacca di Stalingrado. Prima della guerra era stato in carcere per quasi tre anni, durante le purghe. ¦ Commanded the Don Front, which closed and then defeated the Stalingrad pocket. Before the war, spent nearly three years in prison during the purges. ¦ Mandaba el Frente del Don, que cerró y después derrotó la bolsa de Stalingrado. Antes de la guerra pasó casi tres años en prisión, durante las purgas.
+Le due tenaglie ¦ The two pincers ¦ Las dos tenazas
++2 dadi quando attacca con almeno 2 corazzati ¦ +2 dice when attacking with at least 2 tanks ¦ +2 dados al atacar con al menos 2 blindados
+Cerca i fianchi deboli e chiude il cerchio. ¦ Looks for weak flanks and closes the ring. ¦ Busca los flancos débiles y cierra el cerco.
+Non si colpisce il muro. Si colpisce dove il muro finisce. ¦ You don’t strike the wall. You strike where the wall ends. ¦ No se golpea el muro. Se golpea donde el muro termina.
+Il cerchio si stringe. ¦ The ring is tightening. ¦ El cerco se estrecha.
+I carri sono già alle loro spalle. ¦ The tanks are already behind them. ¦ Los carros ya están a sus espaldas.
+Ci riproviamo più a ovest. ¦ We try again further west. ¦ Lo intentamos de nuevo más al oeste.
+Hanno ancora denti. Per poco. ¦ They still have teeth. Not for long. ¦ Aún tienen dientes. Por poco tiempo.
+Offriamo una resa onorevole. Conviene accettarla. ¦ We offer an honourable surrender. You would do well to accept. ¦ Ofrecemos una rendición honrosa. Conviene aceptarla.
+Ho visto prigioni peggiori, e ne sono uscito. ¦ I have seen worse prisons, and I walked out of them. ¦ He visto prisiones peores, y salí de ellas.
+Conosco bene chi firma e poi nega. ¦ I know well the kind who sign and then deny it. ¦ Conozco bien a quien firma y luego lo niega.
+La tenaglia: Kalač ¦ The pincers: Kalach ¦ La tenaza: Kalach
+Niente più aerei: Tacinskaja o Morozovsk ¦ No more planes: Tatsinskaya or Morozovsk ¦ Se acabaron los aviones: Tatsínskaya o Morozovsk
+Andrej Erëmenko ¦ Andrey Yeryomenko ¦ Andréi Yeriómenko
+Comandava il Fronte di Stalingrado: difese la città, poi attaccò da sud. Ferito più volte, si appoggiava a un bastone. ¦ Commanded the Stalingrad Front: defended the city, then attacked from the south. Wounded several times, walked with a stick. ¦ Mandaba el Frente de Stalingrado: defendió la ciudad y después atacó desde el sur. Con varias heridas, se apoyaba en un bastón.
+Cannoni oltre il fiume ¦ Guns across the river ¦ Cañones al otro lado del río
+Resiste sulla riva, poi colpisce da sud. ¦ Holds the bank, then strikes from the south. ¦ Resiste en la orilla y luego golpea desde el sur.
+Dietro di noi c’è solo il fiume. Basta e avanza. ¦ Behind us there is only the river. That is more than enough. ¦ Detrás de nosotros solo está el río. Basta y sobra.
+La riva è nostra, tutta quanta. ¦ The bank is ours, all of it. ¦ La orilla es nuestra, toda entera.
+I traghetti possono tornare di giorno. ¦ The ferries can run by day again. ¦ Los transbordadores pueden volver a navegar de día.
+Le barche passano ancora. Quindi resistiamo. ¦ The boats still get through. So we hold. ¦ Las barcas siguen pasando. Así que resistimos.
+Il bastone regge. Reggo anch’io. ¦ The stick holds. So do I. ¦ El bastón aguanta. Yo también.
+La città è in piedi. A modo suo, ma è in piedi. ¦ The city is standing. In its own way, but standing. ¦ La ciudad está en pie. A su manera, pero en pie.
+Il fiume, questa volta, non è bastato. ¦ This time the river was not enough. ¦ Esta vez el río no bastó.
+Zoppico, ma arrivo lo stesso. ¦ I limp, but I get there all the same. ¦ Cojeo, pero llego igualmente.
+La città è libera: Stalingrado e le Fabbriche ¦ The city is free: Stalingrad and the Factories ¦ La ciudad es libre: Stalingrado y las Fábricas
+La steppa a sud: Abganerovo o Kotel’nikovo ¦ The southern steppe: Abganerovo or Kotelnikovo ¦ La estepa del sur: Abganérovo o Kotélnikovo
+Trimotori nella neve ¦ Trimotors in the snow ¦ Trimotores en la nieve
+Ricevi subito 2 petrolio, 1 ferro e 2 provviste. ¦ Receive 2 oil, 1 iron and 2 supplies at once. ¦ Recibes de inmediato 2 de petróleo, 1 de hierro y 2 de provisiones.
+2 corazzati arrivano subito a Kotel’nikovo, a Morozovsk o a Nižne-Čirskaja. ¦ 2 tanks arrive at once at Kotelnikovo, Morozovsk or Nizhne-Chirskaya. ¦ 2 blindados llegan de inmediato a Kotélnikovo, a Morozovsk o a Nizhne-Chírskaya.
+Cantina per cantina ¦ Cellar by cellar ¦ Sótano por sótano
++4 dadi quando difendi Stalingrado o le Fabbriche. ¦ +4 dice when you defend Stalingrad or the Factories. ¦ +4 dados cuando defiendes Stalingrado o las Fábricas.
+Sirene in picchiata ¦ Diving sirens ¦ Sirenas en picado
++3 dadi quando attacchi con almeno 1 aereo. ¦ +3 dice when you attack with at least 1 aircraft. ¦ +3 dados cuando atacas con al menos 1 avión.
+Difesa a riccio ¦ Hedgehog defence ¦ Defensa de erizo
+Cuochi e furieri al fronte ¦ Cooks and clerks to the front ¦ Cocineros y furrieles al frente
+Cavalieri nella steppa ¦ Riders on the steppe ¦ Jinetes en la estepa
+Rifugi sotto la neve ¦ Shelters under the snow ¦ Refugios bajo la nieve
++4 dadi quando difendi Bokovskaja, Černyševskaja o Perelazovskij. ¦ +4 dice when you defend Bokovskaya, Chernyshevskaya or Perelazovsky. ¦ +4 dados cuando defiendes Bokóvskaya, Chernyshévskaya o Perelazovski.
+I cannoni promessi ¦ The promised guns ¦ Los cañones prometidos
+Tradotta da Bucarest ¦ Troop train from Bucharest ¦ Tren de tropas desde Bucarest
+Una linea, due bandiere ¦ One line, two flags ¦ Una línea, dos banderas
+Polenta calda ¦ Hot polenta ¦ Polenta caliente
++4 dadi quando attacchi Bokovskaja, Černyševskaja, Perelazovskij o Golubinskaja. ¦ +4 dice when you attack Bokovskaya, Chernyshevskaya, Perelazovsky or Golubinskaya. ¦ +4 dados cuando atacas Bokóvskaya, Chernyshévskaya, Perelazovski o Golubinskaya.
+Carri nella nebbia ¦ Tanks in the fog ¦ Carros en la niebla
+Organi sulla steppa ¦ Organs on the steppe ¦ Órganos en la estepa
+Il ponte di ghiaccio ¦ The ice bridge ¦ El puente de hielo
+Mantelli bianchi ¦ White cloaks ¦ Capas blancas
++3 dadi quando attacchi con almeno 4 fanterie. ¦ +3 dice when you attack with at least 4 infantry. ¦ +3 dados cuando atacas con al menos 4 infanterías.
+Treni a luci spente ¦ Trains without lights ¦ Trenes con las luces apagadas
+Fino a 3 fanterie passano subito da Frolovo a un altro tuo territorio. ¦ Up to 3 infantry move at once from Frolovo to another of your territories. ¦ Hasta 3 infanterías pasan de inmediato de Frólovo a otro de tus territorios.
+La casa sull’angolo ¦ The house on the corner ¦ La casa de la esquina
++4 dadi quando difendi un territorio con non più di 4 tue unità di terra. ¦ +4 dice when you defend a territory with no more than 4 of your land units. ¦ +4 dados cuando defiendes un territorio con no más de 4 de tus unidades de tierra.
+Occhi tra le rovine ¦ Eyes among the ruins ¦ Ojos entre las ruinas
++4 dadi quando attacchi Stalingrado o le Fabbriche. ¦ +4 dice when you attack Stalingrad or the Factories. ¦ +4 dados cuando atacas Stalingrado o las Fábricas.
+Chiatte sotto il fuoco ¦ Barges under fire ¦ Barcazas bajo el fuego
+3 fanterie arrivano subito a Beketovka, a Svetlyj Jar o a Stalingrado. ¦ 3 infantry arrive at once at Beketovka, Svetly Yar or Stalingrad. ¦ 3 infanterías llegan de inmediato a Beketóvka, a Svetli Yar o a Stalingrado.
+Biplani di tela ¦ Canvas biplanes ¦ Biplanos de tela
+Dalla catena al fronte ¦ From the assembly line to the front ¦ De la cadena de montaje al frente
+2 corazzati arrivano subito a Srednjaja Achtuba o a Svetlyj Jar. ¦ 2 tanks arrive at once at Srednyaya Akhtuba or Svetly Yar. ¦ 2 blindados llegan de inmediato a Srédniaya Ájtuba o a Svetli Yar.
+Altoparlanti nella notte ¦ Loudspeakers in the night ¦ Altavoces en la noche
+Gelo sulla steppa ¦ Frost on the steppe ¦ Helada en la estepa
+In ogni battaglia l’Asse lancia 3 dadi in meno. ¦ In every battle the Axis rolls 3 fewer dice. ¦ En cada batalla el Eje lanza 3 dados menos.
+Bufera di neve ¦ Snowstorm ¦ Ventisca
+Treni di carburante ¦ Fuel trains ¦ Trenes de combustible
+Partigiani sulle ferrovie ¦ Partisans on the railways ¦ Partisanos en los ferrocarriles
+Le ferrovie di un territorio dell’Asse sono fuori uso per questo round. ¦ The railways of one Axis territory are out of action this round. ¦ Los ferrocarriles de un territorio del Eje quedan fuera de servicio en esta ronda.
+La tenaglia ¦ The pincers ¦ La tenaza
+Vinci a Stalingrado ¦ Win at Stalingrad ¦ Gana en Stalingrado
+# Nel diario, nella scheda del territorio e nei dadi di battaglia
+accerchiati ¦ encircled ¦ cercados
+Accerchiato ¦ Encircled ¦ Cercado
+: non rende nulla e non riceve truppe nuove. ¦ : it yields nothing and receives no new troops. ¦ : no rinde nada y no recibe tropas nuevas.
+Chi lo difende lancia 1 dado in meno. ¦ Its defenders roll 1 fewer die. ¦ Quien lo defiende lanza 1 dado menos.
+Chi lo difende lancia {0#} dadi in meno. ¦ Its defenders roll {0} fewer dice. ¦ Quien lo defiende lanza {0} dados menos.
+accerchiato: qui non arriva nulla ¦ encircled: nothing gets through here ¦ cercado: aquí no llega nada
+Accerchiamento: 1 territorio dell’Asse senza rifornimenti. ¦ Encirclement: 1 Axis territory without supplies. ¦ Cerco: 1 territorio del Eje sin suministros.
+Accerchiamento: {0#} territori dell’Asse senza rifornimenti. ¦ Encirclement: {0} Axis territories without supplies. ¦ Cerco: {0} territorios del Eje sin suministros.
+L’accerchiamento è rotto: i rifornimenti dell’Asse passano di nuovo. ¦ The encirclement is broken: Axis supplies are getting through again. ¦ El cerco está roto: los suministros del Eje vuelven a pasar.
+Ponte aereo: 1 petrolio e 1 provvista per la Germania. ¦ Airlift: 1 oil and 1 supply for Germany. ¦ Puente aéreo: 1 de petróleo y 1 de provisiones para Alemania.
+Colonna di soccorso: 2 corazzati e 1 fanteria {0}. ¦ Relief column: 2 tanks and 1 infantry {0:a}. ¦ Columna de socorro: 2 blindados y 1 infantería {0:a}.
+# Titoli del giornale
+romena ¦ Romanian ¦ rumana
+in mano romena ¦ in Romanian hands ¦ en manos rumanas
+{0} in mano romena ¦ {0} in Romanian hands ¦ {0}, en manos rumanas
+Bandiera romena {0} ¦ Romanian flag over {0:n} ¦ Bandera rumana {0:in}

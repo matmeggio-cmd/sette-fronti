@@ -2,14 +2,31 @@
 import {R,IDS,NAT,RES,U,na,rg,uq,Up,SIDE,ORDER,TH,MAP} from './data.js';import * as E from './engine.js';import {SCEN,has} from './modes.js';import {DOTI} from './teatri.js';
 const S=g=>SCEN[g.cfg.scen],al=(g,n)=>!!g.nat[n]?.alive;
 export const SENT=['lpan','lbol','cstu','ccon'],BATT=['zche','zdea','zhav'];
-// ordini in meno nel primo giorno: in Normandia i tedeschi vengono sorpresi
-export const sorpresa=(g,n)=>MAP.th==='no'&&n==='OGE'&&g.round===1?5:0;
+// ordini in meno nel primo round per chi viene sorpreso
+const COLTI={OGE:5,SGE:5,SRO:6};export const sorpresa=(g,n)=>g.round===1&&COLTI[n]||0;
+// ---------- Stalingrado: la sacca ----------
+// Basi da cui arrivano i rifornimenti dell'Asse e aeroporti del ponte aereo (dentro la sacca, fuori)
+export const BASI=['jtat','jmor','jkot'],PISTE=[['jpit','jgum'],['jtat','jmor']],MAXG=3;
+const memoS=new Map();
+const collegati=f=>{const s=new Set(BASI.filter(f)),q=[...s];while(q.length)for(const j of R[q.pop()].adj)if(!s.has(j)&&f(j)){s.add(j);q.push(j)}return s};
+const asse=g=>IDS.map(i=>g.reg[i].own!=='NEU'&&E.side(g.reg[i].own)==='AX'?1:0).join('');
+const stacco=k=>{let v=memoS.get(k);if(!v){if(memoS.size>4000)memoS.clear();const p=new Map(IDS.map((i,j)=>[i,k[j]==='1'])),c=collegati(i=>p.get(i));memoS.set(k,v=new Set(IDS.filter(i=>p.get(i)&&!c.has(i))))}return v};
+// territori dell'Asse senza collegamento via terra con una base
+export const sacca=g=>MAP.th==='st'?stacco(asse(g)):null;
+export const chiuso=(g,i)=>MAP.th==='st'&&stacco(asse(g)).has(i);
+export const ponteAereo=g=>{const s=sacca(g);return!!s?.size&&al(g,'SGE')&&PISTE[0].some(i=>s.has(i))&&PISTE[1].some(i=>calma(g,i,'AX')&&!s.has(i))};
+// dadi in meno per chi difende un territorio chiuso: 1 per ogni round di accerchiamento, uno solo se il ponte aereo funziona
+export const fame=(g,i)=>chiuso(g,i)?Math.min(ponteAereo(g)?1:MAXG,g.sp?.sac?.[i]||0):0;
+// città che la Germania non deve svuotare: quota della forza nemica vicina che l'IA trattiene
+export const presidio=(n,i)=>MAP.th==='st'&&(n==='SGE'?{jcen:.85,jfab:.85,jkal:.5}[i]:0)||0;
+// quanto cambia la sacca se un territorio passa di mano: aiuta l'IA a chiudere e a riaprire l'accerchiamento
+export const pregio=(g,i)=>{if(MAP.th!=='st')return 0;const k=asse(g),j=IDS.indexOf(i),h=k.slice(0,j)+(k[j]==='1'?'0':'1')+k.slice(j+1);return Math.min(40,Math.abs(stacco(h).size-stacco(k).size)*5)};
 const calma=(g,i,q)=>g.reg[i].own!=='NEU'&&E.side(g.reg[i].own)===q&&!E.embattled(g,i);
 // ---------- inverno ----------
 export const freddo=i=>{const v=TH().inv;return!!v&&!R[i].sea&&(!v.w||v.w.includes(R[i].w))&&(!v.nor||R[i].cl==='nor')&&!(v.not||[]).includes(i)};
 export const gelo=g=>{const v=TH().inv;return v&&v.who.some(n=>al(g,n))?E.side(v.who[0]):null}; // schieramento a suo agio nel gelo
 // ---------- inizio partita e inizio round ----------
-export function start(g){if(MAP.th==='no')g.sp={cr:{zsme:[2,1],zpeg:[2,1]}};else if(MAP.th==='gf')g.sp={def:{v:5,AX:0,AL:0,c:0}};else if(MAP.th!=='ww')g.sp={}}
+export function start(g){if(MAP.th==='st')g.sp={cr:{jfab:[5,1],jcen:[5,1]},sac:{}};else if(MAP.th==='no')g.sp={cr:{zsme:[2,1],zpeg:[2,1]}};else if(MAP.th==='gf')g.sp={def:{v:5,AX:0,AL:0,c:0}};else if(MAP.th!=='ww')g.sp={}}
 export const oltremare=(g,n)=>{const x=S(g).inc?.[n];return x&&x.r.some(i=>calma(g,i,E.side(n)))?x.v:null};
 export function round(g){const s=S(g),k=MAP.th;
   if(has(g,'adv'))for(const n of ORDER)if(al(g,n)&&!E.atPeace(g,n))for(const x of DOTI[n]||[]){if(x.k==='res')RES.forEach((r,j)=>g.nat[n][r]+=x.v[j]);if(x.k==='inf'&&g.round%2===0&&g.reg[x.r].own===n)E.add(g,x.r,n,'inf',x.m)}
@@ -18,6 +35,10 @@ export function round(g){const s=S(g),k=MAP.th;
     if(al(g,'VNA')&&g.round>=5){const x=g.round>=8?2:1;g.nat.VNA.stress+=x;E.log(g,`Proteste contro la guerra: +${x} stress per gli Stati Uniti.`)}}
   if(k==='no'){if(g.round>1&&g.round<5&&al(g,'OGE')){const i=['zber','zarg'].find(i=>calma(g,i,'AX'));if(i){E.add(g,i,'OGE','arm',2);E.add(g,i,'OGE','inf',1);E.log(g,`Riserve corazzate: 2 corazzati e 1 fanteria ${rg(i,'a')}.`,i)}}
     if(g.round>2&&['zoma','zgol'].every(i=>calma(g,i,'AL')))for(const n of['OUK','OUS'])if(al(g,n)){g.nat[n].iron+=1;g.nat[n].mat+=2}}
+  if(k==='st'){const s=sacca(g),v=g.sp.sac||{},n=g.sp.sac={};for(const i of s)n[i]=Math.min(9,(v[i]||0)+1);
+    if(s.size&&!Object.keys(v).length)E.log(g,`Accerchiamento: ${s.size===1?'1 territorio':s.size+' territori'} dell’Asse senza rifornimenti.`,['jpit','jgum','jcen'].find(i=>s.has(i))||[...s][0]);else if(!s.size&&Object.keys(v).length)E.log(g,'L’accerchiamento è rotto: i rifornimenti dell’Asse passano di nuovo.','jkal');
+    if(ponteAereo(g)){g.nat.SGE.oil+=1;g.nat.SGE.mat+=1;E.log(g,'Ponte aereo: 1 petrolio e 1 provvista per la Germania.',PISTE[0].find(i=>s.has(i)))}
+    if((g.round===4||g.round===5)&&al(g,'SGE')){const i=['jkot','jmor'].find(i=>calma(g,i,'AX'));if(i){E.add(g,i,'SGE','arm',2);E.add(g,i,'SGE','inf',1);E.log(g,`Colonna di soccorso: 2 corazzati e 1 fanteria ${rg(i,'a')}.`,i)}}}
   if(k==='gg'&&g.round>=6)for(const n of['WFR','WUK'])if(al(g,n))[1,1,2].forEach((v,j)=>g.nat[n][RES[j]]+=v)}
 // ---------- battaglie ----------
 export function bonus(g,b,give,h){const i=b.reg;
@@ -25,6 +46,7 @@ export function bonus(g,b,give,h){const i=b.reg;
     if(x.k==='def'&&def&&here||x.k==='sea'&&b.sea&&here||x.k==='lan'&&!b.sea&&b.att===q&&g.landed[i]||x.k==='atk'&&!b.sea&&b.att===q&&b.B[q].filter(y=>y.n===n&&y.t===x.u).length>=x.m)give(q,x.d,t())}
   if(MAP.th==='gg'&&!b.sea&&trincee(g,i)&&b.B[b.att].filter(x=>x.t==='arm').length<2)give(E.foe(b.att),2,'trincee');
   if(MAP.th==='no'&&BATT.includes(i)&&b.att==='AL'&&g.landed[i])give('AL',-4,'batterie costiere');
+  if(MAP.th==='st'&&b.att==='AL'&&fame(g,i))give('AX',-fame(g,i),'accerchiati');
   if(MAP.th==='kr'&&!b.sea&&b.att==='AL'&&g.round>=3&&g.landed[i]&&!g.sp.inc)give('AL',4,'colpo di Inchon')}
 export const trincee=(g,i)=>MAP.th==='gg'&&!R[i].sea&&g.reg[i].own!=='NEU'&&g.round-(g.sp?.da?.[i]||1)>=2;
 export const doppi=n=>(DOTI[n]||[]).some(x=>x.k==='conv');

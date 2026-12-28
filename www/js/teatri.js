@@ -27,12 +27,16 @@ export const NAZ={
   CCN:{n:'Cina',a:'la',c:'#dcbb3d',th:6,cap:'fcin',el:'cap',ag:'cinese',no:'bb cv shb',mx:{inf:7,art:2.5,arm:1,ftr:.8,ss:.3}},
   OGE:{n:'Germania',a:'la',c:'#66707f',th:9,cap:'zcae',el:'GER',ag:'tedesca',no:'bb cv cr dd mar bmb',asciutta:1,mx:{inf:4,art:2.5,arm:2.2,ftr:.5,mec:.9,bun:.8,htk:.5,tac:.3}},
   OUK:{n:'Inghilterra',a:'l’',c:'#c9ae7a',th:6,cap:'zpsm',el:'UK',ag:'inglese',no:'htk bun',mx:{inf:4,art:2,arm:2.2,ftr:.8,bmb:.4,par:.4,mec:.8,tac:.4}},
-  OUS:{n:'Stati Uniti',a:'gli',c:'#4f8c5c',th:6,cap:'zpld',el:'USA',ag:'americana',no:'htk bun',mx:{inf:4,art:2,arm:2.4,ftr:.8,bmb:.4,par:.5,mec:1,tac:.4}}};
+  OUS:{n:'Stati Uniti',a:'gli',c:'#4f8c5c',th:6,cap:'zpld',el:'USA',ag:'americana',no:'htk bun',mx:{inf:4,art:2,arm:2.4,ftr:.8,bmb:.4,par:.5,mec:1,tac:.4}},
+  SGE:{n:'Germania',a:'la',c:'#66707f',th:9,cap:'jmor',el:'GER',ag:'tedesca',no:'bb cv cr dd mar bmb ss',asciutta:1,mx:{inf:4,art:2.5,arm:2.2,ftr:.8,mec:.9,bun:.8,htk:.3,tac:.4}},
+  SRO:{n:'Romania',a:'la',c:'#c3a548',th:5,cap:'jcer',el:'cap',ag:'romena',no:'bb cv cr dd mar bmb ss htk',asciutta:1,mx:{inf:6,art:2,arm:.6,ftr:.3,bun:.6}},
+  SVA:{n:'Fronte del Don',a:'il',c:'#a8443b',th:8,cap:'jfro',el:'GER',ag:'sovietica',no:'bb cv cr dd mar ss htk',asciutta:1,mx:{inf:6,art:3,arm:3,ftr:.8,mec:.8,tac:.5}},
+  SST:{n:'Fronte di Stalingrado',a:'il',c:'#cf7f52',th:8,cap:'jsre',el:'GER',ag:'sovietica',no:'bb cv cr dd mar ss htk',asciutta:1,mx:{inf:6,art:3,arm:2,ftr:.8,mec:1}}};
 // articoli dei territori nuovi: gli altri mari li riconosce la regola generale; chi manca non vuole articolo (Hanoi, Saigon…)
-export const ARTI={la:'lgia tchm kjeo gren gbay gals gpru gsle gboe ggal gist gtra gsir gmes gpic gbre gsco gbie gfin gser gsar glib gdan gsve gsvi gspa grou gbul ggre fgro fgbr ffra fbdr fddr fpol fcec frob fjug fgre fspa fnor fsve ffin ftur fsib fyak fkam fman fmon fnko fsko fsia fbir flib','l’':'lbol tsud gbud gana garm galg girl gegi gola fala farc fisl faus fita fucr fkaz find fira fara fegi',il:'vbac vtay vmek cstu gtir gcau gdon fcau kkyu kjil gbel gven fcan fcao fcau fsic fgia fvnn fpak fmeo fmag',gli:'vkon fwas fsou fcal fura',i:'ccon',le:'fmid ffil',lo:'fxin'};
+export const ARTI={la:'lgia tchm kjeo gren gbay gals gpru gsle gboe ggal gist gtra gsir gmes gpic gbre gsco gbie gfin gser gsar glib gdan gsve gsvi gspa grou gbul ggre fgro fgbr ffra fbdr fddr fpol fcec frob fjug fgre fspa fnor fsve ffin ftur fsib fyak fkam fman fmon fnko fsko fsia fbir flib','l’':'lbol tsud gbud gana garm galg girl gegi gola fala farc fisl faus fita fucr fkaz find fira fara fegi',il:'vbac vtay vmek cstu gtir gcau gdon fcau kkyu kjil gbel gven fcan fcao fcau fsic fgia fvnn fpak fmeo fmag',gli:'vkon fwas fsou fcal fura',i:'ccon jsar',le:'fmid ffil jfab',lo:'fxin'};
 export const NEL='gtir gcau gdon fcau vtay vmek vbac cstu lbol tsud lgia farc'.split(' '); // «nel Delta del Mekong», non «in Delta»
 // come si chiamano le unità in ogni teatro: [nome, singolare, plurale, suggerimento, figura]
-export const VESTI={ww:{},no:{},
+export const VESTI={ww:{},no:{},st:{},
   vn:{par:['Aviotruppe in elicottero','squadra in elicottero','squadre in elicottero','volano fino a 2 regioni di distanza e attaccano con 1 dado in più','eli'],mec:['Truppe su M113','reparto su M113','reparti su M113','percorrono 2 territori, se il primo è amico','m113'],tac:['Elicotteri d’attacco','elicottero d’attacco','elicotteri d’attacco','i più efficaci contro terra e navi','cobra'],ftr:['Caccia a reazione','caccia a reazione','caccia a reazione','','jet'],cf:['Jet imbarcati','jet imbarcato','jet imbarcati','','jet'],bmb:['Bombardieri strategici','bombardiere strategico','bombardieri strategici','','b52'],arm:['Carri armati','carro armato','carri armati','','carro'],bun:['Gallerie','galleria','gallerie','non si muovono, ma sono molto forti in difesa','bun']},
   kr:{ftr:['Caccia a reazione','caccia a reazione','caccia a reazione','','jet'],cf:['Jet imbarcati','jet imbarcato','jet imbarcati','','jet'],bmb:['Superfortezze','Superfortezza','Superfortezze','','bmb'],tac:['Cacciabombardieri','cacciabombardiere','cacciabombardieri','i più efficaci contro terra e navi','tac']},
   gg:{mec:['Cavalleria','squadrone di cavalleria','squadroni di cavalleria','percorre 2 territori, se il primo è amico','cav'],ftr:['Biplani','biplano','biplani','','bip'],bmb:['Dirigibili','dirigibile','dirigibili','','zep'],arm:['Carri d’assalto','carro d’assalto','carri d’assalto','arrivano dal round 4 e superano le trincee','mk4'],bun:['Fortini','fortino','fortini','non si muovono, ma sono molto forti in difesa','bun'],dd:['Torpediniere','torpediniera','torpediniere','impediscono ai sommergibili di immergersi','dd']},
@@ -56,6 +60,9 @@ export const TEATRI={
     tech:{jet:W('Volo supersonico','+1 dado ai caccia'),sub:W('Sottomarini nucleari','+1 dado ai sottomarini'),raz:W('Missili tattici','+1 dado all’artiglieria'),hvb:W('Bombardieri a lungo raggio','+1 dado a bombardieri e cacciabombardieri'),pan:W('Corazze composite','+1 dado ai carri armati'),ind:W('Automazione','1 unità in più per ogni fabbrica'),syn:W('Energia atomica','+2 petrolio a round')}},
   no:{n:'Normandia',ord:['OGE','OUK','OUS'],via:['nuc','alc','pat'],on:['units'],no:['ss'],inv:null,res:'AX',col:['#3a6468','#223f44'],terra:'#8b8a72',
     ev:{inverno:null,tempesta:null,nebbia:W('Nubi basse','Gli aerei possono muoversi di una sola regione.'),oro:W('Oleodotto sotto la Manica','Ogni nazione riceve 2 petrolio.'),partigiani:W('La Resistenza','Le ferrovie di un territorio tedesco sono fuori uso per questo round.')},
+    tech:{sub:null}},
+  st:{n:'Stalingrado',ord:['SGE','SRO','SVA','SST'],via:['nuc','alc','pat'],on:['units'],no:['ss'],inv:{who:['SVA','SST'],foto:'jcen'},res:'AX',col:['#3a6468','#223f44'],terra:'#8b8a72',
+    ev:{inverno:W('Gelo sulla steppa','In ogni battaglia l’Asse lancia 3 dadi in meno.'),tempesta:null,nebbia:W('Bufera di neve','Gli aerei possono muoversi di una sola regione.'),oro:W('Treni di carburante','Ogni nazione riceve 2 petrolio.'),partigiani:W('Partigiani sulle ferrovie','Le ferrovie di un territorio dell’Asse sono fuori uso per questo round.')},
     tech:{sub:null}}};
 // Vantaggi nazionali come dati: def difende (r: regioni, w: territori propri), atk attacca con almeno k unità di tipo t, sea battaglie navali (r: mari),
 // lan sbarchi, inf fanterie gratuite nei round pari, res risorse a ogni round, conv sommergibili doppi contro i convogli
@@ -84,6 +91,10 @@ export const DOTI={
   CSU:[v('Guardie corazzate: +2 dadi quando attacca con almeno 3 carri armati.','atk',{u:'arm',m:3,d:2}),v('Flotta sottomarina: ogni sottomarino lancia due dadi contro i convogli.','conv')],
   CPW:[v('Esercito di leva: nei round pari, 1 fanteria gratuita in Polonia.','inf',{r:'fpol',m:1})],
   CCN:[v('Esercito popolare: nei round pari, 2 fanterie gratuite a Pechino.','inf',{r:'fcin',m:2})],
+  SGE:[v('Casa per casa: +2 dadi quando difende Stalingrado o le Fabbriche.','def',{r:['jcen','jfab'],d:2})],
+  SRO:[v('Trincee sul Don: +2 dadi quando difende Bokovskaja, Černyševskaja o Perelazovskij.','def',{r:['jbok','jcer','jper'],d:2})],
+  SVA:[v('Pugno corazzato: +2 dadi quando attacca con almeno 3 corazzati.','atk',{u:'arm',m:3,d:2})],
+  SST:[v('Traghetti sul Volga: nei round pari, 1 fanteria gratuita a Beketovka.','inf',{r:'jbek',m:1})],
   OGE:[v('Siepi del bocage: +2 dadi quando difende Saint-Lô, Caumont, Vire o Villers-Bocage.','def',{r:['zslo','zcau','zvir','ztil'],d:2})],
   OUK:[v('Fuoco dal mare: +2 dadi negli sbarchi.','lan',{d:2})],
   OUS:[v('Colonne corazzate: +2 dadi quando attacca con almeno 3 corazzati.','atk',{u:'arm',m:3,d:2})]};

@@ -27,4 +27,15 @@ test('Normandia: sorpresa, riserve, porti artificiali e batterie',()=>{const g=g
 test('Normandia: a tempo scaduto con gli obiettivi vince chi difende; la Resistenza colpisce solo i tedeschi',()=>{const g=g0('normandia',{victory:'cap'});g.round=10;g.phase=7;assert.equal(E.endRound(g),'AX');
   for(let s=1;s<60;s++){const h=g0('normandia',{seed:s,mods:{ev:1}});h.nx='partigiani';h.phase=7;h.round=2;E.endRound(h);if(h.ev==='partigiani'&&h.sab)for(const i of Object.keys(h.sab))assert.equal(h.reg[i].own,'OGE')}});
 test('Normandia: crateri dove si combatte',()=>{const g=g0('normandia');const n=Object.keys(g.sp.cr).length;playRound(g);assert.ok(Object.keys(g.sp.cr).length>n);for(const v of Object.values(viewFor(g,[]).sp.cr))assert.ok(v[0]<=6)});
+test('Stalingrado: sorpresa, accerchiamento, ponte aereo e colonna di soccorso',()=>{const g=g0('stalingrado',{victory:'cap'});assert.equal(E.maxOrders(g,'SGE'),4);assert.equal(E.maxOrders(g,'SRO'),3);assert.equal(E.maxOrders(g,'SVA'),9);
+  assert.equal(Z.sacca(g).size,0);assert.equal(Z.ponteAereo(g),false);
+  // sacca: cadono Kalač e tutto ciò che la collega alle basi, restano la città e i dintorni
+  const dentro=['jgum','jpit','jcen','jfab'];for(const i of IDS)if(!dentro.includes(i)&&!['jtat','jmor','jkot'].includes(i)){g.reg[i].own='SVA';g.reg[i].u={SVA:{inf:1}}}
+  assert.deepEqual([...Z.sacca(g)].sort(),dentro.sort());assert.equal(E.yieldOf(g,'jcen',1),0);assert.match(E.canBuild(g,'SGE','jcen','inf'),/accerchiato/);
+  g.round=2;const o=g.nat.SGE.oil;Z.round(g);assert.equal(g.nat.SGE.oil,o+1);assert.equal(Z.fame(g,'jcen'),1);g.round=3;Z.round(g);assert.equal(Z.fame(g,'jcen'),1,'il ponte aereo limita il danno');
+  for(const i of['jtat','jmor']){g.reg[i].own='SVA';g.reg[i].u={SVA:{inf:1}}}const p=g.nat.SGE.oil;g.round=4;const a=g.reg.jkot.u.SGE?.arm||0;Z.round(g);assert.equal(g.nat.SGE.oil,p);assert.equal(Z.fame(g,'jcen'),3);assert.equal(g.reg.jkot.u.SGE.arm,a+2);g.round=5;Z.round(g);assert.equal(Z.fame(g,'jcen'),3,'mai più di 3');
+  E.add(g,'jcen','SVA','inf',3);assert.ok(E.createBattle(g,'jcen').notes.some(t=>/-3 dadi: accerchiati/.test(t)));
+  // riaperto il corridoio, tutto torna come prima
+  for(const i of IDS){g.reg[i].own='SGE'}Z.round(g);assert.equal(Z.sacca(g).size,0);assert.equal(Z.fame(g,'jcen'),0);assert.ok(g.log.some(l=>/accerchiamento è rotto/i.test(l.t)))});
+test('Stalingrado: a tempo scaduto vince chi difende, e le regole non toccano le altre mappe',()=>{const g=g0('stalingrado',{victory:'cap'});g.round=10;g.phase=7;assert.equal(E.endRound(g),'AX');const h=g0('1942');assert.equal(Z.sacca(h),null);assert.equal(Z.fame(h,IDS[0]),0);assert.equal(Z.pregio(h,IDS[0]),0);assert.equal(E.maxOrders(h,'GER'),9)});
 test('ogni scenario sta in una sola epoca del menu',async()=>{const {SCEN:S,EPOCHE,epoca}=await import('../www/js/modes.js'),{NAT:N}=await import('../www/js/data.js');const L=Object.values(EPOCHE).flatMap(e=>e.s);assert.deepEqual([...L].sort(),Object.keys(S).sort());assert.equal(new Set(L).size,L.length);for(const e of Object.values(EPOCHE)){assert.ok(e.s.includes(e.m));assert.ok(e.v.every(n=>N[n]))}for(const k in S)assert.ok(epoca(k))});

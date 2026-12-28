@@ -94,7 +94,7 @@ export const ALC={lim:{GER:{sce:10,gen:3,shb:1,tdk:9,esc:9},USSR:{sce:6,gen:3,td
 // del secondo schieramento e correzione per ogni regola aggiuntiva, da 28.000 partite IA contro IA (tools/serata.py)
 export const SERA={round:4,vc:3,cap:5,h:{'1942':{d6:[18,{units:-7,adv:5,crt:-4,alc:-4,cmd:-5}],dcol:[7,{alc:-2,cmd:-2}]},'1939':{d6:[21,{units:2,alc:-2,cmd:-2}],dcol:[14]},'1943':{d6:[10,{units:-13,adv:8,crt:-4,ev:-3,nuc:2,cmd:2,pat:-2}],dcol:[8,{units:-12,adv:3,nuc:2}]},
   east:{d6:[3,{units:-6,adv:4}],dcol:[3,{units:2}]},pac:{d6:[4,{units:-1,crt:-3}],dcol:[4,{crt:-3}]},'1946':{d6:[38,{units:-3,ev:-2,nuc:-2,cmd:-8}],dcol:[30,{units:-4,tech:-2,alc:-3,nuc:-2}]},
-  '1914':{d6:[5,{adv:-2,crt:13,obj:7,tech:-2}],dcol:[14]},viet:{d6:[3,{obj:3,crt:-1}],dcol:[8,{crt:-3,cmd:-2}]},corea:{d6:[-7,{crt:7,ev:2,tech:-2}],dcol:[2]},fredda:{d6:[5],dcol:[1]},normandia:{d6:[-14,{obj:2}],dcol:[-14]}}};
+  '1914':{d6:[5,{adv:-2,crt:13,obj:7,tech:-2}],dcol:[14]},viet:{d6:[3,{obj:3,crt:-1}],dcol:[8,{crt:-3,cmd:-2}]},corea:{d6:[-7,{crt:7,ev:2,tech:-2}],dcol:[2]},fredda:{d6:[5],dcol:[1]},normandia:{d6:[-14,{obj:2}],dcol:[-14]},stalingrado:{d6:[-16,{obj:3}],dcol:[-15,{obj:3}]}}};
 export const seraH=(scen,combat,m={})=>{const [b=0,c={}]=SERA.h[scen]?.[combat]||[],k=Object.keys(c).reduce((a,x)=>a+(m[x]?c[x]:0),b);return[Math.max(0,-k),Math.max(0,k)]};
 // Programma atomico: +4 stress al bersaglio, intercettazione navale 1–4 su d12.
 export const NUC={stages:4,tries:4,cost:{lab:7,res:1,rea:6,hw:4,bomb:2},wait:{rea:2,hw:1},need:3,uran:['usc','cao','con','ger','kaz'],hw:['nor','ucr'],lab:['GER','USSR','USA'],
@@ -115,6 +115,6 @@ export const inPlay=(g,i)=>{if(g.reg&&!(i in g.reg))return false;const p=SCEN[g.
 // le epoche del menu: ogni scenario sta in una sola, in ordine di data. v: due comandanti rivali, m: mappa di sfondo
 export const EPOCHE={
   gg:{n:'Grande Guerra',y:'1914–1918',d:'Trincee, gas e cavalleria.',c:'#7a5a3a',v:['WGE','WFR'],m:'1914',s:['1914']},
-  ww:{n:'Seconda guerra mondiale',y:'1939–1945',d:'Dalla Polonia alle isole del Pacifico.',c:'#9c3226',v:['GER','UK'],m:'1942',s:['1939','east','1942','pac','1943','normandia']},
+  ww:{n:'Seconda guerra mondiale',y:'1939–1945',d:'Dalla Polonia alle isole del Pacifico.',c:'#9c3226',v:['GER','UK'],m:'1942',s:['1939','east','1942','pac','stalingrado','1943','normandia']},
   gf:{n:'Guerra fredda',y:'1946–1975',d:'Corea, Cuba, Vietnam. E l’allarme atomico.',c:'#2c6b8a',v:['CSU','CUS'],m:'fredda',s:['1946','corea','fredda','viet']}};
 export const epoca=k=>Object.keys(EPOCHE).find(e=>EPOCHE[e].s.includes(k));
