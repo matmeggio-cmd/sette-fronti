@@ -1,6 +1,6 @@
 import {MAP,R,IDS,NAT,U,RES,RATE} from './data.js';
 import * as E from './engine.js';
-import {has,TECH,NUC} from './modes.js';import {freddo,gelo,cauto,BATT,pregio,presidio} from './regole.js';import {IND} from './indole.js';import {loyal,bound} from './patti.js';import * as CA from './carte.js';
+import {has,TECH,NUC} from './modes.js';import {freddo,gelo,cauto,BATT,pregio,presidio,peso,riva} from './regole.js';import {IND} from './indole.js';import {loyal,bound} from './patti.js';import * as CA from './carte.js';
 const {side,cnt,units,foes,mates,friendlyTerr,rnd}=E;
 const PW={inf:2,art:3,arm:5.5,ftr:5,bmb:5,ss:3,cr:6,cv:9,bb:11,cf:5,mec:3,mar:2.6,par:2.6,htk:8,bun:4,tac:6,dd:4,b29:6,sce:4,tdk:4,gen:6,esc:2.5,shb:17};
 const pw=(u,k)=>{let s=0;for(const t in u)if(!k||U[t].k===k)s+=u[t]*PW[t];return s};
@@ -100,11 +100,14 @@ export function planWith(g,n,P){const N=g.nat[n],max=E.maxOrders(g,n),S=side(n),
   if(g.nuk?.[n]&&(g.nuk[n].b>0||g.nuk[n].st>=NUC.stages)&&!Object.keys(hit).length)rebase(g,n,own,go);
   // 1c. capitale in pericolo: le regioni vicine accorrono prima di attaccare altrove
   const cp=NAT[n].cap;if(P.help&&friendlyTerr(g,n,cp)){let gap=reach(g,n,cp)*P.help-stay(g,n,cp),no=0;if(gap>3)for(const i of own.filter(i=>i!==cp&&!R[i].sea).sort((a,b)=>pw(fr(b,'L'))-pw(fr(a,'L')))){if(gap<=0||no>=3||N.orders.length>=max-1)break;if(!E.dests(g,n,i,'L')[cp])continue;const u=take(fr(i,'L'),Math.ceil(gap/2.4)),pin=Math.max(0,foes(g,i,n,'L')-(mates(g,i,n,'L')-cnt(u)));if(cnt(u)>pin&&go(i,cp,u)){gap-=pw(u);no++}}}
+  // Caporetto: chi sta per essere travolto a est del Piave si sgancia verso il fiume e lascia una retroguardia
+  if(MAP.th==='cp'&&g.round<4&&(n==='PIT'||n==='PTE')){let no=0;for(const i of own.filter(i=>!R[i].sea&&isFront(g,n,i)&&reach(g,n,i)>stay(g,n,i)*1.7).sort((a,b)=>pw(fr(b,'L'))-pw(fr(a,'L')))){if(no>=3||N.orders.length>=max-2)break;
+    const d=E.dests(g,n,i,'L'),u=take(fr(i,'L'),8,1),b=Object.keys(d).filter(j=>d[j]==='ferrovia'&&friendlyTerr(g,n,j)&&(riva(j)||!isFront(g,n,j))).map(j=>[j,(riva(j)?6:0)+(R[j].cap?2:0)+threat(g,n,j)/3-matP(g,j,n,'L')*.6]).sort((x,y)=>y[1]-x[1])[0];if(b&&cnt(u)>1&&go(i,b[0],u))no++}}
   // 1d. un alleato ha chiesto aiuto (N.ask): la difesa si serve subito, l'attacco abbassa la prudenza sull'obiettivo indicato
   const want=N.ask,wa=i=>want?.k==='att'&&want.r===i;if(want?.k==='def'&&friendlyTerr(g,n,want.r)){let no=0;for(const i of own.filter(i=>i!==want.r&&!R[i].sea).sort((a,b)=>pw(fr(b,'L'))-pw(fr(a,'L')))){if(no>=2||N.orders.length>=max-1)break;if(!E.dests(g,n,i,'L')[want.r])continue;const u=take(fr(i,'L'),5,1),pin=Math.max(0,foes(g,i,n,'L')-(mates(g,i,n,'L')-cnt(u)));if(cnt(u)>pin&&go(i,want.r,u))no++}}
   // 2. attacchi terrestri coordinati con l'aviazione
   const air=own.filter(i=>cnt(units(g,i,n),'A')).map(i=>({i,d:E.airReach(i,(g.ev==='nebbia'?1:2)+CA.volo(g,n,i))}));
-  const tg=IDS.filter(i=>!R[i].sea&&(enemyT(g,n,i)||(friendlyTerr(g,n,i)&&foes(g,i,n,'L')&&E.allowed(g,n,i,'L')))).map(i=>{const src=R[i].adj.filter(j=>!R[j].sea&&g.reg[j].u[n]);let a=matP(g,i,n);const def=foeP(g,i,n)*(g.reg[i].own!==n?1:.9)+(R[i].isl?1:0);let l=0;for(const j of src)l+=pw(fr(j,'L'));let ar=0;for(const x of air)if(x.d[i]!=null)ar+=pw(fr(x.i,'A'));return{i,src,def,a,l,ar,r:wint(i)*(a+l*.85+Math.min(ar,l))/(def+1.5)}})
+  const tg=IDS.filter(i=>!R[i].sea&&(enemyT(g,n,i)||(friendlyTerr(g,n,i)&&foes(g,i,n,'L')&&E.allowed(g,n,i,'L')))).map(i=>{const src=R[i].adj.filter(j=>!R[j].sea&&g.reg[j].u[n]);let a=matP(g,i,n);const def=foeP(g,i,n)*(g.reg[i].own!==n?1:.9)+(R[i].isl?1:0)+peso(g,n,i);let l=0;for(const j of src)l+=pw(fr(j,'L'));let ar=0;for(const x of air)if(x.d[i]!=null)ar+=pw(fr(x.i,'A'));return{i,src,def,a,l,ar,r:wint(i)*(a+l*.85+Math.min(ar,l))/(def+1.5)}})
     .filter(t=>!hit[t.i]&&!cauto(g,n,t.i)&&!bound(g,n,t.i)&&t.l>0&&t.r>(E.embattled(g,t.i)?.56*P.atk:wa(t.i)?.7*P.atk:P.atk)).sort((x,y)=>wa(y.i)-wa(x.i)||worth(g,n,y.i)*Math.min(y.r,2.5)-worth(g,n,x.i)*Math.min(x.r,2.5));
   for(const t of tg){if(N.orders.length>=max-1)break;let need=t.def*P.need+4-t.a,sent=0,no=0;
     for(const j of t.src.sort((a,b)=>pw(fr(b,'L'))-pw(fr(a,'L')))){if(sent>=need||no>=4)break;const th=threat(g,n,j)-foeP(g,t.i,n,'L')*.8;const keep=R[j].cap?Math.min(4,Math.ceil(th/5)):th>4&&matP(g,j,n,'L')<th+6?1:0;const u=take(fr(j,'L'),Math.ceil((need-sent)/2.6),keep);const pin=Math.max(0,foes(g,j,n,'L')-(mates(g,j,n,'L')-cnt(u)));if(cnt(u)>pin&&go(j,t.i,u)){sent+=pw(u);no++}}

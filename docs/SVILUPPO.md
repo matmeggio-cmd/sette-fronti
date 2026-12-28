@@ -122,7 +122,7 @@ Misure storiche, precedenti alla difesa della capitale: i valori attuali sono in
 Le modalità «Capitali» e «6 round» del 1942 non sono state riequilibrate.
 
 ## Carte nazionali
-Regola facoltativa `crt` (`carte.js` e `carte2.js` le regole, `mazzo.js` e `mazzo2.js` i disegni), per tutte le 37 nazioni dei sette teatri: 223 carte. Ogni nazione ha un mazzo segreto di 6 carte (7 per l'URSS se c'è il Giappone): due in mano all'inizio, una pescata ogni due round. In pianificazione se ne gioca una coperta con gli ordini; alla fine tutte si scoprono in ordine di turno, su telefoni e TV, e valgono per quel round. Ogni carta si usa una volta.
+Regola facoltativa `crt` (`carte.js` e `carte2.js` le regole, `mazzo.js` e `mazzo2.js` i disegni), per tutte le 41 nazioni degli otto teatri: 247 carte. Ogni nazione ha un mazzo segreto di 6 carte (7 per l'URSS se c'è il Giappone): due in mano all'inizio, una pescata ogni due round. In pianificazione se ne gioca una coperta con gli ordini; alla fine tutte si scoprono in ordine di turno, su telefoni e TV, e valgono per quel round. Ogni carta si usa una volta.
 - Nello stesso teatro nessuna carta ha lo stesso testo di un'altra (`test/carte.test.mjs`). Resistenza: 3 fanterie in un territorio europeo liberato (`g.lib`), altrimenti sabotaggio. Lunga gittata: un sommergibile si sacrifica e affonda la nave migliore, corazzate escluse. Due spiagge, una notte: +2 dadi e un secondo sbarco senza difensori. Trattato di non aggressione: 4 fanterie se il Giappone attacca, altrimenti la carta torna in mano; decade se attacca prima l'URSS (`g.tra`). Vittorie dell'Asse prima e dopo la modifica, 240 partite per caso: Pacifico 50 e 48% con i dadi con i numeri, 45 e 50% con i dadi colorati.
 - Con le carte attive partigiani, discorso alla radio e inverno (o gli eventi equivalenti del teatro) escono dagli eventi comuni. Meteo, mercato e vantaggi nazionali restano.
 - Mano, mazzo e carta scelta li riceve solo chi comanda la nazione (`view.js`); l'ordine del mazzo non lascia mai chi ospita.
@@ -336,3 +336,15 @@ Primo scenario che racconta una battaglia invece di una guerra: 35 zone di terra
 - IA: `pregio` aumenta il valore dei territori che aprono o chiudono la sacca; `presidio` impedisce alla Germania di svuotare la città.
 - Con gli obiettivi vince l'Unione Sovietica se prende Kalač, Stalingrado e le Fabbriche entro il round 10, altrimenti l'Asse (`tempo:'AX'`).
 - Equilibrio IA contro IA, vittorie dell'Asse con 0, 2, 4 e tutte le regole: dadi con i numeri 50, 56, 55, 58% (città) e 40, 48, 52, 55% (obiettivi), su 200 partite per caso; dadi colorati 44, 49, 44, 54% e 48, 56, 41, 46%, su 100. La sacca si chiude in circa 9 partite su 10.
+
+## Caporetto e il Piave 1917: lo sfondamento e il fiume
+
+44 zone di terra e 2 mari, 4 comandanti, stesse unità della Grande Guerra senza carri, dirigibili e sommergibili. Le regole valgono solo qui (`th:'cp'`).
+
+- Sfondamento (`varco`): nel round 1 la Germania attacca Caporetto, Bainsizza e Gemona con 3 dadi in più.
+- Ritirata (`RITIRATA`): nei round 1, 2 e 3 Italia e Terza Armata hanno 2 ordini in più. Non serve un movimento speciale: i treni portano già ovunque in terra amica.
+- Linea del Piave (`RIVA`, `guado`): 3 dadi in meno a chi attacca passando il fiume, nei due sensi, finché il suo schieramento non ha un territorio confinante sulla stessa riva.
+- Rinforzi inglesi e francesi nei round 4 e 5 a Padova e a Vicenza.
+- IA: `peso` corregge la stima degli attacchi con fiume e sfondamento; nei primi 3 round gli italiani in pericolo si sganciano verso il Piave e lasciano una retroguardia.
+- Con gli obiettivi vincono gli Imperi centrali se prendono Treviso e Venezia entro il round 10, altrimenti l'Italia (`tempo:'AL'`).
+- Equilibrio IA contro IA, vittorie degli Imperi centrali su 200 partite per caso, con 0, 2, 4 e tutte le regole: dadi con i numeri 50, 57, 52, 50% (città) e 50, 55, 51, 50% (obiettivi); dadi colorati 53, 57, 55, 55% e 48, 51, 44, 45%. Udine cade di solito tra il round 2 e il 3, il Piave si raggiunge verso il 4.

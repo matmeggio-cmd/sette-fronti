@@ -26,6 +26,11 @@ for i in range(X0,X1+1):
     for j in range(Y0,Y1+1):
         a=np.asarray(Image.open(f'{DEM}/{i}_{j}.png').convert('RGB')).astype(np.float32);M[(j-Y0)*256:(j-Y0+1)*256,(i-X0)*256:(i-X0+1)*256]=a[...,0]*256+a[...,1]+a[...,2]/256-32768
 E=nd.map_coordinates(M,[(py-Y0)*256,(px-X0)*256],order=1,mode='nearest');print('quota',np.percentile(E,[0,5,50,95,100]).round())
+# mare: tutto cio' che sta dentro il contorno dato; li' le zone di terra non arrivano
+def dentroPoli(L):
+    from PIL import ImageDraw
+    m=Image.new('1',(W,H));ImageDraw.Draw(m).polygon([P(*p) for p in L],fill=1);return np.asarray(m)
+MARE=dentroPoli(C['mare']) if 'mare' in C else np.zeros((H,W),bool);E[MARE]=0
 # fiumi: da Natural Earth per nome, oppure a mano e portati sul fondovalle
 NE={}
 for f in('ne_10m_rivers_lake_centerlines','ne_10m_rivers_europe'):
@@ -86,13 +91,13 @@ for i,k in enumerate(nomi):
     for q in C['zone'][k]:
         x,y=P(*q[:2]);x,y=int(x),int(y);x=min(W-1,max(0,x));y=min(H-1,max(0,y));d=-(q[2] if len(q)>2 else 0)
         dist[y,x]=d;lab[y,x]=i;Q.append((d,y,x,i))
-heapq.heapify(Q);cl=cost.tolist()
+heapq.heapify(Q);cost[MARE]=1e9;cl=cost.tolist()
 while Q:
     d,y,x,i=heapq.heappop(Q)
     if d>dist[y,x]:continue
     for a,b,k in((1,0,1),(-1,0,1),(0,1,1),(0,-1,1),(1,1,1.414),(1,-1,1.414),(-1,1,1.414),(-1,-1,1.414)):
         v,u=y+a,x+b
-        if 0<=v<H and 0<=u<W:
+        if 0<=v<H and 0<=u<W and not MARE[v,u]:
             e=d+k*cl[v][u]
             if e<dist[v,u]-1e-9:dist[v,u]=e;lab[v,u]=i;heapq.heappush(Q,(e,v,u,i))
 # niente isolotti: ogni zona e' il suo pezzo piu' grande, il resto va ai vicini
@@ -154,6 +159,7 @@ Es=nd.gaussian_filter(E,C.get('sfuma',5));gy,gx=np.gradient(Es);d=np.tanh((gx*.7
 R=f'{QUI}/../../www';Image.fromarray(np.clip(v*128,0,255).astype(np.uint8)).save(f'{R}/img-{ID}.webp',quality=80)
 def corto(l):
     r=rdp([tuple(p) for p in l],.45);return [round(v,1) for p in r for v in p]
-TE={'pal':'M0 0','fiumi':[[a,b,corto(l)] for a,b,l in FI],'sbarco':[],'porti':[],**C['disegno']}
+PAL=''.join('M'+'L'.join('%.0f %.0f'%P(*p) for p in l)+'Z' for l in C.get('palude',[])) or 'M0 0'
+TE={'pal':PAL,'fiumi':[[a,b,corto(l)] for a,b,l in FI],'sbarco':[],'porti':[],**C['disegno']}
 open(f'{R}/js/mappe/{ID}-terra.js','w').write(f"// {C['nome']}: fiumi, boschi, ferrovie dell'epoca. Generato da tools/teatri/terreno.py: non modificare a mano\nexport default "+json.dumps(TE,ensure_ascii=False,separators=(',',':'))+';\n')
-ar=np.bincount(lab.ravel(),minlength=len(nomi));print({k:int(a) for k,a in zip(nomi,ar)})
+ar=np.bincount(lab[lab>=0],minlength=len(nomi));print({k:int(a) for k,a in zip(nomi,ar)})

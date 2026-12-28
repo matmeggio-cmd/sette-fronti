@@ -1,6 +1,6 @@
 // Disegno delle battaglie singole, viste da vicino: spiagge, paludi, boschi, città. Ciò che è fermo si disegna una volta sola nella base; dal vivo restano confini, nomi, pedine e un po’ di fumo.
-import {MAP,R,IDS,NAT,TH,onMap} from './data.js';import NO from './mappe/no-terra.js';import ST from './mappe/st-terra.js';import {T} from './i18n.js';import {agio,trama} from './agio.js';import {sacca} from './regole.js';
-export const M=0,TERRE={no:NO,st:ST},on=()=>!!TERRE[MAP.th];let TE=NO;
+import {MAP,R,IDS,NAT,TH,onMap} from './data.js';import NO from './mappe/no-terra.js';import ST from './mappe/st-terra.js';import CP from './mappe/cp-terra.js';import {T} from './i18n.js';import {agio,trama} from './agio.js';import {sacca} from './regole.js';
+export const M=0,TERRE={no:NO,st:ST,cp:CP},on=()=>!!TERRE[MAP.th];let TE=NO;
 export const nc=n=>NAT[n].c;
 // la costa inglese sta sul bordo: la mappa può scendere sotto la barra in alto
 export const alto=()=>on()?TE.alto||0:0;

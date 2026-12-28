@@ -1,0 +1,130 @@
+# Caporetto e il Piave 1917: scenario, regole, comandanti e carte
+Caporetto e il Piave 1917 ¦ Caporetto and the Piave 1917 ¦ Caporetto y el Piave 1917
+Caporetto e il Piave ¦ Caporetto and the Piave ¦ Caporetto y el Piave
+Il fronte cede in una notte. Alle spalle resta un solo fiume, e lì bisogna fermarsi. ¦ The front gives way in a single night. Only one river lies behind, and the line must hold there. ¦ El frente cede en una noche. Detrás solo queda un río, y allí hay que resistir.
+Imperi centrali: Treviso e Venezia insieme entro 10 round. Italia: Tolmino e Trieste, oppure resistere fino alla fine. ¦ Central Powers: Treviso and Venice together within 10 rounds. Italy: Tolmin and Trieste, or hold out to the end. ¦ Imperios Centrales: Treviso y Venecia a la vez en 10 rondas. Italia: Tolmin y Trieste, o resistir hasta el final.
+Sfondamento: nel round 1 le truppe tedesche lanciano 3 dadi in più quando attaccano Caporetto, Bainsizza o Gemona. ¦ Breakthrough: in round 1 German troops roll 3 more dice when attacking Caporetto, Bainsizza or Gemona. ¦ Ruptura: en la ronda 1 las tropas alemanas lanzan 3 dados más al atacar Caporetto, Bainsizza o Gemona.
+Sfondamento ¦ Breakthrough ¦ Ruptura
+: nel round 1 le truppe tedesche lanciano 3 dadi in più quando attaccano Caporetto, Bainsizza o Gemona. ¦ : in round 1 German troops roll 3 more dice when attacking Caporetto, Bainsizza or Gemona. ¦ : en la ronda 1 las tropas alemanas lanzan 3 dados más al atacar Caporetto, Bainsizza o Gemona.
+Ritirata: nei round 1, 2 e 3 Italia e Terza Armata possono dare 2 ordini in più, per ripiegare verso il Piave. ¦ Retreat: in rounds 1, 2 and 3 Italy and the Third Army can give 2 more orders, to fall back to the Piave. ¦ Retirada: en las rondas 1, 2 y 3 Italia y el Tercer Ejército pueden dar 2 órdenes más, para replegarse hacia el Piave.
+Ritirata ¦ Retreat ¦ Retirada
+: nei round 1, 2 e 3 Italia e Terza Armata possono dare 2 ordini in più, per ripiegare verso il Piave. ¦ : in rounds 1, 2 and 3 Italy and the Third Army can give 2 more orders, to fall back to the Piave. ¦ : en las rondas 1, 2 y 3 Italia y el Tercer Ejército pueden dar 2 órdenes más, para replegarse hacia el Piave.
+Linea del Piave: chi attacca passando il fiume lancia 3 dadi in meno. Vale per Monte Grappa, Montello, Treviso e Musile a ovest, per Vittorio, Conegliano, Motta e Portogruaro a est. Chi ha già un territorio confinante sulla stessa riva attacca normalmente. ¦ Piave line: whoever attacks across the river rolls 3 fewer dice. It applies to Monte Grappa, Montello, Treviso and Musile in the west, and to Vittorio, Conegliano, Motta and Portogruaro in the east. A side that already holds a bordering territory on the same bank attacks normally. ¦ Línea del Piave: quien ataca cruzando el río lanza 3 dados menos. Vale para Monte Grappa, Montello, Treviso y Musile al oeste, y para Vittorio, Conegliano, Motta y Portogruaro al este. Quien ya tiene un territorio vecino en la misma orilla ataca con normalidad.
+: chi attacca passando il fiume lancia 3 dadi in meno. Vale per Monte Grappa, Montello, Treviso e Musile a ovest, per Vittorio, Conegliano, Motta e Portogruaro a est. Chi ha già un territorio confinante sulla stessa riva attacca normalmente. ¦ : whoever attacks across the river rolls 3 fewer dice. It applies to Monte Grappa, Montello, Treviso and Musile in the west, and to Vittorio, Conegliano, Motta and Portogruaro in the east. A side that already holds a bordering territory on the same bank attacks normally. ¦ : quien ataca cruzando el río lanza 3 dados menos. Vale para Monte Grappa, Montello, Treviso y Musile al oeste, y para Vittorio, Conegliano, Motta y Portogruaro al este. Quien ya tiene un territorio vecino en la misma orilla ataca con normalidad.
+Rinforzi alleati: nei round 4 e 5 arrivano 2 fanterie e 1 artiglieria inglesi e francesi a Padova e altrettante a Vicenza. ¦ Allied reinforcements: in rounds 4 and 5, 2 British and French infantry and 1 artillery arrive at Padua, and as many at Vicenza. ¦ Refuerzos aliados: en las rondas 4 y 5 llegan 2 infanterías y 1 artillería inglesas y francesas a Padua, y otras tantas a Vicenza.
+Rinforzi alleati ¦ Allied reinforcements ¦ Refuerzos aliados
+: nei round 4 e 5 arrivano 2 fanterie e 1 artiglieria inglesi e francesi a Padova e altrettante a Vicenza. ¦ : in rounds 4 and 5, 2 British and French infantry and 1 artillery arrive at Padua, and as many at Vicenza. ¦ : en las rondas 4 y 5 llegan 2 infanterías y 1 artillería inglesas y francesas a Padua, y otras tantas a Vicenza.
+Rinforzi alleati: 2 fanterie e 1 artiglieria {0}. ¦ Allied reinforcements: 2 infantry and 1 artillery {0:a}. ¦ Refuerzos aliados: 2 infanterías y 1 artillería {0:a}.
+: chi attacca dall’altra riva lancia 3 dadi in meno. ¦ : whoever attacks from the other bank rolls 3 fewer dice. ¦ : quien ataca desde la otra orilla lanza 3 dados menos.
+attraversa il Piave ¦ crossing the Piave ¦ cruza el Piave
+Reparti d’assalto: +2 dadi quando attacca con almeno 3 artiglierie. ¦ Storm troops: +2 dice when attacking with at least 3 artillery. ¦ Tropas de asalto: +2 dados al atacar con al menos 3 artillerías.
+Reparti d’assalto ¦ Storm troops ¦ Tropas de asalto
+: +2 dadi quando attacca con almeno 3 artiglierie. ¦ : +2 dice when attacking with at least 3 artillery. ¦ : +2 dados al atacar con al menos 3 artillerías.
+Trincee del Carso: +2 dadi quando difende Trieste, Aidussina o Idria. ¦ Karst trenches: +2 dice when defending Trieste, Ajdovščina or Idrija. ¦ Trincheras del Carso: +2 dados al defender Trieste, Ajdovščina o Idrija.
+Trincee del Carso ¦ Karst trenches ¦ Trincheras del Carso
+: +2 dadi quando difende Trieste, Aidussina o Idria. ¦ : +2 dice when defending Trieste, Ajdovščina or Idrija. ¦ : +2 dados al defender Trieste, Ajdovščina o Idrija.
+Cannoni sulle cime: +2 dadi quando difende Monte Grappa o Montello. ¦ Guns on the peaks: +2 dice when defending Monte Grappa or Montello. ¦ Cañones en las cumbres: +2 dados al defender Monte Grappa o Montello.
+Cannoni sulle cime ¦ Guns on the peaks ¦ Cañones en las cumbres
+: +2 dadi quando difende Monte Grappa o Montello. ¦ : +2 dice when defending Monte Grappa or Montello. ¦ : +2 dados al defender Monte Grappa o Montello.
+Marinai dell’Arsenale: nei round pari, 1 fanteria gratuita a Venezia. ¦ Sailors of the Arsenal: in even rounds, 1 free infantry in Venice. ¦ Marineros del Arsenal: en las rondas pares, 1 infantería gratuita en Venecia.
+Marinai dell’Arsenale ¦ Sailors of the Arsenal ¦ Marineros del Arsenal
+: nei round pari, 1 fanteria gratuita a Venezia. ¦ : in even rounds, 1 free infantry in Venice. ¦ : en las rondas pares, 1 infantería gratuita en Venecia.
+reparti d’assalto ¦ storm troops ¦ tropas de asalto
+trincee del Carso ¦ Karst trenches ¦ trincheras del Carso
+cannoni sulle cime ¦ guns on the peaks ¦ cañones en las cumbres
+marinai dell’Arsenale ¦ sailors of the Arsenal ¦ marineros del Arsenal
+Nebbia nelle valli ¦ Fog in the valleys ¦ Niebla en los valles
+Treni dalle retrovie ¦ Trains from the rear ¦ Trenes de la retaguardia
+Strade intasate ¦ Clogged roads ¦ Carreteras atascadas
+Le ferrovie di un territorio degli Imperi centrali sono fuori uso per questo round. ¦ The railways of one Central Powers territory are out of use this round. ¦ Los ferrocarriles de un territorio de los Imperios Centrales quedan fuera de servicio esta ronda.
+Lettere dal fronte ¦ Letters from the front ¦ Cartas del frente
+Otto von Below ¦ Otto von Below ¦ Otto von Below
+Guidava la Quattordicesima Armata, tedesca e austriaca, che il 24 ottobre 1917 sfondò a Caporetto. In meno di tre settimane arrivò al Piave. ¦ Led the Fourteenth Army, German and Austrian, which broke through at Caporetto on 24 October 1917. It reached the Piave in less than three weeks. ¦ Dirigía el Decimocuarto Ejército, alemán y austriaco, que el 24 de octubre de 1917 rompió el frente en Caporetto. En menos de tres semanas llegó al Piave.
+Fuoco e infiltrazione ¦ Fire and infiltration ¦ Fuego e infiltración
+Colpisce un punto solo, poi corre avanti. ¦ Strikes a single point, then races ahead. ¦ Golpea en un solo punto y luego corre hacia delante.
+Non serve rompere tutto il fronte. Basta una valle. ¦ No need to break the whole front. One valley is enough. ¦ No hace falta romper todo el frente. Basta un valle.
+Avanti per il fondovalle, senza fermarsi. ¦ Onward along the valley floor, without stopping. ¦ Adelante por el fondo del valle, sin parar.
+Le cime cadranno da sole. ¦ The peaks will fall by themselves. ¦ Las cumbres caerán solas.
+La nebbia ha aiutato loro, stavolta. ¦ The fog helped them this time. ¦ Esta vez la niebla los ayudó a ellos.
+I cannoni non ci stanno dietro. ¦ The guns can’t keep up with us. ¦ Los cañones no nos siguen el paso.
+Diciassette giorni di marcia. Ne è valsa la pena. ¦ Seventeen days of marching. It was worth it. ¦ Diecisiete días de marcha. Ha valido la pena.
+Avevamo il passo, ci mancavano i ponti. ¦ We had the pace, we lacked the bridges. ¦ Teníamos el ritmo, nos faltaban los puentes.
+Cambio fronte spesso. Le promesse le leggo tutte. ¦ I change fronts often. I read every promise. ¦ Cambio de frente a menudo. Las promesas las leo todas.
+Svetozar Boroević ¦ Svetozar Boroević ¦ Svetozar Boroević
+Tenne la linea dell’Isonzo per undici battaglie. Nato in Croazia da famiglia serba, fu uno dei migliori generali di difesa dell’Impero. ¦ Held the Isonzo line for eleven battles. Born in Croatia to a Serb family, he was one of the Empire’s best defensive generals. ¦ Mantuvo la línea del Isonzo durante once batallas. Nacido en Croacia en una familia serbia, fue uno de los mejores generales de defensa del Imperio.
+Il leone dell’Isonzo ¦ The Lion of the Isonzo ¦ El león del Isonzo
+Difende ogni sasso e avanza con prudenza. ¦ Defends every stone and advances with care. ¦ Defiende cada piedra y avanza con prudencia.
+Undici volte ci hanno provato. Adesso tocca a noi. ¦ Eleven times they tried. Now it’s our turn. ¦ Once veces lo han intentado. Ahora nos toca a nosotros.
+Il Carso è di nuovo nostro. ¦ The Karst is ours again. ¦ El Carso vuelve a ser nuestro.
+Una riva alla volta. ¦ One bank at a time. ¦ Una orilla cada vez.
+Il fiume è in piena, e noi siamo senza ponti. ¦ The river is in flood, and we have no bridges. ¦ El río viene crecido, y no tenemos puentes.
+Ho visto difese peggiori. Le comandavo io. ¦ I have seen worse defences. I was in command of them. ¦ He visto defensas peores. Las mandaba yo.
+La linea non era fatta per restare ferma. ¦ The line was not made to stand still. ¦ La línea no estaba hecha para quedarse quieta.
+Ho tenuto le pietre. Non è bastato. ¦ I held the stones. It was not enough. ¦ Defendí las piedras. No bastó.
+Al mio posto avrei scritto più in piccolo. ¦ In your place I would have used smaller print. ¦ En su lugar, yo habría usado letra más pequeña.
+Prese il comando l’8 novembre 1917, con l’esercito in ritirata. Fermò il nemico sul Piave e sul Grappa, e curò il vitto e il riposo dei soldati. ¦ Took command on 8 November 1917, with the army in retreat. Stopped the enemy on the Piave and Monte Grappa, and looked after the soldiers’ food and rest. ¦ Tomó el mando el 8 de noviembre de 1917, con el ejército en retirada. Detuvo al enemigo en el Piave y en el Grappa, y cuidó la comida y el descanso de los soldados.
+Rancio e cannoni ¦ Rations and guns ¦ Rancho y cañones
+Raccoglie le forze, poi non arretra più. ¦ Gathers strength, then gives no more ground. ¦ Reúne fuerzas y luego ya no retrocede.
+L’arma è spezzata. La rimetteremo insieme. ¦ The weapon is broken. We will put it back together. ¦ El arma está rota. La recompondremos.
+Un passo avanti, con le scarpe nuove. ¦ One step forward, in new boots. ¦ Un paso adelante, con botas nuevas.
+I soldati hanno mangiato. Si vede. ¦ The soldiers have eaten. It shows. ¦ Los soldados han comido. Se nota.
+Indietro in ordine, fino al fiume. ¦ Back in good order, to the river. ¦ Atrás en orden, hasta el río.
+Contate gli uomini, poi i cannoni. ¦ Count the men, then the guns. ¦ Contad a los hombres, luego los cañones.
+Il fiume ha tenuto. Hanno tenuto loro. ¦ The river held. They held. ¦ El río ha resistido. Ellos han resistido.
+Ci serviva una settimana in più. ¦ We needed one more week. ¦ Nos hacía falta una semana más.
+Ne prendo nota, a matita rossa. ¦ I am making a note of it, in red pencil. ¦ Tomo nota, con lápiz rojo.
+Emanuele Filiberto d’Aosta ¦ Emanuele Filiberto of Aosta ¦ Manuel Filiberto de Aosta
+Tenente generale ¦ Lieutenant general ¦ Teniente general
+Cugino del re, comandava la Terza Armata sul Carso. La riportò in ordine fino al Piave e difese l’ultimo tratto del fiume, fino al mare. ¦ A cousin of the king, he commanded the Third Army on the Karst. He brought it back to the Piave in good order and defended the last stretch of the river, down to the sea. ¦ Primo del rey, mandaba el Tercer Ejército en el Carso. Lo llevó en orden hasta el Piave y defendió el último tramo del río, hasta el mar.
+L’armata invitta ¦ The undefeated army ¦ El ejército invicto
+Si ritira in ordine e difende il basso Piave. ¦ Retreats in good order and defends the lower Piave. ¦ Se retira en orden y defiende el bajo Piave.
+La Terza Armata si sposta. Non scappa. ¦ The Third Army is moving. It is not running. ¦ El Tercer Ejército se mueve. No huye.
+Riportate su le bandiere. ¦ Raise the flags again. ¦ Volved a izar las banderas.
+La strada per il Carso si riapre. ¦ The road to the Karst is opening again. ¦ El camino al Carso se abre de nuevo.
+Passato l’ultimo carro, fate saltare il ponte. ¦ Once the last cart is across, blow the bridge. ¦ Cuando pase el último carro, volad el puente.
+Dormiremo sull’argine. ¦ We will sleep on the embankment. ¦ Dormiremos en el dique.
+Dal mare al Montello, non è passato nessuno. ¦ From the sea to the Montello, nobody got through. ¦ Del mar al Montello, no ha pasado nadie.
+Abbiamo difeso ogni argine. Poi sono finiti gli argini. ¦ We defended every embankment. Then we ran out of embankments. ¦ Defendimos cada dique. Luego se acabaron los diques.
+Una parola data si tiene, anche in ritirata. ¦ A promise is kept, even in retreat. ¦ La palabra dada se cumple, incluso en retirada.
+Il Friuli: Udine e Cividale ¦ Friuli: Udine and Cividale ¦ El Friul: Udine y Cividale
+La strada del Piave: Pordenone e Vittorio ¦ The road to the Piave: Pordenone and Vittorio ¦ El camino del Piave: Pordenone y Vittorio
+Di nuovo sull’Isonzo: Gorizia e Monfalcone ¦ Back on the Isonzo: Gorizia and Monfalcone ¦ De nuevo en el Isonzo: Gorizia y Monfalcone
+Un piede oltre il fiume: Montello, Treviso o Musile ¦ A foothold across the river: Montello, Treviso or Musile ¦ Un pie al otro lado del río: Montello, Treviso o Musile
+Le cime tengono: Monte Grappa e Montello ¦ The heights hold: Monte Grappa and Montello ¦ Las cumbres resisten: Monte Grappa y Montello
+Udine è libera ¦ Udine is free ¦ Udine es libre
+La laguna è salva: Venezia e Treviso ¦ The lagoon is safe: Venice and Treviso ¦ La laguna está a salvo: Venecia y Treviso
+Gas nella conca ¦ Gas in the basin ¦ Gas en la cuenca
+Per il fondovalle ¦ Along the valley floor ¦ Por el fondo del valle
+Di cresta in cresta ¦ From ridge to ridge ¦ De cresta en cresta
++4 dadi quando attacchi Caporetto, Cividale, Gemona o Monte Grappa. ¦ +4 dice when you attack Caporetto, Cividale, Gemona or Monte Grappa. ¦ +4 dados cuando atacas Caporetto, Cividale, Gemona o Monte Grappa.
+Mille bocche da fuoco ¦ A thousand guns ¦ Mil bocas de fuego
+Zaini leggeri ¦ Light packs ¦ Mochilas ligeras
+I magazzini abbandonati ¦ The abandoned depots ¦ Los almacenes abandonados
+Doline e caverne ¦ Sinkholes and caves ¦ Dolinas y cavernas
++4 dadi quando difendi Trieste, Aidussina o Idria. ¦ +4 dice when you defend Trieste, Ajdovščina or Idrija. ¦ +4 dados cuando defiendes Trieste, Ajdovščina o Idrija.
+Ponte di barche ¦ Bridge of boats ¦ Puente de barcas
++4 dadi quando attacchi Montello, Treviso o Musile. ¦ +4 dice when you attack Montello, Treviso or Musile. ¦ +4 dados cuando atacas Montello, Treviso o Musile.
+Obici in quota ¦ Howitzers on the heights ¦ Obuses en las alturas
+Tradotte da Trieste ¦ Troop trains from Trieste ¦ Trenes de tropas desde Trieste
+Fino a 3 fanterie passano subito da Trieste a un altro tuo territorio. ¦ Up to 3 infantry move at once from Trieste to another of your territories. ¦ Hasta 3 infanterías pasan de inmediato de Trieste a otro de tus territorios.
+Due imperi, un attacco ¦ Two empires, one attack ¦ Dos imperios, un ataque
+Riserve da Lubiana ¦ Reserves from Ljubljana ¦ Reservas de Liubliana
+Diciottenni al fronte ¦ Eighteen-year-olds at the front ¦ Dieciocho años, al frente
+3 fanterie arrivano subito a Padova, a Vicenza o a Treviso. ¦ 3 infantry arrive at once in Padua, Vicenza or Treviso. ¦ 3 infanterías llegan de inmediato a Padua, Vicenza o Treviso.
+Alpini sul Grappa ¦ Alpine troops on the Grappa ¦ Alpinos en el Grappa
++4 dadi quando difendi Monte Grappa, Asiago o Feltre. ¦ +4 dice when you defend Monte Grappa, Asiago or Feltre. ¦ +4 dados cuando defiendes Monte Grappa, Asiago o Feltre.
+I ponti saltano ¦ The bridges go up ¦ Los puentes vuelan
+Fiamme nere ¦ Black flames ¦ Llamas negras
+Posta da casa ¦ Mail from home ¦ Correo de casa
+Cannoni salvati ¦ Rescued guns ¦ Cañones salvados
+Retroguardia ¦ Rearguard ¦ Retaguardia
+La carica dei lancieri ¦ Charge of the lancers ¦ La carga de los lanceros
+Marinai nel canneto ¦ Sailors in the reeds ¦ Marineros en el cañaveral
++4 dadi quando difendi Venezia, Musile o Treviso. ¦ +4 dice when you defend Venice, Musile or Treviso. ¦ +4 dados cuando defiendes Venecia, Musile o Treviso.
+Cannoni sui pontoni ¦ Guns on pontoons ¦ Cañones sobre pontones
+Una colonna nella pioggia ¦ A column in the rain ¦ Una columna bajo la lluvia
+Fino a 3 fanterie passano subito da Gorizia a un altro tuo territorio. ¦ Up to 3 infantry move at once from Gorizia to another of your territories. ¦ Hasta 3 infanterías pasan de inmediato de Gorizia a otro de tus territorios.
+Fianco a fianco sull’argine ¦ Side by side on the embankment ¦ Codo con codo en el dique
+L’ultimo fiume ¦ The last river ¦ El último río
+Vinci a Caporetto e sul Piave ¦ Win at Caporetto and on the Piave ¦ Gana en Caporetto y en el Piave
++4 dadi quando attacchi Conegliano, Motta, Portogruaro o Latisana. ¦ +4 dice when you attack Conegliano, Motta, Portogruaro or Latisana. ¦ +4 dados cuando atacas Conegliano, Motta, Portogruaro o Latisana.
