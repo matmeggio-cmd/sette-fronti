@@ -283,6 +283,7 @@ Quartieri generali, truppe scelte (un solo tipo con limiti per nazione, senza no
 Le navi di partenza sono in `INIZIO`, più quelle che servono a chi inizia già in mare; `salpa` le mette in campo e le aggiunge anche ai salvataggi vecchi (`g.nv`).
 Le navi vuote entro 2 mari raggiungono da sole chi si imbarca, senza un ordine. Una nave carica si muove insieme alle truppe. Dopo lo sbarco la nave resta in mare.
 L'IA riduce i carichi ai posti disponibili, richiama le navi lontane e in produzione ne compra al massimo 2 a round, quante ne mancano nel piano rifatto in quel momento.
+Equilibrio rimisurato dopo questa regola, IA contro IA, 120-240 partite per caso con regole e carte attive: 1943 dadi colorati 51% all'Asse, Pacifico 53-55%, 1946 48% (dadi colorati), 1914 a sei facce 45%, Corea 52-55%. Il 1942 a sei facce con le carte resta sfavorevole all'Asse (31%, era 33%). `RITOCCHI` corregge le navi di partenza secondo i dadi; i punti di partenza della serata breve sono stati ritarati.
 
 ### Puntata iniziale ed equilibrio
 Rinforzi di partenza scelti per scenario, dadi e regole attive, mostrati nel menu. Definiti in `bid` dentro `modes.js`. Nel 1939 la produzione avanzata dell'Asse è ridotta.
