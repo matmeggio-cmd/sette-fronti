@@ -30,6 +30,8 @@ export function applica(g,n,S,o){const a=o.from,b=o.to,fS=R[a].sea,tS=R[b].sea;
 // stato previsto dopo gli ordini già dati
 export function previsto(g,n,ord=g.nat[n].orders){const S=stiva(g,n);for(const o of ord)applica(g,n,S,o);return S}
 export const errore=(g,n,o)=>applica(g,n,previsto(g,n),o);
+// destinazioni da proporre a chi gioca: solo quelle per cui ci sono navi abbastanza
+export function mete(g,n,from,k,u){const h=E.dests(g,n,from,k,u);if(k==='L'||k==='T')for(const i in h)if((R[i].sea||R[from].sea)&&errore(g,n,{from,to:i,u,k}))delete h[i];return h}
 // quante di queste unità si possono davvero imbarcare in z
 export function stanno(g,n,z,u,S=previsto(g,n)){return entra(u,S[z]?.u||{},posto(g,n,S,z))}
 // al momento di muovere: chiama le navi e carica chi ci sta. Il resto resta a terra

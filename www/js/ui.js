@@ -343,7 +343,7 @@ function planning(n){return new Promise(done=>{const N=g.nat[n],S=NAT[n].s;let s
   const region=i=>{sel=i;mode='reg';map.sel=i;map.hl={};const f=free(i),cs=[...new Set(Object.keys(f).map(t=>U[t].k))];if(!cs.length){map.draw();show(regInfo(i)+'<div class="bar"><button data-a="home">Torna agli ordini</button></div>');return}
     if(!cs.includes(k))k=cs[0];pick=Object.fromEntries(Object.entries(f).filter(([t])=>U[t].k===k).map(([t,c])=>[t,0]));let l=8;for(const t in pick){pick[t]=Math.min(l,f[t]);l-=pick[t]}regDraw()};
   // dove possono andare le unità scelte: i mari senza abbastanza trasporti non si accendono
-  const mete=()=>{const h=E.dests(g,n,sel,k,pick);if(k==='L'||k==='T')for(const i in h)if((R[i].sea||R[sel].sea)&&V.errore(g,n,{from:sel,to:i,u:pick,k}))delete h[i];return h};
+  const mete=()=>V.mete(g,n,sel,k,pick);
   const navi=()=>{if(k==='T')return R[sel].sea?`<p class="mut">Navi vuote qui: ${V.vuote(g,n,sel)}. Quelle con truppe a bordo si spostano insieme alle truppe.</p>`:'';if(k!=='L'||!E.cnt(pick)||!V.marina(g,n))return'';const q=V.navi(pick),S_=V.previsto(g,n),sv=V.navi;
     if(R[sel].sea)return`<p class="mut">Queste truppe occupano ${q===1?'1 trasporto':q+' trasporti'}.</p>`;const L=R[sel].adj.filter(z=>R[z].sea&&inPlay(g,z)&&E.allowed(g,n,z,'L'));if(!L.length)return'';
     return`<p class="nvi">${svg('tra')}<span><b>Per imbarcarle ${q===1?'serve 1 trasporto':`servono ${q} trasporti`}</b><br><span>Navi libere</span>. ${L.map(z=>`<span>${R[z].n}</span>: <b>${Math.max(0,V.posto(g,n,S_,z)-sv(S_[z]?.u))}</b>`).join(', ')}<br><span class="mut">Ogni nave porta 2 fanterie, oppure 1 fanteria e 1 mezzo pesante. Contano anche le navi vuote entro 2 mari. Se non bastano, comprane altre in produzione.</span></span></p>`};
