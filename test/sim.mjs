@@ -3,9 +3,9 @@ import * as E from '../www/js/engine.js';import * as A from '../www/js/ai.js';im
 export function check(g){for(const i of IDS)for(const n in g.reg[i].u)for(const t in g.reg[i].u[n]){const c=g.reg[i].u[n][t];if(!(c>0&&Number.isInteger(c)))throw Error(`conteggio ${i} ${n} ${t} ${c}`);if(U[t].k==='N'&&!R[i].sea)throw Error('nave a terra '+i);if(t==='cf')throw Error('cf residuo')}
   for(const n of ORDER)for(const r of[...RES,'stress','medals','zone'])if(!(g.nat[n][r]>=0))throw Error(`${n} ${r}=${g.nat[n][r]}`)}
 const tot=g=>{let s=0;for(const i of IDS)for(const n in g.reg[i].u)s+=E.cnt(g.reg[i].u[n]);return s};
-export function playRound(g,st={}){E.phaseEconomy(g);A.pactPolicy(g);for(const n of ORDER)if(g.nat[n].alive)A.plan(g,n);E.turnOrder(g);const t0=tot(g);
+export function playRound(g,st={}){E.phaseEconomy(g);A.pactPolicy(g);for(const n of ORDER)if(g.nat[n].alive)A.plan(g,n);E.turnOrder(g);const t0=tot(g)+(g.sp?.sal||0);
   for(const n of g.order)for(const o of g.nat[n].orders){const r=E.execOrder(g,n,o);st[r.ok?'ok':'ko']=(st[r.ok?'ok':'ko']||0)+1}
-  if(tot(g)!==t0)throw Error('unità perse in movimento');check(g);E.launchCarriers(g);
+  if(tot(g)+(g.sp?.sal||0)!==t0)throw Error('unità perse in movimento');check(g);E.launchCarriers(g);
   for(let k=0;k<200;k++){const h=E.hotspots(g);if(!h.length)break;const b=E.createBattle(g,h[0].reg);st[b.type]=(st[b.type]||0)+1;for(const e of E.runBattle(g,b)){if(e.type==='ask'&&A.retreat(g,b))b.stop=true;if(e.type==='roll'&&!e.d6&&e.roll.length>10)throw Error('lancio >10')}if(b.captured)st.cap=(st.cap||0)+1;check(g)}
   for(const L of E.landings(g))E.land(g,L,L.opt[0]);if(E.landings(g).length)throw Error('aerei non atterrati');E.deploy(g);check(g);
   E.moraleCas(g);for(const n of g.order)A.medals(g,n);for(const n of g.order)if(g.nat[n].alive)E.evalStress(g,n);for(const n of g.order)E.relieve(g,n);E.penalties(g);check(g);

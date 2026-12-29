@@ -32,7 +32,7 @@ export const T=Object.fromEntries([
   G('qcat','Catania','IGE',4,{vc:'Catania',r:[1,1,1]}),
   G('qpat','Paternò','IGE',1),
   G('qetn','Etna','IGE',1),
-  G('qadr','Adrano','IGE',2),
+  G('qadn','Adrano','IGE',2),
   G('qtro','Troina','IGE',2,{vc:'Troina'}),
   G('qnic','Nicosia','IIT',1),
   G('qcef','Cefalù','IIT',1),

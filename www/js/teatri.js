@@ -49,7 +49,7 @@ export const NAZ={
   SVA:{n:'Fronte del Don',a:'il',c:'#a8443b',th:8,cap:'jfro',el:'GER',ag:'sovietica',no:'bb cv cr dd mar ss htk',asciutta:1,mx:{inf:6,art:3,arm:3,ftr:.8,mec:.8,tac:.5}},
   SST:{n:'Fronte di Stalingrado',a:'il',c:'#cf7f52',th:8,cap:'jsre',el:'GER',ag:'sovietica',no:'bb cv cr dd mar ss htk',asciutta:1,mx:{inf:6,art:3,arm:2,ftr:.8,mec:1}}};
 // articoli dei territori nuovi: gli altri mari li riconosce la regola generale; chi manca non vuole articolo (Hanoi, Saigon…)
-export const ARTI={la:'wgeo dvas lgia tchm kjeo gren gbay gals gpru gsle gboe ggal gist gtra gsir gmes gpic gbre gsco gbie gfin gser gsar glib gdan gsve gsvi gspa grou gbul ggre fgro fgbr ffra fbdr fddr fpol fcec frob fjug fgre fspa fnor fsve ffin ftur fsib fyak fkam fman fmon fnko fsko fsia fbir flib','l’':'wasc wpeb wwed lbol tsud gbud gana garm galg girl gegi gola fala farc fisl faus fita fucr fkaz find fira fara fegi',il:'dcad vbac vtay vmek cstu gtir gcau gdon fcau kkyu kjil gbel gven fcan fcao fcau fsic fgia fvnn fpak fmeo fmag',gli:'vkon fwas fsou fcal fura',i:'ccon jsar',le:'fmid ffil jfab',lo:'fxin'};
+export const ARTI={la:'wgeo dvas lgia tchm kjeo gren gbay gals gpru gsle gboe ggal gist gtra gsir gmes gpic gbre gsco gbie gfin gser gsar glib gdan gsve gsvi gspa grou gbul ggre fgro fgbr ffra fbdr fddr fpol fcec frob fjug fgre fspa fnor fsve ffin ftur fsib fyak fkam fman fmon fnko fsko fsia fbir flib','l’':'qetn wasc wpeb wwed lbol tsud gbud gana garm galg girl gegi gola fala farc fisl faus fita fucr fkaz find fira fara fegi',il:'qpri dcad vbac vtay vmek cstu gtir gcau gdon fcau kkyu kjil gbel gven fcan fcao fcau fsic fgia fvnn fpak fmeo fmag',gli:'vkon fwas fsou fcal fura',i:'ccon jsar',le:'fmid ffil jfab',lo:'fxin'};
 export const NEL='wasc wpeb wwed gtir gcau gdon fcau vtay vmek vbac cstu lbol tsud lgia farc'.split(' '); // «nel Delta del Mekong», non «in Delta»
 // come si chiamano le unità in ogni teatro: [nome, singolare, plurale, suggerimento, figura]
 export const VESTI={ww:{},no:{},st:{},al:{},si:{},
@@ -85,7 +85,7 @@ export const TEATRI={
     ev:{inverno:null,tempesta:null,nebbia:W('Nebbia nelle valli','Gli aerei possono muoversi di una sola regione.'),oro:W('Treni dalle retrovie','Ogni nazione riceve 2 petrolio.'),partigiani:W('Strade intasate','Le ferrovie di un territorio degli Imperi centrali sono fuori uso per questo round.'),fervore:W('Lettere dal fronte','La nazione più provata riceve 2 medaglie.'),sciopero:W('Tessera del pane','Ogni nazione perde 1 provvista.')},
     tech:{jet:W('Mitragliatrice sincronizzata','+1 dado ai biplani'),sub:null,hvb:null,pan:null,raz:W('Fuoco di sbarramento','+1 dado all’artiglieria'),ind:W('Economia di guerra','1 unità in più per ogni fabbrica'),syn:W('Carbone razionato','+2 petrolio a round')}},
   si:{n:'Sicilia',ord:['IGE','IIT','IUS','IUK'],via:['nuc','alc','pat'],on:['units'],no:[],inv:null,res:'AX',col:['#2f6a78','#1b3f49'],terra:'#a99a63',
-    ev:{inverno:null,partigiani:null},tech:{sub:null}},
+    ev:{inverno:null,nebbia:W('Vento di scirocco','Gli aerei possono muoversi di una sola regione.'),oro:W('Convogli in porto','Ogni nazione riceve 2 petrolio.'),partigiani:null},tech:{sub:null}},
   al:{n:'El Alamein',ord:['HGE','HIT','HUK','HAN'],via:['nuc','alc','pat'],on:['units'],no:['ss'],inv:null,res:'AX',col:['#3a6468','#223f44'],terra:'#a58f62',
     ev:{inverno:null,tempesta:null,nebbia:W('Tempesta di sabbia','Gli aerei possono muoversi di una sola regione.'),oro:W('Cisterne arrivate','Ogni nazione riceve 2 petrolio.'),partigiani:null},
     tech:{sub:null}},
@@ -127,7 +127,7 @@ export const DOTI={
   PAU:[v('Trincee del Carso: +2 dadi quando difende Trieste, Aidussina o Idria.','def',{r:['dtri','dais','didr'],d:2})],
   PIT:[v('Cannoni sulle cime: +2 dadi quando difende Monte Grappa o Montello.','def',{r:['dgra','dmtb'],d:2})],
   PTE:[v('Marinai dell’Arsenale: nei round pari, 1 fanteria gratuita a Venezia.','inf',{r:'dven',m:1})],
-  IGE:[v('Goliath','def',{d:0})],IIT:[v('Costa','def',{d:0})],IUS:[v('x','atk',{d:0})],IUK:[v('y','atk',{d:0})],
+  IGE:[v('Linea dell’Etna: +2 dadi quando difende Catania, Adrano, Troina o Randazzo.','def',{r:['qcat','qadn','qtro','qran'],d:2})],IIT:[v('Batterie sul mare: +2 dadi quando difende Gela, Licata, Siracusa o Augusta.','def',{r:['qgel','qlic','qsir','qaug'],d:2})],IUS:[v('Sbarco provato: +2 dadi quando attacca sbarcando dal mare.','lan',{d:2})],IUK:[v('Carri in colonna: +2 dadi quando attacca con almeno 2 corazzati.','atk',{u:'arm',m:2,d:2})],
   HGE:[v('Cannoni da 88: +2 dadi quando difende con almeno 2 artiglierie.','def',{u:'art',m:2,d:2})],HIT:[v('Folgore: +2 dadi quando difende Bab el-Qattara, Jebel Kalakh o El Taqa.','def',{r:['okal','oqtr','otaq'],d:2})],HUK:[v('Cannoni in fila: +2 dadi quando attacca con almeno 3 artiglierie.','atk',{u:'art',m:3,d:2})],HAN:[v('Convogli da Suez: nei round pari, 1 fanteria gratuita ad Amiriya.','inf',{r:'oami',m:1})],
   SGE:[v('Casa per casa: +2 dadi quando difende Stalingrado o le Fabbriche.','def',{r:['jcen','jfab'],d:2})],
   SRO:[v('Trincee sul Don: +2 dadi quando difende Bokovskaja, Černyševskaja o Perelazovskij.','def',{r:['jbok','jcer','jper'],d:2})],

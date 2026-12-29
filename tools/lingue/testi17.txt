@@ -1,0 +1,141 @@
+# Sicilia 1943: scenario, regole, comandanti e carte
+Sicilia ¦ Sicily ¦ Sicilia
+Sicilia 1943 ¦ Sicily 1943 ¦ Sicilia 1943
+Sbarca a sud, poi corri verso Messina prima che il nemico passi lo stretto. ¦ Land in the south, then race for Messina before the enemy crosses the strait. ¦ Desembarca en el sur y corre hacia Mesina antes de que el enemigo cruce el estrecho.
+Alleati: Messina entro 10 round. Asse: tenerla fino alla fine. ¦ Allies: Messina within 10 rounds. Axis: hold it to the end. ¦ Aliados: Mesina en 10 rondas. Eje: conservarla hasta el final.
+{0}: vince se ha almeno {1} delle {2} città chiave dopo {3} round. {4}: vince se glielo impedisce, o se prima conquista tutte le città chiave. ¦ {0}: wins by holding at least {1} of the {2} key cities after {3} rounds. {4}: wins by preventing it, or by taking every key city before then. ¦ {0}: gana si tiene al menos {1} de las {2} ciudades clave después de {3} rondas. {4}: gana si lo impide o si antes conquista todas las ciudades clave.
+Corsa a Messina: il primo tra Stati Uniti e Inghilterra che conquista Milazzo o Taormina riceve subito 2 corazzati. Il primo che conquista Messina riceve 4 risorse di ogni tipo e 3 medaglie. ¦ Race to Messina: the first of the United States and England to take Milazzo or Taormina receives 2 tanks at once. The first to take Messina receives 4 resources of each kind and 3 medals. ¦ Carrera a Mesina: la primera nación entre Estados Unidos e Inglaterra que conquiste Milazzo o Taormina recibe enseguida 2 blindados. La primera que conquiste Mesina recibe 4 recursos de cada tipo y 3 medallas.
+Corsa a Messina ¦ Race to Messina ¦ Carrera a Mesina
+: il primo tra Stati Uniti e Inghilterra che conquista Milazzo o Taormina riceve subito 2 corazzati. Il primo che conquista Messina riceve 4 risorse di ogni tipo e 3 medaglie. ¦ : the first of the United States and England to take Milazzo or Taormina receives 2 tanks at once. The first to take Messina receives 4 resources of each kind and 3 medals. ¦ : la primera nación entre Estados Unidos e Inglaterra que conquiste Milazzo o Taormina recibe enseguida 2 blindados. La primera que conquiste Mesina recibe 4 recursos de cada tipo y 3 medallas.
+Lo stretto: dal round 5 ogni nazione dell’Asse può traghettare da Messina a Villa San Giovanni fino a 3 unità di terra a round. Sono in salvo ed escono dalla battaglia. Ogni 6 unità salvate la battaglia finisce un round prima, al massimo 2. I traghetti si fermano se nello Stretto di Messina ci sono navi alleate e nessuna dell’Asse. ¦ The strait: from round 5 each Axis nation can ferry up to 3 land units a round from Messina to Villa San Giovanni. They are safe and leave the battle. For every 6 units saved the battle ends one round earlier, 2 at most. The ferries stop if there are Allied ships and no Axis ships in the Strait of Messina. ¦ El estrecho: desde la ronda 5 cada nación del Eje puede llevar en transbordador de Mesina a Villa San Giovanni hasta 3 unidades de tierra por ronda. Quedan a salvo y salen de la batalla. Por cada 6 unidades salvadas la batalla termina una ronda antes, 2 como máximo. Los transbordadores se detienen si en el Estrecho de Mesina hay barcos aliados y ninguno del Eje.
+Lo stretto ¦ The strait ¦ El estrecho
+: dal round 5 ogni nazione dell’Asse può traghettare da Messina a Villa San Giovanni fino a 3 unità di terra a round. Sono in salvo ed escono dalla battaglia. Ogni 6 unità salvate la battaglia finisce un round prima, al massimo 2. I traghetti si fermano se nello Stretto di Messina ci sono navi alleate e nessuna dell’Asse. ¦ : from round 5 each Axis nation can ferry up to 3 land units a round from Messina to Villa San Giovanni. They are safe and leave the battle. For every 6 units saved the battle ends one round earlier, 2 at most. The ferries stop if there are Allied ships and no Axis ships in the Strait of Messina. ¦ : desde la ronda 5 cada nación del Eje puede llevar en transbordador de Mesina a Villa San Giovanni hasta 3 unidades de tierra por ronda. Quedan a salvo y salen de la batalla. Por cada 6 unidades salvadas la batalla termina una ronda antes, 2 como máximo. Los transbordadores se detienen si en el Estrecho de Mesina hay barcos aliados y ninguno del Eje.
+Etna e Ponte di Primosole: chi li attacca lancia 3 dadi in meno. Conviene aggirarli. ¦ Mount Etna and Primosole Bridge: whoever attacks them rolls 3 fewer dice. It is better to go around them. ¦ El Etna y el Puente de Primosole: quien los ataca lanza 3 dados menos. Conviene rodearlos.
+Etna e Ponte di Primosole ¦ Mount Etna and Primosole Bridge ¦ El Etna y el Puente de Primosole
+: chi li attacca lancia 3 dadi in meno. Conviene aggirarli. ¦ : whoever attacks them rolls 3 fewer dice. It is better to go around them. ¦ : quien los ataca lanza 3 dados menos. Conviene rodearlos.
+Retrovie: Tunisi, Malta e la Calabria non si possono attaccare. ¦ Rear areas: Tunis, Malta and Calabria cannot be attacked. ¦ Retaguardia: Túnez, Malta y Calabria no se pueden atacar.
+Retrovie ¦ Rear areas ¦ Retaguardia
+: Tunisi, Malta e la Calabria non si possono attaccare. ¦ : Tunis, Malta and Calabria cannot be attacked. ¦ : Túnez, Malta y Calabria no se pueden atacar.
+Unità dell’Asse in salvo oltre lo stretto: {0}. ¦ Axis units safe across the strait: {0}. ¦ Unidades del Eje a salvo al otro lado del estrecho: {0}.
+Gli Alleati hanno meno tempo: la battaglia finisce al round {0}. ¦ The Allies have less time: the battle ends in round {0}. ¦ Los Aliados tienen menos tiempo: la batalla termina en la ronda {0}.
+Corsa a Messina: in testa {0}. 2 corazzati {1}. ¦ Race to Messina: {0} in the lead. 2 tanks {1:a}. ¦ Carrera a Mesina: {0} en cabeza. 2 blindados {1:a}.
+Corsa a Messina: vince {0}. 4 risorse di ogni tipo e 3 medaglie. ¦ Race to Messina: won by {0}. 4 resources of each kind and 3 medals. ¦ Carrera a Mesina: victoria para {0}. 4 recursos de cada tipo y 3 medallas.
+pendici dell’Etna ¦ slopes of Mount Etna ¦ laderas del Etna
+ponte di Primosole ¦ Primosole Bridge ¦ puente de Primosole
+Posizione difficile ¦ Hard position ¦ Posición difícil
+: chi la attacca lancia 3 dadi in meno. ¦ : whoever attacks it rolls 3 fewer dice. ¦ : quien la ataca lanza 3 dados menos.
+Porta di Messina ¦ Gate to Messina ¦ Puerta de Mesina
+: il primo tra Stati Uniti e Inghilterra che ne conquista una riceve 2 corazzati. ¦ : the first of the United States and England to take one receives 2 tanks. ¦ : la primera nación entre Estados Unidos e Inglaterra que conquiste una recibe 2 blindados.
+Traghetti ¦ Ferries ¦ Transbordadores
+: partono dal round {0}. ¦ : they start from round {0}. ¦ : salen desde la ronda {0}.
+: fermi, le navi alleate chiudono lo stretto. ¦ : stopped, Allied ships are closing the strait. ¦ : detenidos, los barcos aliados cierran el estrecho.
+: attivi, ogni nazione dell’Asse può salvare 3 unità a round. ¦ : running, each Axis nation can save 3 units a round. ¦ : activos, cada nación del Eje puede salvar 3 unidades por ronda.
+Unità dell’Asse in salvo: {0}. Ogni 6 la battaglia finisce un round prima, al massimo 2. ¦ Axis units saved: {0}. For every 6 the battle ends one round earlier, 2 at most. ¦ Unidades del Eje a salvo: {0}. Por cada 6 la batalla termina una ronda antes, 2 como máximo.
+Linea dell’Etna: +2 dadi quando difende Catania, Adrano, Troina o Randazzo. ¦ Etna line: +2 dice when defending Catania, Adrano, Troina or Randazzo. ¦ Línea del Etna: +2 dados al defender Catania, Adrano, Troina o Randazzo.
+Linea dell’Etna ¦ Etna line ¦ Línea del Etna
+: +2 dadi quando difende Catania, Adrano, Troina o Randazzo. ¦ : +2 dice when defending Catania, Adrano, Troina or Randazzo. ¦ : +2 dados al defender Catania, Adrano, Troina o Randazzo.
+linea dell’Etna ¦ Etna line ¦ línea del Etna
+Batterie sul mare: +2 dadi quando difende Gela, Licata, Siracusa o Augusta. ¦ Sea batteries: +2 dice when defending Gela, Licata, Syracuse or Augusta. ¦ Baterías sobre el mar: +2 dados al defender Gela, Licata, Siracusa o Augusta.
+Batterie sul mare ¦ Sea batteries ¦ Baterías sobre el mar
+: +2 dadi quando difende Gela, Licata, Siracusa o Augusta. ¦ : +2 dice when defending Gela, Licata, Syracuse or Augusta. ¦ : +2 dados al defender Gela, Licata, Siracusa o Augusta.
+batterie sul mare ¦ sea batteries ¦ baterías sobre el mar
+Sbarco provato: +2 dadi quando attacca sbarcando dal mare. ¦ Rehearsed landing: +2 dice when attacking by landing from the sea. ¦ Desembarco ensayado: +2 dados al atacar desembarcando desde el mar.
+Sbarco provato ¦ Rehearsed landing ¦ Desembarco ensayado
+: +2 dadi quando attacca sbarcando dal mare. ¦ : +2 dice when attacking by landing from the sea. ¦ : +2 dados al atacar desembarcando desde el mar.
+sbarco provato ¦ rehearsed landing ¦ desembarco ensayado
+Carri in colonna: +2 dadi quando attacca con almeno 2 corazzati. ¦ Tanks in column: +2 dice when attacking with at least 2 tanks. ¦ Carros en columna: +2 dados al atacar con al menos 2 blindados.
+Carri in colonna ¦ Tanks in column ¦ Carros en columna
+carri in colonna ¦ tanks in column ¦ carros en columna
+Vento di scirocco ¦ Sirocco wind ¦ Viento de siroco
+Convogli in porto ¦ Convoys in port ¦ Convoyes en el puerto
+La linea dell’Etna: Catania e Troina ¦ The Etna line: Catania and Troina ¦ La línea del Etna: Catania y Troina
+Le città dell’ovest: Palermo o Agrigento ¦ The western cities: Palermo or Agrigento ¦ Las ciudades del oeste: Palermo o Agrigento
+La strada di Palermo: Agrigento e Palermo ¦ The road to Palermo: Agrigento and Palermo ¦ La carretera de Palermo: Agrigento y Palermo
+La costa nord: Cefalù e Santo Stefano ¦ The north coast: Cefalù and Santo Stefano ¦ La costa norte: Cefalù y Santo Stefano
+I porti dell’est: Siracusa e Augusta ¦ The eastern ports: Syracuse and Augusta ¦ Los puertos del este: Siracusa y Augusta
+La piana: Catania e Ponte di Primosole ¦ The plain: Catania and Primosole Bridge ¦ La llanura: Catania y el Puente de Primosole
+Hans-Valentin Hube ¦ Hans-Valentin Hube ¦ Hans-Valentin Hube
+Aveva perso un braccio nella Grande Guerra. Nell’agosto del 1943 organizzò la ritirata tedesca oltre lo Stretto di Messina. ¦ He had lost an arm in the Great War. In August 1943 he organised the German withdrawal across the Strait of Messina. ¦ Había perdido un brazo en la Gran Guerra. En agosto de 1943 organizó la retirada alemana a través del Estrecho de Mesina.
+Ritirata ordinata ¦ Orderly retreat ¦ Retirada ordenada
++2 dadi quando difende con almeno 2 fanterie e 1 artiglieria ¦ +2 dice when defending with at least 2 infantry and 1 artillery ¦ +2 dados al defender con al menos 2 infanterías y 1 artillería
+Cede terreno a piccoli passi e fa pagare ogni curva. ¦ Gives ground in small steps and makes every bend costly. ¦ Cede terreno poco a poco y hace pagar cada curva.
+Un braccio basta per indicare dove fermarsi. ¦ One arm is enough to show where to stop. ¦ Un brazo basta para indicar dónde detenerse.
+La linea tiene. Preparate la prossima. ¦ The line holds. Prepare the next one. ¦ La línea resiste. Preparad la siguiente.
+Hanno pagato cara questa curva. ¦ They paid dearly for this bend. ¦ Han pagado cara esta curva.
+Indietro di una collina, non di più. ¦ Back one hill, no more. ¦ Una colina atrás, no más.
+Fate saltare il ponte e proseguite. ¦ Blow the bridge and keep moving. ¦ Volad el puente y seguid.
+Dallo stretto è passato chi volevamo noi. ¦ Only those we wanted crossed the strait. ¦ Por el estrecho ha pasado quien queríamos nosotros.
+I traghetti sono partiti troppo tardi. ¦ The ferries left too late. ¦ Los transbordadores salieron demasiado tarde.
+Tenevo d’occhio la strada sbagliata. ¦ I was watching the wrong road. ¦ Vigilaba la carretera equivocada.
+Alfredo Guzzoni ¦ Alfredo Guzzoni ¦ Alfredo Guzzoni
+Richiamato dalla pensione a sessantasei anni, comandava tutte le truppe dell’Asse in Sicilia, con pochi mezzi e coste lunghissime. ¦ Called back from retirement at sixty-six, he commanded all the Axis troops in Sicily, with little equipment and very long coasts. ¦ Llamado de la jubilación a los sesenta y seis años, mandaba todas las tropas del Eje en Sicilia, con pocos medios y costas larguísimas.
+Guardia alla costa ¦ Guarding the coast ¦ Guardia en la costa
+Aspetta lo sbarco, poi contrattacca sulla spiaggia. ¦ Waits for the landing, then counterattacks on the beach. ¦ Espera el desembarco y luego contraataca en la playa.
+Mille chilometri di costa e ottanta di cannoni. ¦ A thousand kilometres of coast and eighty of guns. ¦ Mil kilómetros de costa y ochenta de cañones.
+La spiaggia è di nuovo vuota. ¦ The beach is empty again. ¦ La playa vuelve a estar vacía.
+Bene. Ora mandate acqua e munizioni. ¦ Good. Now send water and ammunition. ¦ Bien. Ahora mandad agua y munición.
+Radunate chi c’è rimasto, più a nord. ¦ Gather whoever is left, further north. ¦ Reunid a los que queden, más al norte.
+Avevo chiesto altri camion. ¦ I had asked for more lorries. ¦ Había pedido más camiones.
+Non se l’aspettava nessuno. Nemmeno io. ¦ Nobody expected it. Not even me. ¦ No se lo esperaba nadie. Ni siquiera yo.
+Avevamo più coste che cannoni. ¦ We had more coast than guns. ¦ Teníamos más costas que cañones.
+Alla mia età credevo di averle viste tutte. ¦ At my age I thought I had seen it all. ¦ A mi edad creía haberlo visto todo.
+George Patton ¦ George Patton ¦ George Patton
+Comandava la Settima Armata americana. Prese Palermo il 22 luglio 1943 ed entrò a Messina il 17 agosto, poco prima degli inglesi. ¦ Commanded the American Seventh Army. He took Palermo on 22 July 1943 and entered Messina on 17 August, shortly before the British. ¦ Mandaba el Séptimo Ejército estadounidense. Tomó Palermo el 22 de julio de 1943 y entró en Mesina el 17 de agosto, poco antes que los británicos.
+Sempre avanti ¦ Always forward ¦ Siempre adelante
++2 dadi quando attacca con almeno 2 corazzati o meccanizzati ¦ +2 dice when attacking with at least 2 tanks or mechanised units ¦ +2 dados al atacar con al menos 2 blindados o mecanizados
+Non si ferma: cerca la strada più veloce, anche se è la più lunga. ¦ Never stops: looks for the fastest road, even if it is the longest. ¦ No se detiene: busca la carretera más rápida, aunque sea la más larga.
+A Messina ci arrivo prima io. ¦ I will be the first into Messina. ¦ A Mesina llego yo primero.
+Non fermatevi a guardare il panorama. ¦ Do not stop to look at the view. ¦ No os paréis a mirar el paisaje.
+Un’altra città. La prossima? ¦ Another town. What is next? ¦ Otra ciudad. ¿La siguiente?
+Le ruote sono fatte per girare in avanti. ¦ Wheels are made to turn forward. ¦ Las ruedas están hechas para girar hacia delante.
+Chi si ferma prende il sole. Riprovate. ¦ Whoever stops is just sunbathing. Try again. ¦ Quien se para toma el sol. Volved a intentarlo.
+Avevano detto che dovevo solo coprire il fianco. ¦ They told me I only had to cover the flank. ¦ Me dijeron que solo tenía que cubrir el flanco.
+Sono arrivato secondo. Non mi piace dirlo. ¦ I came second. I do not like saying it. ¦ He llegado segundo. No me gusta decirlo.
+Preferisco i nemici che guardano in faccia. ¦ I prefer enemies who look you in the eye. ¦ Prefiero a los enemigos que miran a la cara.
+Guidava l’Ottava Armata, sbarcata tra Pachino e Siracusa. La piana di Catania lo fermò per settimane. ¦ Led the Eighth Army, which landed between Pachino and Syracuse. The plain of Catania held him up for weeks. ¦ Dirigía el Octavo Ejército, desembarcado entre Pachino y Siracusa. La llanura de Catania lo detuvo durante semanas.
+Avanza lungo la costa con la fanteria e i cannoni, senza correre rischi. ¦ Advances along the coast with infantry and guns, taking no risks. ¦ Avanza por la costa con la infantería y los cañones, sin correr riesgos.
+La strada è una sola, ed è la mia. ¦ There is only one road, and it is mine. ¦ Solo hay una carretera, y es la mía.
+Ordinato e puntuale, come piace a me. ¦ Tidy and on time, just how I like it. ¦ Ordenado y puntual, como a mí me gusta.
+Fermi qui. Prima arrivano i cannoni. ¦ Stop here. The guns come up first. ¦ Alto aquí. Primero llegan los cañones.
+La piana è piatta. I problemi no. ¦ The plain is flat. The problems are not. ¦ La llanura es llana. Los problemas no.
+Riproviamo, con più artiglieria. ¦ We try again, with more artillery. ¦ Lo intentamos otra vez, con más artillería.
+La strada era giusta fin dall’inizio. ¦ It was the right road from the start. ¦ La carretera era la correcta desde el principio.
+Qualcuno ha corso. Io ho combattuto. ¦ Some raced. I fought. ¦ Alguien ha corrido. Yo he combatido.
+Lo scriverò nel diario, con una certa calma. ¦ I shall write it in my diary, taking my time. ¦ Lo escribiré en el diario, con cierta calma.
+Mitragliatrici sui crinali ¦ Machine guns on the ridges ¦ Ametralladoras en las crestas
++4 dadi quando difendi Troina, Adrano, Randazzo o Sant’Agata. ¦ +4 dice when you defend Troina, Adrano, Randazzo or Sant’Agata. ¦ +4 dados cuando defiendes Troina, Adrano, Randazzo o Sant’Agata.
+Giganti tra gli ulivi ¦ Giants among the olive trees ¦ Gigantes entre los olivos
+Lancio sulla piana ¦ Drop on the plain ¦ Salto sobre la llanura
+2 reparti di paracadutisti arrivano subito a Ponte di Primosole, a Catania o a Paternò. ¦ 2 paratrooper units arrive at once at Primosole Bridge, Catania or Paternò. ¦ 2 unidades de paracaidistas llegan enseguida al Puente de Primosole, a Catania o a Paternò.
+Cento bocche sullo stretto ¦ A hundred barrels on the strait ¦ Cien bocas sobre el estrecho
+Colonne a fari spenti ¦ Columns without headlights ¦ Columnas con los faros apagados
+La cucina arriva a Randazzo ¦ The field kitchen reaches Randazzo ¦ La cocina llega a Randazzo
+Contrattacco sulla spiaggia ¦ Counterattack on the beach ¦ Contraataque en la playa
++4 dadi quando attacchi Gela, Licata, Scoglitti o Agrigento. ¦ +4 dice when you attack Gela, Licata, Scoglitti or Agrigento. ¦ +4 dados cuando atacas Gela, Licata, Scoglitti o Agrigento.
+Il treno armato ¦ The armed train ¦ El tren armado
++4 dadi quando difendi Licata, Agrigento, Siracusa o Palermo. ¦ +4 dice when you defend Licata, Agrigento, Syracuse or Palermo. ¦ +4 dados cuando defiendes Licata, Agrigento, Siracusa o Palermo.
+Muretti a secco ¦ Dry-stone walls ¦ Muros de piedra seca
+Piume e biciclette ¦ Feathers and bicycles ¦ Plumas y bicicletas
+Fino a 3 fanterie passano subito da Palermo a un altro tuo territorio. ¦ Up to 3 infantry move at once from Palermo to another territory of yours. ¦ Hasta 3 infanterías pasan enseguida de Palermo a otro territorio tuyo.
+Siluri a mezzanotte ¦ Torpedoes at midnight ¦ Torpedos a medianoche
+Affondi la nave nemica meno preziosa nello Stretto di Messina, nel Golfo di Catania o nel Mare di Siracusa. ¦ You sink the least valuable enemy ship in the Strait of Messina, the Gulf of Catania or the Sea of Syracuse. ¦ Hundes el barco enemigo menos valioso en el Estrecho de Mesina, el Golfo de Catania o el Mar de Siracusa.
+Dietro i fichi d’India ¦ Behind the prickly pears ¦ Detrás de las chumberas
+Le navi sparano a vista ¦ The ships fire on sight ¦ Los barcos disparan a la vista
++4 dadi quando attacchi sbarcando dal mare. ¦ +4 dice when you attack by landing from the sea. ¦ +4 dados cuando atacas desembarcando desde el mar.
+Muli in salita ¦ Mules going uphill ¦ Mulas cuesta arriba
+In questo round l’Etna e Ponte di Primosole non tolgono dadi agli Alleati. ¦ This round Mount Etna and Primosole Bridge take no dice from the Allies. ¦ En esta ronda el Etna y el Puente de Primosole no quitan dados a los Aliados.
+I muli portano gli Alleati oltre le posizioni difficili. ¦ The mules carry the Allies past the hard positions. ¦ Las mulas llevan a los Aliados más allá de las posiciones difíciles.
+Polvere di jeep ¦ Jeep dust ¦ Polvo de jeep
+Prima Palermo ¦ Palermo first ¦ Primero Palermo
++4 dadi quando attacchi Palermo, Corleone, Alcamo o Termini Imerese. ¦ +4 dice when you attack Palermo, Corleone, Alcamo or Termini Imerese. ¦ +4 dados cuando atacas Palermo, Corleone, Alcamo o Termini Imerese.
+Camion che galleggiano ¦ Lorries that float ¦ Camiones que flotan
+Cioccolata in piazza ¦ Chocolate in the square ¦ Chocolate en la plaza
+Una valigetta alla deriva ¦ A briefcase adrift ¦ Un maletín a la deriva
+Alianti sul ponte ¦ Gliders over the bridge ¦ Planeadores sobre el puente
++4 dadi quando attacchi Siracusa, Augusta o Ponte di Primosole. ¦ +4 dice when you attack Syracuse, Augusta or Primosole Bridge. ¦ +4 dados cuando atacas Siracusa, Augusta o el Puente de Primosole.
+Cornamuse in salita ¦ Bagpipes going uphill ¦ Gaitas cuesta arriba
+Cannoni sulla piana ¦ Guns on the plain ¦ Cañones en la llanura
+Decolli da Malta ¦ Take-offs from Malta ¦ Despegues desde Malta
+Tè nell’aranceto ¦ Tea in the orange grove ¦ Té en el naranjal
+Sotto il vulcano ¦ Under the volcano ¦ Bajo el volcán
+Vinci in Sicilia ¦ Win in Sicily ¦ Gana en Sicilia

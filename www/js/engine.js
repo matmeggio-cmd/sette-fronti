@@ -74,6 +74,7 @@ export function dests(g,n,from,k,u=null){const o={},S=R[from].sea;
   if(u&&special(g,n,from,u))for(const a in special(g,n,from,u))o[a]=special(g,n,from,u)[a];
   for(const a of railReach(g,n,from))o[a]='ferrovia';
   for(const a of R[from].adj)if(allowed(g,n,a,'L'))o[a]=R[a].sea?'imbarco':'terra';
+  if(Z.traghetto(g,n,from,'qvil')&&(u?cnt(u):1)<=Z.posti(g,n))o.qvil='traghetto';
   return o}
 // rotte di tre mari, per la flotta veloce: nessuna nave nemica nei due mari di passaggio
 function rotta3(g,n,from){const o={},S=side(n);for(const a of seaAdj(g,S,from))if(!foes(g,a,n,'N'))for(const b of seaAdj(g,S,a))if(b!==from&&!foes(g,b,n,'N'))for(const c of seaAdj(g,S,b))if(c!==from&&c!==a&&!o[c])o[c]=[from,a,b,c];return o}
@@ -101,7 +102,7 @@ export function income(g,n){const o=[0,0,0];if(!g.nat[n].alive||g.nat[n].zone>=4
 export const yieldOf=(g,i,k)=>{if(C.arso(g,i)||Z.chiuso(g,i))return 0;let v=R[i].r[k];if(g.reg[i].rad&&k===R[i].r.indexOf(Math.max(...R[i].r)))v=Math.max(0,v-g.reg[i].rad);return embattled(g,i)||g.nat[R[i].w]?.gone?Math.floor(v/2):v};
 // Eventi: quello del round successivo è estratto e annunciato con un round di anticipo
 const drawEvent=(g,not)=>{const l=Object.keys(EVENTS).filter(x=>x!=='calmo'&&x!==not&&!(C.on(g)&&['inverno','partigiani','fervore'].includes(x))&&!(x==='inverno'&&!Z.gelo(g)));return l[Math.floor(rnd(g)*l.length)]};
-export const lastRound=g=>Math.min(SCEN[g.cfg.scen].max||99,g.cfg.victory==='lim'?6:99);
+export const lastRound=g=>Math.min((SCEN[g.cfg.scen].max||99)-Z.sconto(g),g.cfg.victory==='lim'?6:99);
 // Moduli di inizio round
 function roundMods(g){delete g.sab;for(const n in g.peace)if(g.round>=g.peace[n]){delete g.peace[n];log(g,`${Up(na(n))} ${nv(n,'entra','entrano')} in guerra.`)}
   if(has(g,'ev')){g.ev=g.round===1?'calmo':g.nx||drawEvent(g,g.ev);if(g.ev==='inverno'&&!Z.gelo(g))g.ev='calmo';g.nx=g.round>=lastRound(g)?null:drawEvent(g,g.ev);const al=ORDER.filter(n=>g.nat[n].alive);
@@ -180,10 +181,10 @@ export function execOrder(g,n,o){ // restituisce {ok,msg,path,moved}
   if(!(tS||allowed(g,n,o.to,o.k)))return fail('territorio vietato dai patti');const tr=betrays(g,n,o.to);
   if(o.k==='A'){shift(g,n,o.from,o.to,u);for(const t in u)sbarca(g,o.from,n,t,u[t]);if(o.nuke&&g.nuk?.[n]?.b>0&&!g.nuke[o.to]){g.nuk[n].b--;g.nuke[o.to]={n,m:o.nuke}}return done([o.from,o.to],u)}
   if(o.k==='L'&&!fS){
-    const adj=R[o.from].adj.includes(o.to);const sp=!adj&&special(g,n,o.from,u)?.[o.to];if(!adj&&!sp&&!railReach(g,n,o.from).has(o.to))return fail('percorso interrotto');
+    const via=Z.traghetto(g,n,o.from,o.to),adj=via||R[o.from].adj.includes(o.to);const sp=!adj&&special(g,n,o.from,u)?.[o.to];if(!adj&&!sp&&!railReach(g,n,o.from).has(o.to))return fail('percorso interrotto');
     const tot=cnt(u),need=Math.max(0,foes(g,o.from,n,'L')-(mates(g,o.from,n,'L')-tot));
     if(need>=tot)return fail('ordine bloccato dal nemico');if(need)[,u]=pickLeave(u,need);
-    enter(g,n,o.to,'L');shift(g,n,o.from,o.to,u);if(u.par&&(sp==='lancio'||(!tS&&!friendlyTerr(g,n,o.to))))(g.drop=g.drop||{})[o.to]=1;return done([o.from,o.to],u,need)}
+    enter(g,n,o.to,'L');shift(g,n,o.from,o.to,u);if(u.par&&(sp==='lancio'||(!tS&&!friendlyTerr(g,n,o.to))))(g.drop=g.drop||{})[o.to]=1;const esito=done([o.from,o.to],u,need);if(via)Z.inSalvo(g,n,u);return esito}
   // via mare (navi o trasporti)
   const troop=o.k==='L';const pinAt=i=>{const e=foes(g,i,n,'N'),f=mates(g,i,n,'N');return troop?(e>f&&!C.vale(g,n,'notte')?Infinity:0):e};
   if(troop&&!tS){if(!R[o.from].adj.includes(o.to))return fail('irraggiungibile');if(pinAt(o.from)&&!friendlyTerr(g,n,o.to))return fail('trasporti bloccati da navi nemiche');
@@ -420,7 +421,7 @@ export const nukePower=(g,n)=>!!g.nuk?.[n]&&g.nat[n].alive&&g.nuk[n].st>=NUC.sta
 const snap=(g,r)=>{if(g.hist)g.hist.push({r,o:IDS.map(i=>{const k=ORDER.indexOf(g.reg[i].own);return k<0?'-':k}).join(''),v:{...vcCount(g)},l:{...g.loss}})};
 export function endRound(g){for(const n of ORDER){const N=g.nat[n];delete N.mobd;if(!N.alive)continue;let un=0;for(const i of IDS)un+=cnt(units(g,i,n));if(!un&&N.zone>=5){N.alive=false;N.gone=true;for(const r of RES)N[r]=0;N.build={};log(g,`${nv(n,'Crolla','Crollano')} ${na(n)}: fuori dalla guerra.`);
       for(const i of IDS)if(g.reg[i].own===n){const a=g.order.find(m=>m!==n&&side(m)===side(n)&&cnt(units(g,i,m)));if(a)g.reg[i].own=a}}}
-  const sc=SCEN[g.cfg.scen],ax=sc.cap.AX(g),al=sc.cap.AL(g);
+  const sc={...SCEN[g.cfg.scen]};if(Z.sconto(g))sc.max=Math.max(g.round,sc.max-Z.sconto(g));const ax=sc.cap.AX(g),al=sc.cap.AL(g);
   const v=vcCount(g);let w=null,why='';
   if(g.cfg.victory==='vc'){for(const s of['AX','AL'])if(v[s]>=sc.vc[s]){w=s;why=`${v[s]} città chiave`}}
   else if(g.cfg.victory==='eco'){const e=svSum(g),m=ALC.eco[g.cfg.scen];for(const s of['AX','AL'])if(e[s]>=m[s]){w=s;why=`economia dominante, valore ${e[s]}`}}

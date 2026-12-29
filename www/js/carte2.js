@@ -1,4 +1,4 @@
-// Carte nazionali degli altri teatri: Grande Guerra, Corea, Vietnam, Guerra fredda, Normandia, Caporetto, Falkland/Malvine, El Alamein, Stalingrado. Sei carte per nazione, coerenti con lo scenario.
+// Carte nazionali degli altri teatri: Grande Guerra, Corea, Vietnam, Guerra fredda, Normandia, Caporetto, Falkland/Malvine, El Alamein, Stalingrado, Sicilia. Sei carte per nazione, coerenti con lo scenario.
 // Gli effetti comuni arrivano da carte.js (K); fx = effetto speciale già previsto dal motore; ia = come l'IA valuta la carta.
 import {freddo,SENT} from './regole.js';
 export default K=>{const {R,U,E,S,num,terra,mine,miei,costa,nemico,occupati,binari,dai,arriva,esposti,amico,rg,land,taglio,fiacca,calma,distendi,spedisci,affonda,colpisci,fabbrica,trappola}=K;
@@ -314,4 +314,33 @@ P('SST',{
   tela:{t:'Biplani di tela',d:'Scegli un territorio nemico entro 2 regioni da un tuo aereo: '+DA.mira,...mira(vicino(2,'ftr','bmb','tac'))},
   montaggio:{t:'Dalla catena al fronte',d:'2 corazzati arrivano subito a Srednjaja Achtuba o a Svetlyj Jar.',...rin(['jsre','jsve'],'arm',2)},
   altoparlanti:{t:'Altoparlanti nella notte',d:'Un nemico a tua scelta riceve 2 punti di stress.',...fiacca(2)}});
+// ---------- Sicilia ----------
+P('IGE',{
+  crinali:{t:'Mitragliatrici sui crinali',d:'+4 dadi quando difendi Troina, Adrano, Randazzo o Sant’Agata.',...dif(4,qui(['qtro','qadn','qran','qsag']))},
+  gigantiulivi:{t:'Giganti tra gli ulivi',d:'+4 dadi quando attacchi con almeno 1 corazzato.',...att(4,con(1,'arm'))},
+  lanciopiana:{t:'Lancio sulla piana',d:'2 reparti di paracadutisti arrivano subito a Ponte di Primosole, a Catania o a Paternò.',...rin(['qpri','qcat','qpat'],'par',2)},
+  bocchestretto:{t:'Cento bocche sullo stretto',d:DA.aer,...dif(3,cielo)},
+  colonnenotte:{t:'Colonne a fari spenti',d:DA.cifra,...cifra},
+  cucinacampo:{t:'La cucina arriva a Randazzo',d:DA.calma,...calma(4)}});
+P('IIT',{
+  contrattaccogela:{t:'Contrattacco sulla spiaggia',d:'+4 dadi quando attacchi Gela, Licata, Scoglitti o Agrigento.',...att(4,qui(['qgel','qlic','qsco','qagr']))},
+  trenoarmato:{t:'Il treno armato',d:'+4 dadi quando difendi Licata, Agrigento, Siracusa o Palermo.',...dif(4,qui(['qlic','qagr','qsir','qpal']))},
+  murettisecco:{t:'Muretti a secco',d:DA.inf3,...dif(3,con(3,'inf'))},
+  ciclisti:{t:'Piume e biciclette',d:'Fino a 3 fanterie passano subito da Palermo a un altro tuo territorio.',...spedisci('qpal',(g,n,i)=>mine(g,n,i))},
+  mas:{t:'Siluri a mezzanotte',d:'Affondi la nave nemica meno preziosa nello Stretto di Messina, nel Golfo di Catania o nel Mare di Siracusa.',...affonda(['qstr','qsca','qssi'])},
+  fichidindia:{t:'Dietro i fichi d’India',...gemme}});
+P('IUS',{
+  fuoconavi:{t:'Le navi sparano a vista',d:'+4 dadi quando attacchi sbarcando dal mare.',...att(4,sbarco)},
+  mulisalita:{t:'Muli in salita',d:'In questo round l’Etna e Ponte di Primosole non tolgono dadi agli Alleati.',ia:'caminetto',do:g=>{g.sp.via=g.round;return'I muli portano gli Alleati oltre le posizioni difficili.'}},
+  jeep:{t:'Polvere di jeep',d:DA.sfonda,fx:'sfonda',ia:'sfonda'},
+  palermo:{t:'Prima Palermo',d:'+4 dadi quando attacchi Palermo, Corleone, Alcamo o Termini Imerese.',...att(4,qui(['qpal','qcor','qalc','qter']))},
+  mezzianfibi:{t:'Camion che galleggiano',d:'Ricevi subito 2 petrolio, 2 ferro e 2 provviste.',...dono([2,2,2])},
+  cioccolata:{t:'Cioccolata in piazza',d:DA.med,...medaglie}});
+P('IUK',{
+  valigetta:{t:'Una valigetta alla deriva',d:'Un nemico a tua scelta riceve 2 punti di stress.',...fiacca(2)},
+  aliantiluna:{t:'Alianti sul ponte',d:'+4 dadi quando attacchi Siracusa, Augusta o Ponte di Primosole.',...att(4,qui(['qsir','qaug','qpri']))},
+  cornamuse:{t:'Cornamuse in salita',d:DA.pochi,...att(3,pochi)},
+  cannonipiana:{t:'Cannoni sulla piana',d:DA.art3,...att(3,con(3,'art'))},
+  daimalta:{t:'Decolli da Malta',d:'Scegli un territorio nemico entro 2 regioni da un tuo aereo: '+DA.mira,...mira(vicino(2,'ftr','bmb','tac'))},
+  aranceto:{t:'Tè nell’aranceto',d:DA.dife,...dif(3,ally)}});
 return C};
