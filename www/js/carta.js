@@ -1,6 +1,6 @@
 // Disegno delle battaglie singole, viste da vicino: spiagge, paludi, boschi, città. Ciò che è fermo si disegna una volta sola nella base; dal vivo restano confini, nomi, pedine e un po’ di fumo.
-import {MAP,R,IDS,NAT,TH,onMap} from './data.js';import NO from './mappe/no-terra.js';import ST from './mappe/st-terra.js';import CP from './mappe/cp-terra.js';import FA from './mappe/fa-terra.js';import AL from './mappe/al-terra.js';import SI from './mappe/si-terra.js';import {T} from './i18n.js';import {agio,trama} from './agio.js';import {sacca} from './regole.js';
-export const M=0,TERRE={no:NO,st:ST,cp:CP,fa:FA,al:AL,si:SI},on=()=>!!TERRE[MAP.th];let TE=NO;
+import {MAP,R,IDS,NAT,TH,onMap} from './data.js';import NO from './mappe/no-terra.js';import ST from './mappe/st-terra.js';import CP from './mappe/cp-terra.js';import FA from './mappe/fa-terra.js';import AL from './mappe/al-terra.js';import SI from './mappe/si-terra.js';import AR from './mappe/ar-terra.js';import {T} from './i18n.js';import {agio,trama} from './agio.js';import {sacca} from './regole.js';
+export const M=0,TERRE={no:NO,st:ST,cp:CP,fa:FA,al:AL,si:SI,ar:AR},on=()=>!!TERRE[MAP.th];let TE=NO;
 export const nc=n=>NAT[n].c;
 // la costa inglese sta sul bordo: la mappa può scendere sotto la barra in alto
 export const alto=()=>on()?TE.alto||0:0;
@@ -25,6 +25,12 @@ function vulcano(c,X,Y){c.save();c.translate(X,Y);c.scale(.78,.78);const x=0,y=0
   c.beginPath();c.ellipse(x,y-30,9,3,0,0,7);c.fillStyle='#a8392a';c.fill();c.strokeStyle='#c4512f';c.lineWidth=2;c.beginPath();c.moveTo(x+3,y-28);c.quadraticCurveTo(x+16,y-6,x+12,y+14);c.stroke();
   for(const [a,b,r,o] of[[4,-40,7,.5],[12,-50,10,.42],[24,-60,13,.33],[40,-68,15,.24]]){c.fillStyle=`rgba(235,232,224,${o})`;c.beginPath();c.arc(x+a,y+b,r,0,7);c.fill()}c.restore()}
 function boschi(c){c.fillStyle='#1f4a2e66';c.fill(bosco);for(const [x,y,a,b] of TE.boschi){const r=rnd(x+y*3|0),L=[];for(let k=0;k<a*b*.34;k++){const t=r()*6.283,q=Math.sqrt(r());L.push([x+Math.cos(t)*a*q,y+Math.sin(t)*b*q,1.8+r()*1.3])}L.sort((p,q)=>p[1]-q[1]);for(const [u,v,s] of L){if(sea(u,v))continue;c.fillStyle='#1f33208a';c.beginPath();c.ellipse(u+1.1,v+1.1,s,s*.8,0,0,7);c.fill();c.fillStyle='#2f5d3c';c.beginPath();c.arc(u,v,s,0,7);c.fill();c.fillStyle='#5d8a57';c.beginPath();c.arc(u-s*.3,v-s*.35,s*.45,0,7);c.fill()}}}
+// neve di dicembre: chiazze chiare sul terreno e cime degli abeti imbiancate
+function neve(c){const w=MAP.w>>2,h=MAP.h>>2,t=document.createElement('canvas');t.width=w;t.height=h;const k=t.getContext('2d'),I=k.createImageData(w,h),r=rnd(44),G=[52,21,9,4].map(s=>{const a=Math.ceil(w/s)+2;return[s,a,Float32Array.from({length:a*(Math.ceil(h/s)+2)},r)]}),q=x=>x*x*(3-2*x);
+  for(let y=0;y<h;y++)for(let x=0;x<w;x++){let v=0;G.forEach(([s,a,L],n)=>{const X=x/s,Y=y/s,i=X|0,j=Y|0,u=q(X-i),z=q(Y-j),p=j*a+i;v+=((L[p]*(1-u)+L[p+1]*u)*(1-z)+(L[p+a]*(1-u)+L[p+a+1]*u)*z)*[.42,.28,.18,.12][n]});const o=(y*w+x)*4,m=Math.max(0,Math.min(1,(v-.4)/.26));I.data[o]=245;I.data[o+1]=248;I.data[o+2]=248;I.data[o+3]=26+m*122}
+  k.putImageData(I,0,0);c.imageSmoothingQuality='high';c.drawImage(t,0,0,MAP.w,MAP.h);
+  }
+function brina(c){for(const [x,y,a,b] of TE.boschi){const q=rnd(x*2+y|0);c.fillStyle='#f4f8f6d0';for(let k=0;k<a*b*.1;k++){const t=q()*6.283,s=Math.sqrt(q());c.beginPath();c.arc(x+Math.cos(t)*a*s,y+Math.sin(t)*b*s,.6+q()*.6,0,7);c.fill()}}}
 function paludi(c){c.save();c.clip(PAL);c.fillStyle='#5d9ba08c';c.fillRect(0,0,MAP.w,MAP.h);const r=rnd(5);c.lineWidth=.9;c.lineCap='round';const a=new Path2D(),b=new Path2D();for(let y=0;y<MAP.h;y+=6)for(let x=(y%12)*.7;x<MAP.w;x+=12){const u=x+r()*5,v=y+r()*2;if(r()<.65){a.moveTo(u,v);a.lineTo(u+4+r()*5,v)}if(r()<.3)for(const d of[-1.6,0,1.6]){b.moveTo(u+4,v);b.lineTo(u+4+d,v-3.6+Math.abs(d)*.4)}}c.strokeStyle='#d6eeec80';c.stroke(a);c.strokeStyle='#1d3a2ab0';c.stroke(b);c.restore()}
 function spiagge(c,P){c.lineJoin=c.lineCap='round';for(const i of TE.sbarco)for(const l of costa(i)){const p=new Path2D();l.forEach(([x,y],k)=>k?p.lineTo(x,y):p.moveTo(x,y));
     c.strokeStyle='#f4e6b4b0';c.lineWidth=15;c.stroke(p);c.save();c.clip(P[i]);c.strokeStyle='#b99a55';c.lineWidth=19;c.stroke(p);c.strokeStyle='#f1dfa6';c.lineWidth=17;c.stroke(p);c.restore();
@@ -57,7 +63,7 @@ c.drawImage(largo(LAND),0,0,W,H);for(const [w,f] of MARE.slice(6)){c.strokeStyle
   c.fillStyle=TH().terra||'#55676a';c.fill(dead,'evenodd');for(const i of IDS)if(!R[i].sea){c.fillStyle=m.color(i);c.fill(P[i],'evenodd')}
   // Stalingrado: i territori chiusi nella sacca sono più scuri
   const Z=g&&sacca(g);if(Z?.size){c.fillStyle='#14202052';for(const i of Z)c.fill(P[i],'evenodd')}
-  c.save();c.clip(LAND);paludi(c);boschi(c);if(TE.vulcano)vulcano(c,...TE.vulcano);
+  c.save();c.clip(LAND);paludi(c);if(TE.neve)neve(c);boschi(c);if(TE.neve)brina(c);if(TE.vulcano)vulcano(c,...TE.vulcano);
   // ombre leggere delle colline
   if(img.complete&&img.naturalWidth){c.globalCompositeOperation='overlay';c.globalAlpha=.36;c.drawImage(img,0,0,W,H);c.globalAlpha=1;c.globalCompositeOperation='source-over'}
   c.lineCap='round';for(const [w,p] of FI){c.strokeStyle='#1f444c';c.lineWidth=w+1.5;c.stroke(p)}for(const [w,p] of FI){c.strokeStyle='#6fa9ad';c.lineWidth=w;c.stroke(p)}c.restore();
