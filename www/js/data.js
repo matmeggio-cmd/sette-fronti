@@ -1,6 +1,6 @@
-import {MAP as MONDO} from './mapdata.js';import {RAIL,FERRY} from './raildata.js';import vn from './mappe/vn.js';import kr from './mappe/kr.js';import gg from './mappe/gg.js';import gf from './mappe/gf.js';import no from './mappe/no.js';import st from './mappe/st.js';import cp from './mappe/cp.js';import fa from './mappe/fa.js';import al from './mappe/al.js';import {NAZ,ARTI,NEL,VESTI,TEATRI} from './teatri.js';
+import {MAP as MONDO} from './mapdata.js';import {RAIL,FERRY} from './raildata.js';import vn from './mappe/vn.js';import kr from './mappe/kr.js';import gg from './mappe/gg.js';import gf from './mappe/gf.js';import no from './mappe/no.js';import st from './mappe/st.js';import cp from './mappe/cp.js';import fa from './mappe/fa.js';import al from './mappe/al.js';import si from './mappe/si.js';import {NAZ,ARTI,NEL,VESTI,TEATRI} from './teatri.js';
 // MAP, IDS, ORDER e VC descrivono il teatro in uso e cambiano sul posto; R e NAT contengono tutti i teatri (gli id non si ripetono)
-export const MAPPE={ww:{...MONDO,th:'ww',wrap:1,rail:RAIL,ferry:FERRY},vn,kr,gg,gf,no,st,cp,fa,al};
+export const MAPPE={ww:{...MONDO,th:'ww',wrap:1,rail:RAIL,ferry:FERRY},vn,kr,gg,gf,no,st,cp,fa,al,si};
 export const MAP={...MAPPE.ww};
 export const R=Object.assign({},...Object.values(MAPPE).map(m=>m.reg)), IDS=[...MAP.ids];
 export const ORDER=[...TEATRI.ww.ord];
