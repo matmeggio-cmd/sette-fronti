@@ -1,7 +1,7 @@
 // Copia di sicurezza: partita, carriera, trofei e preferenze in un file, da rimettere qui o su un altro dispositivo.
 // Un file può arrivare da chiunque: si accettano solo le voci note, senza codice HTML, e la partita deve reggere alle regole.
-import * as E from './engine.js';import {IDS,NAT,U,R} from './data.js';import {SCEN,setScenario} from './modes.js';import {pulita} from './carriera.js';import {viewFor} from './view.js';import {motore} from './tattica/regole.js';import * as BERLINO from './tattica/berlino.js';import * as ARDENNE from './tattica/ardenne.js';
-const PRE='settefronti.',VOCI={v1:'o',slot:'o',carriera:'o',sfide:'o',trofei:'o',rivali:'o',nomi:'o',tempi:'o',guida:'o',tips:'o',asp:'o',audio:'o',vel:'n',tut:'n',piu:'n',casa:'n','berlino.1':'o','ardenne.1':'o'},TATT={'berlino.1':BERLINO,'ardenne.1':ARDENNE};
+import * as E from './engine.js';import {IDS,NAT,U,R} from './data.js';import {SCEN,setScenario} from './modes.js';import {pulita} from './carriera.js';import {pulite} from './scelte.js';import {viewFor} from './view.js';import {motore} from './tattica/regole.js';import * as BERLINO from './tattica/berlino.js';import * as ARDENNE from './tattica/ardenne.js';
+const PRE='settefronti.',VOCI={v1:'o',slot:'o',carriera:'o',sfide:'o',trofei:'o',rivali:'o',nomi:'o',tempi:'o',guida:'o',tips:'o',asp:'o',audio:'o',vel:'n',tut:'n',piu:'n',casa:'n',scelte:'o','berlino.1.lv':'n','ardenne.1.lv':'n','berlino.1':'o','ardenne.1':'o'},TATT={'berlino.1':BERLINO,'ardenne.1':ARDENNE};
 export const LIMITE=4e6;
 const somma=t=>{let h=2166136261;for(let i=0;i<t.length;i++)h=Math.imul(h^t.charCodeAt(i),16777619);return(h>>>0).toString(16)};
 export function esporta(ls,ora=new Date()){const dati={};for(const k in VOCI){const t=ls.getItem(PRE+k);if(t===null)continue;try{dati[k]=JSON.parse(E.vecchio(t))}catch{}}
@@ -36,7 +36,7 @@ export function leggi(t){const no=err=>({err});if(typeof t!=='string'||t.length>
   let persa=false;if(o.v1)persa=!sana(o.v1);
   if(o.slot){const q={};for(const x of elenco(o.slot).slice(0,POSTI)){const {id,...v}=x;if(sana(v))q[id]=v;else persa=true}o.slot=q}
   for(const k in TATT)if(o[k]&&!motore(TATT[k]).regge(o[k])){delete o[k];persa=true}
-  if(o.carriera)o.carriera=pulita(o.carriera);return{dati:o,quando:Number.isFinite(Date.parse(f.quando))?f.quando:null,persa}}
+  if(o.carriera)o.carriera=pulita(o.carriera);if(o.scelte)o.scelte=pulite(o.scelte);return{dati:o,quando:Number.isFinite(Date.parse(f.quando))?f.quando:null,persa}}
 // ciò che si mostra prima di sostituire
 export const riassunto=d=>{const c=pulita(d.carriera),g=d.v1?.g;return{g:g?{scen:g.cfg.scen,r:g.round}:null,p:c.p|0,v:c.v|0,gl:c.g|0,s:elenco(d.slot).length,t:Object.values(d.trofei||{}).reduce((a,x)=>a+(x|0),0)}};
 export const qui=ls=>{const o={};for(const k of['v1','slot','carriera','trofei'])try{o[k]=JSON.parse(E.vecchio(ls.getItem(PRE+k)))||undefined}catch{}return o};
