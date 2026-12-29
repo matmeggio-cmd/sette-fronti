@@ -66,8 +66,7 @@ c.drawImage(largo(LAND),0,0,W,H);for(const [w,f] of MARE.slice(6)){c.strokeStyle
   if(agio.cb){c.fillStyle=trama(c);for(const i of IDS)if(!R[i].sea){const o=g?g.reg[i].own:R[i].o;if(o!=='NEU'&&NAT[o].s==='AX')c.fill(P[i],'evenodd')}}
   c.save();c.clip(LAND,'evenodd');c.fillStyle=c.createPattern(GR,'repeat');c.fillRect(0,0,W,H);c.restore();
   // primo turno: luce dell'alba da est
-  if(g?.round===1){const q=c.createLinearGradient(W,H*.1,W*.1,H*.75);q.addColorStop(0,'#ffb06a1c');q.addColorStop(.4,'#ff9a6a0c');q.addColorStop(1,'#1a2a5a1c');c.fillStyle=q;c.fillRect(0,0,W,H);const e=c.createRadialGradient(W+30,40,0,W+30,40,560);e.addColorStop(0,'#ffe3a84a');e.addColorStop(1,'#ffcf7a00');c.fillStyle=e;c.fillRect(0,0,W,H)}
-  c.strokeStyle='#0c1a18';c.lineWidth=6;c.strokeRect(0,0,W,H)}
+  if(g?.round===1){const q=c.createLinearGradient(W,H*.1,W*.1,H*.75);q.addColorStop(0,'#ffb06a1c');q.addColorStop(.4,'#ff9a6a0c');q.addColorStop(1,'#1a2a5a1c');c.fillStyle=q;c.fillRect(0,0,W,H);const e=c.createRadialGradient(W+30,40,0,W+30,40,560);e.addColorStop(0,'#ffe3a84a');e.addColorStop(1,'#ffcf7a00');c.fillStyle=e;c.fillRect(0,0,W,H)}}
 export function confini(c,P,z){c.save();c.beginPath();c.rect(0,0,MAP.w,MAP.h);c.clip();c.lineJoin='round';const w=z<.6?.7:z<1?.95:1.35;c.strokeStyle='#16282a';c.globalAlpha=z<.6?.6:.95;c.lineWidth=w/z;for(const i of IDS)if(!R[i].sea)c.stroke(P[i]);c.restore()}
 // linee principali dell'epoca; le altre si vedono solo quando si ordina un treno
 export let LINEE=new Set();

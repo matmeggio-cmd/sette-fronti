@@ -63,14 +63,17 @@ export class Vista{
   piano(c){const z=this.z*this.d;c.setTransform(z,0,0,z,(this.w/2-this.x*this.z+(this.tx||0))*this.d,(this.h/2-this.y*this.z+(this.ty||0))*this.d)}
   // strato lento: mappa, colori, crateri, nebbia, fronte, caselle evidenziate
   strato(){const c=this.sotto.getContext('2d',{alpha:false}),g=this.g;this.dir=0;c.setTransform(1,0,0,1,0,0);c.fillStyle='#18211f';c.fillRect(0,0,this.sotto.width,this.sotto.height);this.piano(c);
-    // la mappa è un plastico appoggiato sul tavolo
-    c.fillStyle='#0a0f0e88';c.fillRect(14,20,G.W,G.H+12);c.fillStyle='#5b4a36';c.fillRect(0,G.H-1,G.W,17);c.fillStyle='#3c3023';c.fillRect(0,G.H+8,G.W,8);c.drawImage(this.base,0,0,G.W,G.H);if(!g)return this.luce(c,1);
-    const V=this.V;for(const [s,f] of Object.entries(B.VELO)){c.fillStyle=f;c.beginPath();for(let i=0;i<G.n;i++)if(g.own[i]===s)for(let k=0;k<7;k++)c[k?'lineTo':'moveTo'](...G.ang(i,k%6));c.fill()}
-    this.crateri(c);if(V){const n=this.neb.getContext('2d');n.setTransform(1,0,0,1,0,0);n.clearRect(0,0,999,999);n.scale(1/15,1/15);n.fillStyle='#1c2730';n.beginPath();for(let i=0;i<G.n;i++)if(!V.has(i))for(let k=0;k<7;k++){const [x,y]=G.ang(i,k%6);n[k?'lineTo':'moveTo'](x,y)}n.fill();c.globalAlpha=.24;c.imageSmoothingQuality='high';c.drawImage(this.neb,0,0,this.neb.width*15,this.neb.height*15);c.globalAlpha=1}
-    this.luce(c,g.t);
+    this.terra(c);
+    // fuori dal campo il paesaggio continua e sfuma
+    const f=g?g.t+Object.values(g.own).join('')+g.log.length+[...this.V||[]].length:'-';if(this.cf!==f){this.cf=f;const e=document.createElement('canvas');e.width=G.W/2;e.height=G.H/2;const q=e.getContext('2d');q.scale(.5,.5);this.terra(q);this.co=cornice(e,0,0,e.width,e.height,G.W,G.H,'#18211f')}
+    const {e,M}=this.co;c.drawImage(e,-M,-M,G.W+2*M,G.H+2*M);if(!g)return;
     // fronte: alone chiaro, orlo scuro; i tratti rossi li muove il disegno dal vivo
     const F=this.fronte=new Path2D();for(let i=0;i<G.n;i++)if(g.own[i]==='R')G.V[i].forEach((j,k)=>{if(j>=0&&g.own[j]==='D'){F.moveTo(...G.ang(i,k));F.lineTo(...G.ang(i,k+1))}});c.lineCap='round';for(const [w,f] of[[15,'#fff1cf3d'],[7,'#1a1310']]){c.lineWidth=w;c.strokeStyle=f;c.stroke(F)}
     for(const k in this.mosse){const i=+k;if(i===this.sel?.x)continue;esa(c,i,.09);c.save();c.translate(0,3);c.strokeStyle='#0d161355';c.lineWidth=4;c.stroke();c.restore();if(B.neve){c.strokeStyle='#13211fb0';c.lineWidth=6.5;c.stroke()}c.fillStyle=B.neve?'#ffd84a5c':'#fffbe05c';c.fill();c.strokeStyle=B.neve?'#ffe27a':'#fffdf0';c.lineWidth=3;c.stroke()}}
+  terra(c){const g=this.g;c.drawImage(this.base,0,0,G.W,G.H);if(!g)return this.luce(c,1);
+    const V=this.V;for(const [s,f] of Object.entries(B.VELO)){c.fillStyle=f;c.beginPath();for(let i=0;i<G.n;i++)if(g.own[i]===s)for(let k=0;k<7;k++)c[k?'lineTo':'moveTo'](...G.ang(i,k%6));c.fill()}
+    this.crateri(c);if(V){const n=this.neb.getContext('2d');n.setTransform(1,0,0,1,0,0);n.clearRect(0,0,999,999);n.scale(1/15,1/15);n.fillStyle='#1c2730';n.beginPath();for(let i=0;i<G.n;i++)if(!V.has(i))for(let k=0;k<7;k++){const [x,y]=G.ang(i,k%6);n[k?'lineTo':'moveTo'](x,y)}n.fill();c.globalAlpha=.24;c.imageSmoothingQuality='high';c.drawImage(this.neb,0,0,this.neb.width*15,this.neb.height*15);c.globalAlpha=1}
+    this.luce(c,g.t)}
   luce(c,t){if(B.neve&&t>1){c.fillStyle='#2a4a7212';c.fillRect(0,0,G.W,G.H);return}if(t<=1){const e=c.createRadialGradient(G.W+40,60,0,G.W+40,60,1250);e.addColorStop(0,'#ffe0a070');e.addColorStop(.5,'#ffb46a26');e.addColorStop(1,'#28406010');c.fillStyle=e;c.fillRect(0,0,G.W,G.H)}else{const k=(t-1)/9,e=c.createRadialGradient(900,540,80,900,540,1000);e.addColorStop(0,`rgba(255,110,40,${.05+.09*k})`);e.addColorStop(.55,'#ff8a3a08');e.addColorStop(1,`rgba(24,34,52,${.08+.14*k})`);c.fillStyle=e;c.fillRect(0,0,G.W,G.H)}}
   crateri(c){const N={};for(const l of this.g.log)if(l.i!==undefined)N[l.i]=(N[l.i]||0)+(l.k==='aerei'?3:2);for(const i in N){const r=rng(+i*77+5);for(let q=0;q<Math.min(14,N[i]*2);q++){const a=r()*TAU,d=Math.sqrt(r())*46,x=G.X[i]+Math.cos(a)*d,y=G.Y[i]+Math.sin(a)*d*.85,s=3.500+r()*5;mette(c,SCU,x,y,s*2.300,.55);c.fillStyle='#8d7a5e';c.beginPath();c.ellipse(x,y,s*1.250,s*.85,0,0,TAU);c.fill();c.fillStyle='#2c2219';c.beginPath();c.ellipse(x,y-.6,s,s*.62,0,0,TAU);c.fill();c.fillStyle='#4d3e2d';c.beginPath();c.ellipse(x,y+s*.22,s*.75,s*.34,0,0,TAU);c.fill()}}}
   disegna(t=performance.now()){const c=this.c,g=this.g;this.tx=this.ty=0;if(this.sogno&&!calmo()){this.x=G.W*(.55+.2*Math.sin(t/21000));this.y=G.H*(.45+.12*Math.cos(t/16000));this.lim();this.dir=1}
