@@ -1,7 +1,7 @@
 import {T,onLang} from './i18n.js';import {MAP,R,IDS,NAT,U,onMap,TH} from './data.js';
 import * as E from './engine.js';
 import {ART,NATO,ROUND,relief,lines,style,svg,vesti} from './art.js';import {inPlay,uranium,SCEN} from './modes.js';import {agio,trama} from './agio.js';import {War,PALE} from './war.js';import {track,train,pt} from './rail.js';
-import * as K from './carta.js';
+import * as K from './carta.js';import {cornice} from './cornice.js';
 export {svg};
 const IP={},vis=t=>IP[t]||(IP[t]=[new Path2D(ART[t]),new Path2D(NATO[t])]);
 // tutto ciò che dipende dalla mappa in uso: si prepara una volta per teatro
