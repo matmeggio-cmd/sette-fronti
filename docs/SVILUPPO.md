@@ -385,7 +385,7 @@ Primo scenario che racconta una battaglia invece di una guerra: 35 zone di terra
 - IA: gli Alleati sbarcano su più spiagge, dal round 3 cercano di chiudere lo stretto con la flotta e verso la fine rischiano di più attorno a Messina (`foga`); l'Asse traghetta quando a Messina ha truppe in più, o quando la città è perduta.
 - Con gli obiettivi gli Alleati vincono se prendono Messina, l'Asse se la tiene fino alla fine. Con le città chiave l'Asse vince se alla fine ne ha almeno 2 su 7.
 - Rinforzi iniziali: `SIC` in `guerre.js` dà un livello per dadi, vittoria e regole accese. Sopra zero arrivano rinforzi all'Asse, sotto zero agli Alleati (`PASSI`).
-- @@EQ@@
+- Equilibrio IA contro IA, vittorie dell'Asse su 100 partite per caso, con 0, 2, 3, 4 e tutte le regole: dadi con i numeri 54, 52, 52, 56, 52% (città) e 52, 60, 58, 50, 40% (obiettivi); dadi colorati 53, 47, 61, 57, 49% e 51, 53, 60, 47, 56%.
 
 ## Battaglia tattica: Berlino 1945
 

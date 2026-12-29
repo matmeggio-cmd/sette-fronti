@@ -1,10 +1,10 @@
 // Scenari dei teatri nuovi: mappe, regole e valori originali.
 // Campi in più: th teatro; ww fa parte della seconda guerra mondiale; tempo chi vince con gli obiettivi se il tempo finisce; sp regole speciali da mostrare; inc rifornimenti da oltremare {nazione:{r: basi, v:[petrolio,ferro,provviste]}}; tri: chi entra in guerra se si prende una di queste regioni
 // Sicilia: livello di rinforzi per dadi, vittoria e regole accese. Sopra zero arrivano all'Asse, sotto zero agli Alleati
-export const SIC={d6:{cap:[0,{}],vc:[0,{}]},dcol:{cap:[0,{}],vc:[0,{}]}};
+export const SIC={d6:{cap:[6.7,{obj:-3.6,cmd:-2.7,tech:1}],vc:[17,{obj:-2.6,cmd:-5,ev:-1,adv:1,crt:1,tech:1}]},dcol:{cap:[-3.6,{obj:-3.5,cmd:-2.2,ev:-1,adv:.8,tech:.7}],vc:[2.6,{crt:1.4,obj:-2.4,cmd:-2.2,ev:-.5}]}};
 const sic=(c,m)=>{const [b,o]=SIC[c][m.vic==='cap'?'cap':'vc'];return Math.round(Object.keys(o).reduce((a,k)=>a+(m[k]?o[k]:0),b))};
-const PASSI={1:[['IGE','qmes',{inf:2}],['IGE','qcal',{arm:1}],['IGE','qcat',{inf:1,art:1}]],[-1]:[['IUS','qssc',{arm:1}],['IUK','qsma',{arm:1}]]};
-const scala=c=>[1,-1].flatMap(v=>Array.from({length:12},(_,k)=>[...PASSI[v][k%PASSI[v].length],m=>sic(c,m)*v>k]));
+const PASSI={1:[['IGE','qmes',{inf:2}],['IGE','qcal',{arm:1}],['IGE','qcat',{inf:1,art:1}]],2:[['IGE','qtro',{inf:2,art:1}],['IGE','qmes',{inf:2,art:1}],['IGE','qran',{inf:1,arm:1}]],[-1]:[['IUS','qssc',{arm:1}],['IUK','qsma',{arm:1}]]};
+const scala=c=>[1,-1].flatMap(v=>Array.from({length:18},(_,k)=>[...PASSI[v>0&&k>8?2:v][k%PASSI[v].length],m=>sic(c,m)*v>k]));
 export default ({setup,own,all,some,held,noShips})=>{
 // quante regole che cambiano le battaglie sono accese: in Normandia ognuna aiuta un po’ chi difende
 const quante=m=>['crt','cmd','ev','adv'].filter(k=>m[k]).length;
