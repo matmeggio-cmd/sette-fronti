@@ -11,7 +11,7 @@ const VIE=[[[13.22,52.509],[13.26,52.5095],[13.30,52.512],[13.323,52.5135],[13.3
  [[13.435,52.481],[13.47,52.488],[13.51,52.475]],[[13.335,52.505],[13.313,52.49],[13.285,52.47],[13.26,52.445]],[[13.335,52.505],[13.35,52.5145]],[[13.30,52.512],[13.295,52.53],[13.285,52.555],[13.27,52.578]]];
 export const {G,P,H,HS,FIUMI,lato,ACQUA,STRADE,PERCORSI}=campo({C:17,R:11,LON,LAT,fiumi:[SPREA,CANALE],vie:VIE});
 // ---------- terreni ----------
-export const TERRA={campo:{n:'Terreno aperto',d:0},case:{n:'Periferia',d:1},citta:{n:'Isolati',d:2},parco:{n:'Parco',d:1},forte:{n:'Fortezza',d:4}};
+export const TERRA={campo:{n:'Terreno aperto',d:0},case:{n:'Periferia',d:1},citta:{n:'Isolati',d:2,l:1},parco:{n:'Parco',d:1,l:1},forte:{n:'Fortezza',d:4,l:1}};
 export const T=Array.from({length:G.n},(_,i)=>{const x=G.X[i],y=G.Y[i],e=Math.hypot((x-900)/470,(y-560)/390);return e<1?'citta':e<1.75?'case':'campo'});
 for(const i of HS('7,4 8,5 0,8 0,9 1,8 1,9 2,9 1,7 0,7 3,2 4,1 14,7 13,6 10,8'))T[i]='parco';for(const i of HS('11,8 11,9'))T[i]='campo';
 for(const i of HS('9,4 9,5 7,5 10,2 12,4'))T[i]='forte';
@@ -29,9 +29,17 @@ export const SCHIERA=[
  ['D','fan',H(13,3),10,2,'Divisione Müncheberg'],['D','vol',H(14,4),8,1,'Volkssturm di Lichtenberg'],['D','fan',H(12,4),9,2,'Presidio di Friedrichshain'],['D','vol',H(11,1),8,1,'Volkssturm di Pankow'],['D','fan',H(10,2),9,3,'Presidio di Humboldthain'],
  ['D','fan',H(13,7),9,1,'Divisione Neukölln'],['D','par',H(11,8),10,2,'9ª Paracadutisti'],['D','car',H(12,6),9,0,'Panzer di Weidling'],['D','vol',H(8,8),8,1,'Volkssturm di Schöneberg'],
  ['D','art',H(8,5),9,1,'Batterie del Tiergarten'],['D','fan',H(9,4),10,3,'Presidio del Reichstag'],['D','fan',H(9,5),9,3,'Presidio della Cancelleria'],['D','fan',H(7,5),9,3,'Presidio dello Zoo'],['D','vol',H(5,3),8,1,'Volkssturm di Charlottenburg'],['D','fan',H(11,4),9,2,'Presidio di Alexanderplatz']];
-export const RINFORZI=[{t:3,q:['R','fuc',H(5,0),8,0,'47ª Armata']},{t:3,q:['R','car',H(6,0),7,0,'9° Corpo corazzato']},{t:4,q:['D','fan',H(2,5),9,0,'18ª Divisione granatieri']},{t:5,q:['R','fuc',H(5,10),8,0,'28ª Armata']}];
 export const TURNI=10,GIORNI=['23 aprile','24 aprile','25 aprile','26 aprile','27 aprile','28 aprile','29 aprile','30 aprile','1 maggio','2 maggio'];
 // da dove arrivano i rifornimenti
 export const FONTI={R:HS('16,0 16,1 16,2 16,3 16,4 16,8 16,9 16,10 14,0 12,0 10,0 8,0 6,0 4,0 14,10 12,10 10,10 8,10 6,10 4,10'),D:HS('9,5 0,5')};
 // figure e colori dei due lati
 export const ZC={R:'USSR',D:'GER'},ORLO={R:'#6d1c15',D:'#2d3a4d'},VELO={R:'#d63a1f26',D:'#2f6fb014'};
+// si vince con il Reichstag e almeno 8 punti
+export const SERVE=8;
+// riserve: [costo, forza, nome]. I sovietici arrivano dai margini, i tedeschi escono dalle case attorno ai punti che tengono
+export const RISERVE={
+ R:{base:3,inizio:4,punti:.2,max:12,dove:()=>FONTI.R,tipi:{fuc:[4,8,'fucilieri'],ass:[5,8,'gruppi d’assalto'],car:[6,8,'corazzati'],esp:[4,6,'esploratori'],art:[6,7,'artiglieria'],raz:[6,6,'lanciarazzi']}},
+ D:{base:2,punti:.25,max:12,dove:g=>[...new Set(PUNTI.filter(p=>g.own[p.i]==='D').flatMap(p=>[p.i,...G.V[p.i]]))].filter(i=>i>=0&&T[i]!=='campo'),tipi:{vol:[3,7,'Volkssturm'],fan:[5,8,'granatieri'],par:[6,8,'paracadutisti'],car:[7,7,'corazzati'],art:[6,7,'artiglieria']}}};
+// abilità dei comandanti
+export const doti=({u,e,t,L},A,D)=>{if(L&&u.s==='R')A.push(['Žukov: fuoco di massa',2]);if(e.s==='D'&&(t==='citta'||t==='forte')&&!L)D.push(['Weidling: casa per casa',1])};
+export const PARTE={R:'AL',D:'AX'},STELLA='#c42d22';

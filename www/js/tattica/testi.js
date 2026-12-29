@@ -37,7 +37,6 @@ Come si gioca ¦ How to play ¦ Cómo se juega
 <b>L’artiglieria</b> spara da lontano senza risposta e difende da sola gli amici vicini. ¦ <b>Artillery</b> fires from afar with no reply and automatically defends nearby friends. ¦ <b>La artillería</b> dispara desde lejos sin respuesta y defiende sola a los amigos cercanos.
 <b>Vedi solo</b> i nemici vicini ai tuoi reparti. Gli esploratori vedono più lontano. ¦ <b>You only see</b> enemies near your units. Scouts see farther. ¦ <b>Solo ves</b> a los enemigos cerca de tus unidades. Los exploradores ven más lejos.
 <b>Gli aerei</b> sovietici attaccano una volta al giorno, se è sereno. Le torri della contraerea li indeboliscono. ¦ <b>Soviet aircraft</b> attack once a day in clear weather. Flak towers weaken them. ¦ <b>Los aviones</b> soviéticos atacan una vez al día si está despejado. Las torres antiaéreas los debilitan.
-<b>La leva</b> dà ai tedeschi un reparto di Volkssturm al giorno, finché tengono la Cancelleria. ¦ <b>The call-up</b> gives the Germans one Volkssturm unit a day while they hold the Chancellery. ¦ <b>La leva</b> da a los alemanes una unidad de Volkssturm al día mientras tengan la Cancillería.
 Giorno {0} di {1} ¦ Day {0} of {1} ¦ Día {0} de {1}
 Punti: {0} su {1} ¦ Points: {0} of {1} ¦ Puntos: {0} de {1}
 Sovietici <b>{0}</b> su {1} ¦ Soviets <b>{0}</b> of {1} ¦ Soviéticos <b>{0}</b> de {1}
@@ -72,9 +71,9 @@ Aerei: usati ¦ Aircraft: used ¦ Aviones: usados
 Fine giorno ¦ End day ¦ Fin del día
 Chiudi ¦ Close ¦ Cerrar
 Ha già agito. ¦ Has already acted. ¦ Ya ha actuado.
-Tocca una casella chiara per muovere. ¦ Tap a light hex to move. ¦ Toca una casilla clara para mover.
+Tocca una casella evidenziata per muovere. ¦ Tap a highlighted hex to move. ¦ Toca una casilla resaltada para mover.
 Tocca un nemico in rosso per attaccare. ¦ Tap a red enemy to attack. ¦ Toca un enemigo en rojo para atacar.
-Tocca una casella chiara per muovere, oppure un nemico in rosso per attaccare. ¦ Tap a light hex to move, or a red enemy to attack. ¦ Toca una casilla clara para mover o un enemigo en rojo para atacar.
+Tocca una casella evidenziata per muovere, oppure un nemico in rosso per attaccare. ¦ Tap a highlighted hex to move, or a red enemy to attack. ¦ Toca una casilla resaltada para mover o un enemigo en rojo para atacar.
 Vale {0} punti. ¦ Worth {0} points. ¦ Vale {0} puntos.
 Vale 1 punto. ¦ Worth 1 point. ¦ Vale 1 punto.
 Chi attacca qui lancia {0} dadi in meno. ¦ Attackers here roll {0} fewer dice. ¦ Quien ataca aquí lanza {0} dados menos.
@@ -98,7 +97,6 @@ Attacca ¦ Attack ¦ Atacar
 {0}: si arrende ¦ {0}: surrenders ¦ {0}: se rinde
 {0}: si ritira ¦ {0}: retreats ¦ {0}: se retira
 {0}: non può ritirarsi, perdite in più: {1} ¦ {0}: cannot retreat, extra losses: {1} ¦ {0}: no puede retirarse, bajas adicionales: {1}
-Rinforzi: {0} ¦ Reinforcements: {0} ¦ Refuerzos: {0}
 Fuoco… ¦ Fire… ¦ Fuego…
 <b>{0}</b>: {1} colpi su {2} dadi ¦ <b>{0}</b>: {1} hits from {2} dice ¦ <b>{0}</b>: {1} impactos con {2} dados
 <b>{0}</b>: nessuna risposta ¦ <b>{0}</b>: no reply ¦ <b>{0}</b>: sin respuesta
@@ -147,7 +145,7 @@ Cominciamo. Tocca il reparto con l’anello giallo. ¦ Let’s begin. Tap the un
 Il numero è la forza, da 1 a 10. Ora tocca un nemico in rosso: vedrai i dadi prima di decidere. ¦ The number is strength, from 1 to 10. Now tap a red enemy: you will see the dice before deciding. ¦ El número es la fuerza, de 1 a 10. Ahora toca un enemigo en rojo: verás los dados antes de decidir.
 Le voci sotto spiegano perché hai dadi in più o in meno. Se le perdite ti convincono, tocca Attacca. ¦ The lines below explain why you have more or fewer dice. If you like the odds, tap Attack. ¦ Las líneas de abajo explican por qué tienes más o menos dados. Si las bajas te convencen, toca Atacar.
 I dadi rossi sono colpi: ognuno toglie 1 di forza. ¦ Red dice are hits: each removes 1 strength. ¦ Los dados rojos son impactos: cada uno quita 1 de fuerza.
-Ora muovi: tocca un reparto col puntino verde, poi una casella chiara. Il puntino rosso vuol dire che può attaccare. ¦ Now move: tap a unit with a green dot, then a light hex. The red dot means it can attack. ¦ Ahora mueve: toca una unidad con el punto verde y luego una casilla clara. El punto rojo significa que puede atacar.
+Ora muovi: tocca un reparto col puntino verde, poi una casella evidenziata. Il puntino rosso vuol dire che può attaccare. ¦ Now move: tap a unit with a green dot, then a highlighted hex. The red dot means it can attack. ¦ Ahora mueve: toca una unidad con el punto verde y luego una casilla resaltada. El punto rojo significa que puede atacar.
 Non devi muovere tutti: chi resta fermo scava trincee e recupera forza. Quando hai finito, tocca Fine giorno. ¦ You need not move everyone: units that stay put dig trenches and recover strength. When you are done, tap End day. ¦ No tienes que mover a todos: quien se queda quieto cava trincheras y recupera fuerza. Cuando acabes, toca Fin del día.
 La barra in alto segna i punti sovietici: con {0} e il Reichstag vincono loro. Tutte le regole sono nel menu ≡. ¦ The bar at the top shows Soviet points: with {0} and the Reichstag they win. All the rules are in the ≡ menu. ¦ La barra de arriba marca los puntos soviéticos: con {0} y el Reichstag ganan ellos. Todas las reglas están en el menú ≡.
 Fanteria ¦ Infantry ¦ Infantería
@@ -215,9 +213,6 @@ Esploratori del nord ¦ Northern scouts ¦ Exploradores del norte
 1ª Armata corazzata ¦ 1st Tank Army ¦ 1.er Ejército de Tanques
 Artiglieria di Čujkov ¦ Chuikov’s artillery ¦ Artillería de Chuikov
 3ª Armata corazzata ¦ 3rd Tank Army ¦ 3.er Ejército de Tanques
-47ª Armata ¦ 47th Army ¦ 47.º Ejército
-9° Corpo corazzato ¦ 9th Tank Corps ¦ 9.º Cuerpo de Tanques
-28ª Armata ¦ 28th Army ¦ 28.º Ejército
 Divisione Müncheberg ¦ Müncheberg Division ¦ División Müncheberg
 Volkssturm di Lichtenberg ¦ Lichtenberg Volkssturm ¦ Volkssturm de Lichtenberg
 Presidio di Friedrichshain ¦ Friedrichshain garrison ¦ Guarnición de Friedrichshain
@@ -234,7 +229,6 @@ Presidio dello Zoo ¦ Zoo garrison ¦ Guarnición del Zoo
 Volkssturm di Charlottenburg ¦ Charlottenburg Volkssturm ¦ Volkssturm de Charlottenburg
 Presidio di Alexanderplatz ¦ Alexanderplatz garrison ¦ Guarnición de Alexanderplatz
 18ª Divisione granatieri ¦ 18th Grenadier Division ¦ 18.ª División de Granaderos
-Volkssturm, leva del {0} ¦ Volkssturm, date raised: {0} ¦ Volkssturm, leva del {0}
 23 aprile ¦ 23 April ¦ 23 de abril
 24 aprile ¦ 24 April ¦ 24 de abril
 25 aprile ¦ 25 April ¦ 25 de abril
@@ -245,4 +239,141 @@ Volkssturm, leva del {0} ¦ Volkssturm, date raised: {0} ¦ Volkssturm, leva del
 30 aprile ¦ 30 April ¦ 30 de abril
 1 maggio ¦ 1 May ¦ 1 de mayo
 2 maggio ¦ 2 May ¦ 2 de mayo
+Hai rifornimenti da spendere: tocca Riserve, scegli un reparto e la casella dove farlo arrivare. ¦ You have supplies to spend: tap Reserves, choose a unit and the hex where it arrives. ¦ Tienes suministros para gastar: toca Reservas, elige una unidad y la casilla donde llegará.
+Riserve ¦ Reserves ¦ Reservas
+Truppe <b>{0}</b> ¦ Troops <b>{0}</b> ¦ Tropas <b>{0}</b>
+Carri <b>{0}</b> ¦ Tanks <b>{0}</b> ¦ Tanques <b>{0}</b>
+Caselle <b>{0}</b> ¦ Hexes <b>{0}</b> ¦ Casillas <b>{0}</b>
+<b>{0}</b> rifornimenti, {1} in più al giorno ¦ <b>{0}</b> supplies, {1} more each day ¦ <b>{0}</b> suministros, {1} más al día
+Truppe e Carri: un dado colpisce con quel numero o meno. Quello che non spendi resta per domani. ¦ Troops and Tanks: a die hits on that number or less. What you don’t spend is kept for tomorrow. ¦ Tropas y Tanques: un dado acierta con ese número o menos. Lo que no gastes queda para mañana.
+Nessuna casella libera e collegata ai rifornimenti: oggi non può arrivare nessuno. ¦ No free hex linked to your supplies: no one can arrive today. ¦ Ninguna casilla libre conectada a los suministros: hoy no puede llegar nadie.
+Costo {0}, forza {1} ¦ Cost {0}, strength {1} ¦ Coste {0}, fuerza {1}
+Scegli ¦ Choose ¦ Elegir
+Tocca una casella evidenziata: il reparto arriva lì e agisce da domani. ¦ Tap a highlighted hex: the unit arrives there and acts from tomorrow. ¦ Toca una casilla resaltada: la unidad llega ahí y actúa desde mañana.
+{0}: in arrivo ¦ {0}: arriving ¦ {0}: en camino
+Riserve nemiche: {0} ¦ Enemy reserves: {0} ¦ Reservas enemigas: {0}
+<b>Le riserve le scegli tu.</b> Ogni giorno arrivano rifornimenti, di più se tieni molti punti. Tocca Riserve, scegli il reparto e la casella dove farlo arrivare: agisce dal giorno dopo. ¦ <b>You choose the reserves.</b> Supplies arrive every day, more if you hold many points. Tap Reserves, choose the unit and the hex where it arrives: it acts from the next day. ¦ <b>Las reservas las eliges tú.</b> Cada día llegan suministros, más si tienes muchos puntos. Toca Reservas, elige la unidad y la casilla donde llegará: actúa desde el día siguiente.
+Ardenne 1944 ¦ Ardennes 1944 ¦ Ardenas 1944
+Mappa delle Ardenne a esagoni ¦ Hex map of the Ardennes ¦ Mapa hexagonal de las Ardenas
+Neve, nebbia e una corsa verso la Mosa. Scegli da che parte stare. ¦ Snow, fog and a race to the Meuse. Choose your side. ¦ Nieve, niebla y una carrera hacia el Mosa. Elige tu bando.
+Attacca di sorpresa, ma ha poco carburante ¦ Attacks by surprise, but is short of fuel ¦ Ataca por sorpresa, pero con poco combustible
+Resiste, riceve riserve e aspetta il sereno ¦ Holds on, gets reserves and waits for clear skies ¦ Resiste, recibe reservas y espera el cielo despejado
+americani ¦ Americans ¦ estadounidenses
+Più punti tieni, più rifornimenti ricevi. ¦ The more points you hold, the more supplies you get. ¦ Cuantos más puntos tengas, más suministros recibes.
+Distanza dei tedeschi dalla Mosa: {0} ¦ German distance from the Meuse: {0} ¦ Distancia de los alemanes al Mosa: {0}
+Tedeschi a <b>1</b> casella dalla Mosa ¦ Germans <b>1</b> hex from the Meuse ¦ Alemanes a <b>1</b> casilla del Mosa
+Tedeschi a <b>{0}</b> caselle dalla Mosa ¦ Germans <b>{0}</b> hexes from the Meuse ¦ Alemanes a <b>{0}</b> casillas del Mosa
+Tedeschi <b>sulla Mosa</b> ¦ Germans <b>on the Meuse</b> ¦ Alemanes <b>en el Mosa</b>
+La barra in alto dice quanto manca ai tedeschi per arrivare alla Mosa. Tutte le regole sono nel menu ≡. ¦ The bar at the top shows how far the Germans are from the Meuse. All the rules are in the ≡ menu. ¦ La barra de arriba muestra cuánto les falta a los alemanes para llegar al Mosa. Todas las reglas están en el menú ≡.
+Nebbia ¦ Fog ¦ Niebla
+Domani: nebbia ¦ Tomorrow: fog ¦ Mañana: niebla
+Aerei: nebbia ¦ Aircraft: fog ¦ Aviones: niebla
+{0}: nebbia, gli aerei non volano e si vede meno ¦ {0}: fog, aircraft can’t fly and you see less ¦ {0}: niebla, los aviones no vuelan y se ve menos
+{0}: cielo sereno, gli aerei americani volano ¦ {0}: clear skies, American aircraft are flying ¦ {0}: cielo despejado, los aviones estadounidenses vuelan
+I tedeschi hanno preso un ponte sulla Mosa il {0}. ¦ The Germans took a bridge over the Meuse on {0}. ¦ Los alemanes tomaron un puente sobre el Mosa el {0}.
+Gli americani hanno difeso la Mosa fino al {0}. ¦ The Americans held the Meuse until {0}. ¦ Los estadounidenses defendieron el Mosa hasta el {0}.
+Forza perduta: tedeschi <b>{0}</b>, americani <b>{1}</b>. ¦ Strength lost: Germans <b>{0}</b>, Americans <b>{1}</b>. ¦ Fuerza perdida: alemanes <b>{0}</b>, estadounidenses <b>{1}</b>.
+I tedeschi vincono se alla fine di un loro turno tengono un ponte sulla <b>Mosa</b> (Namur, Dinant, Huy o Givet) ancora collegato alle loro strade, entro il {0}. Altrimenti vincono gli americani. ¦ The Germans win if, at the end of one of their turns, they hold a bridge over the <b>Meuse</b> (Namur, Dinant, Huy or Givet) still linked to their roads, by {0}. Otherwise the Americans win. ¦ Los alemanes ganan si al final de uno de sus turnos tienen un puente sobre el <b>Mosa</b> (Namur, Dinant, Huy o Givet) aún conectado a sus carreteras, antes de que acabe el {0}. Si no, ganan los estadounidenses.
+<b>Attacco a sorpresa.</b> Il {0} i tedeschi attaccano con 3 dadi in più e solo {1} reparti americani possono muovere. ¦ <b>Surprise attack.</b> On {0} the Germans attack with 3 extra dice and only {1} American units can move. ¦ <b>Ataque por sorpresa.</b> El {0} los alemanes atacan con 3 dados más y solo {1} unidades estadounidenses pueden moverse.
+<b>Nebbia</b> fino al 22 dicembre: gli aerei non volano e si vede meno. Dal 23 gli aerei americani attaccano due volte al giorno. ¦ <b>Fog</b> until 22 December: aircraft can’t fly and you see less. From the 23rd American aircraft attack twice a day. ¦ <b>Niebla</b> hasta el 22 de diciembre: los aviones no vuelan y se ve menos. Desde el 23 los aviones estadounidenses atacan dos veces al día.
+<b>Poco carburante.</b> Ogni giorno possono muovere solo {0} corazzati tedeschi, uno in più per ogni deposito preso: Stavelot e Spa. Attaccare non consuma carburante. ¦ <b>Short of fuel.</b> Each day only {0} German tank units can move, one more for each depot taken: Stavelot and Spa. Attacking uses no fuel. ¦ <b>Poco combustible.</b> Cada día solo pueden moverse {0} blindados alemanes, uno más por cada depósito tomado: Stavelot y Spa. Atacar no gasta combustible.
+Ponte sulla Mosa. ¦ Bridge over the Meuse. ¦ Puente sobre el Mosa.
+Deposito: un corazzato tedesco in più può muovere ogni giorno. ¦ Fuel depot: one more German tank unit can move each day. ¦ Depósito: un blindado alemán más puede moverse cada día.
+Carburante per 1 corazzato. ¦ Fuel for 1 tank unit. ¦ Combustible para 1 blindado.
+Carburante per {0} corazzati. ¦ Fuel for {0} tank units. ¦ Combustible para {0} blindados.
+Sorpresa: può muovere ancora 1 reparto. ¦ Surprise: 1 more unit can move. ¦ Sorpresa: aún puede moverse 1 unidad.
+Sorpresa: possono muovere ancora {0} reparti. ¦ Surprise: {0} more units can move. ¦ Sorpresa: aún pueden moverse {0} unidades.
+Niente carburante per muovere oggi. ¦ No fuel to move today. ¦ Sin combustible para moverse hoy.
+Colto di sorpresa: oggi non muove. ¦ Caught by surprise: can’t move today. ¦ Sorprendido: hoy no se mueve.
+{0}ª riserva: fucilieri ¦ Reserve {0}: riflemen ¦ Reserva {0}: fusileros
+{0}ª riserva: gruppi d’assalto ¦ Reserve {0}: assault groups ¦ Reserva {0}: grupos de asalto
+{0}ª riserva: corazzati ¦ Reserve {0}: tanks ¦ Reserva {0}: blindados
+{0}ª riserva: esploratori ¦ Reserve {0}: scouts ¦ Reserva {0}: exploradores
+{0}ª riserva: artiglieria ¦ Reserve {0}: artillery ¦ Reserva {0}: artillería
+{0}ª riserva: lanciarazzi ¦ Reserve {0}: rocket launchers ¦ Reserva {0}: lanzacohetes
+{0}ª riserva: Volkssturm ¦ Reserve {0}: Volkssturm ¦ Reserva {0}: Volkssturm
+{0}ª riserva: granatieri ¦ Reserve {0}: grenadiers ¦ Reserva {0}: granaderos
+{0}ª riserva: paracadutisti ¦ Reserve {0}: paratroopers ¦ Reserva {0}: paracaidistas
+{0}ª riserva: fanteria ¦ Reserve {0}: infantry ¦ Reserva {0}: infantería
+Hasso von Manteuffel ¦ Hasso von Manteuffel ¦ Hasso von Manteuffel
+Quinta Armata corazzata ¦ Fifth Panzer Army ¦ Quinto Ejército Panzer
+Colpo lungo la strada ¦ Strike along the road ¦ Golpe por la carretera
+i corazzati lanciano {0} dadi in più quando attaccano lungo una strada ¦ tanks roll {0} extra dice when they attack along a road ¦ los blindados lanzan {0} dados más cuando atacan por una carretera
+George Patton ¦ George Patton ¦ George Patton
+Stati Uniti ¦ United States ¦ Estados Unidos
+Avanti i corazzati ¦ Tanks forward ¦ Adelante los blindados
+i corazzati lanciano {0} dadi in più quando attaccano ¦ tanks roll {0} extra dice when they attack ¦ los blindados lanzan {0} dados más cuando atacan
+Attacco a sorpresa ¦ Surprise attack ¦ Ataque por sorpresa
+Patton: avanti i corazzati ¦ Patton: tanks forward ¦ Patton: adelante los blindados
+Manteuffel: colpo lungo la strada ¦ Manteuffel: strike along the road ¦ Manteuffel: golpe por la carretera
+Gruppo Peiper ¦ Peiper’s battlegroup ¦ Grupo Peiper
+12ª Divisione granatieri ¦ 12th Grenadier Division ¦ 12.ª División de Granaderos
+26ª Divisione granatieri ¦ 26th Grenadier Division ¦ 26.ª División de Granaderos
+62ª Divisione granatieri ¦ 62nd Grenadier Division ¦ 62.ª División de Granaderos
+212ª Divisione granatieri ¦ 212th Grenadier Division ¦ 212.ª División de Granaderos
+326ª Divisione granatieri ¦ 326th Grenadier Division ¦ 326.ª División de Granaderos
+Lanciarazzi della Sesta Armata ¦ Sixth Army rocket launchers ¦ Lanzacohetes del Sexto Ejército
+3ª Paracadutisti ¦ 3rd Paratroopers ¦ 3.ª de Paracaidistas
+5ª Paracadutisti ¦ 5th Paratroopers ¦ 5.ª de Paracaidistas
+Artiglieria di Manteuffel ¦ Manteuffel’s artillery ¦ Artillería de Manteuffel
+2ª Divisione corazzata ¦ 2nd Panzer Division ¦ 2.ª División Panzer
+116ª Divisione corazzata ¦ 116th Panzer Division ¦ 116.ª División Panzer
+9ª Divisione corazzata ¦ 9th Armoured Division ¦ 9.ª División Blindada
+Divisione Panzer-Lehr ¦ Panzer-Lehr Division ¦ División Panzer-Lehr
+Esploratori di Bayerlein ¦ Bayerlein’s scouts ¦ Exploradores de Bayerlein
+2ª Divisione ¦ 2nd Division ¦ 2.ª División
+4ª Divisione ¦ 4th Division ¦ 4.ª División
+99ª Divisione ¦ 99th Division ¦ 99.ª División
+106ª Divisione ¦ 106th Division ¦ 106.ª División
+Presidio di Saint-Vith ¦ Saint-Vith garrison ¦ Guarnición de Saint-Vith
+109° Reggimento ¦ 109th Regiment ¦ 109.º Regimiento
+110° Reggimento ¦ 110th Regiment ¦ 110.º Regimiento
+Artiglieria di Elsenborn ¦ Elsenborn artillery ¦ Artillería de Elsenborn
+Genieri di Stavelot ¦ Stavelot engineers ¦ Ingenieros de Stavelot
+Presidio di Marche ¦ Marche garrison ¦ Guarnición de Marche
+Guardia al ponte di Dinant ¦ Dinant bridge guard ¦ Guardia del puente de Dinant
+Presidio di Namur ¦ Namur garrison ¦ Guarnición de Namur
+Guardia al ponte di Huy ¦ Huy bridge guard ¦ Guardia del puente de Huy
+Guardia al ponte di Givet ¦ Givet bridge guard ¦ Guardia del puente de Givet
+Artiglieria di Bastogne ¦ Bastogne artillery ¦ Artillería de Bastogne
+Bosco ¦ Forest ¦ Bosque
+Alture ¦ Heights ¦ Alturas
+Paese ¦ Village ¦ Pueblo
+Città ¦ Town ¦ Ciudad
+{0} dicembre ¦ {0} December ¦ {0} de diciembre
+Bastogne ¦ Bastogne ¦ Bastogne
+Namur ¦ Namur ¦ Namur
+Dinant ¦ Dinant ¦ Dinant
+Huy ¦ Huy ¦ Huy
+Givet ¦ Givet ¦ Givet
+Saint-Vith ¦ Saint-Vith ¦ Saint-Vith
+Marche ¦ Marche ¦ Marche
+Stavelot ¦ Stavelot ¦ Stavelot
+Malmedy ¦ Malmedy ¦ Malmedy
+Spa ¦ Spa ¦ Spa
+Houffalize ¦ Houffalize ¦ Houffalize
+Clervaux ¦ Clervaux ¦ Clervaux
+Ciney ¦ Ciney ¦ Ciney
+Rochefort ¦ Rochefort ¦ Rochefort
+Beauraing ¦ Beauraing ¦ Beauraing
+Hotton ¦ Hotton ¦ Hotton
+La Roche ¦ La Roche ¦ La Roche
+Saint-Hubert ¦ Saint-Hubert ¦ Saint-Hubert
+Neufchâteau ¦ Neufchâteau ¦ Neufchâteau
+Martelange ¦ Martelange ¦ Martelange
+Wiltz ¦ Wiltz ¦ Wiltz
+Dasburg ¦ Dasburg ¦ Dasburg
+Diekirch ¦ Diekirch ¦ Diekirch
+Echternach ¦ Echternach ¦ Echternach
+Vielsalm ¦ Vielsalm ¦ Vielsalm
+Manhay ¦ Manhay ¦ Manhay
+Werbomont ¦ Werbomont ¦ Werbomont
+Trois-Ponts ¦ Trois-Ponts ¦ Trois-Ponts
+Elsenborn ¦ Elsenborn ¦ Elsenborn
+Monschau ¦ Monschau ¦ Monschau
+Losheim ¦ Losheim ¦ Losheim
+Schnee Eifel ¦ Schnee Eifel ¦ Schnee Eifel
+Prüm ¦ Prüm ¦ Prüm
+Hamoir ¦ Hamoir ¦ Hamoir
+Bouillon ¦ Bouillon ¦ Bouillon
 `;

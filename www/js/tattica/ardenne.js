@@ -22,19 +22,36 @@ const D=(L,x,y)=>L.some(([a,b,p,q])=>((x-a)/p)**2+((y-b)/q)**2<1);
 export const T=Array.from({length:G.n},(_,i)=>{const x=LON[0]+G.X[i]/G.W*(LON[1]-LON[0]),y=LAT[0]-G.Y[i]/G.H*(LAT[0]-LAT[1]);return D(BOSCHI,x,y)?'bosco':D(COLLI,x,y)?'colle':'campo'});
 for(const k of ['cin','mar','roc','lar','hou','wil','cle','svi','vie','sta','mal','spa','els','neu','die','ech','pru','wer','giv','din','bea','hot','tro','man','mon','das','los'])T[h(k)]='paese';
 for(const k of ['nam','huy','bas'])T[h(k)]='citta';
-export const PUNTI=[['Bastogne','bas',3],['Namur','nam',3],['Dinant','din',3],['Huy','huy',3],['Givet','giv',2],['Saint-Vith','svi',2],['Marche','mar',2],['Stavelot','sta',1],['Malmedy','mal',1],['Houffalize','hou',1],['Clervaux','cle',1]].map(([n,k,v])=>({n,i:h(k),v}));
+// v rifornimenti al giorno, m ponte sulla Mosa, d deposito di carburante, e quanto ogni punto attira il computer
+export const PUNTI=[['Bastogne','bas',3],['Namur','nam',2,'m'],['Dinant','din',2,'m'],['Huy','huy',2,'m'],['Givet','giv',2,'m'],['Saint-Vith','svi',2],['Marche','mar',2],['Stavelot','sta',1,'d'],['Malmedy','mal',1],['Spa','spa',1,'d'],['Houffalize','hou',1],['Clervaux','cle',1]].map(([n,k,v,x])=>({n,i:h(k),v,...x&&{[x]:1}}));
 export const TORRI=[];
 // il fronte del 16 dicembre: a est di questa linea [lon, lat] stanno i tedeschi
 const LINEA=[[6.30,50.60],[6.31,50.50],[6.27,50.40],[6.29,50.35],[6.37,50.30],[6.37,50.23],[6.25,50.20],[6.15,50.14],[6.13,50.04],[6.20,49.95],[6.31,49.85],[6.42,49.78]];
 export const PROPRIE=Array.from({length:G.n},(_,i)=>{const x=LON[0]+G.X[i]/G.W*(LON[1]-LON[0]),y=LAT[0]-G.Y[i]/G.H*(LAT[0]-LAT[1]),k=Math.max(1,LINEA.findIndex(p=>p[1]<=y)),[a,b]=LINEA[k-1],[c,d]=LINEA[k];return x>a+(c-a)*(b-y)/(b-d)?'R':'D'});
-export const LUOGHI=[['Ciney','cin'],['Rochefort','roc'],['Beauraing','bea'],['Hotton','hot'],['La Roche','lar'],['Saint-Hubert','shu'],['Neufchâteau','neu'],['Martelange','mrt'],['Wiltz','wil'],['Dasburg','das'],['Diekirch','die'],['Echternach','ech'],['Vielsalm','vie'],['Manhay','man'],['Werbomont','wer'],['Trois-Ponts','tro'],['Spa','spa'],['Elsenborn','els'],['Monschau','mon'],['Losheim','los'],['Schnee Eifel','sch'],['Prüm','pru'],['Hamoir','ham'],['Bouillon','bou']].map(([n,k])=>[n,h(k)]);
+export const LUOGHI=[['Ciney','cin'],['Rochefort','roc'],['Beauraing','bea'],['Hotton','hot'],['La Roche','lar'],['Saint-Hubert','shu'],['Neufchâteau','neu'],['Martelange','mrt'],['Wiltz','wil'],['Dasburg','das'],['Diekirch','die'],['Echternach','ech'],['Vielsalm','vie'],['Manhay','man'],['Werbomont','wer'],['Trois-Ponts','tro'],['Elsenborn','els'],['Monschau','mon'],['Losheim','los'],['Schnee Eifel','sch'],['Prüm','pru'],['Hamoir','ham'],['Bouillon','bou']].map(([n,k])=>[n,h(k)]);
 const q=(s,t,p,f,tr,n)=>[s,t,typeof p==='string'?h(p):presso(p),f,tr,n];
 export const SCHIERA=[
  q('R','car','los',9,0,'Gruppo Peiper'),q('R','fuc',[6.34,50.435],8,0,'12ª Divisione granatieri'),q('R','fuc',[6.40,50.50],8,0,'326ª Divisione granatieri'),q('R','raz',[6.45,50.38],7,0,'Lanciarazzi della Sesta Armata'),q('R','par',[6.44,50.45],8,0,'3ª Paracadutisti'),
  q('R','fuc',[6.41,50.31],8,0,'18ª Divisione granatieri'),q('R','fuc',[6.27,50.16],8,0,'62ª Divisione granatieri'),q('R','art','pru',7,0,'Artiglieria di Manteuffel'),q('R','car',[6.20,50.11],9,0,'116ª Divisione corazzata'),q('R','car','das',9,0,'2ª Divisione corazzata'),q('R','fuc',[6.22,49.99],8,0,'26ª Divisione granatieri'),q('R','car',[6.30,50.06],9,0,'Divisione Panzer-Lehr'),q('R','esp',[6.37,50.03],6,0,'Esploratori di Bayerlein'),q('R','par',[6.27,49.95],8,0,'5ª Paracadutisti'),q('R','fuc',[6.41,49.87],8,0,'212ª Divisione granatieri'),
  q('D','fan','els',10,2,'99ª Divisione'),q('D','fan','mon',9,2,'2ª Divisione'),q('D','fan',[6.24,50.25],8,2,'106ª Divisione'),q('D','fan','svi',7,1,'Presidio di Saint-Vith'),q('D','fan','cle',8,1,'110° Reggimento'),q('D','fan','die',8,1,'109° Reggimento'),q('D','fan','ech',9,2,'4ª Divisione'),q('D','car','wil',7,0,'9ª Divisione corazzata'),q('D','art',[5.95,50.46],8,0,'Artiglieria di Elsenborn'),q('D','fan','sta',5,0,'Genieri di Stavelot'),q('D','fan','mar',6,1,'Presidio di Marche'),q('D','fan','din',6,1,'Guardia al ponte di Dinant'),q('D','fan','nam',7,1,'Presidio di Namur'),q('D','fan','huy',6,1,'Guardia al ponte di Huy'),q('D','fan','giv',6,1,'Guardia al ponte di Givet'),q('D','art','bas',7,1,'Artiglieria di Bastogne')];
-export const RINFORZI=[];
 export const TURNI=10,GIORNI=[16,17,18,19,20,21,22,23,24,25].map(x=>x+' dicembre');
-const bordo=(c0,s)=>Array.from({length:13},(_,r)=>H(c0,r));
-export const FONTI={R:bordo(21),D:bordo(0)};
-export const neve=1,ZC={R:'GER',D:'USA'},ORLO={R:'#33383f',D:'#27502f'},VELO={R:'#20283c2e',D:'#3f8a4a12'};
+// i tedeschi si riforniscono da est, gli americani dagli altri tre lati
+const bordo=f=>Array.from({length:G.n},(_,i)=>i).filter(i=>f(i%G.C,(i/G.C)|0));
+export const FONTI={R:bordo(c=>c===21),D:bordo((c,r)=>c===0||c<17&&(r===0||r===12))};
+// rifornimenti: [costo, forza, nome]. Arrivano sulle strade ai margini della mappa
+const SULLA_VIA=new Set([...STRADE].flatMap(k=>[k/G.n|0,k%G.n]));
+const via=(f,s)=>bordo(f).filter(i=>SULLA_VIA.has(i));
+const EST=via(c=>c>=20),OVEST=via((c,r)=>c<=1||c<17&&(r===0||r===12));
+export const RISERVE={
+ R:{base:4,punti:.4,max:16,dove:()=>EST,tipi:{fuc:[4,8,'granatieri'],par:[5,8,'paracadutisti'],car:[7,8,'corazzati'],esp:[4,6,'esploratori'],art:[6,7,'artiglieria'],raz:[6,6,'lanciarazzi']}},
+ D:{base:3,punti:.2,max:16,dove:()=>OVEST,tipi:{fan:[4,8,'fanteria'],par:[5,8,'paracadutisti'],car:[7,8,'corazzati'],esp:[4,6,'esploratori'],art:[6,7,'artiglieria']}}};
+// nebbia fino al 22 dicembre, poi cielo aperto e due incursioni americane al giorno
+export const meteo=t=>t<8?'fumo':'sereno',CIELO='D',RAID=2;
+// poco carburante: ogni giorno si muovono solo alcuni corazzati, uno in più per ogni deposito preso. Il primo giorno gli americani sono sorpresi
+export const CARB=3,PRONTI=4;
+export const ordini=(g,s)=>s==='R'?{n:CARB+PUNTI.filter(p=>p.d&&g.own[p.i]==='R').length,t:['car']}:g.t===1?{n:PRONTI}:null;
+// si vince con un ponte sulla Mosa ancora collegato alle strade tedesche
+export const presa=(g,E)=>{const F=E.rifornite(g,'R');return PUNTI.some(p=>p.m&&g.own[p.i]==='R'&&F.has(p.i))};
+export const doti=({g,u,e,da},A)=>{if(u.s==='R'&&g.t===1)A.push(['Attacco a sorpresa',3]);if(u.t==='car')if(u.s==='D')A.push(['Patton: avanti i corazzati',2]);else if(STRADE.has(lato(da,e.x)))A.push(['Manteuffel: colpo lungo la strada',2])};
+export const neve=1,PULISCE=1,ZC={R:'GER',D:'USA'},ORLO={R:'#33383f',D:'#27502f'},VELO={R:'#20283c2e',D:'#3f8a4a12'};
+export const PARTE={R:'AX',D:'AL'},STELLA='#f4f7f7';

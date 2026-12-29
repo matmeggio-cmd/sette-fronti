@@ -387,15 +387,16 @@ Primo scenario che racconta una battaglia invece di una guerra: 35 zone di terra
 - Rinforzi iniziali: `SIC` in `guerre.js` dà un livello per dadi, vittoria e regole accese. Sopra zero arrivano rinforzi all'Asse, sotto zero agli Alleati (`PASSI`).
 - Equilibrio IA contro IA, vittorie dell'Asse su 100 partite per caso, con 0, 2, 3, 4 e tutte le regole: dadi con i numeri 54, 52, 52, 56, 52% (città) e 52, 60, 58, 50, 40% (obiettivi); dadi colorati 53, 47, 61, 57, 49% e 51, 53, 60, 47, 56%.
 
-## Battaglia tattica: Berlino 1945
+## Battaglie tattiche a esagoni: Berlino 1945 e Ardenne 1944
 
-Si sceglie come le altre, da «Gioca», nella Seconda guerra mondiale (`TATTICHE` e `EPOCHE.ww.t` in `modes.js`). Carriera, onorificenze, «Carica partita», copia di sicurezza, lingua, suoni e aspetto sono quelli del gioco. Le regole a esagoni stanno in `www/tattica.html` e `www/js/tattica/`, il salvataggio in `settefronti.berlino.1`.
+Si scelgono come le altre, da «Gioca», nella Seconda guerra mondiale (`TATTICHE` e `EPOCHE.ww.t` in `modes.js`). La pagina è una sola: `tattica.html` è Berlino, `tattica.html#ardenne` sono le Ardenne, con `:riprendi` si torna alla battaglia in corso. Carriera, onorificenze, «Carica partita», copia di sicurezza, lingua, suoni e aspetto sono quelli del gioco. Salvataggi: `settefronti.berlino.1` e `settefronti.ardenne.1`.
 
 - Le partite tattiche contano nella carriera ma non fanno avanzare la guida «una regola alla volta» (`tb` in `carriera.js`).
-
-- `esagoni.js` griglia, `berlino.js` mappa e schieramenti, `regole.js` motore senza interfaccia, `ia.js` avversario, `citta.js` e `vista.js` disegno e animazioni, `gioco.js` schermate e guida.
-- Si vince da sovietici con il Reichstag e almeno 8 punti su 12 alla fine di un proprio turno, entro dieci giorni.
-- Livelli: la Recluta valuta male e attacca poco, il Veterano è il livello su cui è fatto l'equilibrio, lo Stratega confronta cinque piani provandoli nella mente. Non vede i reparti nascosti e non conosce i dadi veri.
-- Vittorie sovietiche, IA contro IA: Veterano contro Veterano 47%; Recluta contro Veterano 3%; Stratega contro Veterano 92% se attacca; con lo Stratega in difesa contro un Veterano 25%. Non dicono quanto sia difficile per una persona.
+- `esagoni.js` griglia; `campo.js` fiumi e strade da coordinate vere; `berlino.js` e `ardenne.js` mappa, reparti, riserve e regole di una battaglia; `scena.js` sceglie quella della pagina; `regole.js` motore senza interfaccia (`motore(B)`); `ia.js` avversario (`pensatore(E)`); `citta.js` e `monti.js` il fondo delle due mappe; `vista.js` ciò che si muove; `storie.js` le parole di ogni battaglia; `gioco.js` schermate e guida.
+- **Riserve**: niente arriva da solo. Ogni giorno entrano rifornimenti (`RISERVE`: base, più una parte dei punti tenuti); chi gioca sceglie il reparto e la casella d'arrivo, libera, rifornita e non accanto a un nemico. Il reparto agisce dal giorno dopo. Il computer compra con le stesse regole.
+- Berlino: si vince da sovietici con il Reichstag e almeno 8 punti su 12 alla fine di un proprio turno, entro dieci giorni.
+- Ardenne: i tedeschi vincono con un ponte sulla Mosa ancora rifornito. Primo giorno: 3 dadi in più a chi attacca e solo 4 reparti americani in movimento. Nebbia fino al 22 dicembre, poi 2 incursioni americane al giorno. Si muovono 3 corazzati tedeschi al giorno, uno in più per ogni deposito preso. Le zone vuote rimaste chiuse dietro il fronte passano a chi le circonda. Il rilievo `img-ar-ril.webp` viene da quote vere.
+- Livelli: la Recluta valuta male e attacca poco, il Veterano è il livello su cui è fatto l'equilibrio, lo Stratega confronta più piani provandoli nella mente. Non vede i reparti nascosti e non conosce i dadi veri.
+- Vittorie di chi attacca, IA contro IA. Berlino: Veterano contro Veterano 53%. Ardenne: Veterano contro Veterano 48%, Recluta contro Veterano 3%, Stratega contro Veterano 75%, Veterano contro Stratega 17% (gli ultimi due su 12 partite). Non dicono quanto sia difficile per una persona.
 - Testi in `testi.js`, italiano ¦ inglese ¦ spagnolo. Nel codice si scrive L`Vale ${n} punti` e la riga è `Vale {0} punti`; `npm test` controlla che nessuna manchi.
-- `node test/tattica.mjs [cartella] [R|D] [it|en|es] [livello]` parte dal menu e gioca una partita intera.
+- `node test/tattica.mjs [cartella] [R|D] [it|en|es] [livello]` parte dal menu, compra riserve e gioca una partita intera; con `BAT=ardenne` gioca le Ardenne.
