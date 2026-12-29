@@ -13,7 +13,8 @@ const M=bust('#6f7a74','#525d58')+volto({t:15.2,z:15.6,j:11.6,jy:66.5,m:6.6,c:76
 const cb=(()=>{try{return JSON.parse(localStorage.getItem('settefronti.asp'))?.cb}catch{}})();
 const BE={R:{n:'Georgij Žukov',l:'Armata Rossa',a:'Fuoco di massa',d:'artiglieria e lanciarazzi lanciano 2 dadi in più',c:cb?'#c9541c':NAT.USSR.c},D:{n:'Helmuth Weidling',l:'Guarnigione di Berlino',a:'Casa per casa',d:'1 dado in più quando si difende fra gli isolati e nelle fortezze',c:cb?'#2d74b5':NAT.GER.c}};
 const AR={R:{n:'Hasso von Manteuffel',l:'Quinta Armata corazzata',a:'Colpo lungo la strada',d:'i corazzati lanciano 2 dadi in più quando attaccano lungo una strada',c:cb?'#c9541c':'#6b7078'},D:{n:'George Patton',l:'Stati Uniti',a:'Avanti i corazzati',d:'i corazzati lanciano 2 dadi in più quando attaccano',c:cb?'#2d74b5':NAT.USA.c}};
-export const TUTTI={berlino:BE,ardenne:AR},CAPI=TUTTI[id];
+const GA={R:{n:'Ian Hamilton',l:'Corpo di spedizione alleato',a:'',d:'',c:'#b8904e'},D:{n:'Mustafa Kemal',l:'Impero ottomano',a:'',d:'',c:'#6f8f45'}};
+export const TUTTI={berlino:BE,ardenne:AR,gallipoli:GA},CAPI=TUTTI[id];
 const fondo=(c,f)=>`<rect width="100" height="100" fill="${c}"/>${p(ray,'#fff3')}${p('M0 0H100V100H0Z','#0000001c')}${f}`;
 const V=id==='ardenne'?{R:()=>fondo('#6b7078',M),D:()=>fondo(NAT.USA.c,figure('IUS'))}:{R:()=>portrait('USSR'),D:()=>fondo(NAT.GER.c,W)};
 export const volti=s=>`<svg class="vo" viewBox="14 5 72 72" aria-hidden="true">${V[s]()}</svg>`;

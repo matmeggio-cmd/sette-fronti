@@ -30,4 +30,4 @@ ardenne:{
   vale:p=>[p.v===1?L`Vale 1 punto.`:L`Vale ${p.v} punti.`,L`Più punti tieni, più rifornimenti ricevi.`,p.m?L`Ponte sulla Mosa.`:'',p.d?L`Deposito: un corazzato tedesco in più può muovere ogni giorno.`:''].filter(Boolean).join(' '),
   ordini:(g,k)=>g.q==='R'?k===1?L`Carburante per 1 corazzato.`:L`Carburante per ${k} corazzati.`:k===1?L`Sorpresa: può muovere ancora 1 reparto.`:L`Sorpresa: possono muovere ancora ${k} reparti.`,
   fermo:u=>u.s==='R'?L`Niente carburante per muovere oggi.`:L`Colto di sorpresa: oggi non muove.`}
-}[id];
+}[id==='gallipoli'?'ardenne':id]; // i testi di Gallipoli arrivano dopo l'approvazione della mappa

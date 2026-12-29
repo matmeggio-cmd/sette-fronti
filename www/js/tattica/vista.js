@@ -1,5 +1,5 @@
 // Ciò che si muove sulla mappa di Berlino. Il fondo sta in citta.js; confini, nebbia e crateri si ridisegnano solo quando cambiano
-import {B,G,PUNTI,TORRI,su,TIPI,FIUMI,LUOGHI} from './scena.js';import {LATO} from './esagoni.js';import {fondo as citta,rng,liscia,ROVINE} from './citta.js';import {monti,pronto} from './monti.js';import {paint,shapes,box} from '../units.js';import {CAPI} from './capi.js';import {N} from './lingua.js';
+import {B,G,PUNTI,TORRI,su,TIPI,FIUMI,LUOGHI} from './scena.js';import {LATO} from './esagoni.js';import {fondo as citta,rng,liscia,ROVINE} from './citta.js';import {monti,pronto} from './monti.js';import {coste,pronto as pronta} from './coste.js';import {paint,shapes,box} from '../units.js';import {CAPI} from './capi.js';import {N} from './lingua.js';
 const esa=(c,i,z=0)=>{c.beginPath();for(let k=0;k<6;k++){const [x,y]=G.ang(i,k);c.lineTo(G.X[i]+(x-G.X[i])*(1-z),G.Y[i]+(y-G.Y[i])*(1-z))}c.closePath()};
 const FIG={fan:'inf',fuc:'inf',ass:'sce',par:'sce',vol:'inf2',car:'arm',esp:'mec',art:'art'},ZC=B.ZC;
 const bar=(a,b,c,d,w)=>{const l=Math.hypot(c-a,d-b)||1,x=-(d-b)/l*w/2,y=(c-a)/l*w/2;return`M${a+x} ${b+y}L${c+x} ${d+y}L${c-x} ${d-y}L${a-x} ${b-y}Z`},tondo=(x,y,r)=>`M${x-r} ${y}a${r} ${r} 0 1 0 ${2*r} 0a${r} ${r} 0 1 0 ${-2*r} 0Z`;
@@ -7,7 +7,7 @@ const RAZZI=[...[0,1,2,3].map(k=>[bar(-44,-24-k*7,30,-50-k*7,2.6),k%2?'#5d6242':
 export const figura=(t,s)=>t==='raz'?RAZZI:shapes(FIG[t],ZC[s]),riquadro=t=>t==='raz'?[-50,-80,96,82]:box(FIG[t],B.ZC.D);
 export const disegno=(t,s)=>{const [x,y,w,h]=riquadro(t);return`<svg class="fi" viewBox="${x} ${y} ${w} ${h}" aria-hidden="true">${figura(t,s).map(([d,f,m])=>`<path d="${d}" fill="${f}"${m?` transform="matrix(${m})"`:''}/>`).join('')}</svg>`};
 
-const fondo=B.neve?monti:citta;
+const fondo=B.neve?monti:B.costa?coste:citta;
 const D0='#13211f',TAU=Math.PI*2,calmo=()=>Vista.ferma||matchMedia('(prefers-reduced-motion:reduce)').matches,mix=(a,b,k)=>a+(b-a)*k;
 // sbuffi e bagliori: sfumature pronte, da copiare
 const tondoS=(...st)=>{const e=document.createElement('canvas');e.width=e.height=64;const c=e.getContext('2d'),g=c.createRadialGradient(32,32,0,32,32,32);st.forEach(([k,f])=>g.addColorStop(k,f));c.fillStyle=g;c.fillRect(0,0,64,64);return e};
@@ -16,7 +16,7 @@ const mette=(c,s,x,y,r,a=1)=>{if(r<=0||a<=0)return;c.globalAlpha=Math.min(1,a);c
 const NUVOLE=(()=>{const r=rng(8);return Array.from({length:6},(_,k)=>({x:r()*1.3,y:r(),v:.006+r()*.005,b:Array.from({length:7},()=>[(r()-.5)*250,(r()-.5)*90,60+r()*70])}))})();
 const ACQ=FIUMI.map(L=>{const q=new Path2D();liscia(q,L);return q});
 export class Vista{
-  constructor(cv){this.cv=cv;this.c=cv.getContext('2d',{alpha:false});this.z=1;this.x=G.W/2;this.y=G.H/2;this.an=[];this.sel=null;this.mosse={};this.bers=new Map();this.pad=[70,150];this.off=new Map();this.sp=new Map();this.fermo=0;this.scossa=null;this.t=0;this.base=fondo(2);if(B.neve)pronto.then(()=>{this.base=fondo(2);this.sporca()});this.sotto=document.createElement('canvas');this.neb=document.createElement('canvas');this.neb.width=Math.ceil(G.W/15);this.neb.height=Math.ceil(G.H/15);this.gesti();addEventListener('resize',()=>this.misura());document.addEventListener('visibilitychange',()=>this.sporca());this.misura(1)}
+  constructor(cv){this.cv=cv;this.c=cv.getContext('2d',{alpha:false});this.z=1;this.x=G.W/2;this.y=G.H/2;this.an=[];this.sel=null;this.mosse={};this.bers=new Map();this.pad=[70,150];this.off=new Map();this.sp=new Map();this.fermo=0;this.scossa=null;this.t=0;this.base=fondo(2);if(B.neve)pronto.then(()=>{this.base=fondo(2);this.sporca()});if(B.costa)pronta.then(()=>{this.base=fondo(2);this.sporca()});this.sotto=document.createElement('canvas');this.neb=document.createElement('canvas');this.neb.width=Math.ceil(G.W/15);this.neb.height=Math.ceil(G.H/15);this.gesti();addEventListener('resize',()=>this.misura());document.addEventListener('visibilitychange',()=>this.sporca());this.misura(1)}
   misura(prima){const d=Math.min(2.5,devicePixelRatio||1),b=this.cv.getBoundingClientRect();this.w=b.width;this.h=b.height;for(const e of[this.cv,this.sotto]){e.width=b.width*d;e.height=b.height*d}this.d=d;this.zmin=Math.max(.2,Math.min(this.w/(G.W+40),(this.h-this.pad[0]-this.pad[1])/(G.H+50)));if(prima)this.z=Math.max(this.zmin,this.w<700?.72:1);this.lim();this.sporca()}
   lim(){this.z=Math.max(this.zmin,Math.min(1.9,this.z));const a=(this.w/2)/this.z,t=(this.h/2-this.pad[0])/this.z,b=(this.h/2-this.pad[1])/this.z;const cl=(v,l,h)=>l>h?(l+h)/2:Math.max(l,Math.min(h,v));this.x=cl(this.x,a-22,G.W-a+22);this.y=cl(this.y,t-22,G.H-b+34)}
   // qualcosa è cambiato: rifà anche lo strato sotto
