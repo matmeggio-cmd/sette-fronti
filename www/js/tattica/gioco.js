@@ -1,6 +1,6 @@
 // Battaglia tattica: Berlino 1945. Chi gioca sceglie il lato e il livello, l'altro lato lo muove il computer
-import * as E from './regole.js';import {passo,vale} from './ia.js';import {Vista,disegno} from './vista.js';import {CAPI,volti} from './capi.js';import {GIORNI} from './berlino.js';import {suona,squillo,music,setSound,setVol} from '../sound.js';import {L,N,lingua,manca} from './lingua.js';
-const $=q=>document.querySelector(q),KEY='settefronti.berlino.1',GUI='settefronti.berlino.guida',{G,T,TERRA,TIPI,PUNTI,TURNI}=E,attesa=t=>new Promise(r=>setTimeout(r,t)),wait=t=>attesa(t*(v.vel||1));
+import {B,E,IA} from './scena.js';import {Vista,disegno} from './vista.js';import {CAPI,volti} from './capi.js';import {suona,squillo,music,setSound,setVol} from '../sound.js';import {L,N,lingua,manca} from './lingua.js';
+const $=q=>document.querySelector(q),KEY='settefronti.berlino.1',GUI='settefronti.berlino.guida',{G,T,TERRA,TIPI,PUNTI,TURNI}=E,{passo,vale}=IA,{GIORNI}=B,attesa=t=>new Promise(r=>setTimeout(r,t)),wait=t=>attesa(t*(v.vel||1));
 let g=null,io='R',sel=null,ind=[],occ=false,ante=null,son=true,fine_=0,liv=1,guida=-1;
 // le stesse impostazioni del gioco: suoni, animazioni, velocità, grandezza del testo
 const legge=k=>{try{return JSON.parse(localStorage.getItem(k))}catch{return null}},scrive=(k,x)=>{try{localStorage.setItem(k,JSON.stringify(x))}catch{}};
