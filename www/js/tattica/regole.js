@@ -86,3 +86,8 @@ function leva(g,ev){const P0=PUNTI.find(p=>p.n==='Cancelleria');if(g.t<2||g.t>8|
   const u=nuovo(g,['D','vol',l[0],LEVA,1,'Volkssturm, leva del '+(22+g.t>30?g.t-8:22+g.t)]);g.u.push(u);ev.push({k:'rinforzo',s:'D',i:l[0],n:u.n})}
 const LEVA=7;
 function arriva(g,ev){if(g.q==='D')leva(g,ev);for(const r of RINFORZI)if(r.t===g.t&&r.q[0]===g.q){const q=[...r.q];const l=[q[2],...G.entro(q[2],2)].find(i=>!su(g,i)&&(i===q[2]||g.own[i]===q[0]));if(l===undefined)continue;q[2]=l;const u=nuovo(g,q);g.u.push(u);prendi(g,l,u.s,ev);ev.push({k:'rinforzo',s:u.s,i:l,n:u.n})}}
+// una partita letta da un file deve avere solo cose che esistono
+export function regge(x){try{const g=x.g,n=v=>Number.isInteger(v),due=s=>s==='R'||s==='D';if(g.v!==1||!due(x.io)||!n(g.s)||!n(g.t)||g.t<1||g.t>TURNI||!due(g.q)||!['fumo','sereno'].includes(g.me)||!['fumo','sereno'].includes(g.md)||!Array.isArray(g.log)||!n(g.persi.R)||!n(g.persi.D))return false;
+  if(g.fine&&(!due(g.fine.v)||!n(g.fine.t)||!(g.fine.t>=1&&g.fine.t<=TURNI)))return false;if(!Array.isArray(g.own)||g.own.length!==G.n||!g.own.every(due)||!Array.isArray(g.u)||g.u.length>200)return false;const X=new Set(),I=new Set();
+  for(const u of g.u){if(!due(u.s)||!Object.hasOwn(TIPI,u.t)||!n(u.x)||u.x<0||u.x>=G.n||!n(u.f)||u.f>10||!n(u.tr)||u.tr<0||u.tr>3||!n(u.id)||u.id>g.id||I.has(u.id)||typeof u.n!=='string')return false;I.add(u.id);if(u.f>0){if(X.has(u.x))return false;X.add(u.x)}}
+  const c=JSON.parse(JSON.stringify(g));if(!c.fine){for(const u of di(c,c.q))raggio(c,u);chiudi(c)}return true}catch{return false}}

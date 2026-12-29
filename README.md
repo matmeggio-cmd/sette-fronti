@@ -28,7 +28,7 @@ Nessuno aspetta il turno degli altri: si pianifica nello stesso momento, di nasc
 - **Comandanti con un carattere.** Ognuno ha un'abilità, un modo di combattere e qualcosa da dire.
 - **Trofei a fine partita.** Premiano come hai giocato e come hai trattato gli altri.
 
-## Quindici scenari
+## Sedici scenari
 
 | Scenario | Di che si tratta |
 |---|---|
@@ -41,6 +41,7 @@ Nessuno aspetta il turno degli altri: si pianifica nello stesso momento, di nasc
 | **Fronte orientale** | Duello rapido tra Germania e Unione Sovietica |
 | **Guerra nel Pacifico** | Portaerei, isole e giungla |
 | **Normandia 1944** | Una sola battaglia, in 35 zone: sbarca, unisci le spiagge, sfonda tra le siepi |
+| **Berlino 1945** | Battaglia tattica a esagoni: dieci giorni, casa per casa, un reparto alla volta. Per un giocatore, contro il computer |
 | **Guerra fredda 1946** | Storia alternativa: e se la pace non reggesse? |
 | **Corea 1950** | Resisti a Busan, sbarca a Inchon |
 | **Guerra fredda 1962** | I missili sono a Cuba. Vinci senza far scattare l'allarme atomico |
@@ -48,11 +49,7 @@ Nessuno aspetta il turno degli altri: si pianifica nello stesso momento, di nasc
 | **Falkland/Malvine 1982** | Una sola battaglia, in 31 zone: una flotta che viene da lontano, i jet sulla costa, le isole da riprendere |
 | **El Alamein 1942** | Una sola battaglia, in 34 zone: poco petrolio, campi minati e una sola porta fra il mare e la depressione di Qattara |
 
-## Battaglia tattica: Berlino 1945
-
-Un modo di giocare diverso, con una voce sua nel menu. La città è divisa in esagoni e si combatte casa per casa: dieci giorni, un reparto alla volta, con ponti, trincee, artiglieria e aerei. Prima di ogni attacco vedi i dadi e le perdite probabili. Si gioca da soli, dalla parte dell'Armata Rossa o della guarnigione, con tre livelli di difficoltà e una guida per la prima battaglia.
-
-Nel gioco principale c'è anche la **sfida del giorno**: una battaglia breve, la stessa per tutti, con tre stelle da conquistare.
+C'è anche la **sfida del giorno**: una battaglia breve, la stessa per tutti, con tre stelle da conquistare.
 
 ## Con gli amici
 

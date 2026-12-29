@@ -121,6 +121,8 @@ Artiglieria nemica ¦ Enemy artillery ¦ Artillería enemiga
 {0} attacca {1}: −{2}, perde {3} ¦ {0} attacks {1}: −{2}, loses {3} ¦ {0} ataca a {1}: −{2}, pierde {3}
 {0}: fumo sulla città, gli aerei non volano e si vede meno ¦ {0}: smoke over the city, no aircraft and shorter sight ¦ {0}: humo sobre la ciudad, no vuelan aviones y se ve menos
 {0}: cielo sereno ¦ {0}: clear sky ¦ {0}: cielo despejado
++{0} punti gloria ¦ +{0} glory points ¦ +{0} puntos de gloria
+Nuovo grado: {0} ¦ New rank: {0} ¦ Nuevo grado: {0}
 Hai vinto ¦ You won ¦ Has ganado
 Hai perso ¦ You lost ¦ Has perdido
 L’Armata Rossa ha preso il Reichstag e {0} punti su {1} il {2}. ¦ The Red Army took the Reichstag and {0} points out of {1} on {2}. ¦ El Ejército Rojo tomó el Reichstag y {0} puntos de {1} el {2}.

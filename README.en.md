@@ -24,25 +24,30 @@ Nobody waits for anyone else's turn. Everyone plans at the same moment, in secre
 
 - **Secret orders.** Everyone's plans are revealed together. Reading the others matters as much as playing well yourself.
 - **Pacts and betrayals.** Offer the enemy a secret truce. Keep it and earn a medal. Break it, and everyone will read about it in the paper.
-- **National cards.** Every nation has a secret deck: 199 cards in all, played face down along with your orders.
+- **National cards.** Every nation has a secret deck: 295 cards in all, played face down along with your orders.
 - **Commanders with character.** Each has an ability, a way of fighting and something to say.
 - **End-of-game trophies.** They reward how you played and how you treated the others.
 
-## Eleven scenarios
+## Sixteen scenarios
 
 | Scenario | What it is about |
 |---|---|
 | **Great War 1914** | Trenches, gas and cavalry, from Belgium to the Caucasus |
+| **Caporetto and the Piave 1917** | A single battle, in 44 zones: break through and run, or fall back and hold the river |
 | **September 1939** | Poland stands alone. The USSR and the United States are not yet at war |
 | **Spring 1942** | The war at its height, all over the world |
+| **El Alamein 1942** | A single battle, in 34 zones: little oil, minefields and one gap between the sea and the Qattara Depression |
+| **Stalingrad 1942** | A single battle, in 40 zones: close the pocket, or keep the supply road open |
 | **Early 1943** | The turning point: fighting inside Stalingrad |
 | **Eastern Front** | A quick duel between Germany and the Soviet Union |
 | **War in the Pacific** | Carriers, islands and jungle |
 | **Normandy 1944** | A single battle, in 35 zones: land, link up the beaches, break out through the hedgerows |
+| **Berlin 1945** | Tactical battle on hexes: ten days, house by house, one unit at a time. For one player, against the computer |
 | **Cold War 1946** | Alternative history: what if peace did not hold? |
 | **Korea 1950** | Hold Busan, land at Inchon |
 | **Cold War 1962** | The missiles are in Cuba. Win without setting off the nuclear alert |
 | **Vietnam 1965** | Jungle, helicopters and a trail nobody can close |
+| **Falklands/Malvinas 1982** | A single battle, in 31 zones: a fleet from far away, jets on the coast, islands to retake |
 
 There is also a **daily challenge**: one short battle, the same for everyone, with three stars to earn.
 

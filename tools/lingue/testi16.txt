@@ -1,3 +1,6 @@
-Battaglia tattica ¦ Tactical battle ¦ Batalla táctica
 Berlino 1945 ¦ Berlin 1945 ¦ Berlín 1945
-Berlino 1945, in corso ¦ Berlin 1945, in progress ¦ Berlín 1945, en curso
+Battaglia tattica a esagoni ¦ Tactical battle on hexes ¦ Batalla táctica con hexágonos
+Dieci giorni, una città, casa per casa. ¦ Ten days, one city, house by house. ¦ Diez días, una ciudad, casa por casa.
+Battaglia in corso ¦ Battle in progress ¦ Batalla en curso
+Battaglia tattica in corso ¦ Tactical battle in progress ¦ Batalla táctica en curso
+Vinci a Berlino nel 1945 ¦ Win in Berlin in 1945 ¦ Gana en Berlín en 1945

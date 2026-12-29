@@ -1,7 +1,7 @@
 // Copia di sicurezza: partita, carriera, trofei e preferenze in un file, da rimettere qui o su un altro dispositivo.
 // Un file può arrivare da chiunque: si accettano solo le voci note, senza codice HTML, e la partita deve reggere alle regole.
-import * as E from './engine.js';import {IDS,NAT,U,R} from './data.js';import {SCEN,setScenario} from './modes.js';import {pulita} from './carriera.js';import {viewFor} from './view.js';
-const PRE='settefronti.',VOCI={v1:'o',slot:'o',carriera:'o',sfide:'o',trofei:'o',rivali:'o',nomi:'o',tempi:'o',guida:'o',tips:'o',asp:'o',audio:'o',vel:'n',tut:'n',piu:'n',casa:'n'};
+import * as E from './engine.js';import {IDS,NAT,U,R} from './data.js';import {SCEN,setScenario} from './modes.js';import {pulita} from './carriera.js';import {viewFor} from './view.js';import {regge as reggeT} from './tattica/regole.js';
+const PRE='settefronti.',VOCI={v1:'o',slot:'o',carriera:'o',sfide:'o',trofei:'o',rivali:'o',nomi:'o',tempi:'o',guida:'o',tips:'o',asp:'o',audio:'o',vel:'n',tut:'n',piu:'n',casa:'n','berlino.1':'o'};
 export const LIMITE=4e6;
 const somma=t=>{let h=2166136261;for(let i=0;i<t.length;i++)h=Math.imul(h^t.charCodeAt(i),16777619);return(h>>>0).toString(16)};
 export function esporta(ls,ora=new Date()){const dati={};for(const k in VOCI){const t=ls.getItem(PRE+k);if(t===null)continue;try{dati[k]=JSON.parse(E.vecchio(t))}catch{}}
@@ -35,6 +35,7 @@ export function leggi(t){const no=err=>({err});if(typeof t!=='string'||t.length>
   const o={};for(const k in VOCI)if(d&&Object.hasOwn(d,k)){const x=netto(d[k]);if(VOCI[k]==='n'?typeof x==='number':x&&typeof x==='object'&&!Array.isArray(x))o[k]=x}
   let persa=false;if(o.v1)persa=!sana(o.v1);
   if(o.slot){const q={};for(const x of elenco(o.slot).slice(0,POSTI)){const {id,...v}=x;if(sana(v))q[id]=v;else persa=true}o.slot=q}
+  if(o['berlino.1']&&!reggeT(o['berlino.1'])){delete o['berlino.1'];persa=true}
   if(o.carriera)o.carriera=pulita(o.carriera);return{dati:o,quando:Number.isFinite(Date.parse(f.quando))?f.quando:null,persa}}
 // ciò che si mostra prima di sostituire
 export const riassunto=d=>{const c=pulita(d.carriera),g=d.v1?.g;return{g:g?{scen:g.cfg.scen,r:g.round}:null,p:c.p|0,v:c.v|0,gl:c.g|0,s:elenco(d.slot).length,t:Object.values(d.trofei||{}).reduce((a,x)=>a+(x|0),0)}};

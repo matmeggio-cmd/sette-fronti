@@ -301,7 +301,7 @@ Riparazione industrie: 9 ferro per togliere 1 bomba, una per round.
 
 - `www/js/copertina.js` è la copertina: sette raggi, uno per nazione, e i sette comandanti. Lo stesso disegno serve per introduzione, menu, icona, avvio e App Store. Al centro c'è l'ultimo comandante scelto.
 - `www/js/casa.js` contiene introduzione, menu principale, comandanti, carriera, amici, impara, impostazioni e riconoscimenti.
-- `www/js/carriera.js` contiene i nove gradi, le diciotto onorificenze e i punti gloria. Tutto resta sul dispositivo.
+- `www/js/carriera.js` contiene i nove gradi, le onorificenze (`MED`) e i punti gloria. Tutto resta sul dispositivo.
 - `node tools/icons.mjs` ridisegna icone e schermata di avvio, `node tools/vetrina.mjs it` le schermate per l'App Store, `node tools/filmato.mjs it` il filmato (serve ffmpeg). I risultati stanno in `negozio/`, i testi pronti in `negozio/testi.md`.
 - `node test/casa.mjs` percorre tutte le schermate fuori dalla partita.
 
@@ -376,7 +376,9 @@ Primo scenario che racconta una battaglia invece di una guerra: 35 zone di terra
 
 ## Battaglia tattica: Berlino 1945
 
-Modalità a parte, in `www/tattica.html` e `www/js/tattica/`: regole, mappa e salvataggio (`settefronti.berlino.1`) non toccano il resto del gioco. Dal gioco prende solo lingua, suoni, colori, animazioni e grandezza del testo.
+Si sceglie come le altre, da «Gioca», nella Seconda guerra mondiale (`TATTICHE` e `EPOCHE.ww.t` in `modes.js`). Carriera, onorificenze, «Carica partita», copia di sicurezza, lingua, suoni e aspetto sono quelli del gioco. Le regole a esagoni stanno in `www/tattica.html` e `www/js/tattica/`, il salvataggio in `settefronti.berlino.1`.
+
+- Le partite tattiche contano nella carriera ma non fanno avanzare la guida «una regola alla volta» (`tb` in `carriera.js`).
 
 - `esagoni.js` griglia, `berlino.js` mappa e schieramenti, `regole.js` motore senza interfaccia, `ia.js` avversario, `citta.js` e `vista.js` disegno e animazioni, `gioco.js` schermate e guida.
 - Si vince da sovietici con il Reichstag e almeno 8 punti su 12 alla fine di un proprio turno, entro dieci giorni.

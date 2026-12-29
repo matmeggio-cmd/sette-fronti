@@ -115,6 +115,8 @@ export const inPlay=(g,i)=>{if(g.reg&&!(i in g.reg))return false;const p=SCEN[g.
 // le epoche del menu: ogni scenario sta in una sola, in ordine di data. v: due comandanti rivali, m: mappa di sfondo
 export const EPOCHE={
   gg:{n:'Grande Guerra',y:'1914–1918',d:'Trincee, gas e cavalleria.',c:'#7a5a3a',v:['WGE','WFR'],m:'1914',s:['1914','caporetto']},
-  ww:{n:'Seconda guerra mondiale',y:'1939–1945',d:'Dalla Polonia alle isole del Pacifico.',c:'#9c3226',v:['GER','UK'],m:'1942',s:['1939','east','1942','pac','alamein','stalingrado','1943','normandia']},
+  ww:{n:'Seconda guerra mondiale',y:'1939–1945',d:'Dalla Polonia alle isole del Pacifico.',c:'#9c3226',v:['GER','UK'],m:'1942',s:['1939','east','1942','pac','alamein','stalingrado','1943','normandia'],t:['berlino']},
   gf:{n:'Guerra fredda',y:'1946–1982',d:'Corea, Cuba, Vietnam, Falkland. E l’allarme atomico.',c:'#2c6b8a',v:['CSU','CUS'],m:'fredda',s:['1946','corea','fredda','viet','falkland']}};
+// battaglie tattiche: stesso menu e stessa carriera, regole a esagoni in js/tattica
+export const TATTICHE={berlino:{n:'Berlino 1945',d:'Dieci giorni, una città, casa per casa.',t:'Battaglia tattica a esagoni',pag:'tattica.html',key:'settefronti.berlino.1'}};
 export const epoca=k=>Object.keys(EPOCHE).find(e=>EPOCHE[e].s.includes(k));
