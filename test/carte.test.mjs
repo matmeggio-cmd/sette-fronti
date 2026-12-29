@@ -121,6 +121,13 @@ test('El Alamein: i dadi delle carte',()=>{
   assert.match(prova('HUK','crestafort','ohal','HUK',[['HUK','inf',3],['HGE','inf',3]]),/\+4 dadi: la cresta non si lascia/);
   assert.match(prova('HAN','lunapiena','omit','HGE',[['HAN','inf',3],['HGE','inf',2]]),/\+4 dadi: baionette sotto la luna/);
   assert.doesNotMatch(prova('HAN','sminatori','omit','HGE',[['HAN','inf',3],['HGE','inf',2]]),/minati/)});
+test('Sicilia: i dadi delle carte',()=>{
+  const prova=(n,k,at,own,L)=>{const g=F('sicilia');g.round=4;svuota(g);if(own)g.reg[at].own=own;for(const [m,t,c] of L)E.add(g,at,m,t,c);dai(g,n,k);E.turnOrder(g);assert.equal(g.car[n]?.k,k,k);return note(g,at)};
+  assert.match(prova('IGE','crinali','qtro','IGE',[['IGE','inf',2],['IUS','inf',3]]),/\+4 dadi/);assert.doesNotMatch(prova('IGE','crinali','qenn','IGE',[['IGE','inf',2],['IUS','inf',3]]),/\+4 dadi/);
+  assert.match(prova('IIT','contrattaccogela','qgel','IUS',[['IIT','inf',3],['IUS','inf',3]]),/\+4 dadi/);
+  assert.match(prova('IUS','palermo','qpal','IIT',[['IUS','inf',3],['IIT','inf',3]]),/\+4 dadi/);
+  assert.match(prova('IUK','aliantiluna','qpri','IGE',[['IUK','inf',3],['IGE','inf',3]]),/-3 dadi: ponte di Primosole/);
+  assert.doesNotMatch(prova('IUS','mulisalita','qetn','IGE',[['IUS','inf',3],['IGE','inf',2]]),/pendici/)});
 test('Falkland: i dadi delle carte',()=>{
   const prova=(n,k,at,own,L)=>{const g=F('falkland');g.round=5;svuota(g);if(own)g.reg[at].own=own;for(const [m,t,c] of L)E.add(g,at,m,t,c);dai(g,n,k);E.turnOrder(g);assert.equal(g.car[n]?.k,k,k);return note(g,at)};
   assert.match(prova('FAR','roccia','wlon','FAR',[['FAR','inf',2],['FBR','inf',3]]),/\+4 dadi: buche tra le rocce/);

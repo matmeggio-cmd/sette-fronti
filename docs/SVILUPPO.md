@@ -374,6 +374,19 @@ Primo scenario che racconta una battaglia invece di una guerra: 35 zone di terra
 - Con gli obiettivi l'Asse vince se prende Alessandria entro il round 10, gli Alleati se prendono El Daba e Fuka; a tempo scaduto vincono gli Alleati (`tempo:'AL'`).
 - Equilibrio IA contro IA, vittorie dell'Asse su 200 partite per caso, con 0, 2, 4 e tutte le regole: dadi con i numeri 52, 55, 48, 48% (città) e 44, 51, 53, 53% (obiettivi); dadi colorati 50, 57, 49, 53% e 52, 40, 48, 53%.
 
+## Sicilia 1943: la corsa, lo stretto e il vulcano
+
+42 zone di terra e 11 mari, 4 comandanti, 24 carte. Le regole valgono solo qui (`th:'si'`).
+
+- Corsa a Messina (`corsa`, `PORTE`): il primo alleato che prende Milazzo o Taormina riceve 2 corazzati (`g.sp.por`), il primo a Messina 4 risorse di ogni tipo e 3 medaglie (`g.sp.mes`).
+- Lo stretto (`traghetto`, `inSalvo`): dal round `DAL` ogni nazione dell'Asse manda in salvo fino a `POSTI` unità a round da Messina a Villa San Giovanni. Le unità escono dal gioco e si contano in `g.sp.sal`; ogni `QUOTA` la battaglia finisce un round prima (`sconto`, al massimo 2; vedi `lastRound` in `engine.js`). Le navi alleate nello stretto, senza navi dell'Asse, fermano i traghetti.
+- Etna e Ponte di Primosole (`ASPRE`, `aspro`): 3 dadi in meno a chi attacca. La carta dei muli li annulla per gli Alleati in un round (`g.sp.via`).
+- Tunisi, Malta e la Calabria non si attaccano (`LONTANE`).
+- IA: gli Alleati sbarcano su più spiagge, dal round 3 cercano di chiudere lo stretto con la flotta e verso la fine rischiano di più attorno a Messina (`foga`); l'Asse traghetta quando a Messina ha truppe in più, o quando la città è perduta.
+- Con gli obiettivi gli Alleati vincono se prendono Messina, l'Asse se la tiene fino alla fine. Con le città chiave l'Asse vince se alla fine ne ha almeno 2 su 7.
+- Rinforzi iniziali: `SIC` in `guerre.js` dà un livello per dadi, vittoria e regole accese. Sopra zero arrivano rinforzi all'Asse, sotto zero agli Alleati (`PASSI`).
+- @@EQ@@
+
 ## Battaglia tattica: Berlino 1945
 
 Si sceglie come le altre, da «Gioca», nella Seconda guerra mondiale (`TATTICHE` e `EPOCHE.ww.t` in `modes.js`). Carriera, onorificenze, «Carica partita», copia di sicurezza, lingua, suoni e aspetto sono quelli del gioco. Le regole a esagoni stanno in `www/tattica.html` e `www/js/tattica/`, il salvataggio in `settefronti.berlino.1`.

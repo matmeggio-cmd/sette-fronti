@@ -24,11 +24,11 @@ Nessuno aspetta il turno degli altri: si pianifica nello stesso momento, di nasc
 
 - **Ordini segreti.** I piani di tutti si svelano insieme. Indovinare le mosse altrui conta quanto fare bene le proprie.
 - **Patti e tradimenti.** Proponi una tregua segreta al nemico. Rispettala e guadagni una medaglia. Tradisci, e lo leggeranno tutti sul giornale.
-- **Carte nazionali.** Ogni nazione ha un mazzo segreto: 295 carte in tutto, da giocare coperte insieme agli ordini.
+- **Carte nazionali.** Ogni nazione ha un mazzo segreto: 319 carte in tutto, da giocare coperte insieme agli ordini.
 - **Comandanti con un carattere.** Ognuno ha un'abilità, un modo di combattere e qualcosa da dire.
 - **Trofei a fine partita.** Premiano come hai giocato e come hai trattato gli altri.
 
-## Sedici scenari
+## Diciassette scenari
 
 | Scenario | Di che si tratta |
 |---|---|
@@ -40,6 +40,7 @@ Nessuno aspetta il turno degli altri: si pianifica nello stesso momento, di nasc
 | **Inizio 1943** | La svolta: si combatte dentro Stalingrado |
 | **Fronte orientale** | Duello rapido tra Germania e Unione Sovietica |
 | **Guerra nel Pacifico** | Portaerei, isole e giungla |
+| **Sicilia 1943** | Una sola battaglia, in 42 zone: sbarca a sud, aggira l’Etna e arriva a Messina prima che il nemico passi lo stretto |
 | **Normandia 1944** | Una sola battaglia, in 35 zone: sbarca, unisci le spiagge, sfonda tra le siepi |
 | **Berlino 1945** | Battaglia tattica a esagoni: dieci giorni, casa per casa, un reparto alla volta. Per un giocatore, contro il computer |
 | **Guerra fredda 1946** | Storia alternativa: e se la pace non reggesse? |
