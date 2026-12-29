@@ -23,7 +23,7 @@ button:disabled{opacity:.42}
 #toast{position:fixed;left:12px;right:68px;top:calc(148px + var(--t));pointer-events:none;display:grid;gap:4px;justify-items:start}
 #toast div{background:#13211fe8;color:#fff;padding:6px 10px;border-radius:6px;font-size:calc(14px*var(--tx,1));max-width:420px}
 #sheet,#inf{position:fixed;left:0;right:0;bottom:calc(0px - var(--g,0px));max-width:720px;margin:auto;background:var(--paper);border-radius:14px 14px 0 0;padding:14px 16px calc(14px + var(--b));max-height:58%;overflow-y:auto;box-shadow:0 -4px 18px #0005;transition:transform .22s ease-out}
-#sheet:empty,#inf:empty{display:none}
+#sheet:empty,#inf:empty{display:none}#sheet .bar{box-shadow:-4px 0 0 var(--paper),4px 0 0 var(--paper)}
 #full{position:fixed;z-index:2;inset:0 0 calc(0px - var(--g,0px));background:var(--paper);overflow-y:auto;padding:calc(18px + var(--t)) max(16px,calc(50% - 360px)) calc(24px + var(--b))}
 #full[hidden]{display:none}
 .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.sp{justify-content:space-between}.grow{flex:1}
