@@ -373,3 +373,14 @@ Primo scenario che racconta una battaglia invece di una guerra: 35 zone di terra
 - IA: `verso` e `foga` spingono l'Asse verso Alessandria, `peso` tiene conto delle mine. Sulle altre mappe valgono 0 e 1, quindi non cambia nulla.
 - Con gli obiettivi l'Asse vince se prende Alessandria entro il round 10, gli Alleati se prendono El Daba e Fuka; a tempo scaduto vincono gli Alleati (`tempo:'AL'`).
 - Equilibrio IA contro IA, vittorie dell'Asse su 200 partite per caso, con 0, 2, 4 e tutte le regole: dadi con i numeri 52, 55, 48, 48% (città) e 44, 51, 53, 53% (obiettivi); dadi colorati 50, 57, 49, 53% e 52, 40, 48, 53%.
+
+## Battaglia tattica: Berlino 1945
+
+Modalità a parte, in `www/tattica.html` e `www/js/tattica/`: regole, mappa e salvataggio (`settefronti.berlino.1`) non toccano il resto del gioco. Dal gioco prende solo lingua, suoni, colori, animazioni e grandezza del testo.
+
+- `esagoni.js` griglia, `berlino.js` mappa e schieramenti, `regole.js` motore senza interfaccia, `ia.js` avversario, `citta.js` e `vista.js` disegno e animazioni, `gioco.js` schermate e guida.
+- Si vince da sovietici con il Reichstag e almeno 8 punti su 12 alla fine di un proprio turno, entro dieci giorni.
+- Livelli: la Recluta valuta male e attacca poco, il Veterano è il livello su cui è fatto l'equilibrio, lo Stratega confronta cinque piani provandoli nella mente. Non vede i reparti nascosti e non conosce i dadi veri.
+- Vittorie sovietiche, IA contro IA: Veterano contro Veterano 47%; Recluta contro Veterano 3%; Stratega contro Veterano 92% se attacca; con lo Stratega in difesa contro un Veterano 25%. Non dicono quanto sia difficile per una persona.
+- Testi in `testi.js`, italiano ¦ inglese ¦ spagnolo. Nel codice si scrive L`Vale ${n} punti` e la riga è `Vale {0} punti`; `npm test` controlla che nessuna manchi.
+- `node test/tattica.mjs [cartella] [R|D] [it|en|es] [livello]` parte dal menu e gioca una partita intera.

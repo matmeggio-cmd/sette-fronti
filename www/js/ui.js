@@ -120,7 +120,9 @@ async function menu(){run++;fin=null;map.prod=null;g=null;cur=null;tap=()=>{};hi
 // ---------- benvenuto, prima battaglia guidata ----------
 const Kc={avviso:()=>bloccata(),full,big,store,cfg:null,get click(){return click},nomi:L=>namesPanel(L)};
 async function home(sv,intro=0){Kc.cfg=cfg;Kc.act=(a,re)=>{if(a==='casa'){store.set('settefronti.casa',1);re();return false}};
-  const a=await C.casa(Kc,{lead:cfg.human?.[0]||'UK',intro,corpo:()=>C.menuHtml({sv,sfida:dayCard(),car:store.get('settefronti.carriera'),spk:spk(),casa:installHint(store.get('settefronti.casa'))})});
+  const a=await C.casa(Kc,{lead:cfg.human?.[0]||'UK',intro,corpo:()=>C.menuHtml({sv,sfida:dayCard(),car:store.get('settefronti.carriera'),spk:spk(),casa:installHint(store.get('settefronti.casa')),tat:!!store.get('settefronti.berlino.1')?.g&&!store.get('settefronti.berlino.1').g.fine})});
+  // la battaglia tattica è una pagina a parte, con regole sue
+  if(a==='tattica'){location.href='tattica.html';return new Promise(()=>{})}
   if(a==='galleria'){const x=await C.galleria(Kc,cfg.human?.[0]);if(x.startsWith('con:')){cfg.human=[x.slice(4)];if(!SCEN[cfg.scen].nat.includes(cfg.human[0]))cfg.scen=Object.keys(SCEN).find(k=>SCEN[k].nat.includes(cfg.human[0]));dritto=1;return'gioca'}return home(sv)}
   if(a==='carriera'){await C.carriera(Kc);return home(sv)}
   if(a==='carica'){if(await partite()){seen=0;vai='cont';return'ricarica'}return home(store.get(KEY))}

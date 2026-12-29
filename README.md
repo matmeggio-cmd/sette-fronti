@@ -48,7 +48,11 @@ Nessuno aspetta il turno degli altri: si pianifica nello stesso momento, di nasc
 | **Falkland/Malvine 1982** | Una sola battaglia, in 31 zone: una flotta che viene da lontano, i jet sulla costa, le isole da riprendere |
 | **El Alamein 1942** | Una sola battaglia, in 34 zone: poco petrolio, campi minati e una sola porta fra il mare e la depressione di Qattara |
 
-C'è anche la **sfida del giorno**: una battaglia breve, la stessa per tutti, con tre stelle da conquistare.
+## Battaglia tattica: Berlino 1945
+
+Un modo di giocare diverso, con una voce sua nel menu. La città è divisa in esagoni e si combatte casa per casa: dieci giorni, un reparto alla volta, con ponti, trincee, artiglieria e aerei. Prima di ogni attacco vedi i dadi e le perdite probabili. Si gioca da soli, dalla parte dell'Armata Rossa o della guarnigione, con tre livelli di difficoltà e una guida per la prima battaglia.
+
+Nel gioco principale c'è anche la **sfida del giorno**: una battaglia breve, la stessa per tutti, con tre stelle da conquistare.
 
 ## Con gli amici
 
