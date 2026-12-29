@@ -2,3 +2,4 @@ L’ultima scelta ¦ Your last choice ¦ Tu última elección
 Tutte le epoche ¦ All eras ¦ Todas las épocas
 1 regola speciale, vale solo qui. ¦ 1 special rule, only in this war. ¦ 1 regla especial, solo en esta guerra.
 {0} regole speciali, valgono solo qui. ¦ {0} special rules, only in this war. ¦ {0} reglas especiales, solo en esta guerra.
+valore ¦ value ¦ valor

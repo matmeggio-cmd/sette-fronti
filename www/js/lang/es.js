@@ -1342,6 +1342,7 @@ s:{
  "Tutte le epoche": "Todas las épocas",
  "1 regola speciale, vale solo qui.": "1 regla especial, solo en esta guerra.",
  "{0} regole speciali, valgono solo qui.": "{0} reglas especiales, solo en esta guerra.",
+ "valore": "valor",
  "Situazione": "Situación",
  "Situazione, round {0#}": "Situación, ronda {0}",
  "Nazione": "Nación",

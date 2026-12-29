@@ -1342,6 +1342,7 @@ s:{
  "Tutte le epoche": "All eras",
  "1 regola speciale, vale solo qui.": "1 special rule, only in this war.",
  "{0} regole speciali, valgono solo qui.": "{0} special rules, only in this war.",
+ "valore": "value",
  "Situazione": "Situation",
  "Situazione, round {0#}": "Situation, round {0}",
  "Nazione": "Nation",

@@ -1,6 +1,6 @@
 import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';
 import {T,setLang,LANGS} from '../www/js/i18n.js';import {make,rows} from '../tools/lingue.mjs';
-import * as E from '../www/js/engine.js';import {playRound} from './sim.mjs';import {SCEN,MODS} from '../www/js/modes.js';import {IDS,R,NAT,ORDER,U} from '../www/js/data.js';
+import * as E from '../www/js/engine.js';import {playRound} from './sim.mjs';import {SCEN,MODS,setScenario} from '../www/js/modes.js';import {IDS,R,NAT,ORDER,U,rg} from '../www/js/data.js';
 const miss=async(L,l)=>{const M=new Set();globalThis.SFmiss=(t,w)=>{if(w)M.add(t)};await setLang(l,false);for(const s of L)T(s);await setLang('it',false);globalThis.SFmiss=null;return[...M]};
 test('lingue: i file generati sono aggiornati',()=>{for(const l of['en','es'])assert.equal(fs.readFileSync(new URL(`../www/js/lang/${l}.js`,import.meta.url),'utf8'),make(l),'lancia: npm run lingue');assert.ok(rows().size>900)});
 test('lingue: ogni frase vista in partita è tradotta',async()=>{const L=fs.readFileSync(new URL('frasi.txt',import.meta.url),'utf8').split('\n').filter(Boolean);for(const l of['en','es'])assert.deepEqual(await miss(L,l),[],l)});
@@ -11,3 +11,4 @@ test('lingue: il diario di partite intere si traduce tutto',async()=>{const L=ne
   assert.ok(L.size>400,'poche frasi: '+L.size);for(const l of['en','es'])assert.deepEqual((await miss(L,l)).slice(0,8),[],l)});
 
 test('nessun segnaposto resta scritto nella traduzione',async()=>{const {rows}=await import('../tools/lingue.mjs');for(const [k,v] of rows())for(const t of [v].flat())assert.ok(!/\{\d[#*@]/.test(t),k+' -> '+t)});
+test('lingue: le frasi con due luoghi si traducono su ogni mappa',async()=>{const L=new Set();for(const s in SCEN){setScenario(s);IDS.forEach((i,k)=>{const j=IDS[(k+1)%IDS.length],h=IDS[(k+2)%IDS.length];L.add(`D’accordo: mando 10 unità ${rg(i,'in')} ${rg(j,'da')}.`);L.add(`D’accordo: mando 1 unità ${rg(j,'in')} ${rg(i,'da')} e ${rg(h,'da')}.`);L.add(`D’accordo: attacco ${rg(i)} ${rg(j,'da')} con 3 unità.`)})}setScenario('1942');for(const l of['en','es'])assert.deepEqual((await miss(L,l)).slice(0,8),[],l)});
