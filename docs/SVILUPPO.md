@@ -404,3 +404,6 @@ Si scelgono come le altre, da «Gioca», nella Seconda guerra mondiale (`TATTICH
 - Vittorie di chi attacca, IA contro IA. Berlino: Veterano contro Veterano 53%. Ardenne: Veterano contro Veterano 48%, Recluta contro Veterano 3%, Stratega contro Veterano 75%, Veterano contro Stratega 17% (gli ultimi due su 12 partite). Non dicono quanto sia difficile per una persona.
 - Testi in `testi.js`, italiano ¦ inglese ¦ spagnolo. Nel codice si scrive L`Vale ${n} punti` e la riga è `Vale {0} punti`; `npm test` controlla che nessuna manchi.
 - `node test/tattica.mjs [cartella] [R|D] [it|en|es] [livello]` parte dal menu, compra riserve e gioca una partita intera; con `BAT=ardenne` gioca le Ardenne.
+
+## Striscia in fondo su iPhone
+Dalla schermata Home iOS può accorciare la pagina dell'altezza della barra dell'ora. `www/js/fondo.js` misura la differenza (`--g`): sfondi e mappa la coprono, i pulsanti restano sopra. Ogni nuovo elemento `position:fixed` che tocca il fondo deve usare `bottom:calc(0px - var(--g,0px))`. Prova: `node test/fondo.mjs`.
