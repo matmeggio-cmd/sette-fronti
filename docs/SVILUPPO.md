@@ -387,6 +387,10 @@ Primo scenario che racconta una battaglia invece di una guerra: 35 zone di terra
 - Rinforzi iniziali: `SIC` in `guerre.js` dà un livello per dadi, vittoria e regole accese. Sopra zero arrivano rinforzi all'Asse, sotto zero agli Alleati (`PASSI`).
 - Equilibrio IA contro IA, vittorie dell'Asse su 100 partite per caso, con 0, 2, 3, 4 e tutte le regole: dadi con i numeri 54, 52, 52, 56, 52% (città) e 52, 60, 58, 50, 40% (obiettivi); dadi colorati 53, 47, 61, 57, 49% e 51, 53, 60, 47, 56%.
 
+## Scelte di «Nuova partita»
+
+`scelte.js`, chiave `settefronti.scelte`: si salva a ogni tocco, non solo quando la guerra comincia. Mappa, difficoltà, dadi, regole aggiuntive, passaggio del dispositivo e tempo per decidere valgono per tutte le mappe; nazioni e obiettivo si ricordano mappa per mappa. `ul` è l'ultima mappa aperta, anche tattica, e riempie «L'ultima scelta». Una partita ripresa usa le scelte con cui era nata. Una battaglia tattica parte dalla difficoltà del menu finché non se ne sceglie una lì. I valori sconosciuti si scartano (`pulite`), perché possono arrivare da un file importato.
+
 ## Battaglie tattiche a esagoni: Berlino 1945 e Ardenne 1944
 
 Si scelgono come le altre, da «Gioca», nella Seconda guerra mondiale (`TATTICHE` e `EPOCHE.ww.t` in `modes.js`). La pagina è una sola: `tattica.html` è Berlino, `tattica.html#ardenne` sono le Ardenne, con `:riprendi` si torna alla battaglia in corso. Carriera, onorificenze, «Carica partita», copia di sicurezza, lingua, suoni e aspetto sono quelli del gioco. Salvataggi: `settefronti.berlino.1` e `settefronti.ardenne.1`.
