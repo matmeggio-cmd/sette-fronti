@@ -38,7 +38,7 @@ export function carica(g,n,z,u){const S=stiva(g,n),ok=stanno(g,n,z,u,S);if(!E.cn
 // navi vuote che un ordine può spostare
 export const vuote=(g,n,i)=>{const S=previsto(g,n);return S[i]?libere(S,i):0};
 // ---------- navi di partenza ----------
-const INIZIO={'1942':{USA:6,UK:5,JAP:5,GER:1,ITA:1,USSR:1},'1943':{USA:7,UK:5,JAP:4,GER:1,ITA:1,USSR:1},'1939':{USA:4,UK:4,JAP:5,GER:2,ITA:2,USSR:1},'1946':{USA:9,UK:6,USSR:3},pac:{USA:9,UK:3,JAP:6},'1914':{WUK:4,WFR:2,WGE:1,WIT:1,WOT:1,WRU:1},viet:{VNA:2},corea:{KRA:3,KRB:1},fredda:{CUS:5,CUK:3,CFR:2,CSU:3,CCN:1},normandia:{OUK:3,OUS:3},falkland:{FBR:4,FAR:2},caporetto:{PAU:1,PTE:1},sicilia:{IUS:3,IUK:3}};
+const INIZIO={'1942':{USA:6,UK:5,JAP:5,GER:1,ITA:1,USSR:1},'1943':{USA:11,UK:8,JAP:4,GER:1,ITA:1,USSR:1},'1939':{USA:6,UK:5,JAP:5,GER:2,ITA:2,USSR:1},'1946':{USA:9,UK:6,USSR:3},pac:{USA:9,UK:3,JAP:6},'1914':{WUK:4,WFR:2,WGE:1,WIT:1,WOT:1,WRU:1},viet:{VNA:2},corea:{KRA:3,KRB:1},fredda:{CUS:5,CUK:3,CFR:2,CSU:3,CCN:1},normandia:{OUK:3,OUS:3},falkland:{FBR:4,FAR:2},caporetto:{PAU:1,PTE:1},sicilia:{IUS:3,IUK:3}};
 // mette in mare le navi: prima quelle che servono a chi è già imbarcato, poi le altre davanti ai porti con una fabbrica
 export function salpa(g){if(g.nv)return;g.nv=1;const I=INIZIO[g.cfg.scen]||{};
   for(const n of g.order){for(const i of IDS)if(R[i].sea&&g.reg[i].u[n]){const k=navi(g.reg[i].u[n]);if(k)E.add(g,i,n,'tra',k)}
