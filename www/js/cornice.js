@@ -14,4 +14,6 @@ export function cornice(src,sx,sy,sw,sh,W,H,col,{M=MARGINE,r=0}={}){
   c.imageSmoothingQuality='high';c.drawImage(s,0,0,W,H);giro(c,s,0,0,s.width,s.height,W,H,r);
   // nitida vicino al bordo, poi lascia il posto alla sfocata
   q.drawImage(src,sx,sy,sw,sh,0,0,W,H);giro(q,src,sx,sy,sw,sh,W,H,r);q.globalCompositeOperation='destination-out';lati(q,W,H,M,0,70,[[0,'#0000'],[1,'#000']]);c.setTransform(1,0,0,1,0,0);c.drawImage(n,0,0);c.setTransform(k,0,0,k,M*k,M*k);
-  c.clearRect(3,3,W-6,H-6);lati(c,W,H,M,-ORLO,M,[[0,col+'00'],[.13,col+'40'],[.3,col+'8c'],[.6,col+'d8'],[.85,col+'fa'],[1,col+'ff']]);return{e,M}}
+  c.clearRect(3,3,W-6,H-6);lati(c,W,H,M,-ORLO,M,[[0,col+'00'],[.13,col+'40'],[.3,col+'8c'],[.6,col+'d8'],[.85,col+'fa'],[1,col+'ff']]);
+  // l'ultimo filo è tinta piena, così non resta una riga dove finisce la tela
+  c.setTransform(1,0,0,1,0,0);c.strokeStyle=col;c.lineWidth=6;c.strokeRect(0,0,e.width,e.height);return{e,M}}
