@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><title>Berlino 1945</title>
+<meta name="claude:search" content="Battaglia tattica a esagoni ambientata a Berlino nel 1945, da giocare contro il computer. Si sceglie un lato, si muovono e si fanno attaccare i reparti su una mappa illustrata della città, con dadi e perdite previste. Un wargame a turni per telefono e computer, in italiano.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>
+@font-face{font-family:Barlow;font-weight:400;src:url(fonts/barlow-latin-400-normal.woff2)}@font-face{font-family:Barlow;font-weight:600;src:url(fonts/barlow-latin-600-normal.woff2)}@font-face{font-family:BarlowC;font-weight:600 700;src:url(fonts/barlow-condensed-latin-700-normal.woff2)}
+:root{color-scheme:light;--ink:#13211f;--pa:#f3f5f1;--li:#c9d1cb;--ro:#c42d22;--mu:#4d5f5b;--T:env(safe-area-inset-top,0px);--B:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}html,body{height:100%;margin:0;overflow:hidden;overscroll-behavior:none}
+body{background:#2a3430;color:var(--ink);font:16px/1.4 Barlow,system-ui,sans-serif;-webkit-user-select:none;user-select:none}
+#m{position:fixed;inset:0;width:100%;height:100%;touch-action:none}
+h1,h2,h3{font-family:BarlowC,"Avenir Next Condensed",sans-serif;margin:0;line-height:1.05}h1{font-size:44px}h2{font-size:24px}h3{font-size:18px}p{margin:6px 0}
+button{font:600 16px Barlow,sans-serif;color:var(--ink);background:#fff;border:1.5px solid var(--li);border-radius:8px;min-height:46px;padding:8px 12px;cursor:pointer}button:disabled{opacity:.45;cursor:default}button:focus-visible,summary:focus-visible{outline:3px solid #2b7fd0;outline-offset:2px}.go{background:var(--ro);border-color:var(--ro);color:#fff}
+#t{position:fixed;top:0;left:0;right:0;display:grid;grid-template-columns:auto minmax(0,1fr) auto auto;gap:10px;align-items:center;padding:calc(6px + var(--T)) 10px 6px;background:var(--ink);color:#fff}#t:empty{display:none}
+#t b{font:700 18px BarlowC}#t small{display:block;font-size:13px;line-height:1.2;color:#d5dfda}#t small b{font-size:15px;color:#fff}#t .me{text-align:right}#t button{background:none;border:0;color:#fff;padding:4px;min-height:44px}#t .ic{font-size:28px;line-height:1;width:44px}.pt{text-align:left}
+.ba{display:block;height:9px;border-radius:5px;background:#8883;overflow:hidden;margin-bottom:3px}.ba i{display:block;height:100%;background:var(--ro);border-radius:5px}
+#p{position:fixed;left:0;right:0;bottom:0;max-width:640px;margin:auto;max-height:56%;overflow-y:auto;background:var(--pa);border-radius:14px 14px 0 0;padding:12px 14px calc(12px + var(--B));box-shadow:0 -4px 18px #0006}#p:empty{display:none}
+@media(min-width:901px){#p{left:16px;right:auto;bottom:16px;width:400px;border-radius:14px;max-height:75%}}
+.bo{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}.bo button{flex:1 1 auto}.fi2 .go{flex-grow:2}
+.vo{width:54px;height:54px;border-radius:9px;flex:none;box-shadow:0 0 0 2px var(--ink)}.gu{display:flex;gap:12px;align-items:center;margin:4px 0}.gu p{margin:0}
+.pi{display:grid;place-items:end center;width:92px;height:66px;border-radius:9px;background:linear-gradient(#fff3,#0002),var(--c);flex:none;padding:5px}.fi{width:100%;height:56px}
+.ca{display:flex;gap:12px;align-items:center}.ca p{margin:2px 0}.ca>div{flex:1}.fo{display:flex;align-items:center;gap:6px}.fo .ba{flex:1;margin:0;background:#0002}.mu{color:var(--mu)}.ro{color:var(--ro)}
+.vs,.co{display:grid;grid-template-columns:1fr 1fr;gap:14px}.vs .pi{width:100%}.vs h3{margin-top:6px}.pe b{font:700 26px/1 BarlowC;color:var(--ro)}.co{font-size:15px;border-top:1px solid var(--li);margin-top:4px}.co ul{list-style:none;margin:0;padding:0}.co li{display:flex;justify-content:space-between;gap:8px;line-height:1.35}.co li span{color:var(--mu)}
+.di p{margin:3px 0}.ds{display:flex;flex-wrap:wrap;gap:5px}.d{font:700 19px/30px BarlowC;width:30px;height:30px;text-align:center;border-radius:6px;background:#fff;box-shadow:inset 0 0 0 1.5px var(--li);color:#6b7a76}.d.h{background:var(--ro);color:#fff;box-shadow:none}
+#a{position:fixed;left:10px;right:10px;top:calc(66px + var(--T));display:grid;gap:4px;justify-items:start;pointer-events:none}#a div{background:#13211fe8;color:#fff;border-radius:7px;padding:6px 11px;font-size:15px;max-width:460px}#a .bu{background:#256a3ce8}#a .ma{background:#96241ce8}
+#s{position:fixed;inset:0;overflow-y:auto;background:var(--pa);z-index:3}#s[hidden]{display:none}.fb{max-width:680px;margin:auto;padding:calc(18px + var(--T)) 16px calc(28px + var(--B))}.fb h2{margin:22px 0 6px}.fb>.vo{width:120px;height:120px;margin-bottom:12px}
+.so{font-size:18px}.la{display:grid;gap:12px;margin:16px 0}.la button{display:flex;gap:14px;align-items:center;text-align:left;padding:0;overflow:hidden;background:var(--c);color:#fff;border:0;border-radius:12px;min-height:118px}.la .vo{width:118px;height:118px;border-radius:0;box-shadow:none}.la b{display:block;font:700 25px/1.05 BarlowC}.la small{display:block;font-size:15px;font-weight:400;margin-top:3px}.la span{padding:8px 12px 8px 0}
+.re{padding-left:18px}.re li{margin:7px 0}.pu{list-style:none;padding:0}.pu li{display:flex;gap:10px;align-items:center;padding:7px 0;border-top:1px solid var(--li)}.pu i{width:16px;height:16px;border-radius:50%}.pu span{flex:1}.pu small{color:var(--mu);font-size:14px}summary{font:700 21px BarlowC;padding:12px 0;cursor:pointer}
+</style></head><body><canvas id="m" role="img" aria-label="Mappa di Berlino a esagoni"></canvas><header id="t"></header><div id="a" role="status"></div><section id="p"></section><main id="s"></main><script type="module" src="js/tattica/gioco.js"></script></body></html>

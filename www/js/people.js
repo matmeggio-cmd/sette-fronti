@@ -50,6 +50,8 @@ const F={
 Object.assign(F,ritratti({p,l,o,star,bust,rib,cap}));
 const ray=Array.from({length:12},(_,k)=>{const a=k*Math.PI/6,b=a+Math.PI/12,q=(z)=>`${(50+110*Math.cos(z)).toFixed(0)} ${(58+110*Math.sin(z)).toFixed(0)}`;return`M50 58L${q(a)}L${q(b)}Z`}).join('');
 // solo la figura, senza lo sfondo a raggi
+// gli stessi attrezzi servono alla battaglia tattica, che ha comandanti solo suoi
+export const arnesi={p,l,o,star,bust,rib,cap,ray};
 export const busto=n=>`<svg viewBox="0 0 100 100">${F[n]}</svg>`;
 export const portrait=n=>`<rect width="100" height="100" fill="${NAT[n].c}"/>${p(ray,'#fff3')}${p('M0 0H100V100H0Z','#0000001c')}<g stroke="#17201f" stroke-width="0">${F[n]}</g>`;
 if(globalThis.document){const d=document.createElement('div');d.innerHTML=`<svg width="0" height="0" style="position:absolute" aria-hidden="true">${Object.keys(F).map(n=>`<symbol id="fc-${n}" viewBox="0 0 100 100">${portrait(n)}</symbol>`).join('')}</svg>`;document.body.prepend(d.firstChild)}
