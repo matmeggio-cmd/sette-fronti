@@ -1,5 +1,5 @@
 // Battaglia tattica a esagoni. Chi gioca sceglie il lato e il livello, l'altro lato lo muove il computer
-import {B,E,IA,id,extra} from './scena.js';import {STORIA as Z} from './storie.js';import {Vista,disegno} from './vista.js';import {CAPI,volti} from './capi.js';import {suona,squillo,music,setSound,setVol} from '../sound.js';import {L,N,lingua,manca} from './lingua.js';
+import {fondo} from '../fondo.js';import {B,E,IA,id,extra} from './scena.js';import {STORIA as Z} from './storie.js';import {Vista,disegno} from './vista.js';import {CAPI,volti} from './capi.js';import {suona,squillo,music,setSound,setVol} from '../sound.js';import {L,N,lingua,manca} from './lingua.js';
 const $=q=>document.querySelector(q),KEY=`settefronti.${id}.1`,GUI='settefronti.berlino.guida',{G,T,TERRA,TIPI,PUNTI,TURNI}=E,{passo,vale}=IA,{GIORNI}=B,attesa=t=>new Promise(r=>setTimeout(r,t)),wait=t=>attesa(t*(v.vel||1));
 let g=null,io='R',sel=null,ind=[],occ=false,ante=null,son=true,fine_=0,liv=1,guida=-1;
 // le stesse impostazioni del gioco: suoni, animazioni, velocità, grandezza del testo
@@ -9,6 +9,7 @@ document.documentElement.lang=lingua;document.title=Z.titolo();$('#m').setAttrib
 const v=new Vista($('#m'));
 const salva=()=>{try{localStorage.setItem(KEY,JSON.stringify({g,io,liv,gu:guida}))}catch{}},carica=()=>{try{const x=JSON.parse(localStorage.getItem(KEY));return x?.g?.v===1&&Array.isArray(x.g.u)?(E.adatta(x.g),x):null}catch{return null}};
 const mio=()=>g&&g.q===io&&!g.fine&&!occ,U=id=>g.u.find(u=>u.id===id),dado=(n,ok)=>`<i class="d${ok?' h':''}">${n}</i>`,seg=n=>n>0?'+'+n:'−'+Math.abs(n),f1=x=>lingua==='en'?x.toFixed(1):x.toFixed(1).replace('.',',');
+fondo();
 const pan=(h,cl='')=>{const p=$('#p');p.className=cl;p.innerHTML=aiuto()+h;p.scrollTop=0;requestAnimationFrame(()=>{v.pad=[$('#t').getBoundingClientRect().height,innerWidth>900?20:p.getBoundingClientRect().height];v.lim();v.sporca()})};
 const msg=(t,k='')=>{const d=document.createElement('div');d.className=k;d.textContent=t;$('#a').append(d);while($('#a').children.length>3)$('#a').firstChild.remove();setTimeout(()=>d.remove(),4200)};
 function cima(){const b=Z.barra(g);$('#t').innerHTML=`<span class="gi"><b>${N(GIORNI[g.t-1])}</b><small>${L`Giorno ${g.t} di ${TURNI}`}</small></span><button class="pt" data-a="punti" aria-label="${b.a}"><span class="ba"><i style="width:${Math.max(0,Math.min(100,b.k*100))}%"></i></span><small>${b.t}</small></button><span class="me"><b>${Z.tempo(g.me)}</b><small>${g.t<TURNI?Z.domani(g.md):''}</small></span><button class="ic" data-a="menu" aria-label="${L`Menu`}">≡</button>`}
