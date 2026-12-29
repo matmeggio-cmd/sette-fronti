@@ -278,6 +278,12 @@ Uranio anche in Asia Centrale e, nel Pacifico, sulla costa ovest; +4 stress al b
 ## Alto comando e scenario 1943
 Quartieri generali, truppe scelte (un solo tipo con limiti per nazione, senza nomi né simboli delle SS), cacciacarri, corvette di scorta, super corazzate, produzione avanzata, guerra totale, industria pesante, fabbriche sotterranee, branchi di lupi, difesa della patria, coscrizione sovietica, mobilitazione sovietica (1939), cantieri del Pacifico, vittoria economica (1942 e 1943).
 
+### Trasporti
+`trasporti.js`, categoria `T`: in mare le truppe viaggiano solo su navi `tra`. Una nave porta 2 fanterie, oppure 1 fanteria e 1 mezzo pesante; costa 1 risorsa di ogni tipo, non combatte e senza scorta affonda.
+Le navi di partenza sono in `INIZIO`, più quelle che servono a chi inizia già in mare; `salpa` le mette in campo e le aggiunge anche ai salvataggi vecchi (`g.nv`).
+Le navi vuote entro 2 mari raggiungono da sole chi si imbarca, senza un ordine. Una nave carica si muove insieme alle truppe. Dopo lo sbarco la nave resta in mare.
+L'IA riduce i carichi ai posti disponibili, richiama le navi lontane e in produzione ne compra al massimo 2 a round, quante ne mancano nel piano rifatto in quel momento.
+
 ### Puntata iniziale ed equilibrio
 Rinforzi di partenza scelti per scenario, dadi e regole attive, mostrati nel menu. Definiti in `bid` dentro `modes.js`. Nel 1939 la produzione avanzata dell'Asse è ridotta.
 Vittorie dell'Asse sulle partite con un vincitore (nel 1946: del blocco orientale), IA contro IA, 50–200 partite per caso (margine circa 7–14 punti; ultima riga 240–480, margine 5–7). C = dadi colorati, 6 = classico a sei facce.

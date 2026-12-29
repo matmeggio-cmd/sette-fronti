@@ -1,0 +1,20 @@
+Trasporti ¦ Transports ¦ Transportes
+ognuno porta 2 fanterie, oppure 1 fanteria e 1 mezzo pesante ¦ each carries 2 infantry, or 1 infantry and 1 heavy unit ¦ cada uno lleva 2 infanterías, o 1 infantería y 1 unidad pesada
+Un ordine può muovere una sola categoria: terra, aria, navi da guerra o trasporti ¦ An order can move only one category: land, air, warships or transports ¦ Una orden solo puede mover una categoría: tierra, aire, buques de guerra o transportes
+Queste navi hanno truppe a bordo: muovi le truppe e verranno anche loro ¦ These ships have troops on board: move the troops and the ships will go with them ¦ Estos barcos llevan tropas a bordo: mueve las tropas y los barcos irán con ellas
+Servono {0#} trasporti, disponibili {1#} ¦ {0} transports needed, {1} available ¦ Se necesitan {0} transportes, disponibles: {1}
+Serve 1 trasporto, disponibili {0#} ¦ 1 transport needed, {0} available ¦ Se necesita 1 transporte, disponibles: {0}
+mancano i trasporti ¦ not enough transports ¦ faltan transportes
+navi occupate ¦ ships in use ¦ barcos ocupados
+{0}: 1 unità resta a terra {1@}, mancano i trasporti. ¦ {0}: 1 unit stays ashore {1}, not enough transports. ¦ {0}: 1 unidad se queda en tierra {1}, faltan transportes.
+{0}: {1#} unità restano a terra {2@}, mancano i trasporti. ¦ {0}: {1} units stay ashore {2}, not enough transports. ¦ {0}: {1} unidades se quedan en tierra {2}, faltan transportes.
+Navi vuote qui: {0#}. Quelle con truppe a bordo si spostano insieme alle truppe. ¦ Empty ships here: {0}. Those with troops on board move together with the troops. ¦ Barcos vacíos aquí: {0}. Los que llevan tropas a bordo se mueven junto con ellas.
+Queste truppe occupano 1 trasporto. ¦ These troops take up 1 transport. ¦ Estas tropas ocupan 1 transporte.
+Queste truppe occupano {0#} trasporti. ¦ These troops take up {0} transports. ¦ Estas tropas ocupan {0} transportes.
+Per imbarcarle serve 1 trasporto ¦ They need 1 transport to embark ¦ Para embarcarlas se necesita 1 transporte
+Per imbarcarle servono {0#} trasporti ¦ They need {0} transports to embark ¦ Para embarcarlas se necesitan {0} transportes
+Ogni nave porta 2 fanterie, oppure 1 fanteria e 1 mezzo pesante. Contano anche le navi vuote entro 2 mari. Se non bastano, comprane altre in produzione. ¦ Each ship carries 2 infantry, or 1 infantry and 1 heavy unit. Empty ships within 2 seas count too. If they are not enough, buy more in production. ¦ Cada barco lleva 2 infanterías, o 1 infantería y 1 unidad pesada. También cuentan los barcos vacíos a 2 mares o menos. Si no bastan, compra más en producción.
+Navi libere ¦ Free ships ¦ Barcos libres
+Trasporti occupati: {0#} di {1#}. ¦ Transports in use: {0} of {1}. ¦ Transportes ocupados: {0} de {1}.
+Trasporti vuoti. ¦ Empty transports. ¦ Transportes vacíos.
+: in mare le truppe viaggiano solo su queste navi. Ognuna porta 2 fanterie, oppure 1 fanteria e 1 mezzo pesante. Ogni nazione ne ha alcune all’inizio, poi si comprano in un territorio con fabbrica e porto. Le navi vuote entro 2 mari raggiungono da sole chi si imbarca. ¦ : at sea, troops travel only on these ships. Each carries 2 infantry, or 1 infantry and 1 heavy unit. Every nation starts with some, then buys more in a territory with a factory and a port. Empty ships within 2 seas come on their own to pick up troops. ¦ : en el mar las tropas viajan solo en estos barcos. Cada uno lleva 2 infanterías, o 1 infantería y 1 unidad pesada. Cada nación empieza con algunos y luego los compra en un territorio con fábrica y puerto. Los barcos vacíos a 2 mares o menos acuden solos a recoger las tropas.

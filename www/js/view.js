@@ -1,6 +1,6 @@
 // Che cosa può vedere ogni schermo. Si parte da un elenco di campi ammessi: tutto il resto è segreto.
 import {IDS,ORDER,NAT,R,U} from './data.js';import {has} from './modes.js';import {cnt,clone} from './engine.js';import * as P from './patti.js';import * as C from './carte.js';
-const PUB=['v','round','phase','cfg','pact','stalin','sino','peace','ev','nx','sab','evn','tech','reg','order','over','landed','cf','raided','done','drop','sv0','sera','hd','loss','hist','best','trad','sp','car','fab','tb','dur','imb','lib','tra'];
+const PUB=['v','round','phase','cfg','pact','stalin','sino','peace','ev','nx','sab','evn','tech','reg','order','over','landed','cf','raided','done','drop','sv0','sera','hd','loss','hist','best','trad','sp','car','fab','tb','dur','imb','lib','tra','nv'];
 const NPUB=['ai','alive','stress','zone','medals','cas'];
 // ns: nazioni comandate da chi guarda ([] per il tabellone)
 export function viewFor(g,ns=[]){const v={};for(const k of PUB)if(g[k]!==undefined)v[k]=clone(g[k]);v.seed=1;v.nat={};

@@ -6,7 +6,7 @@ const DE=i=>DES.has(i)||R[i].cl==='des',TR=i=>TRO.has(i)||R[i].cl==='tro',NO=i=>
 // che aria tira in una regione: lo usano gli ambienti sonori
 export const clima=i=>R[i].sea?'mare':DE(i)?'deserto':TR(i)?'giungla':NO(i)?'gelo':'bosco';
 const LX={vhan:'pag',vhue:'pag',vsai:'pag',cphn:'pag',tban:'pag',lvie:'pag',kseo:'pag',knpy:'pag',fsia:'pag',fcin:'pag',fnko:'pag',gcos:'cup',ftur:'cup',gpar:'fra',gpie:'cup',gegi:'pir',fegi:'pir'};
-const VEH=new Set(['bun','gen','htk','arm','tdk','mec','art']),ORD=['htk','arm','tdk','mec','gen','bun','art','sce','mar','inf','par'],SEA=['cv','shb','bb','cr','dd','esc','ss'];
+const VEH=new Set(['bun','gen','htk','arm','tdk','mec','art']),ORD=['htk','arm','tdk','mec','gen','bun','art','sce','mar','inf','par'],SEA=['cv','shb','bb','cr','dd','esc','tra','ss'];
 const INK='#17201f',TAU=Math.PI*2,st=new Map(),pre=a=>{const t=Math.sin(a*91.7)*4e4;return t-Math.floor(t)};
 const still=()=>matchMedia('(prefers-reduced-motion:reduce)').matches||scene.off;export const scene={off:false};
 // una figura ogni unità fino a 10 per parte, almeno una per tipo
