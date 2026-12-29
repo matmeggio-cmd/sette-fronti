@@ -64,13 +64,13 @@ export function attacca(g,id,ide){const u=g.u.find(x=>x.id===id),e=g.u.find(x=>x
   if(e.f>0&&!TIPI[u.t].l&&o.pe>=4&&o.pe>o.pu&&T[e.x]!=='forte'){const b=fuga(g,e,u.x);if(b!==undefined){e.x=b;e.tr=0;ev.push({k:'ritirata',s:e.s,da:x0,a:b,n:e.n})}
     else if(!D.has(e.x)&&e.f<=4){const n=e.f;togli(g,e,n,[]);ev.push({k:'resa',s:e.s,i:x0,n:e.n})}else{const n=togli(g,e,2,ev);ev.push({k:'stretto',s:e.s,i:x0,n:e.n,p:n})}}
   else if(e.f>0&&!D.has(e.x)&&e.f<=2){togli(g,e,e.f,[]);ev.push({k:'resa',s:e.s,i:x0,n:e.n})}
-  o.avanza=u.f>0&&!TIPI[u.t].l&&!su(g,x0)&&!fiume(u.x,x0);g.log.push({t:g.t,s:u.s,k:'lotta',n:u.n,m:e.n,pu:o.pu,pe:o.pe});return o}
+  o.avanza=u.f>0&&!TIPI[u.t].l&&!su(g,x0)&&!fiume(u.x,x0);g.log.push({t:g.t,s:u.s,k:'lotta',i:x0,n:u.n,m:e.n,pu:o.pu,pe:o.pe});return o}
 export function avanza(g,id,i){const u=g.u.find(x=>x.id===id);if(!u||su(g,i)||!G.V[u.x].includes(i))return null;u.x=i;u.tr=0;u.mo=1;const ev=[];prendi(g,i,u.s,ev);return ev}
 // ---------- aerei: una incursione a turno, solo con il cielo sereno ----------
 export const torri=(g,i)=>TORRI.filter(t=>G.dist(t,i)<=2&&su(g,t)?.s==='D').length;
 export const puoVolare=g=>g.q==='R'&&g.ae>0&&g.me==='sereno'&&!g.fine;
 export const dadiAerei=(g,e)=>Math.max(2,9-3*torri(g,e.x)-Math.ceil(TERRA[T[e.x]].d/2));
-export function incursione(g,ide){const e=g.u.find(x=>x.id===ide);if(!e||e.s!=='D'||!puoVolare(g))return null;g.ae=0;const n=dadiAerei(g,e),da=[...Array(n)].map(()=>d6(g)),h=da.filter(x=>x<=2).length,ev=[],j=e.x;if(e.tr&&h)e.tr--;const pe=togli(g,e,h,ev);g.log.push({t:g.t,s:'R',k:'aerei',m:e.n,pe});return{da,pe,j,ev,va:2}}
+export function incursione(g,ide){const e=g.u.find(x=>x.id===ide);if(!e||e.s!=='D'||!puoVolare(g))return null;g.ae=0;const n=dadiAerei(g,e),da=[...Array(n)].map(()=>d6(g)),h=da.filter(x=>x<=2).length,ev=[],j=e.x;if(e.tr&&h)e.tr--;const pe=togli(g,e,h,ev);g.log.push({t:g.t,s:'R',k:'aerei',i:j,m:e.n,pe});return{da,pe,j,ev,va:2}}
 // ---------- fine turno ----------
 export const tenuti=(g,s)=>PUNTI.filter(p=>g.own[p.i]===s);
 export const valore=(g,s)=>tenuti(g,s).reduce((a,p)=>a+p.v,0);
