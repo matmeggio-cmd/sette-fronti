@@ -1670,6 +1670,7 @@ s:{
  "Trasporti occupati: {0#} di {1#}.": "Transports in use: {0} of {1}.",
  "Trasporti vuoti.": "Empty transports.",
  ": in mare le truppe viaggiano solo su queste navi. Ognuna porta 2 fanterie, oppure 1 fanteria e 1 mezzo pesante. Ogni nazione ne ha alcune all’inizio, poi si comprano in un territorio con fabbrica e porto. Le navi vuote entro 2 mari raggiungono da sole chi si imbarca.": ": at sea, troops travel only on these ships. Each carries 2 infantry, or 1 infantry and 1 heavy unit. Every nation starts with some, then buys more in a territory with a factory and a port. Empty ships within 2 seas come on their own to pick up troops.",
+ "Diplomazia": "Diplomacy",
  "{0#} unità trattenute dal nemico": "{0} units pinned by the enemy",
  "{0#} unità trattenuta dal nemico": "{0} unit pinned by the enemy",
  "{0} [invade|invadono] {1}, finora neutrale: +1 stress.": "{0} invades {1}, neutral until now: +1 stress.",

@@ -427,3 +427,8 @@ La battaglia usa tutto lo schermo: `campo()` in `battleview.js` mette scena, rit
 - `mini()` in `mapview.js` disegna fanteria, artiglieria e carri con le figure di `units.js`, tenute in memoria. Navi e aerei usano il simbolo; con lo stile NATO lo usano tutti.
 - `toast(t)` mostra subito una risposta a chi tocca, `toast(t,1)` e `tell(t)` mettono la notizia in fila: un avviso alla volta.
 - `momento(i,n)` annuncia la caduta di una capitale o di una città chiave. Non compare nel tutorial, a velocità massima o con le animazioni spente, e non blocca i tocchi.
+
+## Pannelli
+- `show(html,basso)` in `ui.js`: con `basso` il pannello parte ridotto a testata, linguette e pulsanti. Le linguette nascono dai titoli `h3`; `data-b` è il nome corto, `data-n` il numero nel bollino rosso.
+- Sugli schermi larghi (`LAT`, stessa condizione in `style.css`) il pannello sta a sinistra, non si riduce mai e `map.ox` sposta l'inquadratura.
+- Il campo di battaglia si accorcia secondo il numero di righe (`--rg`), così gli elenchi restano interi.
