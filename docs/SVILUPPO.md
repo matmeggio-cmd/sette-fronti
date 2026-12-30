@@ -309,6 +309,11 @@ Riparazione industrie: 9 ferro per togliere 1 bomba, una per round.
 - `www/js/copertina.js` è la copertina: sette raggi, uno per nazione, e i sette comandanti. Lo stesso disegno serve per introduzione, menu, icona, avvio e App Store. Al centro c'è l'ultimo comandante scelto.
 - `www/js/casa.js` contiene introduzione, menu principale, comandanti, carriera, amici, impara, impostazioni e riconoscimenti.
 - `www/js/carriera.js` contiene i nove gradi, le onorificenze (`MED`) e i punti gloria. Tutto resta sul dispositivo.
+- `www/js/premi/` contiene medaglie, trofei ed equipaggiamento:
+  - `premi.js`: metalli delle medaglie (bronzo, argento, oro: per le battaglie contano le difficoltà vinte), 22 trofei (`TROFEI`) e i premi che aprono (`CORREDO`). I premi aperti si ricavano sempre dalla carriera, non si salvano; si salva solo la scelta (`settefronti.corredo`). Le vittorie registrate prima di questa versione valgono come Veterano;
+  - `medaglie.js` e `aspetti.js`: disegni di medaglie, dadi, mimetiche, cornici e sfondi; `pagina.js` e `bacheca.css`: Carriera, Equipaggiamento, astuccio;
+  - `addosso.js`: che cosa si vede su questo schermo. Non viaggia mai in rete, la TV resta classica, la mimetica si spegne con i colori facili o i simboli NATO. Un premio cambia solo l'aspetto; il dado a segno è sempre quello rosso classico;
+  - chi ospita registra solo le proprie nazioni (`mie` in `ui.js`), ogni ospite le sue. Prove: `test/carriera.test.mjs`, `test/ospite.test.mjs`, `test/serata.mjs`.
 - `node tools/icons.mjs` ridisegna icone e schermata di avvio, `node tools/vetrina.mjs it` le schermate per l'App Store, `node tools/filmato.mjs it` il filmato (serve ffmpeg). I risultati stanno in `negozio/`, i testi pronti in `negozio/testi.md`.
 - `node test/casa.mjs` percorre tutte le schermate fuori dalla partita.
 

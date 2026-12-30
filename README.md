@@ -27,6 +27,7 @@ Nessuno aspetta il turno degli altri: si pianifica nello stesso momento, di nasc
 - **Carte nazionali.** Ogni nazione ha un mazzo segreto: 319 carte in tutto, da giocare coperte insieme agli ordini.
 - **Comandanti con un carattere.** Ognuno ha un'abilità, un modo di combattere e qualcosa da dire.
 - **Trofei a fine partita.** Premiano come hai giocato e come hai trattato gli altri.
+- **Medaglie ed equipaggiamento.** 27 medaglie e 22 trofei aprono dadi, mimetiche, cornici e titoli. Cambiano solo l'aspetto, mai le regole.
 
 ## Diciassette scenari
 

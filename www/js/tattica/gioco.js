@@ -1,11 +1,13 @@
 // Battaglia tattica a esagoni. Chi gioca sceglie il lato e il livello, l'altro lato lo muove il computer
-import {fondo} from '../fondo.js';import {B,E,IA,id,extra} from './scena.js';import {STORIA as Z} from './storie.js';import {Vista,disegno} from './vista.js';import {CAPI,volti} from './capi.js';import {suona,squillo,music,setSound,setVol} from '../sound.js';import {L,N,lingua,manca} from './lingua.js';
+import {fondo} from '../fondo.js';import {B,E,IA,id,extra} from './scena.js';import {STORIA as Z} from './storie.js';import {Vista,disegno} from './vista.js';import {CAPI,volti} from './capi.js';import {suona,squillo,music,setSound,setVol} from '../sound.js';import {L,N,lingua,manca} from './lingua.js';import {indossa} from '../premi/pagina.js';import {addosso} from '../premi/addosso.js';
 const $=q=>document.querySelector(q),KEY=`settefronti.${id}.1`,GUI='settefronti.berlino.guida',{G,T,TERRA,TIPI,PUNTI,TURNI}=E,{passo,vale}=IA,{GIORNI}=B,attesa=t=>new Promise(r=>setTimeout(r,t)),wait=t=>attesa(t*(v.vel||1));
 let g=null,io='R',sel=null,ind=[],occ=false,ante=null,son=true,fine_=0,liv=1,guida=-1;
 // le stesse impostazioni del gioco: suoni, animazioni, velocità, grandezza del testo
 const legge=k=>{try{return JSON.parse(localStorage.getItem(k))}catch{return null}},scrive=(k,x)=>{try{localStorage.setItem(k,JSON.stringify(x))}catch{}};
 const AU=legge('settefronti.audio')||{},AS=legge('settefronti.asp')||{},RIT=[1,.55,.25][(legge('settefronti.vel')||1)-1]||1;son=AU.snd!==false;setSound(son);if(AU.vol)setVol(AU.vol);Vista.ferma=AS.anim===false;Vista.salda=AS.scos===false;if([1.18,1.36].includes(AS.tx)){document.documentElement.style.setProperty('--tx',AS.tx);document.documentElement.classList.add('gt')}
 document.documentElement.lang=lingua;document.title=Z.titolo();$('#m').setAttribute('aria-label',Z.mappa());
+// la mimetica scelta nell'equipaggiamento, solo sui propri reparti; con i colori facili o i simboli NATO resta spenta, come sulle altre mappe
+if(!AS.cb&&!AS.nato){indossa();addosso.mia=n=>n===B.ZC[io]}
 const v=new Vista($('#m'));
 // il colpo speciale di un lato: aerei, oppure le navi dove la battaglia le ha
 const FU={nome:()=>L`Aerei`,usato:()=>L`Aerei: usati`,vai:()=>L`Attacca dal cielo`,lontani:()=>L`Nessun nemico in vista`,arrivo:()=>L`Aerei in arrivo…`,su:(n,k)=>L`Aerei su ${n}: −${k}`,scegli:()=>L`<b>Incursione aerea.</b> Tocca un nemico in rosso.`,...Z.fuoco},CARRI=['R','D'].some(s=>E.listino(s).some(x=>x.t==='car'));

@@ -18,7 +18,7 @@ Consegna:
 .bk-posto .mdg2{position:relative;width:74px;transition:transform .18s}
 .bk-posto.no:before{background:#00000038;box-shadow:inset 0 3px 6px #000b,inset 0 -1px 0 #fff2}
 .bk-posto.no .mdg2{opacity:.95}
-.bk-n{position:relative;font:600 calc(14.5px*var(--tx,1))/1.08 BarlowC,sans-serif;color:#fff6df;text-shadow:0 1px 2px #000,0 0 4px #000a;text-wrap:balance;overflow-wrap:anywhere;hyphens:auto;max-width:100%}
+.bk-n{position:relative;font:600 calc(14.5px*var(--tx,1))/1.08 BarlowC,sans-serif;color:#fff6df;text-shadow:0 1px 2px #000,0 0 4px #000a;text-wrap:balance;overflow-wrap:break-word;hyphens:manual;max-width:100%}
 .bk-posto.no .bk-n{color:#efe6d3}
 .bk-liv{position:relative;display:block;width:42px;height:6px;background:radial-gradient(circle,#0007 0 2.6px,#0000 3.2px) 0 0/14px 6px}
 .bk-liv:before{content:"";position:absolute;inset:0 auto 0 0;background:radial-gradient(circle,var(--k,#ffd977) 0 2.4px,#0000 3px) 0 0/14px 6px}
