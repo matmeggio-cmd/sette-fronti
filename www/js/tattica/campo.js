@@ -1,7 +1,7 @@
 // Un campo di battaglia a esagoni preso da coordinate vere: fiumi appoggiati ai bordi delle caselle, strade come file di caselle
 import {griglia} from './esagoni.js';
-export function campo({C,R,LON,LAT,fiumi,vie}){
-const G=griglia(C,R),K=[G.W/(LON[1]-LON[0]),G.H/(LAT[0]-LAT[1])],P=([lo,la])=>[(lo-LON[0])*K[0],(LAT[0]-la)*K[1]];
+export function campo({C,R,LON,LAT,fiumi,vie,proietta}){
+const G=griglia(C,R),K=proietta?0:[G.W/(LON[1]-LON[0]),G.H/(LAT[0]-LAT[1])],P=proietta?proietta(G):([lo,la])=>[(lo-LON[0])*K[0],(LAT[0]-la)*K[1]];
 const H=(c,r)=>c+r*G.C,HS=s=>s.split(' ').map(x=>H(...x.split(',').map(Number)));
 // il corso d'acqua segue i vertici degli esagoni: cammino più corto che resta vicino alla linea vera
 function letto(L){

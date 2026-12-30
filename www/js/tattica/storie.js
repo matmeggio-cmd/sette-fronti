@@ -66,4 +66,4 @@ midway:{
   arrivo:t=>t==='sqd'?L`Tocca una portaerei o la base evidenziata: riceve subito 3 di forza.`:L`Tocca una casella evidenziata sul bordo: la nave arriva lì e agisce dal prossimo turno.`,
   spiega:t=>({por:()=>L`Colpisce con gli aerei fino a 5 caselle. Dopo l’attacco il ponte è pieno: è più fragile fino al tuo prossimo turno.`,cor:()=>L`I cannoni più grossi, fino a 2 caselle. Accanto a una portaerei la protegge dagli aerei.`,inc:()=>L`Veloci e robusti: fanno da scorta e lanciano i ricognitori.`,cac:()=>L`I migliori contro i sommergibili. Accanto a una portaerei la proteggono.`,som:()=>L`Siluri pericolosi da vicino. Solo i cacciatorpediniere lo colpiscono bene.`,tra:()=>L`Le uniche che possono conquistare Midway. Deboli: vanno scortate.`,aer:()=>L`Aerei che colpiscono fino a 5 caselle. Non si muove e non affonda.`,sqd:()=>L`Aerei nuovi per una portaerei o per la base.`}[t]()),
   ordini:()=>'',fermo:()=>''}
-}[id];
+}[id==='kippur'?'gallipoli':id];
