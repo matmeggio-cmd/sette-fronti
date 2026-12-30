@@ -4,7 +4,7 @@ import {LEN,FX,AMB} from './cues.js';
 const LIM=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)),Rn=Math.random;
 let ac=null,on=true,V={m:.6,a:.6,s:.8},B=null,want=null,tens=0,ready={},cur=null,job=null,guest=false,th='ww',sosp=false,sordo=0;
 const CONTA={};
-export const state=()=>({on,guest,ctx:ac?.state||'',want,playing:cur?.k||null,brani:cur?.n||[],tens,ready:Object.keys(ready),amb:A.now,luoghi:Object.keys(A.L).filter(k=>A.L[k].v>0),banchi:Object.keys(BK),conta:{...CONTA},voci:voci.size,sosp,sordo:sordo>(ac?.currentTime||0),riduzione:B?.lim.reduction||0});
+export const state=()=>({on,guest,ctx:ac?.state||'',want,playing:cur?.k||null,brani:cur?.n||[],tens,ready:Object.keys(ready),amb:A.now,luoghi:Object.keys(A.L).filter(k=>A.L[k].v>0),banchi:Object.keys(BK),conta:{...CONTA},voci:voci.size,sosp,sordo:sordo>(ac?.currentTime||0),riduzione:B?.lim.reduction||0,film:filmato()});
 export const setSound=v=>{on=v;if(B)B.out.gain.setTargetAtTime(on?1:0,ac.currentTime,.08);if(ac&&!on)setTimeout(()=>{if(!on)ac.suspend()},500);if(on&&ac&&!document.hidden)ac.resume();if(on&&want)go()};
 export const setVol=v=>{V={...V,...v};if(!B)return;const t=ac.currentTime;B.m.gain.setTargetAtTime(guest?0:V.m**1.6*1.15,t,.1);B.a.gain.setTargetAtTime(guest?0:V.a**1.6*1.5,t,.1);B.s.gain.setTargetAtTime(V.s**1.6*1.4,t,.05);if(V.m&&want)go()};
 // chi è ospite, o ha un tabellone che suona per tutti, tiene solo gli effetti
@@ -28,15 +28,25 @@ export const sospeso=v=>{if(v===sosp)return;sosp=v;if(!B||ac.currentTime<sordo)r
 // ---------- musica ----------
 const suff=()=>th==='ww'?'':'_'+th,NEED={menu:()=>['menu'],gioco:()=>['calma'+suff(),'tensione'+suff()],battaglia:()=>['battaglia'+suff()],vittoria:()=>['vittoria'],sconfitta:()=>['sconfitta']};
 const TG=()=>LIM(tens**1.25);
-export function music(k,t=0){want=k;tens=LIM(t);if(!ac||!on)return;if(k==='gioco'||k==='battaglia'){banco('guerra');banco('squilli')}if(cur?.k!==k||cur.n[0]!==NEED[k]()[0]&&!cur.ripiego)go();else if(cur.t){const n=ac.currentTime;cur.t.gain.setTargetAtTime(TG(),n,2.2);cur.b.gain.setTargetAtTime(1-.35*TG(),n,2.2)}}
+export function music(k,t=0){want=k;tens=LIM(t);if(film){if(k==='menu')return;chiudiFilm()}if(!ac||!on)return;if(k==='gioco'||k==='battaglia'){banco('guerra');banco('squilli')}if(cur?.k!==k||cur.n[0]!==NEED[k]()[0]&&!cur.ripiego)go();else if(cur.t){const n=ac.currentTime;cur.t.gain.setTargetAtTime(TG(),n,2.2);cur.b.gain.setTargetAtTime(1-.35*TG(),n,2.2)}}
 // senza rete la musica di una guerra mai aperta non c'è: si ripiega su quella comune
 const brano=async n=>{if(ready[n])return n;try{ready[n]={b:await leggi(n),len:LEN[n]};return n}catch(e){const z=n.split('_')[0];if(z===n)throw e;await brano(z);return z}};
 // un brano alla volta: prima quello che serve subito, poi quello probabile
-async function go(){if(job||guest||!V.m||!on||!ac)return;job=1;try{for(let q=0;q<8;q++){const k=want,x=th;if(!k)break;const L=await Promise.all(NEED[k]().map(brano));if(k===want&&x===th){start(k,L);
-      if(k==='gioco'){const z=await brano('battaglia'+suff());for(const n in ready)if(!L.includes(n)&&n!==z&&!cur?.n.includes(n))delete ready[n]}else if(k==='menu')for(const n in ready)if(n!=='menu')delete ready[n];
+async function go(){if(film||job||guest||!V.m||!on||!ac)return;job=1;try{for(let q=0;q<8;q++){const k=want,x=th;if(!k)break;const L=await Promise.all(NEED[k]().map(brano));if(k===want&&x===th){start(k,L);
+      if(k==='gioco'){const z=await brano('battaglia'+suff());for(const n in ready)if(!L.includes(n)&&n!==z&&!cur?.n.includes(n))delete ready[n]}else if(k==='menu')for(const n in ready)if(n!=='menu'&&n!=='apertura')delete ready[n];
       if(want===k&&x===th)break}}}catch(e){console.warn('musica non disponibile',e)}job=null}
-function start(k,L){if(cur?.k===k&&cur.n[0]===L[0])return;const t=ac.currentTime,old=cur,f=k==='battaglia'?.6:k==='gioco'&&old?.k==='battaglia'?2.6:1.8;if(old){old.g.gain.cancelScheduledValues(t);old.g.gain.setTargetAtTime(0,t,f/2.5);for(const s of old.s)s.stop(t+f*2.5)}
+function start(k,L){if(film)return;if(cur?.k===k&&cur.n[0]===L[0])return;const t=ac.currentTime,old=cur,f=k==='battaglia'?.6:k==='gioco'&&old?.k==='battaglia'?2.6:1.8;if(old){old.g.gain.cancelScheduledValues(t);old.g.gain.setTargetAtTime(0,t,f/2.5);for(const s of old.s)s.stop(t+f*2.5)}
   const g=ac.createGain();g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(1,t+f);g.connect(B.m);cur={k,g,s:[],n:L,t:null,b:null,ripiego:L[0]!==NEED[k]()[0]};L.forEach((n,j)=>{const s=ac.createBufferSource(),q=ac.createGain();s.buffer=ready[n].b;if(ready[n].len){s.loop=true;s.loopStart=.15;s.loopEnd=.15+ready[n].len}if(L.length>1){if(j){cur.t=q;q.gain.value=TG()}else{cur.b=q;q.gain.value=1-.35*TG()}}s.connect(q).connect(g);s.start(t+.05,ready[n].len?.15:0);cur.s.push(s)})}
+// ---------- film d'apertura: un brano suo, poi il menu ----------
+// prenota: la musica del menu aspetta e il brano si prepara; parti: suona dall'inizio, e verso la fine lascia entrare il menu
+let film=null;
+export const prenotaFilm=()=>{if(film)chiudiFilm();film={};brano('apertura').catch(()=>{});scorta('guerra')};
+export async function partiFilm(){const f=film;if(!f)return;if(!on||!ac||guest)return chiudiFilm();const t0=ac.currentTime;f.via=1;try{await brano('apertura')}catch{return film===f&&chiudiFilm()}if(film!==f)return;
+  if(cur){const o=cur,t=ac.currentTime;cur=null;o.g.gain.cancelScheduledValues(t);o.g.gain.setTargetAtTime(0,t,.12);for(const s of o.s)s.stop(t+.8)}
+  // se il brano arriva tardi si riprende al punto giusto: le note cadono sulle immagini
+  const s=ac.createBufferSource(),g=ac.createGain(),t=ac.currentTime,z=t-t0;s.buffer=ready.apertura.b;s.connect(g).connect(B.m);g.gain.value=1.25;s.start(t,z>.06?z:0);f.s=s;f.g=g;f.t=setTimeout(()=>film===f&&chiudiFilm(1.6),Math.max(0,15.6-z)*1e3)}
+export function chiudiFilm(s=.35){const f=film;film=null;if(!f)return;clearTimeout(f.t);if(f.s){const t=ac.currentTime;f.g.gain.setTargetAtTime(0,t,s/2);f.s.stop(t+s*3)}delete ready.apertura;if(want)go()}
+export const filmato=()=>film?film.s?'suona':'pronto':'';
 // ---------- banchi di suoni ----------
 const BK={},caso={},voci=new Set();
 async function banco(n){if(BK[n]||banco[n])return;banco[n]=1;try{const b=await leggi(n),d=b.getChannelData(0);let i=0;const M=b.sampleRate*.11|0;while(i<M&&Math.abs(d[i])<.12)i++;

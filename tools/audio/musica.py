@@ -96,8 +96,8 @@ RISP='A4:2 C5:2 | Bb4:1.5 A4:.5 G4:2 | A4:1.5 G4:.5 F4:1 E4:1 | F4:2 G4:2 | A4:2
 A8=['Dm','F','Bb','A','Dm','F','Gm','Dm'];B8=['F','Gm','Dm','C','Dm','F','Gm','Dm'];P8=['Dm','Bb','F','C','Gm','Dm','Bb','A']
 TAT=[(0,1),(.75,.45),(1,.8),(1.5,.4),(1.75,.5),(2,.9),(2.75,.4),(3,.8),(3.25,.45),(3.5,.55),(3.75,.6)]
 C={}
-def brano(nome,bpm,ch,per=4,giro=1,seme=1,lufs=-19,sala=None):
-    def f(fn):C[nome]=dict(bpm=bpm,ch=ch,per=per,giro=giro,fn=fn,seme=seme,lufs=lufs,sala=sala);return fn
+def brano(nome,bpm,ch,per=4,giro=1,seme=1,lufs=-19,sala=None,curva=None,dura=0):
+    def f(fn):C[nome]=dict(bpm=bpm,ch=ch,per=per,giro=giro,fn=fn,seme=seme,lufs=lufs,sala=sala,curva=curva,dura=dura);return fn
     return f
 # ---------- temi comuni e Seconda guerra mondiale ----------
 @brano('menu',66,A8+B8+A8,seme=2)
@@ -109,6 +109,37 @@ def _(o):
     o.colpi('drum',38,TAT,.36,64,92);o.colpi('timp','r',[(0,.9),(1.5,.4),(2,.6),(3.5,.4)],.8,64,92)
     for b in(30,62):o.rullo('timp',45,b,2,.2,.6);o.rullo('drum',38,b,2,.1,.42)
     o.nota('kit',32,4,49,.42);o.nota('kit',64,4,49,.6)
+# il film d'apertura (intro.js): un battito dura 0,7 s. Seconda battuta: sette note, una per capitale. Terza, a 5,6 s: il colpo di cannone e il tema a piena orchestra
+@brano('apertura',60/.7,['Dm','A7','Dm','F','Gm','Dm'],giro=0,seme=9,lufs=-15.5,dura=18.6,curva=[(0,-1),(2.8,-3),(5.2,-1.5),(5.36,-9),(5.585,-9),(5.6,3),(7,1.5),(9,0)])
+def _(o):
+    # attesa: pedale di re, archi che tremano, un cuore che batte, il tema appena accennato nel grave
+    o.nota('cb',0,8,38,.72);o.nota('tuba',0,4,38,.4);o.nota('camp',0,4,38,.5);o.nota('timp',0,2,38,.7)
+    for m in(50,57):o.nota('trem',0,4.1,m,.5)
+    for m in(50,56,57,64):o.nota('trem',4,3.5,m,.72)
+    for m in(50,57):o.nota('coro',0,4,m,.42)
+    o.linea('cello','D3:1.5 E3:.5 F3:2',0,.8);o.linea('corno','-:2 D3:1.5 E3:.5',0,.6)
+    for k in range(30):o.nota('arco',k*.25,.17,38 if k%4 else 50,.34+.017*k,.004)
+    for k in range(30):o.nota('vla',k*.25,.17,50+(0,0,7,0,8,0,7,0)[k%8],.2+.016*k,.004)
+    for b,v in((1,.45),(1.5,.6),(2,.5),(3,.55),(3.5,.75)):o.nota('timp',b,1,38,v,.004);o.nota('taiko',b,1,38,v*.9,.004)
+    # sette colpi che salgono, l'ultimo resta sospeso
+    for k,(m,b) in enumerate(zip((62,64,65,68,69,70,73),(50,49,50,53,45,46,45))):
+        t=4+k*.5;v=.66+.05*k
+        for i,q in(('corno',m),('tbn',m-12),('tromba',m),('arco',m+12),('cello',b)):o.nota(i,t,.62 if k<6 else 1,q,v*(.8 if i=='tromba' else 1),.003)
+        o.nota('timp',t,.8,b if b>40 else b+12,.62+.05*k,.003);o.nota('taiko',t,1,38,.6+.06*k,.003)
+    o.rullo('drum',38,5.5,2.35,.08,.72);o.rullo('timp',45,6.5,1.35,.25,.85);o.rullo('kit',59,7,.9,.1,.5)
+    # l'alba: colpo di tutta l'orchestra, poi il tema del menu, largo e con passo di marcia
+    o.nota('kit',8,6,49,.95);o.nota('kit',8,6,57,.8);o.nota('camp',8,5,50,.8)
+    for t,v in((0,1),(.08,.8)):o.nota('timp',8+t,3,38,v,.002);o.nota('taiko',8+t,3,36,v,.002)
+    T='D4:1.5 E4:.5 F4:2 | A4:3 G4:1 | G4:1.5 F4:.5 E4:1 C#4:1 | D4:5'
+    o.linea('corno',T,8,.95);o.linea('tromba',T,8,.86,12);o.linea('tbn',T,8,.9,-12);o.linea('vln',T,8,.86,24);o.linea('arco',T,8,.8,12)
+    o.linea('tuba','D2:4 | F2:4 | G2:2 A2:2 | D2:5',8,.9);o.linea('cb','D2:4 | F2:4 | G2:2 A2:2 | D2:5',8,.95)
+    for b,L in((8,(50,57,62,65)),(12,(53,57,60,65)),(16,(50,55,58,62)),(18,(49,52,57,64)),(20,(50,57,62,69))):
+        for m in L:o.nota('coro',b,4 if b not in(16,18) else 2,m+12,.72);o.nota('tbn',b,(4 if b not in(16,18) else 2)*.96,m,.7)
+    for k in range(48):
+        c=o.ac(8+k*.25);o.nota('arco',8+k*.25,.17,c[0]+(24 if c[0]<34 else 12)+(0,0,7,0,12,0,7,0)[k%8],.78 if k%4==0 else .58,.004)
+    o.colpi('drum',38,TAT,.62,8,20);o.colpi('timp','r',[(0,1),(1.5,.6),(2,.75),(3,.6),(3.5,.7)],.9,8,20);o.colpi('taiko',38,[(0,1),(1.5,.6),(2,.85),(3.5,.7)],.9,8,20)
+    o.nota('kit',12,4,49,.6);o.nota('kit',16,4,49,.6);o.rullo('drum',38,18,2,.2,.75);o.rullo('timp',45,18,2,.3,.9)
+    o.nota('kit',20,5,49,.95);o.nota('timp',20,3,38,1);o.nota('taiko',20,3,36,1);o.nota('camp',20,4,50,.7);o.arpeggio('arpa',20,24,.4)
 @brano('calma',72,P8+A8,seme=3,lufs=-21)
 def _(o):
     o.tappeto(.4);o.arpeggio('arpa',0,64,.36);o.linea('vln','A4:4 | F4:2 G4:2 | A4:4 | G4:4 | Bb4:2 A4:2 | F4:4 | D4:2 F4:2 | E4:4',0,.4,12);o.linea('corno',TEMA,32,.46);o.linea('clar','- :4'.replace(' ','')+' | D5:1 C5:1 Bb4:2 | -:4 | E4:1 G4:1 C5:2 | -:4 | F4:1 A4:1 D5:2 | -:4 | C#5:4',0,.4)
@@ -228,7 +259,9 @@ def _(o):
 def fai(k):
     q=C[k];o=O(q['ch'],q['per'],q['seme']);q['fn'](o);x=o.rendi(q['bpm'],q['giro'],sala_=q['sala']);
     if not q['giro']:n=x.shape[1];x=x*np.minimum(1,(n-np.arange(n))/(2.5*SR))
-    if k.startswith('tensione'):pass
+    if q['dura']:x=x[:,:int(q['dura']*SR)];z=int(1.5*SR);x[:,-z:]*=np.linspace(1,0,z);x=x+.8*lp(x,120,1)
+    # i crescendo che le sole note non bastano a dare: (secondo, dB)
+    if q['curva']:x=x*db(np.interp(np.arange(x.shape[1])/SR,*zip(*q['curva'])))
     x=x*db(q['lufs']-livello(x));pk0=np.abs(x).max();x=limita(x);sec=len(o.ch)*o.per*60/q['bpm']
     # il giro si salva con un pezzetto in piu ai due lati: cosi il ritardo dell'mp3 non fa scattare la chiusura
     w=int(.4*SR);y=np.concatenate([x[:,-w:],x,x[:,:w]],1) if q['giro'] else x
