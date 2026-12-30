@@ -1,7 +1,7 @@
 // Il computer nella battaglia tattica: usa solo ciò che il suo lato vede, con le stesse stime mostrate a chi gioca.
 // Tre livelli, stessi dadi e stesse regole per tutti. Recluta: giudica male e attacca poco. Veterano: un reparto alla volta, in ordine.
 // Stratega: a ogni mossa guarda tutti i reparti insieme e comincia dall'attacco che apre la strada agli altri
-export function pensatore(E){const {CHIAVI,G,T,CIELO,listino,porte,compra,TERRA,TIPI,PUNTI,altro,di,su,nemici,vede,raggio,rifornite,puo,conto,stima,torri,puoVolare,arriva,dadiAerei,muovi,attacca,avanza,incursione,chiudi,CAMBIO,FRONTE,cambio,cambia,PESI,valuta}=E;
+export function pensatore(E){const {CHIAVI,G,T,CIELO,listino,porte,compra,TERRA,TIPI,PUNTI,altro,di,su,nemici,vede,raggio,rifornite,puo,conto,stima,torri,puoVolare,arriva,dadiAerei,muovi,attacca,avanza,incursione,chiudi,CAMBIO,FRONTE,cambio,cambia,PIANI:PROPRI}=E;
 const SD=.95,TD=.5;
 const PRE={mis:1.5,art:1.25,raz:1.2,car:1.25,ass:1.15,par:1.15,fan:1,fuc:1,esp:.8,vol:.65};
 // quanto conviene un attacco: danni attesi, contro perdite attese; di più se il nemico può cadere o cedere un punto
@@ -34,11 +34,11 @@ const riposo=(P,u,x,N,R)=>u.f<=P.f&&x===u.x&&!u.mo&&R.has(x)&&!N.some(e=>!TIPI[e
 // pesi trovati con centinaia di battaglie di prova: sp perdite proprie, p attacchi, r riposo sotto forza f
 const PIANO={R:{sp:.9,p:1.5,f:5,r:6},D:{sp:.95,p:1.2,f:5,r:6}};
 // piani fra cui scegliere all'inizio del turno: più prudente, più deciso, concentrato sul centro
-const PIANI={R:[{},{sp:1.2,r:9},{sp:.7,p:2,r:4},{f:7,r:8}],D:[{},{k:1,t:1,r:10},{sp:.75,p:1.6,t:.1},{w:PESI||[6,3,2,.6,1,0,2,.3],sp:1.2},{k:.7,r:0}]};
-const giudizio=(g,s)=>{if(g.fine)return g.fine.v===s?60:-60;let v=0;for(const u of g.u)v+=(u.s===s?1:-1)*PRE[u.t]*(u.f+.8);const p=PUNTI.reduce((a,q)=>a+(g.own[q.i]===s?1:-1)*q.v,0);return v+p*CE.p+(valuta?(s==='R'?1:-1)*valuta(g,E):(g.own[PUNTI[0].i]===s?1:-1)*3)};
+const PIANI={R:[{},{sp:1.2,r:9},{sp:.7,p:2,r:4},{f:7,r:8}],D:[{},{k:1,t:1,r:10},{sp:.75,p:1.6,t:.1},{w:[6,3,2,.6,1,0,2,.3],sp:1.2},{k:.7,r:0}],...PROPRI};
+const giudizio=(g,s)=>{if(g.fine)return g.fine.v===s?60:-60;let v=0;for(const u of g.u)v+=(u.s===s?1:-1)*PRE[u.t]*(u.f+.8);const p=PUNTI.reduce((a,q)=>a+(g.own[q.i]===s?1:-1)*q.v,0);return v+p*CE.p+(g.own[PUNTI[0].i]===s?1:-1)*3};
 const CE={n:4,h:2,p:1.6};
 // prova ogni piano nella mente: i nemici non visti non ci sono, i dadi sono inventati e non quelli veri della partita
-function pensa(g,s){const V=vede(g,s),base={...g,log:[],u:g.u.filter(u=>u.s===s||V.has(u.x))};let best=null;for(const q of PIANI[s]){const P={...PIANO[s],...q};let t=0;for(let k=0;k<CE.n;k++){const c=JSON.parse(JSON.stringify(base));c.s=(g.t*7919+k*104729+g.u.length*31+(s==='R'?5:9))|0;let f=new Set();f.piano=P;while(passo(c,f,2));chiudi(c);for(let h=0;h<CE.h*2-1&&!c.fine;h++){f=new Set();while(passo(c,f,1));chiudi(c)}t+=giudizio(c,s)}if(!best||t>best[0])best=[t,P]}return best[1]}
+function pensa(g,s){if(PIANI[s].length===1)return{...PIANO[s],...PIANI[s][0]};const V=vede(g,s),base={...g,log:[],u:g.u.filter(u=>u.s===s||V.has(u.x))};let best=null;for(const q of PIANI[s]){const P={...PIANO[s],...q};let t=0;for(let k=0;k<CE.n;k++){const c=JSON.parse(JSON.stringify(base));c.s=(g.t*7919+k*104729+g.u.length*31+(s==='R'?5:9))|0;let f=new Set();f.piano=P;while(passo(c,f,2));chiudi(c);for(let h=0;h<CE.h*2-1&&!c.fine;h++){f=new Set();while(passo(c,f,1));chiudi(c)}t+=giudizio(c,s)}if(!best||t>best[0])best=[t,P]}return best[1]}
 function posto(g,s,u,x,N,at,W){const d=TERRA[T[x]].d,vic=N.filter(e=>!TIPI[e.t].l&&G.dist(e.x,x)===1).length,MI=u.t==='mis',L=TIPI[u.t].l||MI;let v=d*.22+(x===u.x?u.tr*.35:0);
   if(L){const m=Math.min(9,...N.map(e=>G.dist(e.x,x)));v-=vic*2.5;v-=MI?Math.abs(m-3)*.6+vic*3:Math.abs(m-TIPI[u.t].g)*.25}else v-=vic*(u.f<5?1.2:.25);
   const p=PUNTI.find(p=>p.i===x);
