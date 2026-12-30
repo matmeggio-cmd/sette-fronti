@@ -101,3 +101,11 @@ Rosso: a segno ¦ Red: a hit ¦ Rojo: impacto
 Per i dadi con i numeri. Un colpo a segno resta sempre rosso. ¦ For the numbered dice. A hit always stays red. ¦ Para los dados con números. Un impacto sigue siendo siempre rojo.
 Veste le tue unità, solo sul tuo schermo. Si toglie da sola con i colori facili o i simboli NATO. ¦ Dresses your units, on your screen only. It turns off by itself with easy colours or NATO symbols. ¦ Viste a tus unidades, solo en tu pantalla. Se quita sola con los colores fáciles o los símbolos OTAN.
 Rimetti tutto com’era all’inizio ¦ Put everything back as it was ¦ Dejarlo todo como al principio
+Titolo ¦ Title ¦ Título
+Trofeo ¦ Trophy ¦ Trofeo
+Dadi, mimetiche, cornici. Premi: {0#} su {1#} ¦ Dice, camouflage, frames. Rewards: {0} of {1} ¦ Dados, camuflajes, marcos. Premios: {0} de {1}
+Dadi ¦ Dice ¦ Dados
+da sbloccare ¦ still locked ¦ por desbloquear
+vinci a livello Recluta ¦ win at Recruit level ¦ gana en nivel Recluta
+vinci a livello Veterano ¦ win at Veteran level ¦ gana en nivel Veterano
+vinci a livello Stratega ¦ win at Strategist level ¦ gana en nivel Estratega

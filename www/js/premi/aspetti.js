@@ -7,21 +7,18 @@ const r1=v=>+v.toFixed(1);
 // faccia e segno per il colpo mancato; colpo è il colore della faccia andata a segno, segnoColpo quello del numero e dello scoppio a punte
 export const DADI={
   classico:{n:'Classico',faccia:'#f7f3e6',bordo:'#8d8672',segno:'#17201f',colpo:'#c42d22',segnoColpo:'#ffffff',trama:''},
-  ottone:{n:'Ottone inciso',faccia:'#d8ab45',bordo:'#5f4210',segno:'#2a1a02',colpo:'#c42d22',segnoColpo:'#ffffff',trama:'ottone'},
-  pietra:{n:'Pietra',faccia:'#a9aca3',bordo:'#4a4e49',segno:'#14191a',colpo:'#c42d22',segnoColpo:'#ffffff',trama:'pietra'},
-  avorio:{n:'Avorio antico',faccia:'#efdfb6',bordo:'#8a6a36',segno:'#3a2108',colpo:'#c42d22',segnoColpo:'#ffffff',trama:'avorio'},
-  bachelite:{n:'Bachelite verde',faccia:'#1f5b41',bordo:'#0b281b',segno:'#fff0cf',colpo:'#c42d22',segnoColpo:'#ffffff',trama:'bachelite'},
-  acciaio:{n:'Acciaio brunito',faccia:'#39434d',bordo:'#0e1317',segno:'#eef4f6',colpo:'#c42d22',segnoColpo:'#ffffff',trama:'acciaio'}};
+  ottone:{n:'Ottone inciso',faccia:'#e3b645',bordo:'#5f4210',segno:'#2a1a02',colpo:'#c42d22',segnoColpo:'#ffffff',trama:'ottone'},
+  pietra:{n:'Pietra',faccia:'#b9bdb6',bordo:'#3f4440',segno:'#14191a',colpo:'#c42d22',segnoColpo:'#ffffff',trama:'pietra'},
+  avorio:{n:'Avorio antico',faccia:'#f3dfae',bordo:'#8a6a36',segno:'#3a2108',colpo:'#c42d22',segnoColpo:'#ffffff',trama:'avorio'},
+  bachelite:{n:'Bachelite nera',faccia:'#2b211e',bordo:'#0c0807',segno:'#fff0cf',colpo:'#c42d22',segnoColpo:'#ffffff',trama:'bachelite'},
+  acciaio:{n:'Acciaio brunito',faccia:'#33475f',bordo:'#0e1317',segno:'#eef4f6',colpo:'#c42d22',segnoColpo:'#ffffff',trama:'acciaio'}};
 // trame in un quadrato di lato 1 centrato su 0,0: disegnare dentro un ritaglio già impostato
 const TRAME={
-  ottone:(c,q,f)=>{for(let k=0;k<46;k++){const y=-.5+q();c.strokeStyle=q()<.5?'#fff3c838':'#5f421030';c.lineWidth=.004+q()*.008;c.beginPath();c.moveTo(-.5,y);c.lineTo(.5,y+.02*(q()-.5));c.stroke()}
-    c.lineWidth=.014;for(const [d,k] of[[.008,'#fff0b8'],[0,mix(f,'#000000',.55)]]){c.strokeStyle=k;c.strokeRect(-.39+d,-.39+d,.78,.78);for(const a of[-1,1])for(const b of[-1,1]){c.beginPath();c.moveTo(a*.39+d,b*.27+d);c.quadraticCurveTo(a*.27+d,b*.27+d,a*.27+d,b*.39+d);c.stroke()}}},
-  pietra:(c,q)=>{for(let k=0;k<150;k++){c.fillStyle=['#ffffff55','#2b302e55','#6b6f6655','#3c403d66'][k%4];c.beginPath();c.ellipse(q()-.5,q()-.5,.004+q()*.017,.004+q()*.011,q()*3,0,TAU);c.fill()}
-    for(const [x,y,s]of[[-.5,-.16,1],[.5,.2,-1]]){let a=x,b=y;const L=[[a,b]];for(let k=0;k<5;k++){a+=s*(.04+q()*.05);b+=(q()-.35)*.11*s;L.push([a,b])}for(const [d,k,w]of[[.009,'#ffffff77',.009],[0,'#232827aa',.012]]){c.strokeStyle=k;c.lineWidth=w;c.beginPath();L.forEach(([u,v],j)=>j?c.lineTo(u+d,v+d):c.moveTo(u+d,v+d));c.stroke()}}},
-  avorio:(c,q)=>{c.lineWidth=.007;for(let k=0;k<17;k++){c.strokeStyle=k%2?'#a47a3a3a':'#fffaf055';c.beginPath();c.arc(-.75,.8,.34+k*.075+q()*.02,0,TAU);c.stroke()}const g=c.createRadialGradient(0,0,.3,0,0,.72);g.addColorStop(0,'#8a571a00');g.addColorStop(1,'#8a571a88');c.fillStyle=g;c.fillRect(-.6,-.6,1.2,1.2);c.strokeStyle='#5f3a1077';c.lineWidth=.006;c.beginPath();c.moveTo(.5,-.3);c.lineTo(.4,-.27);c.lineTo(.34,-.31);c.moveTo(-.5,.33);c.lineTo(-.41,.36);c.lineTo(-.37,.44);c.stroke()},
-  bachelite:(c,q)=>{for(let k=0;k<9;k++){const y=-.6+k*.15+q()*.06;c.strokeStyle=k%2?'#5fb08a55':'#06251866';c.lineWidth=.025+q()*.05;c.beginPath();c.moveTo(-.6,y);c.bezierCurveTo(-.25,y+.26*q(),.05,y-.24*q(),.6,y+.2*(q()-.3));c.stroke()}c.fillStyle='#ffffff2e';c.beginPath();c.moveTo(-.5,-.5);c.lineTo(.5,-.5);c.lineTo(.5,-.36);c.quadraticCurveTo(-.24,-.34,-.38,.16);c.lineTo(-.5,.22);c.fill()},
-  acciaio:(c,q)=>{const g=c.createLinearGradient(-.5,-.5,.5,.5);[[0,'#8fb0cc66'],[.3,'#26344a22'],[.52,'#7c6ea844'],[.7,'#1a222900'],[1,'#c08a4a3d']].forEach(([o,k])=>g.addColorStop(o,k));c.fillStyle=g;c.fillRect(-.6,-.6,1.2,1.2);for(let k=0;k<34;k++){const x=-.7+q()*1.3;c.strokeStyle=q()<.5?'#dfeaf01c':'#00000030';c.lineWidth=.005;c.beginPath();c.moveTo(x,-.5);c.lineTo(x+.3,.5);c.stroke()}
-    for(const a of[-1,1])for(const b of[-1,1]){c.fillStyle='#0c1115';c.beginPath();c.arc(a*.38,b*.38,.045,0,TAU);c.fill();c.strokeStyle='#9fb0ba';c.lineWidth=.012;c.beginPath();c.arc(a*.38,b*.38,.045,.2,2.2);c.stroke()}}};
+  ottone:(c,q,f)=>{for(let k=0;k<46;k++){const y=-.5+q();c.strokeStyle=q()<.5?'#fff3c838':'#5f421030';c.lineWidth=.004+q()*.008;c.beginPath();c.moveTo(-.5,y);c.lineTo(.5,y+.02*(q()-.5));c.stroke()}},
+  pietra:(c,q)=>{for(let k=0;k<110;k++){c.fillStyle=k%2?'#ffffff3c':'#2b302e30';c.beginPath();c.arc(q()-.5,q()-.5,.004+q()*.008,0,TAU);c.fill()}},
+  avorio:(c,q)=>{c.lineWidth=.007;for(let k=0;k<17;k++){c.strokeStyle=k%2?'#a47a3a3a':'#fffaf055';c.beginPath();c.arc(-.75,.8,.34+k*.075+q()*.02,0,TAU);c.stroke()}const g=c.createRadialGradient(0,0,.3,0,0,.72);g.addColorStop(0,'#8a571a00');g.addColorStop(1,'#8a571a88');c.fillStyle=g;c.fillRect(-.6,-.6,1.2,1.2);},
+  bachelite:c=>{c.fillStyle='#ffffff30';c.beginPath();c.moveTo(-.6,-.6);c.lineTo(.6,-.6);c.lineTo(.6,-.44);c.quadraticCurveTo(-.34,-.44,-.46,.2);c.lineTo(-.6,.26);c.fill()},
+  acciaio:(c,q)=>{const g=c.createLinearGradient(-.5,-.5,.5,.5);[[0,'#8fb0cc66'],[.3,'#26344a22'],[.52,'#7c6ea844'],[.7,'#1a222900'],[1,'#c08a4a3d']].forEach(([o,k])=>g.addColorStop(o,k));c.fillStyle=g;c.fillRect(-.6,-.6,1.2,1.2);for(let k=0;k<34;k++){const x=-.7+q()*1.3;c.strokeStyle=q()<.5?'#dfeaf01c':'#00000030';c.lineWidth=.005;c.beginPath();c.moveTo(x,-.5);c.lineTo(x+.3,.5);c.stroke()}}};
 // solo la materia, per chi ritaglia da sé la faccia (il dado in 3D): origine al centro, lato 1
 export const tramaDado=(ctx,set,colpo=false)=>{const d=DADI[set]||DADI.classico,t=TRAME[d.trama];if(!t)return;ctx.save();if(colpo)ctx.globalAlpha*=.45;t(ctx,caso('trama'+set),colpo?d.colpo:d.faccia);ctx.restore()};
 const sagoma=(c,l)=>{c.beginPath();if(l===12){for(let k=0;k<5;k++){const a=k*TAU/5-Math.PI/2,b=a+TAU/5,p=.13,x=Math.cos(a)*.52,y=Math.sin(a)*.52+.035,X=Math.cos(b)*.52,Y=Math.sin(b)*.52+.035;c[k?'lineTo':'moveTo'](x+(X-x)*p,y+(Y-y)*p);c.lineTo(X-(X-x)*p,Y-(Y-y)*p);const e=b+TAU/5,U=Math.cos(e)*.52,V=Math.sin(e)*.52+.035;c.quadraticCurveTo(X,Y,X+(U-X)*p,Y+(V-Y)*p)}}
