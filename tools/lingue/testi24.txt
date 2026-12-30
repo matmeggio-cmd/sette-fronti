@@ -1,0 +1,8 @@
+# Avviso di versione nuova
+È pronta una versione nuova ¦ A new version is ready ¦ Hay una versión nueva
+Partite salvate e impostazioni restano come sono. ¦ Saved games and settings stay as they are. ¦ Las partidas guardadas y los ajustes no cambian.
+Aggiorna ora ¦ Update now ¦ Actualizar
+Più tardi ¦ Later ¦ Más tarde
+Aggiorno… ¦ Updating… ¦ Actualizando…
+Sette Fronti è aperto anche in un’altra finestra: chiudila e riprova ¦ Sette Fronti is also open in another window: close it and try again ¦ Sette Fronti también está abierto en otra ventana: ciérrala e inténtalo de nuevo
+Non è riuscito: chiudi del tutto il gioco e riaprilo ¦ That didn’t work: close the game completely and open it again ¦ No se ha podido: cierra el juego del todo y vuelve a abrirlo

@@ -8,7 +8,8 @@ export function make(){const L=[];const walk=d=>{for(const e of fs.readdirSync(d
 const V='sette-fronti-${v}',F=${JSON.stringify(['./',...L.filter(f=>f!=='index.html'&&!dopo(f))])};
 // 'reload' evita che la cache del browser mescoli file di versioni diverse
 self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(F.map(f=>new Request(f,{cache:'reload'}))))));
-// la versione nuova subentra quando il gioco viene chiuso e riaperto, mai a partita in corso
+// la versione nuova subentra quando il gioco viene chiuso e riaperto, oppure se chi gioca lo chiede dal menu e non ci sono altre schermate aperte
+self.addEventListener('message',e=>{if(e.data==='subentra')e.waitUntil(self.clients.matchAll({type:'window',includeUncontrolled:true}).then(l=>l.length>1?e.ports[0]?.postMessage('altre'):self.skipWaiting()))});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('sette-fronti-')&&x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==location.origin)return;e.respondWith(caches.open(V).then(async c=>await c.match(e.request,{ignoreSearch:true})||(e.request.mode==='navigate'&&await c.match('./'))||fetch(e.request).then(r=>{
     // la musica delle altre guerre si scarica la prima volta che si gioca quella guerra, poi resta
