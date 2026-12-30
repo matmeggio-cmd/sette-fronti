@@ -1,5 +1,6 @@
 Musica e squilli di Sette Fronti sono composizioni originali, suonate con gli strumenti campionati del banco
 "MuseScore_General" (licenza MIT, alcune parti di pubblico dominio o CC0). Effetti e ambienti sono sintetizzati dal progetto.
+Fucile, mitragliatrice, cannone, esplosione e pioggia partono da registrazioni CC0 (pubblico dominio) di rubberduck (opengameart.org) e Kenney (kenney.nl).
 Segue l'avviso richiesto dalla licenza del banco.
 
 MuseScore_General_HQ SoundFont (MIT, parts PD or CC0):

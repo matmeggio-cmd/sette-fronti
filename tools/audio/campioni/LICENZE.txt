@@ -1,0 +1,8 @@
+Registrazioni in pubblico dominio (CC0 1.0): si possono usare, cambiare e ridistribuire senza citare l'autore.
+Prese dalla raccolta github.com/Robj1925/free-sfx-library (cartella lavender-cc0-sounds).
+
+shot_*, bang_*, cannon_*        rubberduck, "25 CC0 bang / firework SFX" (opengameart.org)
+loop_rain, splash_12            rubberduck, "40 CC0 water / splash / slime SFX"
+rain                            rubberduck, "30 CC0 SFX loops"
+scoppio_basso                   rubberduck, "50 CC0 Sci-Fi SFX" (explosion_01)
+explosionCrunch_*               Kenney, "Sci-Fi Sounds" (kenney.nl)

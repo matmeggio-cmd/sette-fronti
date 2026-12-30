@@ -7,6 +7,7 @@ import numpy as np
 from scipy.signal import lfilter
 from scipy.ndimage import uniform_filter1d
 from base import *
+import registrati as reg
 R=np.random.default_rng(1)
 n_=lambda s:int(round(s*SR))
 T=lambda s:np.arange(n_(s))/SR
@@ -241,8 +242,6 @@ def vento(s,basso=180,alto=900,raf=.25,ulula=0):
             x=x+z*g**2*.12*ulula
         o.append(x)
     return np.stack(o)
-def pioggia(s):
-    o=due(lambda:hp(rum(s),1800)*.10*(.8+.4*lento(s,.4))+bp(rum(s),300,1500)*.09);g=lambda:modi(.03,[(1300+R.random()*3800,.5,.003)])+hp(rum(.03),3000)*giu(.03,.0009)*.6;return o+sparsi(s,g,int(s*150),.42,1)
 def insetti(s,f,cad,v):
     t=T(s);x=osc(f*(1+.004*lento(s,3,-1,1)),s)*(np.maximum(0,np.sin(2*np.pi*cad*t))**3)*(.5+.5*(lento(s,.35)>.4));return lp(x,9000)*v
 def bosco(s):return vento(s,220,1400,.3)*.16+sparsi(s,lambda:uccello(R.integers(4)),9,.15,.9)
@@ -263,7 +262,7 @@ def comando(s):
         return bp(mix(t+.1,*L),500,1600)
     return o+sparsi(s,morse,4,.05)+sparsi(s,rad,5,.4)+sparsi(s,lambda:lp(macchina(),1300),4,.12)
 def trincea(s):return vento(s,150,600,.2)*.2+sparsi(s,lambda:lontano(R.integers(2)),6,.34)+sparsi(s,lambda:raf_lont(R.integers(2)),2,.10)
-AMB=dict(mare=onde,vento=quota,pioggia=pioggia,bosco=bosco,giungla=giungla,deserto=deserto,gelo=gelo,citta=citta,comando=comando)
+AMB=dict(mare=onde,vento=quota,pioggia=reg.pioggia,bosco=bosco,giungla=giungla,deserto=deserto,gelo=gelo,citta=citta,comando=comando)
 AMB_L=dict(mare=-27,vento=-32,pioggia=-27,bosco=-33,giungla=-30,deserto=-31,gelo=-28,citta=-32,comando=-35)
 # ---------- squilli d'orchestra ----------
 def squilli(solo=None):
@@ -322,8 +321,8 @@ def banco(q):
     ca=2 if D=='squilli' else 1;t0=np.zeros((ca,n_(pos)));t0[:,n_(.01):n_(.0115)]=.7;tot=[t0] # impulso d'inizio: il gioco lo cerca per sapere il ritardo del decodificatore
     for k,V,v in L:
         I[k]=[]
-        for x in V:
-            x=hp(x,28);x=piccolo(x[0],SCURI.get(k,8))[None] if ca==1 else x;x=x/np.abs(x).max()*db(v);b=n_(.003);x[:,-b:]*=np.linspace(1,0,b);I[k].append([round(pos,4),round(x.shape[1]/SR,4)]);tot.append(x);tot.append(np.zeros((ca,n_(dopo))));pos+=x.shape[1]/SR+n_(dopo)/SR
+        for j,x in enumerate(V):
+            x=hp(x,28);x=piccolo(x[0],SCURI.get(k,8))[None] if ca==1 else x;x=x/np.abs(x).max()*db(v);x=reg.al_posto(k,j,x[0])[None] if k in reg.REG else x;b=n_(.003);x[:,-b:]*=np.linspace(1,0,b);I[k].append([round(pos,4),round(x.shape[1]/SR,4)]);tot.append(x);tot.append(np.zeros((ca,n_(dopo))));pos+=x.shape[1]/SR+n_(dopo)/SR
     y=np.concatenate(tot,1);salva(y,WWW+f'audio/{nome}.mp3',{'base':80,'guerra':80,'squilli':96}[D],32000 if D!='squilli' else 32000);return nome,I,y
 def ambiente(q):
     k,seme=q;global R;R=np.random.default_rng(seme);x=anello(AMB[k]);x=limita(x*db(AMB_L[k]+9-livello(x)),.8);w=n_(.4);salva(np.concatenate([x[:,-w:],x,x[:,:w]],1),WWW+f'audio/amb_{k}.mp3',56);return k,x
