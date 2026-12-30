@@ -432,3 +432,9 @@ La battaglia usa tutto lo schermo: `campo()` in `battleview.js` mette scena, rit
 - `show(html,basso)` in `ui.js`: con `basso` il pannello parte ridotto a testata, linguette e pulsanti. Le linguette nascono dai titoli `h3`; `data-b` è il nome corto, `data-n` il numero nel bollino rosso.
 - Sugli schermi larghi (`LAT`, stessa condizione in `style.css`) il pannello sta a sinistra, non si riduce mai e `map.ox` sposta l'inquadratura.
 - Il campo di battaglia si accorcia secondo il numero di righe (`--rg`), così gli elenchi restano interi.
+
+## Tastiera, scosse, avvio
+- Frecce, `+`, `−` ed `Esc` valgono solo quando la mappa è scoperta; `map.tasti(dx,dy)` la fa scorrere finché si tiene premuto. Nelle battaglie a esagoni ci pensa `tattica/gioco.js`.
+- `peso(n)` in `battleview.js` decide la forza della scossa (1-2, 3-5, da 6 perdite in su) e la grandezza del numero sul campo. L'interruttore è `cfg.scos`, salvato con l'aspetto; vale anche per gli esagoni (`Vista.salda`).
+- `map.attesa` evita di disegnare la mappa prima che ci sia una partita da mostrare: all'avvio è un disegno intero in meno.
+- Prova: `node test/tasti.mjs`.

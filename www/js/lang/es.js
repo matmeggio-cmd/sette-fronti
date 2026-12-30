@@ -1671,6 +1671,8 @@ s:{
  "Trasporti vuoti.": "Transportes vacíos.",
  ": in mare le truppe viaggiano solo su queste navi. Ognuna porta 2 fanterie, oppure 1 fanteria e 1 mezzo pesante. Ogni nazione ne ha alcune all’inizio, poi si comprano in un territorio con fabbrica e porto. Le navi vuote entro 2 mari raggiungono da sole chi si imbarca.": ": en el mar las tropas viajan solo en estos barcos. Cada uno lleva 2 infanterías, o 1 infantería y 1 unidad pesada. Cada nación empieza con algunos y luego los compra en un territorio con fábrica y puerto. Los barcos vacíos a 2 mares o menos acuden solos a recoger las tropas.",
  "Diplomazia": "Diplomacia",
+ "Scossa nelle battaglie": "Sacudida en las batallas",
+ "Il campo trema quando cadono delle unità, più forte se le perdite sono tante.": "El campo tiembla cuando caen unidades, con más fuerza si las bajas son muchas.",
  "{0#} unità trattenute dal nemico": "{0} unidades retenidas por el enemigo",
  "{0#} unità trattenuta dal nemico": "{0} unidad retenida por el enemigo",
  "{0} [invade|invadono] {1}, finora neutrale: +1 stress.": "{0} invade {1}, hasta ahora neutral: +1 de estrés.",

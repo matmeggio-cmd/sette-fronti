@@ -31,7 +31,7 @@ export class Vista{
   zoom(k,cx,cy){const z=Math.max(this.zmin,Math.min(1.9,this.z*k)),a=(cx-this.w/2),b=(cy-this.h/2);this.x+=a/this.z-a/z;this.y+=b/this.z-b/z;this.z=z}
   // ---------- animazioni ----------
   fa(d,f){d=document.hidden?1:d*(this.vel||1);return new Promise(ok=>{this.an.push({t:performance.now(),d,f,ok});this.via()})}
-  trema(a){if(!calmo())this.scossa={t:performance.now(),a}}
+  trema(a){if(!calmo()&&!Vista.salda)this.scossa={t:performance.now(),a}}
   // il reparto avanza a piccoli balzi; i mezzi alzano polvere
   cammina(u,p){const m=TIPI[u.t].m>=5,n=p.length-1;this.mob={id:u.id,x:G.X[p[0]],y:G.Y[p[0]]};return this.fa(Math.min(1300,(m?210:280)*n),(c,k)=>{const q=k*n,a=Math.min(n-1,q|0),t=q-a,x=mix(G.X[p[a]],G.X[p[a+1]],t),y=mix(G.Y[p[a]],G.Y[p[a+1]],t),h=m?Math.abs(Math.sin(q*14))*1.5:Math.abs(Math.sin(q*Math.PI*2))*6;this.mob={id:u.id,x,y:y-h*(k<1?1:0)};
     for(let j=1;j<7;j++){const w=q-j*.11;if(w<0)break;const b=Math.min(n-1,w|0),s=w-b;mette(c,CHI,mix(G.X[p[b]],G.X[p[b+1]],s)+Math.sin(j*9)*7,mix(G.Y[p[b]],G.Y[p[b+1]],s)+31-j*2,(m?9:5)+j*3,(m?.5:.3)*(1-j/7)*(1-k*.5))}}).then(()=>{this.mob=null})}

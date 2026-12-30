@@ -4,7 +4,7 @@ const $=q=>document.querySelector(q),KEY=`settefronti.${id}.1`,GUI='settefronti.
 let g=null,io='R',sel=null,ind=[],occ=false,ante=null,son=true,fine_=0,liv=1,guida=-1;
 // le stesse impostazioni del gioco: suoni, animazioni, velocità, grandezza del testo
 const legge=k=>{try{return JSON.parse(localStorage.getItem(k))}catch{return null}},scrive=(k,x)=>{try{localStorage.setItem(k,JSON.stringify(x))}catch{}};
-const AU=legge('settefronti.audio')||{},AS=legge('settefronti.asp')||{},RIT=[1,.55,.25][(legge('settefronti.vel')||1)-1]||1;son=AU.snd!==false;setSound(son);if(AU.vol)setVol(AU.vol);Vista.ferma=AS.anim===false;if([1.18,1.36].includes(AS.tx)){document.documentElement.style.setProperty('--tx',AS.tx);document.documentElement.classList.add('gt')}
+const AU=legge('settefronti.audio')||{},AS=legge('settefronti.asp')||{},RIT=[1,.55,.25][(legge('settefronti.vel')||1)-1]||1;son=AU.snd!==false;setSound(son);if(AU.vol)setVol(AU.vol);Vista.ferma=AS.anim===false;Vista.salda=AS.scos===false;if([1.18,1.36].includes(AS.tx)){document.documentElement.style.setProperty('--tx',AS.tx);document.documentElement.classList.add('gt')}
 document.documentElement.lang=lingua;document.title=Z.titolo();$('#m').setAttribute('aria-label',Z.mappa());
 const v=new Vista($('#m'));
 const salva=()=>{try{localStorage.setItem(KEY,JSON.stringify({g,io,liv,gu:guida}))}catch{}},carica=()=>{try{const x=JSON.parse(localStorage.getItem(KEY));return x?.g?.v===1&&Array.isArray(x.g.u)?(E.adatta(x.g),x):null}catch{return null}};
@@ -85,6 +85,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b
   else if(a==='indietro'&&ind.length){g=JSON.parse(ind.pop());salva();riposo()}else if(a==='prossimo'){const V=E.nemici(g,io),L=E.di(g,io).filter(u=>!u.mo&&!E.fermo(g,u)||!u.at&&V.some(e=>E.puo(g,u,e)));if(!L.length)return riposo();const k=L.findIndex(u=>u.id>(sel||0)),u=L[k<0?0:k];scegli(u.id);v.mostra(u.x)}
   else if(a==='aerei'&&E.puoVolare(g)){const N=E.nemici(g,io);if(!N.length)return msg(L`Nessun nemico in vista`);sel=null;quadro();ante={k:'aerei'};v.bers=new Map(N.map(e=>[e.x,1]));v.sporca();pan(`<p>${L`<b>Incursione aerea.</b> Tocca un nemico in rosso.`}</p><div class="bo"><button data-a="annulla">${L`Indietro`}</button></div>`)}
   else if(a==='bomba'&&ante?.e){const id=ante.e;ante=null;ind=[];occ=true;const n=N(U(id).n),pr=g.u.map(q=>({...q})),r=E.incursione(g,id);v.bers=new Map();v.g={...g,u:pr};pan(`<p class="mu">${L`Aerei in arrivo…`}</p>`);vola(r,200).then(()=>{v.g=g;occ=false;msg(`${n}: −${r.pe}`,'bu');eventi(r.ev);salva();riposo()})}});
+const FR={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]};addEventListener('keydown',e=>{const f=FR[e.key],q=e.key==='+'||e.key==='='?1.2:e.key==='-'?1/1.2:0;if(!(f||q)||!g||!$('#s').hidden||e.ctrlKey||e.metaKey||e.altKey||e.target.closest?.('input,textarea,select'))return;e.preventDefault();if(f){v.x+=f[0]*70/v.z;v.y+=f[1]*70/v.z}else v.zoom(q,v.w/2,v.h/2);v.lim();v.sporca()});
 addEventListener('keydown',e=>{if(e.key==='Escape'&&g&&!occ){if(!$('#s').hidden)sopra('');else{ante=null;riposo()}}});
 globalThis.BT={manca,get guida(){return guida},get g(){return g},get io(){return io},E,v,parti,get occ(){return occ}};
 document.fonts?.ready.then(()=>v.sporca());if(extra==='riprendi'&&carica()&&!carica().g.fine)riprendi();else inizio();
