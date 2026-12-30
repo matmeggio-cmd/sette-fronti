@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "Sette Fronti: gioco di strategia per iOS",
   "directories": {
-    "test": "node --test test/rules.test.mjs test/net.test.mjs test/dice.test.mjs test/lingue.test.mjs test/novita.test.mjs test/carriera.test.mjs test/teatri.test.mjs test/trofei.test.mjs test/carte.test.mjs test/agio.test.mjs test/aerei.test.mjs test/tattica.test.mjs test/scelte.test.mjs test/fondo.test.mjs test/trasporti.test.mjs"
+    "test": "node --test test/rules.test.mjs test/net.test.mjs test/dice.test.mjs test/lingue.test.mjs test/novita.test.mjs test/carriera.test.mjs test/teatri.test.mjs test/trofei.test.mjs test/carte.test.mjs test/agio.test.mjs test/aerei.test.mjs test/tattica.test.mjs test/scelte.test.mjs test/fondo.test.mjs test/trasporti.test.mjs test/ospite.test.mjs"
   },
   "scripts": {
     "mappe": "node tools/mappe.mjs",
@@ -11,7 +11,7 @@
     "suoni": "cd tools/audio && python3 effetti.py",
     "rails": "node tools/rails.mjs",
     "map": "node tools/build-map.mjs",
-    "test": "node --test test/rules.test.mjs test/net.test.mjs test/dice.test.mjs test/lingue.test.mjs test/novita.test.mjs test/carriera.test.mjs test/teatri.test.mjs test/trofei.test.mjs test/carte.test.mjs test/agio.test.mjs test/aerei.test.mjs test/tattica.test.mjs test/scelte.test.mjs test/fondo.test.mjs test/trasporti.test.mjs",
+    "test": "node --test test/rules.test.mjs test/net.test.mjs test/dice.test.mjs test/lingue.test.mjs test/novita.test.mjs test/carriera.test.mjs test/teatri.test.mjs test/trofei.test.mjs test/carte.test.mjs test/agio.test.mjs test/aerei.test.mjs test/tattica.test.mjs test/scelte.test.mjs test/fondo.test.mjs test/trasporti.test.mjs test/ospite.test.mjs",
     "sim": "node test/sim.mjs 40 dcol vc",
     "ui": "node test/ui.mjs /tmp dcol 2",
     "lingue": "node tools/lingue.mjs",
