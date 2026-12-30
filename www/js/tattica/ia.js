@@ -1,9 +1,9 @@
 // Il computer nella battaglia tattica: usa solo ciò che il suo lato vede, con le stesse stime mostrate a chi gioca.
 // Tre livelli, stessi dadi e stesse regole per tutti. Recluta: giudica male e attacca poco. Veterano: un reparto alla volta, in ordine.
 // Stratega: a ogni mossa guarda tutti i reparti insieme e comincia dall'attacco che apre la strada agli altri
-export function pensatore(E){const {CHIAVI,G,T,CIELO,listino,porte,compra,TERRA,TIPI,PUNTI,altro,di,su,nemici,vede,raggio,rifornite,puo,conto,stima,torri,puoVolare,arriva,dadiAerei,muovi,attacca,avanza,incursione,chiudi}=E;
+export function pensatore(E){const {CHIAVI,G,T,CIELO,listino,porte,compra,TERRA,TIPI,PUNTI,altro,di,su,nemici,vede,raggio,rifornite,puo,conto,stima,torri,puoVolare,arriva,dadiAerei,muovi,attacca,avanza,incursione,chiudi,CAMBIO,FRONTE,cambio,cambia,PESI,valuta}=E;
 const SD=.95,TD=.5;
-const PRE={art:1.25,raz:1.2,car:1.25,ass:1.15,par:1.15,fan:1,fuc:1,esp:.8,vol:.65};
+const PRE={mis:1.5,art:1.25,raz:1.2,car:1.25,ass:1.15,par:1.15,fan:1,fuc:1,esp:.8,vol:.65};
 // quanto conviene un attacco: danni attesi, contro perdite attese; di più se il nemico può cadere o cedere un punto
 function vale(g,u,e,da,R,D,sp){const c=conto(g,u,e,da,R,D),q=stima(c),p=PUNTI.find(p=>p.i===e.x),cade=q.e>=e.f*.85?1:0,cede=q.e>=3&&q.e>q.a&&T[e.x]!=='forte'?1:0;
   return Math.min(q.e,e.f)*PRE[e.t]*(1+(10-e.f)*.03)-Math.min(q.a,u.f)*PRE[u.t]*sp-(q.a>=u.f*.9?3:0)+cade*2.2+cede*1.2+(p?(cade+cede)*2.5*p.v+.35*p.v:0)-(CHIAVI.has(da)&&da===u.x&&!TIPI[u.t].l?u.tr*.8:0)}
@@ -11,7 +11,7 @@ const meta=(g,s)=>PUNTI.filter(p=>g.own[p.i]!==s);
 // una mossa alla volta: ritorna {k:'muovi'|'attacca'|'aerei', ...} oppure null quando ha finito
 const caos=(a,b,c)=>{let t=Math.imul(a^b*7919^c*104729,0x5bd1e995);t^=t>>>13;t=Math.imul(t,0x5bd1e995);return((t^t>>>15)>>>0)/4294967296-.5};
 function scegli(g,fatti=new Set(),liv=1){if(liv===2)return stratega(g,fatti);const s=g.q,at=s==='R',sp=at?.72:SD,V=vede(g,s),N=nemici(g,s,V),R=rifornite(g,s),D=rifornite(g,altro(s)),NX=new Set(N.map(e=>e.x));
-  if(puoVolare(g)&&N.some(e=>arriva(e.x))&&(liv||g.t%2)){const l=N.filter(e=>arriva(e.x)).map(e=>[e,Math.min(dadiAerei(g,e)/3,e.f)*PRE[e.t]+(PUNTI.some(p=>p.i===e.x)?.8:0)+(N.length&&di(g,s).some(u=>G.dist(u.x,e.x)<=2)?.6:0)]).sort((a,b)=>b[1]-a[1])[0];if(l[1]>1.2)return{k:'aerei',e:l[0].id}}
+  if(puoVolare(g)&&N.some(e=>arriva(e.x,g))&&(liv||g.t%2)){const l=N.filter(e=>arriva(e.x,g)).map(e=>[e,Math.min(dadiAerei(g,e)/3,e.f)*PRE[e.t]+(PUNTI.some(p=>p.i===e.x)?.8:0)+(N.length&&di(g,s).some(u=>G.dist(u.x,e.x)<=2)?.6:0)]).sort((a,b)=>b[1]-a[1])[0];if(l[1]>1.2)return{k:'aerei',e:l[0].id}}
   const ordine=u=>(TIPI[u.t].l?0:u.t==='esp'?1:u.t==='car'?3:2),M=di(g,s).filter(u=>!fatti.has(u.id)&&!(u.mo&&u.at)).sort((a,b)=>ordine(a)-ordine(b)||b.f-a.f);
   for(const u of M){const raggi=raggio(g,u,NX),pos=Object.keys(raggi).map(Number);let best=null;
     for(const x of pos){let p=posto(g,s,u,x,N,at)+(liv?0:caos(g.t*31+u.id,x,7)*7);if(u.mo&&x!==u.x)continue;let a=null;if(!u.at)for(const e of N)if(puo(g,u,e,x)){const w=vale(g,u,e,x,R,D,sp)+(liv?0:caos(g.t,u.id,e.id)*3-.9);if(!a||w>a[1])a=[e,w]}
@@ -20,7 +20,7 @@ function scegli(g,fatti=new Set(),liv=1){if(liv===2)return stratega(g,fatti);con
   return null}
 // lo Stratega confronta ogni reparto con ogni posto e ogni bersaglio, e sceglie la mossa migliore di tutte
 function stratega(g,fatti){const s=g.q,at=s==='R',P=fatti.piano||(fatti.piano=pensa(g,s)),{sp,p:PA}=P,V=vede(g,s),N=nemici(g,s,V),R=rifornite(g,s),D=rifornite(g,altro(s)),NX=new Set(N.map(e=>e.x));
-  if(puoVolare(g)&&N.some(e=>arriva(e.x))){const l=N.filter(e=>arriva(e.x)).map(e=>[e,Math.min(dadiAerei(g,e)/3,e.f)*PRE[e.t]+(PUNTI.find(p=>p.i===e.x)?.v||0)*.6+(di(g,s).filter(u=>G.dist(u.x,e.x)<=3).length)*.25+(e.f<=3?.8:0)]).sort((a,b)=>b[1]-a[1])[0];return{k:'aerei',e:l[0].id}}
+  if(puoVolare(g)&&N.some(e=>arriva(e.x,g))){const l=N.filter(e=>arriva(e.x,g)).map(e=>[e,Math.min(dadiAerei(g,e)/3,e.f)*PRE[e.t]+(PUNTI.find(p=>p.i===e.x)?.v||0)*.6+(di(g,s).filter(u=>G.dist(u.x,e.x)<=3).length)*.25+(e.f<=3?.8:0)]).sort((a,b)=>b[1]-a[1])[0];return{k:'aerei',e:l[0].id}}
   const M=di(g,s).filter(u=>!fatti.has(u.id)&&!(u.mo&&u.at));let best=null;
   for(const u of M){const r=raggio(g,u,NX);let qui=null,b=null;for(const k in r){const x=+k;if(u.mo&&x!==u.x)continue;const p=posto(g,s,u,x,N,at,P.w)+riposo(P,u,x,N,R);if(x===u.x)qui=p;let a=null;if(!u.at)for(const e of N)if(puo(g,u,e,x)){let w=vale(g,u,e,x,R,D,sp);
         if(!D.has(e.x))w+=.5;if(P.k&&!TIPI[u.t].l&&x===u.x)w-=u.tr*P.k;if(P.c&&x!==u.x)w-=P.c;if(!a||w>a[1])a=[e,w]}
@@ -34,13 +34,13 @@ const riposo=(P,u,x,N,R)=>u.f<=P.f&&x===u.x&&!u.mo&&R.has(x)&&!N.some(e=>!TIPI[e
 // pesi trovati con centinaia di battaglie di prova: sp perdite proprie, p attacchi, r riposo sotto forza f
 const PIANO={R:{sp:.9,p:1.5,f:5,r:6},D:{sp:.95,p:1.2,f:5,r:6}};
 // piani fra cui scegliere all'inizio del turno: più prudente, più deciso, concentrato sul centro
-const PIANI={R:[{},{sp:1.2,r:9},{sp:.7,p:2,r:4},{f:7,r:8}],D:[{},{k:1,t:1,r:10},{sp:.75,p:1.6,t:.1},{w:[6,3,2,.6,1,0,2,.3],sp:1.2},{k:.7,r:0}]};
-const giudizio=(g,s)=>{if(g.fine)return g.fine.v===s?60:-60;let v=0;for(const u of g.u)v+=(u.s===s?1:-1)*PRE[u.t]*(u.f+.8);const p=PUNTI.reduce((a,q)=>a+(g.own[q.i]===s?1:-1)*q.v,0);return v+p*CE.p+(g.own[PUNTI[0].i]===s?1:-1)*3};
+const PIANI={R:[{},{sp:1.2,r:9},{sp:.7,p:2,r:4},{f:7,r:8}],D:[{},{k:1,t:1,r:10},{sp:.75,p:1.6,t:.1},{w:PESI||[6,3,2,.6,1,0,2,.3],sp:1.2},{k:.7,r:0}]};
+const giudizio=(g,s)=>{if(g.fine)return g.fine.v===s?60:-60;let v=0;for(const u of g.u)v+=(u.s===s?1:-1)*PRE[u.t]*(u.f+.8);const p=PUNTI.reduce((a,q)=>a+(g.own[q.i]===s?1:-1)*q.v,0);return v+p*CE.p+(valuta?(s==='R'?1:-1)*valuta(g,E):(g.own[PUNTI[0].i]===s?1:-1)*3)};
 const CE={n:4,h:2,p:1.6};
 // prova ogni piano nella mente: i nemici non visti non ci sono, i dadi sono inventati e non quelli veri della partita
 function pensa(g,s){const V=vede(g,s),base={...g,log:[],u:g.u.filter(u=>u.s===s||V.has(u.x))};let best=null;for(const q of PIANI[s]){const P={...PIANO[s],...q};let t=0;for(let k=0;k<CE.n;k++){const c=JSON.parse(JSON.stringify(base));c.s=(g.t*7919+k*104729+g.u.length*31+(s==='R'?5:9))|0;let f=new Set();f.piano=P;while(passo(c,f,2));chiudi(c);for(let h=0;h<CE.h*2-1&&!c.fine;h++){f=new Set();while(passo(c,f,1));chiudi(c)}t+=giudizio(c,s)}if(!best||t>best[0])best=[t,P]}return best[1]}
-function posto(g,s,u,x,N,at,W){const d=TERRA[T[x]].d,vic=N.filter(e=>!TIPI[e.t].l&&G.dist(e.x,x)===1).length,L=TIPI[u.t].l;let v=d*.22+(x===u.x?u.tr*.35:0);
-  if(L){const m=Math.min(9,...N.map(e=>G.dist(e.x,x)));v-=vic*2.5;v-=Math.abs(m-TIPI[u.t].g)*.25}else v-=vic*(u.f<5?1.2:.25);
+function posto(g,s,u,x,N,at,W){const d=TERRA[T[x]].d,vic=N.filter(e=>!TIPI[e.t].l&&G.dist(e.x,x)===1).length,MI=u.t==='mis',L=TIPI[u.t].l||MI;let v=d*.22+(x===u.x?u.tr*.35:0);
+  if(L){const m=Math.min(9,...N.map(e=>G.dist(e.x,x)));v-=vic*2.5;v-=MI?Math.abs(m-3)*.6+vic*3:Math.abs(m-TIPI[u.t].g)*.25}else v-=vic*(u.f<5?1.2:.25);
   const p=PUNTI.find(p=>p.i===x);
   // nelle battaglie decise da poche alture chi le tiene non le lascia vuote
   if(!L&&CHIAVI.has(x)&&(g.own[x]===s||!at))v+=x===u.x||u.f>4?6:2;
@@ -56,7 +56,11 @@ function spesa(g,f){const s=g.q,at=s==='R';if(f.spesa)return null;const L=listin
   if(l[0][0].c>g.ri[s]){f.spesa=1;return null}const P=porte(g);if(!P.length){f.spesa=1;return null}
   const W=at?meta(g,s):PUNTI.filter(p=>g.own[p.i]===s),k=i=>Math.min(...W.map(p=>G.dist(p.i,i)-(at?1:2)*.35*p.v+(at?0:Math.min(8,...N.map(e=>G.dist(e.x,p.i)))*.8)))-TERRA[T[i]].d*.2;const i=P.map(i=>[i,k(i)]).sort((a,b)=>a[1]-b[1]||a[0]-b[0])[0][0],u=compra(g,l[0][0].t,i);
   if(!u){f.spesa=1;return null}return{m:{k:'compra'},r:{u:u.id,i,n:u.n,t:u.t}}}
-function passo(g,f,liv=1){const sp=spesa(g,f);if(sp)return sp;const m=scegli(g,f,liv);if(!m)return null;if(m.k==='aerei')return{m,r:incursione(g,m.e)};if(m.k==='muovi'){const r=muovi(g,m.u,m.x);if(!r){f.add(m.u);return passo(g,f,liv)}return{m,r}}
+// due fronti: un reparto a turno va dove il nemico preme di più, se nessuno lo tiene impegnato
+function trasloco(g,f){if(!CAMBIO||g.q!==CAMBIO||f.cambio)return null;f.cambio=1;const N=nemici(g,g.q),M=di(g,g.q),z=[0,1].map(k=>(N.filter(e=>FRONTE(e.x)===k).reduce((a,e)=>a+e.f*PRE[e.t],0)+8)/(M.concat(g.vi).filter(u=>FRONTE(u.x)===k).reduce((a,u)=>a+u.f*PRE[u.t],0)+8)),k=z[0]>z[1]?0:1;if(z[k]<z[1-k]*1.6)return null;
+  const u=M.filter(u=>FRONTE(u.x)===1-k&&u.f>4&&!TIPI[u.t].l&&!CHIAVI.has(u.x)&&!N.some(e=>G.dist(e.x,u.x)<=3)&&cambio(g,u).length).sort((a,b)=>b.f*TIPI[b.t].m-a.f*TIPI[a.t].m||a.id-b.id)[0];if(!u)return null;
+  const P=PUNTI.filter(p=>g.own[p.i]===g.q&&FRONTE(p.i)===k),q=p=>Math.min(9,...N.map(e=>G.dist(e.x,p.i)))-p.v*.5,c=P.sort((a,b)=>q(a)-q(b))[0],L=cambio(g,u),i=c?L.sort((a,b)=>G.dist(a,c.i)-G.dist(b,c.i)||a-b)[0]:L[0];return{m:{k:'cambia',u:u.id},r:cambia(g,u.id,i)}}
+function passo(g,f,liv=1){const tr=liv?trasloco(g,f):null;if(tr)return tr;const sp=spesa(g,f);if(sp)return sp;const m=scegli(g,f,liv);if(!m)return null;if(m.k==='aerei')return{m,r:incursione(g,m.e)};if(m.k==='muovi'){const r=muovi(g,m.u,m.x);if(!r){f.add(m.u);return passo(g,f,liv)}return{m,r}}
   const r=attacca(g,m.u,m.e);if(!r){f.add(m.u);return passo(g,f,liv)}if(r.avanza&&vuole(g,m.u,r.j))r.av=avanza(g,m.u,r.j);return{m,r}}
 const vuole=(g,id,j)=>{const u=g.u.find(x=>x.id===id);if(!u)return false;const p=PUNTI.find(p=>p.i===j);if(p)return true;if(u.s==='R')return u.f>3;return!PUNTI.some(p=>p.i===u.x)&&u.f>5&&T[j]!=='campo'};
 return{vale,scegli,PIANO,CE,passo}}

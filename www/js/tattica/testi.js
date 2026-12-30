@@ -603,4 +603,101 @@ Batterie della costa ¦ Coastal batteries ¦ Baterías costeras
 Cannoni di bordo ¦ Ship’s guns ¦ Cañones de a bordo
 Yamamoto: portaerei unite ¦ Yamamoto: carriers together ¦ Yamamoto: portaaviones unidos
 Aerei nemici su {0}: −{1}, perdono {2} ¦ Enemy aircraft on {0}: −{1}, they lose {2} ¦ Aviones enemigos sobre {0}: −{1}, pierden {2}
+Gli aerei nemici non possono colpire entro {0} caselle da qui. In combattimento è debole: va protetta. ¦ Enemy aircraft cannot strike within {0} hexes of here. Weak in combat: it needs protection. ¦ Los aviones enemigos no pueden atacar a menos de {0} casillas de aquí. En combate es débil: hay que protegerla.
+{0}: in viaggio, arriva al prossimo turno ¦ {0}: on the road, arrives next turn ¦ {0}: en camino, llega el próximo turno
+Cambia fronte ¦ Switch front ¦ Cambiar de frente
+Coperto dai missili: gli aerei non passano ¦ Covered by missiles: aircraft cannot get through ¦ Cubierto por los misiles: los aviones no pasan
+{0}: arrivato al fronte ¦ {0}: has reached the front ¦ {0}: ha llegado al frente
+{0}: lascia questo fronte ¦ {0}: leaves this front ¦ {0}: deja este frente
+Kippur 1973 ¦ Yom Kippur 1973 ¦ Yom Kipur 1973
+Mappa di Kippur a esagoni ¦ Hex map of the Yom Kippur War ¦ Mapa hexagonal de la guerra de Yom Kipur
+Due fronti lontani, attaccati nello stesso momento, e una sola riserva da dividere. Scegli da che parte stare. ¦ Two distant fronts, attacked at the same moment, and a single reserve to share. Choose your side. ¦ Dos frentes lejanos, atacados al mismo tiempo, y una sola reserva que repartir. Elige tu bando.
+Attacca di sorpresa sul Canale e sul Golan, sotto l’ombrello dei missili ¦ Attacks by surprise on the Canal and the Golan, under the missile umbrella ¦ Ataca por sorpresa en el Canal y en el Golán, bajo el paraguas de misiles
+Difende due fronti e sposta le riserve dall’uno all’altro ¦ Defends two fronts and moves reserves from one to the other ¦ Defiende dos frentes y mueve las reservas de uno a otro
+Egitto e Siria ¦ Egypt and Syria ¦ Egipto y Siria
+Israele ¦ Israel ¦ Israel
+Passi del Sinai presi: {0} su 2. Distanza dal Giordano: {1} ¦ Sinai passes taken: {0} of 2. Distance to the Jordan: {1} ¦ Pasos del Sinaí tomados: {0} de 2. Distancia al Jordán: {1}
+Passi <b>{0}</b> su 2, Giordano a <b>{1}</b> ¦ Passes <b>{0}</b> of 2, Jordan <b>{1}</b> away ¦ Pasos <b>{0}</b> de 2, Jordán a <b>{1}</b>
+La barra in alto segna i passi del Sinai presi e quante caselle mancano al Giordano. Israele può spostare un reparto con Cambia fronte. Tutte le regole sono nel menu ≡. ¦ The bar at the top shows the Sinai passes taken and how many hexes are left to the Jordan. Israel can move a unit with Switch front. All the rules are in the ≡ menu. ¦ La barra de arriba muestra los pasos del Sinaí tomados y cuántas casillas faltan hasta el Jordán. Israel puede mover una unidad con Cambiar de frente. Todas las reglas están en el menú ≡.
+Aerei: {0} ¦ Aircraft: {0} ¦ Aviones: {0}
+Cielo sereno ¦ Clear skies ¦ Cielo despejado
+{0}: l’attacco comincia su tutti e due i fronti ¦ {0}: the attack begins on both fronts ¦ {0}: el ataque empieza en los dos frentes
+{0}: la sorpresa è finita, tutti i reparti israeliani possono muovere ¦ {0}: the surprise is over, every Israeli unit can move ¦ {0}: la sorpresa ha terminado, todas las unidades israelíes pueden mover
+{0}: si combatte su due fronti ¦ {0}: fighting on two fronts ¦ {0}: se combate en dos frentes
+Le truppe siriane hanno preso un ponte sul Giordano: {0}. ¦ Syrian troops captured a bridge over the Jordan: {0}. ¦ Las tropas sirias tomaron un puente sobre el Jordán: {0}.
+Le truppe egiziane hanno preso i passi di Mitla e di Gidi: {0}. ¦ Egyptian troops captured the Mitla and Gidi passes: {0}. ¦ Las tropas egipcias tomaron los pasos de Mitla y Gidi: {0}.
+Israele ha tenuto tutti e due i fronti fino al {0}. ¦ Israel held both fronts until {0}. ¦ Israel mantuvo los dos frentes hasta el {0}.
+Forza perduta: Egitto e Siria <b>{0}</b>, Israele <b>{1}</b>. ¦ Strength lost: Egypt and Syria <b>{0}</b>, Israel <b>{1}</b>. ¦ Fuerza perdida: Egipto y Siria <b>{0}</b>, Israel <b>{1}</b>.
+Egitto e Siria vincono se alla fine di un loro turno tengono i <b>passi di Mitla e di Gidi</b> insieme, oppure <b>un ponte sul Giordano</b>, ancora collegati ai loro rifornimenti, entro il {0}. Altrimenti vince Israele. ¦ Egypt and Syria win if at the end of one of their turns they hold the <b>Mitla and Gidi passes</b> together, or <b>a bridge over the Jordan</b>, still connected to their supplies, by {0}. Otherwise Israel wins. ¦ Egipto y Siria ganan si al final de uno de sus turnos tienen los <b>pasos de Mitla y Gidi</b> juntos, o <b>un puente sobre el Jordán</b>, todavía conectados a sus suministros, antes del {0}. Si no, gana Israel.
+<b>Due fronti, una sola riserva.</b> Un reparto israeliano che non ha ancora agito, è rifornito e non ha nemici accanto può cambiare fronte: lascia la mappa e arriva al turno dopo, sulla strada centrale, già pronto ad agire. ¦ <b>Two fronts, one reserve.</b> An Israeli unit that has not acted yet, is supplied and has no enemies next to it can switch front: it leaves the map and arrives next turn, on the central road, ready to act. ¦ <b>Dos frentes, una sola reserva.</b> Una unidad israelí que aún no ha actuado, tiene suministros y no tiene enemigos al lado puede cambiar de frente: sale del mapa y llega el turno siguiente, por la carretera central, lista para actuar.
+<b>Ombrello di missili.</b> Israele ha 1 incursione aerea nel primo turno, poi 2. Gli aerei non colpiscono chi sta entro {0} caselle da una batteria di missili. Le batterie si distruggono solo da terra, e non arrivano come riserve. ¦ <b>Missile umbrella.</b> Israel has 1 air raid in the first turn, then 2. Aircraft cannot strike anyone within {0} hexes of a missile battery. Batteries can only be destroyed from the ground, and they never arrive as reserves. ¦ <b>Paraguas de misiles.</b> Israel tiene 1 ataque aéreo en el primer turno, luego 2. Los aviones no atacan a quien está a {0} casillas o menos de una batería de misiles. Las baterías solo se destruyen desde tierra y no llegan como reservas.
+<b>Sorpresa.</b> Nel primo turno possono muovere solo {0} reparti israeliani. ¦ <b>Surprise.</b> In the first turn only {0} Israeli units can move. ¦ <b>Sorpresa.</b> En el primer turno solo pueden mover {0} unidades israelíes.
+<b>Personaggi inventati.</b> La guerra e i luoghi sono veri, i due comandanti no. ¦ <b>Invented characters.</b> The war and the places are real, the two commanders are not. ¦ <b>Personajes inventados.</b> La guerra y los lugares son reales, los dos comandantes no.
+Se lo prendono e resta collegato, Egitto e Siria vincono. ¦ If they take it and it stays connected, Egypt and Syria win. ¦ Si lo toman y sigue conectado, Egipto y Siria ganan.
+Con l’altro passo fa vincere Egitto e Siria. ¦ Together with the other pass it wins the battle for Egypt and Syria. ¦ Junto con el otro paso da la victoria a Egipto y Siria.
+Nessun nemico in vista fuori dall’ombrello dei missili ¦ No enemy in sight outside the missile umbrella ¦ Ningún enemigo a la vista fuera del paraguas de misiles
+<b>Incursione aerea.</b> Tocca un nemico in rosso. Nella zona rossa ci sono i missili: lì gli aerei non passano. ¦ <b>Air raid.</b> Tap an enemy in red. The red zone is covered by missiles: aircraft cannot get through there. ¦ <b>Ataque aéreo.</b> Toca un enemigo en rojo. La zona roja está cubierta por misiles: por ahí los aviones no pasan.
+1 reparto in viaggio: arriva al prossimo turno. ¦ 1 unit on the road: it arrives next turn. ¦ 1 unidad en camino: llega el próximo turno.
+{0} reparti in viaggio: arrivano al prossimo turno. ¦ {0} units on the road: they arrive next turn. ¦ {0} unidades en camino: llegan el próximo turno.
+Dal Golan al Sinai: tocca la casella dove farlo arrivare. Parte adesso e arriva al prossimo turno. ¦ From the Golan to Sinai: tap the hex where it should arrive. It leaves now and arrives next turn. ¦ Del Golán al Sinaí: toca la casilla donde debe llegar. Sale ahora y llega el próximo turno.
+Dal Sinai al Golan: tocca la casella dove farlo arrivare. Parte adesso e arriva al prossimo turno. ¦ From Sinai to the Golan: tap the hex where it should arrive. It leaves now and arrives next turn. ¦ Del Sinaí al Golán: toca la casilla donde debe llegar. Sale ahora y llega el próximo turno.
+{0}ª divisione ¦ Division {0} ¦ {0}.ª División
+{0}ª divisione corazzata ¦ Armoured Division {0} ¦ {0}.ª División Acorazada
+{0}ª brigata corazzata ¦ Armoured Brigade {0} ¦ {0}.ª Brigada Acorazada
+{0}ª divisione siriana ¦ Syrian Division {0} ¦ {0}.ª División siria
+{0}ª brigata ¦ Brigade {0} ¦ {0}.ª Brigada
+Artiglieria del Canale ¦ Canal Artillery ¦ Artillería del Canal
+Artiglieria di Suez ¦ Suez Artillery ¦ Artillería de Suez
+Missili di Ismailia ¦ Ismailia Missiles ¦ Misiles de Ismailía
+Missili di Suez ¦ Suez Missiles ¦ Misiles de Suez
+Missili del Golan ¦ Golan Missiles ¦ Misiles del Golán
+Commando ¦ Commandos ¦ Comandos
+Artiglieria siriana ¦ Syrian Artillery ¦ Artillería siria
+Fortino Budapest ¦ Fort Budapest ¦ Fortín Budapest
+Fortino del Lago ¦ Lake Fort ¦ Fortín del Lago
+Fortino del Molo ¦ Pier Fort ¦ Fortín del Muelle
+Presidio di Gidi ¦ Gidi Garrison ¦ Guarnición de Gidi
+Artiglieria del Sinai ¦ Sinai Artillery ¦ Artillería del Sinaí
+Osservatorio ¦ Observation Post ¦ Observatorio
+Brigata Golani ¦ Golani Brigade ¦ Brigada Golani
+Artiglieria del Golan ¦ Golan Artillery ¦ Artillería del Golán
+Paracadutisti di El Al ¦ El Al Paratroopers ¦ Paracaidistas de El Al
+Presidio di Bnot Yaakov ¦ Bnot Yaakov Garrison ¦ Guarnición de Bnot Yaakov
+Presidio di Arik ¦ Arik Garrison ¦ Guarnición de Arik
+Comando di Nafah ¦ Nafah Headquarters ¦ Cuartel general de Nafah
+Deserto aperto ¦ Open desert ¦ Desierto abierto
+Dune ¦ Dunes ¦ Dunas
+Campi ¦ Fields ¦ Campos
+Passo di montagna ¦ Mountain pass ¦ Paso de montaña
+Montagna ¦ Mountain ¦ Montaña
+Altopiano di pietra ¦ Stony plateau ¦ Meseta de piedra
+Fortino ¦ Small fort ¦ Fortín
+Acqua ¦ Water ¦ Agua
+Fuori dai due fronti ¦ Outside both fronts ¦ Fuera de los dos frentes
+Passo di Mitla ¦ Mitla Pass ¦ Paso de Mitla
+Passo di Gidi ¦ Gidi Pass ¦ Paso de Gidi
+Bir Gifgafa ¦ Bir Gifgafa ¦ Bir Gifgafa
+Tasa ¦ Tasa ¦ Tasa
+Baluza ¦ Baluza ¦ Baluza
+Ponte di Bnot Yaakov ¦ Bnot Yaakov Bridge ¦ Puente de Bnot Yaakov
+Ponte di Arik ¦ Arik Bridge ¦ Puente de Arik
+Nafah ¦ Nafah ¦ Nafah
+Kuneitra ¦ Quneitra ¦ Quneitra
+Monte Hermon ¦ Mount Hermon ¦ Monte Hermón
+Ismailia ¦ Ismailia ¦ Ismailía
+Suez ¦ Suez ¦ Suez
+Kantara ¦ Qantara ¦ Qantara
+Khan Arnabeh ¦ Khan Arnabah ¦ Jan Arnabah
+El Al ¦ El Al ¦ El Al
+Khushniya ¦ Khushniya ¦ Jushniya
+{0} ottobre ¦ {0} October ¦ {0} de octubre
+Batteria di missili ¦ Missile battery ¦ Batería de misiles
+Idris Kamari ¦ Idris Kamari ¦ Idris Kamari
+Ponti sul Canale ¦ Canal bridges ¦ Puentes en el Canal
+attaccare attraverso il Canale non toglie dadi ¦ attacking across the Canal costs no dice ¦ atacar a través del Canal no quita dados
+Noam Harduf ¦ Noam Harduf ¦ Noam Harduf
+Carri in manovra ¦ Tanks on the move ¦ Carros en maniobra
+i corazzati lanciano 2 dadi in più quando attaccano dopo essersi mossi ¦ tanks roll 2 extra dice when they attack after moving ¦ los blindados tiran 2 dados más cuando atacan después de moverse
+Kamari: ponti sul Canale ¦ Kamari: Canal bridges ¦ Kamari: puentes en el Canal
+Harduf: carri in manovra ¦ Harduf: tanks on the move ¦ Harduf: carros en maniobra
 `;

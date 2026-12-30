@@ -65,5 +65,21 @@ midway:{
   riserve:()=>L`Navi e Sommergibili: un dado colpisce con quel numero o meno. Quello che non spendi resta per il prossimo turno.`,
   arrivo:t=>t==='sqd'?L`Tocca una portaerei o la base evidenziata: riceve subito 3 di forza.`:L`Tocca una casella evidenziata sul bordo: la nave arriva lì e agisce dal prossimo turno.`,
   spiega:t=>({por:()=>L`Colpisce con gli aerei fino a 5 caselle. Dopo l’attacco il ponte è pieno: è più fragile fino al tuo prossimo turno.`,cor:()=>L`I cannoni più grossi, fino a 2 caselle. Accanto a una portaerei la protegge dagli aerei.`,inc:()=>L`Veloci e robusti: fanno da scorta e lanciano i ricognitori.`,cac:()=>L`I migliori contro i sommergibili. Accanto a una portaerei la proteggono.`,som:()=>L`Siluri pericolosi da vicino. Solo i cacciatorpediniere lo colpiscono bene.`,tra:()=>L`Le uniche che possono conquistare Midway. Deboli: vanno scortate.`,aer:()=>L`Aerei che colpiscono fino a 5 caselle. Non si muove e non affonda.`,sqd:()=>L`Aerei nuovi per una portaerei o per la base.`}[t]()),
-  ordini:()=>'',fermo:()=>''}
-}[id==='kippur'?'gallipoli':id];
+  ordini:()=>'',fermo:()=>''},
+kippur:{
+  titolo:()=>L`Kippur 1973`,mappa:()=>L`Mappa di Kippur a esagoni`,sotto:()=>L`Due fronti lontani, attaccati nello stesso momento, e una sola riserva da dividere. Scegli da che parte stare.`,
+  lato:s=>s==='R'?L`Attacca di sorpresa sul Canale e sul Golan, sotto l’ombrello dei missili`:L`Difende due fronti e sposta le riserve dall’uno all’altro`,chi:s=>s==='R'?L`Egitto e Siria`:L`Israele`,
+  barra:g=>{const k=[0,1].filter(j=>g.own[PUNTI[j].i]==='R').length,F=E.rifornite(g,'R'),d=Math.min(...E.di(g,'R').filter(u=>E.FRONTE(u.x)&&F.has(u.x)).flatMap(u=>[5,6].map(j=>G.dist(u.x,PUNTI[j].i))),9),p=E.presa(g);return{k:p?1:Math.max(k/2,1-d/6),a:L`Passi del Sinai presi: ${k} su 2. Distanza dal Giordano: ${d}`,t:L`Passi <b>${k}</b> su 2, Giordano a <b>${d}</b>`}},
+  guida:()=>L`La barra in alto segna i passi del Sinai presi e quante caselle mancano al Giordano. Israele può spostare un reparto con Cambia fronte. Tutte le regole sono nel menu ≡.`,
+  tempo:(m,g)=>g.q==='D'?g.ae?L`Aerei: ${g.ae}`:L`Aerei: usati`:L`Aerei: ${E.raid(g.t)}`,domani:()=>L`Cielo sereno`,noaerei:()=>'',
+  alba:(m,q,t)=>t===1?L`${q}: l’attacco comincia su tutti e due i fronti`:t===2?L`${q}: la sorpresa è finita, tutti i reparti israeliani possono muovere`:L`${q}: si combatte su due fronti`,
+  esito:g=>g.fine.v==='R'?[5,6].some(j=>g.own[PUNTI[j].i]==='R')?L`Le truppe siriane hanno preso un ponte sul Giordano: ${N(GIORNI[g.fine.t-1])}.`:L`Le truppe egiziane hanno preso i passi di Mitla e di Gidi: ${N(GIORNI[g.fine.t-1])}.`:L`Israele ha tenuto tutti e due i fronti fino al ${fine()}.`,
+  perdite:g=>L`Forza perduta: Egitto e Siria <b>${g.persi.R}</b>, Israele <b>${g.persi.D}</b>.`,
+  obiettivo:()=>L`Egitto e Siria vincono se alla fine di un loro turno tengono i <b>passi di Mitla e di Gidi</b> insieme, oppure <b>un ponte sul Giordano</b>, ancora collegati ai loro rifornimenti, entro il ${fine()}. Altrimenti vince Israele.`,
+  regole:()=>[...COMUNI(),L`<b>Due fronti, una sola riserva.</b> Un reparto israeliano che non ha ancora agito, è rifornito e non ha nemici accanto può cambiare fronte: lascia la mappa e arriva al turno dopo, sulla strada centrale, già pronto ad agire.`,L`<b>Ombrello di missili.</b> Israele ha 1 incursione aerea nel primo turno, poi 2. Gli aerei non colpiscono chi sta entro ${B.OMBRELLO} caselle da una batteria di missili. Le batterie si distruggono solo da terra, e non arrivano come riserve.`,L`<b>Sorpresa.</b> Nel primo turno possono muovere solo ${B.PRONTI} reparti israeliani.`,L`<b>Personaggi inventati.</b> La guerra e i luoghi sono veri, i due comandanti no.`],
+  vale:p=>[p.v===1?L`Vale 1 punto.`:L`Vale ${p.v} punti.`,L`Più punti tieni, più rifornimenti ricevi.`,p.v<3?'':E.FRONTE(p.i)?L`Se lo prendono e resta collegato, Egitto e Siria vincono.`:L`Con l’altro passo fa vincere Egitto e Siria.`].filter(Boolean).join(' '),
+  fuoco:{nome:k=>L`Aerei: ${k}`,lontani:()=>L`Nessun nemico in vista fuori dall’ombrello dei missili`,scegli:()=>L`<b>Incursione aerea.</b> Tocca un nemico in rosso. Nella zona rossa ci sono i missili: lì gli aerei non passano.`},
+  viaggio:k=>k===1?L`1 reparto in viaggio: arriva al prossimo turno.`:L`${k} reparti in viaggio: arrivano al prossimo turno.`,
+  cambio:f=>f?L`Dal Golan al Sinai: tocca la casella dove farlo arrivare. Parte adesso e arriva al prossimo turno.`:L`Dal Sinai al Golan: tocca la casella dove farlo arrivare. Parte adesso e arriva al prossimo turno.`,
+  ordini:(g,k)=>k===1?L`Sorpresa: può muovere ancora 1 reparto.`:L`Sorpresa: possono muovere ancora ${k} reparti.`,fermo:()=>L`Colto di sorpresa: oggi non muove.`}
+}[id];

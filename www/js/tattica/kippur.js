@@ -16,7 +16,12 @@ export const ACQUE={
  tiberiade:[[35.585,32.885],[35.625,32.875],[35.645,32.835],[35.645,32.785],[35.625,32.735],[35.59,32.705],[35.565,32.72],[35.545,32.775],[35.51,32.835],[35.525,32.875],[35.555,32.89]]};
 const VIE=[V([32.05,30.56],'ism','fat','tas','gif',[33.32,30.47]),V('ism','kan','bal','rom',[33.32,31.03]),V('bal','tas'),V('tas','mit'),V('tas',[32.90,30.32],'gid','gif'),V([32.05,30.02],'sue','mit',[33.32,29.96]),V('mit','gid'),
  V([35.48,33.01],'bno','naf','kun','kha','sas',[36.11,33.33]),V('mas','kun','raf'),V('naf','hus','raf',[36.10,32.95]),V([35.48,32.94],'ari','ram','raf'),V('elal','ram'),V('naf','mas',[35.77,33.30]),V('naw',[36.09,32.86]),V('raf','naw')];
-export const {G,P,H,HS,FIUMI,lato,ACQUA,STRADE,PERCORSI,vicinoA}=campo({C:27,R:16,proietta,fiumi:[CAN,GIO],vie:VIE});
+const K=campo({C:27,R:16,proietta,fiumi:[CAN,GIO],vie:VIE});
+export const {P,H,HS,FIUMI,lato,ACQUA,STRADE,PERCORSI,vicinoA}=K;
+// i due fronti distano 400 chilometri: da uno non si vede e non si colpisce l'altro
+export const FRONTE=i=>i%K.G.C<COL?0:1,G=(()=>{const n=K.G.n,D=new Uint8Array(n*n),C=new Map();for(let a=0;a<n;a++)for(let b=0;b<n;b++)D[a*n+b]=FRONTE(a)===FRONTE(b)?K.G.dist(a,b):99;
+  // distanze e dintorni pronti: il computer li chiede di continuo
+  return{...K.G,dist:(a,b)=>a<0||b<0?99:D[a*n+b],entro:(a,r)=>{const k=a*20+r;let l=C.get(k);if(!l)C.set(k,l=K.G.entro(a,r).filter(b=>FRONTE(a)===FRONTE(b)));return l}}})();
 export const TERRA={sabbia:{n:'Deserto aperto',d:0},dune:{n:'Dune',d:1},campo:{n:'Campi',d:1,l:1},colle:{n:'Alture',d:1,l:1},passo:{n:'Passo di montagna',d:2,l:1},monte:{n:'Montagna',d:3,l:1},basalto:{n:'Altopiano di pietra',d:1},citta:{n:'Città',d:2,l:1},forte:{n:'Fortino',d:3,l:1},acqua:{n:'Acqua',d:0,x:1},fuori:{n:'Fuori dai due fronti',d:0,x:1}};
 export const dentro=(L,x,y)=>{let o=false;for(let i=0,j=L.length-1;i<L.length;j=i++){const [a,b]=L[i],[d,e]=L[j];if(b>y!==e>y&&x<(d-a)*(y-b)/(e-b)+a)o=!o}return o},AC=Object.values(ACQUE).map(L=>L.map(P));
 // il disegno a mano: Sinai 14 colonne, il margine, Golan 12
@@ -50,10 +55,22 @@ const xa=(L,y)=>{let b=L.at(-1)[0];for(let k=1;k<L.length;k++){const [a,c]=L[k-1
 export const PROPRIE=T.map((t,i)=>t==='acqua'||t==='fuori'?'M':pr(i));
 // schieramento di prova, solo per l'anteprima
 const usati=new Set(),q=(s,t,p,f,tr,n)=>{const v=vicinoA(p),i=[v,...G.V[v],...G.entro(v,2)].find(i=>i>=0&&!usati.has(i)&&!TERRA[T[i]].x&&PROPRIE[i]===s);usati.add(i);return[s,t,i,f,tr,n]};
-export const SCHIERA=[q('R','fuc',[32.24,30.90],8,0,'18ª divisione'),q('R','fuc',[32.25,30.72],9,0,'2ª divisione'),q('R','fuc',[32.24,30.48],8,0,'16ª divisione'),q('R','fuc',[32.44,30.10],8,0,'7ª divisione'),q('R','car',[32.16,30.45],8,0,'21ª corazzata'),q('R','car',[32.42,30.0],8,0,'4ª corazzata'),q('R','art',[32.15,30.75],7,0,'Artiglieria del Canale'),q('R','raz',[32.15,30.58],7,0,'Missili del Canale'),q('R','ass',[32.27,29.95],7,0,'Commando'),
- q('R','fuc',[35.95,33.23],8,0,'7ª divisione'),q('R','fuc',[35.95,33.06],8,0,'9ª divisione'),q('R','fuc',[35.95,32.92],8,0,'5ª divisione'),q('R','car',[36.0,33.0],9,0,'1ª corazzata'),q('R','car',[36.0,33.15],8,0,'3ª corazzata'),q('R','raz',[36.04,33.08],7,0,'Missili del Golan'),q('R','art',[36.04,32.98],7,0,'Artiglieria'),
- q('D','fan',[32.40,31.06],5,3,'Fortino Budapest'),q('D','fan',[32.40,30.70],4,3,'Fortino del Lago'),q('D','fan',[32.62,30.13],4,3,'Fortino del Molo'),q('D','car',[32.62,30.88],7,0,'460ª brigata'),q('D','car',[32.70,30.46],8,0,'14ª brigata'),q('D','car',[32.92,30.02],7,0,'401ª brigata'),q('D','art',[32.88,30.36],6,0,'Artiglieria del Sinai'),
- q('D','car',[35.80,33.14],8,0,'7ª brigata'),q('D','car',[35.83,32.97],7,0,'188ª brigata'),q('D','fan',[35.80,33.325],4,3,'Osservatorio'),q('D','fan',[35.835,33.125],5,2,'Brigata Golani'),q('D','art',[35.75,33.05],6,0,'Artiglieria del Golan')];
-export const FONTI={R:[0],D:[COL+1]},RISERVE={R:{base:0,punti:0,max:1,dove:()=>[],tipi:{}},D:{base:0,punti:0,max:1,dove:()=>[],tipi:{}}},TURNI=10,SERVE=99,CIELO='D';
+export const SCHIERA=[q('R','fuc',[32.24,30.90],9,0,'18ª divisione'),q('R','fuc',[32.25,30.72],10,0,'2ª divisione'),q('R','fuc',[32.24,30.48],9,0,'16ª divisione'),q('R','fuc',[32.44,30.10],9,0,'7ª divisione'),q('R','fuc',[32.44,29.97],9,0,'19ª divisione'),q('R','car',[32.16,30.45],10,0,'21ª divisione corazzata'),q('R','car',[32.42,30.05],10,0,'4ª divisione corazzata'),q('R','car',[32.18,30.85],8,0,'15ª brigata corazzata'),q('R','art',[32.15,30.75],8,0,'Artiglieria del Canale'),q('R','art',[32.36,30.05],8,0,'Artiglieria di Suez'),q('R','mis',[32.15,30.58],7,0,'Missili di Ismailia'),q('R','mis',[32.35,30.12],7,0,'Missili di Suez'),q('R','ass',[32.27,29.95],8,0,'Commando'),
+ q('R','fuc',[35.95,33.23],7,0,'7ª divisione siriana'),q('R','fuc',[35.95,33.06],7,0,'9ª divisione siriana'),q('R','fuc',[35.95,32.92],7,0,'5ª divisione siriana'),q('R','car',[36.0,33.0],8,0,'1ª divisione corazzata'),q('R','mis',[36.04,33.08],7,0,'Missili del Golan'),q('R','art',[36.04,32.98],7,0,'Artiglieria siriana'),
+ q('D','fan',[32.40,31.06],5,2,'Fortino Budapest'),q('D','fan',[32.40,30.70],4,2,'Fortino del Lago'),q('D','fan',[32.62,30.13],4,2,'Fortino del Molo'),q('D','car',[32.62,30.88],7,0,'460ª brigata'),q('D','car',[32.70,30.46],8,0,'14ª brigata'),q('D','car',[32.92,30.02],7,0,'401ª brigata'),q('D','fan',[33.07,30.23],5,1,'Presidio di Gidi'),q('D','art',[32.88,30.36],6,0,'Artiglieria del Sinai'),
+ q('D','car',[35.80,33.14],9,0,'7ª brigata'),q('D','car',[35.83,32.97],8,0,'188ª brigata'),q('D','fan',[35.80,33.325],5,2,'Osservatorio'),q('D','fan',[35.835,33.125],7,2,'Brigata Golani'),q('D','art',[35.75,33.05],7,0,'Artiglieria del Golan'),q('D','fan',[35.80,32.86],6,1,'Paracadutisti di El Al'),q('D','fan',[35.655,33.015],6,2,'Presidio di Bnot Yaakov'),q('D','fan',[35.655,32.92],6,2,'Presidio di Arik'),q('D','fan',[35.755,33.055],6,1,'Comando di Nafah')];
+const col=c=>Array.from({length:G.R},(_,r)=>r*G.C+c).filter(i=>!TERRA[T[i]].x);
+// Israele riceve riserve e reparti dalla strada centrale, Egitto e Siria dai bordi della mappa
+export const INGRESSI=[col(COL-1),col(COL+1)],FONTI={R:[...col(0),...col(G.C-1)],D:INGRESSI.flat()};
+export const CAMBIO='D',OMBRELLO=3,CIELO='D',PRONTI=4,DADI=6,TURNI=10,CHIAVI=['mit','gid','bno','ari'].map(h);
+export const RAID=t=>t<2?1:2,ordini=(g,s)=>s==='D'&&g.t===1?{n:PRONTI}:null;
+export const RISERVE={R:{base:8,punti:.3,max:18,dove:()=>FONTI.R,tipi:{fuc:[4,8,'fucilieri'],car:[7,8,'corazzati'],art:[6,7,'artiglieria']}},
+ D:{base:5,punti:.2,max:18,dove:()=>FONTI.D,tipi:{fan:[4,7,'fanteria'],car:[7,8,'corazzati'],art:[6,7,'artiglieria']}}};
 export const GIORNI=['6 ottobre','7 ottobre','8 ottobre','10 ottobre','12 ottobre','14 ottobre','16 ottobre','18 ottobre','21 ottobre','24 ottobre'];
-export const presa=()=>false,doti=()=>{},meteo=()=>'sereno',deserto=1,ZC={R:'USSR',D:'USA'},ORLO={R:'#6b2f16',D:'#1f4460'},VELO={R:'#d8481a22',D:'#2f7fc000'},PARTE={R:'AX',D:'AL'},STELLA='#fff',A_TURNI=1;
+// bastano i due passi del Sinai insieme, oppure un ponte sul Giordano, se ancora collegati ai rifornimenti
+export const presa=(g,E)=>{const F=E.rifornite(g,'R'),r=k=>g.own[h(k)]==='R'&&F.has(h(k));return r('mit')&&r('gid')||r('bno')||r('ari')};
+export const doti=({u,e,da,L},A)=>{const k=lato(da,e.x);if(u.s==='R'&&ACQUA.has(k)&&!STRADE.has(k)&&FRONTE(da)===0&&!L)A.push(['Kamari: ponti sul Canale',3]);if(u.s==='D'&&u.t==='car'&&(u.mo||da!==u.x))A.push(['Harduf: carri in manovra',2])};
+// per lo Stratega: quanto è vicina la vittoria di chi attacca, sui due fronti; e i punti da tenere per primi
+export const PESI=[4,4,1,.4,.3,5,5,2,1,.5];
+export const valuta=(g,E)=>{const F=E.rifornite(g,'R'),R=E.di(g,'R').filter(u=>F.has(u.x)&&!E.TIPI[u.t].l&&u.t!=='mis'),v=k=>Math.min(9,...R.map(u=>G.dist(u.x,h(k))+(u.f<4?1:0)));return(8-Math.min(v('bno'),v('ari')))*1.6+(8-Math.max(v('mit'),v('gid')))*1.4-8};
+export const meteo=()=>'sereno',deserto=1,ZC={R:'USSR',D:'USA'},ORLO={R:'#6b2f16',D:'#1f4460'},VELO={R:'#d8481a22',D:'#2f7fc000'},PARTE={R:'AX',D:'AL'},STELLA='#fff',A_TURNI=1;

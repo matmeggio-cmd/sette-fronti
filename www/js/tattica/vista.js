@@ -1,12 +1,12 @@
 // Ciò che si muove sulla mappa di Berlino. Il fondo sta in citta.js; confini, nebbia e crateri si ridisegnano solo quando cambiano
 import {cornice} from '../cornice.js';import {B,G,PUNTI,TORRI,su,TIPI,FIUMI,LUOGHI} from './scena.js';import {LATO} from './esagoni.js';import {fondo as citta,rng,liscia,ROVINE} from './citta.js';import {monti,pronto} from './monti.js';import {coste,FLOTTA,pronto as pronta} from './coste.js';import {oceano} from './oceano.js';import {deserto,pronto as pronta3} from './deserto.js';import {paint,shapes,box,tuta} from '../units.js';import {MIMETICHE} from '../premi/aspetti.js';import {CAPI} from './capi.js';import {N} from './lingua.js';
 const esa=(c,i,z=0)=>{c.beginPath();for(let k=0;k<6;k++){const [x,y]=G.ang(i,k);c.lineTo(G.X[i]+(x-G.X[i])*(1-z),G.Y[i]+(y-G.Y[i])*(1-z))}c.closePath()};
-const FIG={fan:'inf',fuc:'inf',ass:'sce',par:'sce',vol:'inf2',car:'arm',esp:'mec',art:'art',por:'cv',cor:'bb',inc:'cr',cac:'dd',som:'ss',tra:'tra',aer:'ftr',sqd:'ftr'},ZC=B.ZC;
+const FIG={fan:'inf',fuc:'inf',ass:'sce',par:'sce',vol:'inf2',car:'arm',esp:'mec',art:'art',por:'cv',cor:'bb',inc:'cr',cac:'dd',som:'ss',tra:'tra',mis:'raz',aer:'ftr',sqd:'ftr'},ZC=B.ZC;
 const bar=(a,b,c,d,w)=>{const l=Math.hypot(c-a,d-b)||1,x=-(d-b)/l*w/2,y=(c-a)/l*w/2;return`M${a+x} ${b+y}L${c+x} ${d+y}L${c-x} ${d-y}L${a-x} ${b-y}Z`},tondo=(x,y,r)=>`M${x-r} ${y}a${r} ${r} 0 1 0 ${2*r} 0a${r} ${r} 0 1 0 ${-2*r} 0Z`;
 const RAZZI=[...[0,1,2,3].map(k=>[bar(-44,-24-k*7,30,-50-k*7,2.6),k%2?'#5d6242':'#7d8358']),...[0,1,2].map(k=>[bar(-38,-30-k*7,34,-55-k*7,4),'#8f2a20']),[bar(-20,-16,-12,-40,3),'#33382a'],['M-46-16H20V-9H-46Z','#4a4f35'],['M20-32H34L42-20V-9H20Z','#7d8358'],['M20-32H28V-9H20Z','#94996d'],['M24-29H32L37-20H24Z','#cfe0e0'],...[-34,-18,30].flatMap(x=>[[tondo(x,-7,7),'#1d211a'],[tondo(x,-7,3),'#8a8d78']])];
 // il lanciarazzi è disegnato qui: prende le tinte della mimetica al posto dei verdi
 const VERDI={'#94996d':0,'#7d8358':1,'#5d6242':2,'#4a4f35':2},razzi=m=>{const q=MIMETICHE[m];return q?.base&&!q.navi?RAZZI.map(([d,f])=>[d,q.base[VERDI[f]]||f]):RAZZI};
-export const figura=(t,s)=>t==='raz'?razzi(tuta(ZC[s])):shapes(FIG[t],ZC[s]),riquadro=t=>t==='raz'?[-50,-80,96,82]:box(FIG[t],B.ZC.D);
+export const figura=(t,s)=>FIG[t]==='raz'||t==='raz'?razzi(tuta(ZC[s])):shapes(FIG[t],ZC[s]),riquadro=t=>t==='raz'||t==='mis'?[-50,-80,96,82]:box(FIG[t],B.ZC.D);
 export const disegno=(t,s)=>{const [x,y,w,h]=riquadro(t);return`<svg class="fi" viewBox="${x} ${y} ${w} ${h}" aria-hidden="true">${figura(t,s).map(([d,f,m])=>`<path d="${d}" fill="${f}"${m?` transform="matrix(${m})"`:''}/>`).join('')}</svg>`};
 
 // grigio navale: tiene chiari e scuri del disegno e ne spegne il colore
@@ -79,7 +79,7 @@ export class Vista{
     const {e,M}=this.co;c.drawImage(e,-M,-M,G.W+2*M,G.H+2*M);if(!g)return;
     // fronte: alone chiaro, orlo scuro; i tratti rossi li muove il disegno dal vivo
     const F=this.fronte=new Path2D();for(let i=0;i<G.n;i++)if(g.own[i]==='R')G.V[i].forEach((j,k)=>{if(j>=0&&g.own[j]==='D'){F.moveTo(...G.ang(i,k));F.lineTo(...G.ang(i,k+1))}});c.lineCap='round';for(const [w,f] of[[15,'#fff1cf3d'],[7,'#1a1310']]){c.lineWidth=w;c.strokeStyle=f;c.stroke(F)}
-    if(this.cerchio){c.fillStyle='#fff6c226';c.strokeStyle='#ffe9a0';c.lineWidth=2.4;const P=new Path2D();c.beginPath();for(const i of this.cerchio){for(let k=0;k<7;k++){const [x,y]=G.ang(i,k%6);c[k?'lineTo':'moveTo'](x,y)}G.V[i].forEach((j,k)=>{if(j<0||!this.cerchio.has(j)){P.moveTo(...G.ang(i,k));P.lineTo(...G.ang(i,k+1))}})}c.fill();c.stroke(P)}
+    if(this.cerchio){c.fillStyle=this.ombrello?'#c4301f2e':'#fff6c226';c.strokeStyle=this.ombrello?'#ff8f6b':'#ffe9a0';c.lineWidth=2.4;const P=new Path2D();c.beginPath();for(const i of this.cerchio){for(let k=0;k<7;k++){const [x,y]=G.ang(i,k%6);c[k?'lineTo':'moveTo'](x,y)}G.V[i].forEach((j,k)=>{if(j<0||!this.cerchio.has(j)){P.moveTo(...G.ang(i,k));P.lineTo(...G.ang(i,k+1))}})}c.fill();c.stroke(P)}
     for(const k in this.mosse){const i=+k;if(i===this.sel?.x)continue;esa(c,i,.09);c.save();c.translate(0,3);c.strokeStyle='#0d161355';c.lineWidth=4;c.stroke();c.restore();if(B.neve){c.strokeStyle='#13211fb0';c.lineWidth=6.5;c.stroke()}c.fillStyle=B.neve?'#ffd84a5c':'#fffbe05c';c.fill();c.strokeStyle=B.neve?'#ffe27a':'#fffdf0';c.lineWidth=3;c.stroke()}}
   terra(c){const g=this.g;c.drawImage(this.base,0,0,G.W,G.H);if(!g)return this.luce(c,1);
     // il colore di chi controlla; sul bordo copre anche i mezzi esagoni fuori dal campo
