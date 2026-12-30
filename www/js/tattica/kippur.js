@@ -18,7 +18,7 @@ const VIE=[V([32.05,30.56],'ism','fat','tas','gif',[33.32,30.47]),V('ism','kan',
  V([35.48,33.01],'bno','naf','kun','kha','sas',[36.11,33.33]),V('mas','kun','raf'),V('naf','hus','raf',[36.10,32.95]),V([35.48,32.94],'ari','ram','raf'),V('elal','ram'),V('naf','mas',[35.77,33.30]),V('naw',[36.09,32.86]),V('raf','naw')];
 export const {G,P,H,HS,FIUMI,lato,ACQUA,STRADE,PERCORSI,vicinoA}=campo({C:27,R:16,proietta,fiumi:[CAN,GIO],vie:VIE});
 export const TERRA={sabbia:{n:'Deserto aperto',d:0},dune:{n:'Dune',d:1},campo:{n:'Campi',d:1,l:1},colle:{n:'Alture',d:1,l:1},passo:{n:'Passo di montagna',d:2,l:1},monte:{n:'Montagna',d:3,l:1},basalto:{n:'Altopiano di pietra',d:1},citta:{n:'Città',d:2,l:1},forte:{n:'Fortino',d:3,l:1},acqua:{n:'Acqua',d:0,x:1},fuori:{n:'Fuori dai due fronti',d:0,x:1}};
-const dentro=(L,x,y)=>{let o=false;for(let i=0,j=L.length-1;i<L.length;j=i++){const [a,b]=L[i],[d,e]=L[j];if(b>y!==e>y&&x<(d-a)*(y-b)/(e-b)+a)o=!o}return o},AC=Object.values(ACQUE).map(L=>L.map(P));
+export const dentro=(L,x,y)=>{let o=false;for(let i=0,j=L.length-1;i<L.length;j=i++){const [a,b]=L[i],[d,e]=L[j];if(b>y!==e>y&&x<(d-a)*(y-b)/(e-b)+a)o=!o}return o},AC=Object.values(ACQUE).map(L=>L.map(P));
 // il disegno a mano: Sinai 14 colonne, il margine, Golan 12
 const DISEGNO=`..............|bb^^^^^b....
 ..............|c.b^^^b.....
