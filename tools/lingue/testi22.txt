@@ -1,0 +1,103 @@
+Primo rapporto ¦ First Report ¦ Primer informe
+Finisci una partita, anche se la perdi. ¦ Finish a game, even if you lose it. ¦ Termina una partida, aunque la pierdas.
+Fatta la gavetta ¦ Earned the Hard Way ¦ Desde abajo
+Diventa Maggiore. ¦ Reach the rank of Major. ¦ Llega al rango de Comandante.
+Le due sponde ¦ Both Banks ¦ Las dos orillas
+Vinci la stessa battaglia da una parte e poi dall’altra. ¦ Win the same battle from one side, then from the other. ¦ Gana la misma batalla con un bando y luego con el otro.
+Numeri e colori ¦ Numbers and Colours ¦ Números y colores
+Vinci una partita con i dadi numerati e una con quelli colorati. ¦ Win one game with numbered dice and one with coloured dice. ¦ Gana una partida con dados numerados y otra con dados de colores.
+Tre strade ¦ Three Roads ¦ Tres caminos
+Vinci con tre obiettivi diversi, scelti in «Nuova partita». ¦ Win with three different goals, chosen in “New game”. ¦ Gana con tres objetivos distintos, elegidos en «Nueva partida».
+Tre epoche ¦ Three Eras ¦ Tres épocas
+Vinci una battaglia in ogni epoca del menu. ¦ Win a battle in every era of the menu. ¦ Gana una batalla en cada época del menú.
+Giro d’orizzonte ¦ The Lie of the Land ¦ Amplitud de miras
+Vinci su 6 mappe diverse, a esagoni o no. ¦ Win on 6 different maps, hex maps included. ¦ Gana en 6 mapas distintos, incluidos los de hexágonos.
+Dal deserto all’isola ¦ From Desert to Island ¦ Del desierto a la isla
+Vinci a El Alamein e in Sicilia. ¦ Win at El Alamein and in Sicily. ¦ Gana en El Alamein y en Sicilia.
+Fango e filo spinato ¦ Mud and Barbed Wire ¦ Barro y alambradas
+Vinci le tre battaglie della Grande Guerra. ¦ Win the three battles of the Great War. ¦ Gana las tres batallas de la Gran Guerra.
+Dal Volga alla Sprea ¦ From Volga to Spree ¦ Del Volga al Spree
+Vinci Fronte orientale, Stalingrado e Berlino. ¦ Win Eastern Front, Stalingrad and Berlin. ¦ Gana Frente oriental, Stalingrado y Berlín.
+Oltre la cortina ¦ Beyond the Curtain ¦ Tras el telón
+Vinci 3 battaglie dell’epoca Guerra fredda. ¦ Win 3 battles of the Cold War era. ¦ Gana 3 batallas de la época Guerra Fría.
+Senza sprechi ¦ Nothing Wasted ¦ Sin derroches
+Vinci 4 partite in cui la tua parte perde meno del nemico. ¦ Win 4 games in which your side loses less than the enemy. ¦ Gana 4 partidas en las que tu bando pierda menos que el enemigo.
+Di qui non si passa ¦ No Way Through ¦ Por aquí no se pasa
+Respingi 15 attacchi, sommando le partite. ¦ Hold off 15 attacks, over all your games. ¦ Rechaza 15 ataques, sumando tus partidas.
+Mare aperto ¦ Open Sea ¦ Mar abierto
+Affonda 20 navi, sommando le partite. ¦ Sink 20 ships, over all your games. ¦ Hunde 20 barcos, sumando tus partidas.
+Cielo sgombro ¦ Clear Skies ¦ Cielo despejado
+Abbatti 30 aerei, sommando le partite. ¦ Shoot down 30 planes, over all your games. ¦ Derriba 30 aviones, sumando tus partidas.
+Alla pari ¦ On Equal Terms ¦ De igual a igual
+Vinci 5 battaglie diverse al livello Veterano o più alto. ¦ Win 5 different battles at Veteran level or higher. ¦ Gana 5 batallas distintas en el nivel Veterano o superior.
+Scacco allo Stratega ¦ Strategist in Check ¦ Jaque al Estratega
+Vinci 3 battaglie diverse al livello Stratega. ¦ Win 3 different battles at Strategist level. ¦ Gana 3 batallas distintas en el nivel Estratega.
+Cinque missioni ¦ Five Missions ¦ Cinco misiones
+Supera 5 situazioni diverse della sfida del giorno, anche in giorni lontani. ¦ Pass 5 different daily challenge situations, on any days you like. ¦ Supera 5 situaciones distintas del desafío del día, en los días que quieras.
+Posto fisso ¦ Regular Seat ¦ Sitio fijo
+Finisci 3 partite con altri giocatori. ¦ Finish 3 games with other players. ¦ Termina 3 partidas con otros jugadores.
+Gioco di squadra ¦ Team Play ¦ Juego de equipo
+Vinci dalla stessa parte di un altro giocatore. ¦ Win on the same side as another player. ¦ Gana en el mismo bando que otro jugador.
+Seconda occasione ¦ Second Chance ¦ Segunda oportunidad
+Vinci una battaglia che avevi perso. ¦ Win a battle you had lost before. ¦ Gana una batalla que habías perdido.
+Linea rossa ¦ Hotline ¦ Línea roja
+Vinci la guerra fredda del 1962 con l’allarme atomico a 4 o 5. ¦ Win the 1962 Cold War with the nuclear alert at 4 or 5. ¦ Gana la Guerra Fría de 1962 con la alarma atómica en 4 o 5.
+Classici ¦ Classic ¦ Clásicos
+Ottone ¦ Brass ¦ Latón
+Pietra ¦ Stone ¦ Piedra
+Color avorio ¦ Ivory colour ¦ Color marfil
+Bachelite ¦ Bakelite ¦ Baquelita
+Acciaio ¦ Steel ¦ Acero
+Nessuna ¦ None ¦ Ninguna
+Deserto ¦ Desert ¦ Desierto
+Inverno ¦ Winter ¦ Invierno
+Bosco ¦ Woodland ¦ Bosque
+Navi a strisce ¦ Striped ships ¦ Barcos a rayas
+Semplice ¦ Plain ¦ Sencillo
+Corda ¦ Rope ¦ Cuerda
+Alloro ¦ Laurel ¦ Laurel
+Oro ¦ Gold ¦ Oro
+Legno ¦ Wood ¦ Madera
+Tenda da campo ¦ Field tent ¦ Tienda de campaña
+Plancia di comando ¦ Ship’s bridge ¦ Puente de mando
+Buona compagnia ¦ Good Company ¦ Buena compañía
+Spalla a spalla ¦ Shoulder to shoulder ¦ Hombro con hombro
+Mai dire mai ¦ Never Say Never ¦ Nunca digas nunca
+Filo diretto ¦ Direct Line ¦ Línea directa
+Timbro postale ¦ Postmark ¦ Matasellos
+Carte color cielo ¦ Sky-blue cards ¦ Cartas color cielo
+Bronzo ¦ Bronze ¦ Bronce
+Argento ¦ Silver ¦ Plata
+Classici ¦ Classic ¦ Clásicos
+Nessuno ¦ None ¦ Ninguno
+Senza timbro ¦ No postmark ¦ Sin matasellos
+Classico ¦ Classic ¦ Clásico
+Color cielo ¦ Sky blue ¦ Color cielo
+Cornice del ritratto ¦ Portrait frame ¦ Marco del retrato
+Sfondo della bacheca ¦ Display case ¦ Fondo de la vitrina
+Retro delle carte ¦ Card backs ¦ Reverso de las cartas
+Mimetica ¦ Camouflage ¦ Camuflaje
+Equipaggiamento ¦ Equipment ¦ Equipamiento
+Medagliere ¦ Medal case ¦ Medallero
+Medaglie ¦ Medals ¦ Medallas
+Trofei ¦ Trophies ¦ Trofeos
+Tocca una medaglia per aprire l’astuccio. ¦ Tap a medal to open its case. ¦ Toca una medalla para abrir el estuche.
+Ogni trofeo apre un premio da indossare. Cambia solo l’aspetto, mai le regole. ¦ Every trophy unlocks something to wear. It only changes the look, never the rules. ¦ Cada trofeo abre un premio para lucir. Solo cambia el aspecto, nunca las reglas.
+Trofeo segreto ¦ Secret trophy ¦ Trofeo secreto
+Si scopre giocando. ¦ Found by playing. ¦ Se descubre jugando.
+Medaglia unica ¦ One-of-a-kind medal ¦ Medalla única
+Ancora da vincere ¦ Not won yet ¦ Aún por ganar
+In uso ¦ In use ¦ En uso
+Usa subito ¦ Use now ¦ Usar ya
+Nuova medaglia ¦ New medal ¦ Nueva medalla
+Nuovo trofeo ¦ New trophy ¦ Nuevo trofeo
+Medaglia salita a bronzo ¦ Medal raised to bronze ¦ Medalla subida a bronce
+Medaglia salita ad argento ¦ Medal raised to silver ¦ Medalla subida a plata
+Medaglia salita a oro ¦ Medal raised to gold ¦ Medalla subida a oro
+Tocca un oggetto per provarlo. Quelli con il lucchetto si vincono con i trofei. ¦ Tap an item to try it on. Locked ones are won with trophies. ¦ Toca un objeto para probarlo. Los del candado se ganan con trofeos.
+Anteprima. ¦ Preview. ¦ Vista previa.
+Si apre con un trofeo segreto. ¦ Unlocked by a secret trophy. ¦ Se abre con un trofeo secreto.
+Rosso: a segno ¦ Red: a hit ¦ Rojo: impacto
+Per i dadi con i numeri. Un colpo a segno resta sempre rosso. ¦ For the numbered dice. A hit always stays red. ¦ Para los dados con números. Un impacto sigue siendo siempre rojo.
+Veste le tue unità, solo sul tuo schermo. Si toglie da sola con i colori facili o i simboli NATO. ¦ Dresses your units, on your screen only. It turns off by itself with easy colours or NATO symbols. ¦ Viste a tus unidades, solo en tu pantalla. Se quita sola con los colores fáciles o los símbolos OTAN.
+Rimetti tutto com’era all’inizio ¦ Put everything back as it was ¦ Dejarlo todo como al principio

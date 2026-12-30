@@ -1,5 +1,5 @@
 // Il disegno delle carte nazionali: una scena diversa per ognuna, composta con le stesse unità che si vedono in battaglia.
-import {NAT} from './data.js';import {shapes,box} from './units.js';import {roundel} from './art.js';import altre from './mazzo2.js';import {CARTE,nomeMeta} from './carte.js';
+import {NAT} from './data.js';import {shapes,box} from './units.js';import {roundel} from './art.js';import {cielo} from './premi/addosso.js';import altre from './mazzo2.js';import {CARTE,nomeMeta} from './carte.js';
 const I='#13211f',p=(d,f,x='')=>`<path d="${d}" fill="${f}" ${x}/>`,ln=(d,c=I,w=2,x='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${x}/>`,o=(x,y,r,f)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}"/>`;
 // unità: x centro, y base, w larghezza; w negativa per specchiarla
 const u=(t,n,x,y,w)=>{const [bx,by,bw,bh]=box(t,n),k=Math.abs(w)/bw,s=w<0?-1:1;return`<g transform="translate(${x} ${y}) scale(${(s*k).toFixed(3)} ${k.toFixed(3)}) translate(${-(bx+bw/2)} ${-(by+bh)})">${shapes(t,n).map(([d,f,m])=>`<path d="${d}" fill="${f}"${m?` transform="matrix(${m})"`:''}/>`).join('')}</g>`};
@@ -69,7 +69,7 @@ const memo={};
 export const scena=k=>memo[k]=memo[k]||`<svg class="crt-s" viewBox="0 0 160 104" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${D[k](CARTE[k].n)}</svg>`;
 // carta intera; ex: testo in più sotto la regola
 export const carta=(k,ex='',tag='article')=>{const C=CARTE[k];return`<${tag} class="crt" style="--nc:${NAT[C.n].c}"><header>${roundel(C.n)}<b>${C.t}</b></header>${scena(k)}<p>${C.d}</p>${ex}</${tag}>`};
-export const dorso=n=>`<div class="crt dorso" style="--nc:${NAT[n].c}" aria-hidden="true">${roundel(n)}</div>`;
+export const dorso=n=>`<div class="crt dorso${cielo()?' cielo':''}" style="--nc:${NAT[n].c}" aria-hidden="true">${roundel(n)}</div>`;
 // scoperta di una carta, uguale su telefoni e TV. x: effetto già applicato, scritto dal motore
 export const scoperta=(c,n,f)=>`<div class="svela">${carta(c.k)}<div><small>Carta scoperta</small><div class="chh">${f(n)}<span>${NAT[n].n}</span></div>${c.t!=null?`<p class="eff">Obiettivo: ${nomeMeta(c.t)}</p>`:''}${c.x?`<p class="eff">${c.x}</p>`:''}</div></div>`;
 // carte svelate in questo round, in breve

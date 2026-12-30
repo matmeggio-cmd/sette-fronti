@@ -1,6 +1,6 @@
 // La copertina del gioco: sette raggi, uno per fronte, e i sette comandanti davanti all'alba.
 // Un solo disegno per introduzione, menu, icona, avvio e materiali del negozio. Si adatta a ogni formato.
-import {NAT} from './data.js';import {figure} from './people.js';import {shapes,paint,box,mix} from './units.js';
+import {NAT} from './data.js';import {figure} from './people.js';import {tuta,shapes,paint,box,mix} from './units.js';
 export const INK='#0c1f26',CREAM='#f4e9cf';const TAU=Math.PI*2,pre=a=>{const t=Math.sin(a*91.7)*4e4;return t-Math.floor(t)},cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),out=x=>1-(1-cl(x))**3,back=x=>{x=cl(x);const c=1.4;return 1+(c+1)*(x-1)**3+c*(x-1)**2};
 const RING=['JAP','ITA','GER','UK','USSR','USA','CHN'];
 // il comandante scelto sta al centro, gli altri restano al proprio posto
@@ -9,7 +9,7 @@ const svgs=new Map();
 const bustImg=n=>{if(!svgs.has(n))svgs.set(n,new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 0 104 104" width="640" height="640"><path d="M40 60H60L66 100H34Z" fill="#241d18"/><g stroke="#17201f" stroke-width="0">${figure(n)}</g></svg>`)}));return svgs.get(n)};
 let pics=null;export const ready=async()=>{pics=pics||Object.fromEntries(await Promise.all(RING.map(async n=>[n,await bustImg(n)])));return pics};
 const SP=new Map();
-function unit(t,n,k,tint=0){const id=t+n+k.toFixed(2)+tint;let q=SP.get(id);if(q)return q;if(SP.size>90)SP.clear();const [x,y,w,h]=box(t,n),e=document.createElement('canvas');e.width=Math.ceil((w+4)*k);e.height=Math.ceil((h+4)*k);const c=e.getContext('2d');c.scale(k,k);c.translate(2-x,2-y);paint(c,shapes(t,n));if(tint){c.setTransform(1,0,0,1,0,0);c.globalCompositeOperation='source-atop';c.globalAlpha=tint;c.fillStyle=INK;c.fillRect(0,0,e.width,e.height)}q={e,x:x-2,y:y-2,w:e.width/k,h:e.height/k};SP.set(id,q);return q}
+function unit(t,n,k,tint=0){const id=t+n+k.toFixed(2)+tint+tuta(n);let q=SP.get(id);if(q)return q;if(SP.size>90)SP.clear();const [x,y,w,h]=box(t,n),e=document.createElement('canvas');e.width=Math.ceil((w+4)*k);e.height=Math.ceil((h+4)*k);const c=e.getContext('2d');c.scale(k,k);c.translate(2-x,2-y);paint(c,shapes(t,n));if(tint){c.setTransform(1,0,0,1,0,0);c.globalCompositeOperation='source-atop';c.globalAlpha=tint;c.fillStyle=INK;c.fillRect(0,0,e.width,e.height)}q={e,x:x-2,y:y-2,w:e.width/k,h:e.height/k};SP.set(id,q);return q}
 // figura del comandante con contorno scuro e una velatura del colore del suo raggio
 const BU=new Map();
 function chief(n,px,shade){px=Math.min(900,Math.ceil(px/40)*40);const id=n+px+shade;let e=BU.get(id);if(e)return e;if(BU.size>24)BU.clear();e=document.createElement('canvas');const m=e.m=Math.ceil(px*.035);e.width=px+m*2;e.height=px+m;const c=e.getContext('2d'),s=document.createElement('canvas');s.width=e.width;s.height=e.height;const q=s.getContext('2d');q.drawImage(pics[n],m,m,px,px);q.globalCompositeOperation='source-in';q.fillStyle=INK;q.fillRect(0,0,s.width,s.height);for(let j=0;j<20;j++)c.drawImage(s,Math.cos(j/20*TAU)*m*.55,Math.sin(j/20*TAU)*m*.55);

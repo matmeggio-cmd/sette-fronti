@@ -1,6 +1,8 @@
 // Dadi in 3D lanciati con il dito. L'esito lo decide il motore prima del lancio: il gesto sceglie solo direzione e forza.
 // Con gli stessi numeri (id, spinta) ogni schermo rivede lo stesso lancio.
-import {sfx} from './sound.js';import {agio,segno,vibra} from './agio.js';
+import {sfx} from './sound.js';import {agio,segno,vibra} from './agio.js';import {DADI,tramaDado} from './premi/aspetti.js';import {serie} from './premi/addosso.js';
+// grana della serie scelta, disegnata una volta e poi stesa sulle facce
+const GR=new Map(),grana=(s,h)=>{const k=s+(h?1:0);let e=GR.get(k);if(!e){e=document.createElement('canvas');e.width=e.height=128;const c=e.getContext('2d');c.translate(64,64);c.scale(106,106);tramaDado(c,s,h);GR.set(k,e)}return e};
 const W=360,H=196,TAU=Math.PI*2,still=()=>matchMedia('(prefers-reduced-motion:reduce)').matches;
 const dot=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2],cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],unit=a=>{const l=Math.hypot(...a)||1;return a.map(v=>v/l)};
 // matrici 3x3 per righe
@@ -14,15 +16,17 @@ const COL={Y:'#e0ab18',B:'#2f74c0',G:'#2f8a4a',R:'#c42d22',K:'#1b1f1f',W:'#f4f2e
 const shade=(h,k)=>{const n=parseInt(h.slice(1),16),c=[n>>16,n>>8&255,n&255].map(v=>Math.round(Math.max(0,Math.min(255,k<1?v*k:v+(255-v)*(k-1)))));return`rgb(${c})`};
 const LIGHT=unit([-.45,.6,.8]),CAM=rot([1,0,0],-.42),CAM2=rot([1,0,0],-.24);
 // disegna un dado: x,y a terra, h altezza, r raggio, m orientamento
-function die(c,d,x,y,h,r,m,o={}){const R12=d.k===12,M=mul(R12?CAM2:CAM,m),F=R12?S12:S6,R=r*(R12?1.14:1.3);
+function die(c,d,x,y,h,r,m,o={}){const R12=d.k===12,M=mul(R12?CAM2:CAM,m),F=R12?S12:S6,se=o.se||(d.num?serie():'classico'),D=DADI[se]||DADI.classico,R=r*(R12?1.14:1.3);
   c.fillStyle=`rgba(6,20,16,${.42/(1+h/40)})`;c.beginPath();c.ellipse(x+3+h*.25,y+r*.42+h*.2,r*(1.02+h/90),r*(.78+h/120),0,0,TAU);c.fill();y-=h;
-  c.lineJoin='round';for(let k=0;k<F.length;k++){const q=F[k],n=app(M,q.n);if(n[2]<=.02)continue;const hit=o.hit,base=d.num?(hit?'#c42d22':'#f7f3e6'):COL[SEQ[k]],up=o.top&&k===d.f,lit=(.62+.5*Math.max(0,dot(n,LIGHT)))*(o.top&&!up&&R12?1-.56*o.top:1);c.beginPath();q.p.forEach((v,j)=>{const a=app(M,v);j?c.lineTo(x+a[0]*R,y-a[1]*R):c.moveTo(x+a[0]*R,y-a[1]*R)});c.closePath();c.fillStyle=shade(base,lit>1?1+(lit-1)*.8:lit);c.fill();c.strokeStyle=d.num&&!hit?'#8d8672':'#0b1614aa';c.lineWidth=Math.max(.7,r*.05);c.stroke();if(up&&R12&&!d.num){c.strokeStyle='#fffdf2';c.lineWidth=r*.09;c.globalAlpha=o.top;c.stroke();c.globalAlpha=1}
-    if(n[2]<.18)continue;const u=app(M,q.u),v=app(M,q.v),g=app(M,q.c);c.save();c.transform(u[0]*R,-u[1]*R,-v[0]*R,v[1]*R,x+g[0]*R,y-g[1]*R);const ink=d.num?(hit?'#fff':'#17201f'):'#fff';c.fillStyle=ink;
+  c.lineJoin='round';for(let k=0;k<F.length;k++){const q=F[k],n=app(M,q.n);if(n[2]<=.02)continue;const hit=o.hit,base=d.num?(hit?D.colpo:D.faccia):COL[SEQ[k]],up=o.top&&k===d.f,lit=(.62+.5*Math.max(0,dot(n,LIGHT)))*(o.top&&!up&&R12?1-.56*o.top:1);c.beginPath();q.p.forEach((v,j)=>{const a=app(M,v);j?c.lineTo(x+a[0]*R,y-a[1]*R):c.moveTo(x+a[0]*R,y-a[1]*R)});c.closePath();c.fillStyle=shade(base,lit>1?1+(lit-1)*.8:lit);c.fill();c.strokeStyle=d.num&&!hit?D.bordo:'#0b1614aa';c.lineWidth=Math.max(.7,r*.05);c.stroke();if(up&&hit&&D.trama){c.strokeStyle='#fffdf2';c.lineWidth=r*.1;c.stroke()}if(up&&R12&&!d.num){c.strokeStyle='#fffdf2';c.lineWidth=r*.09;c.globalAlpha=o.top;c.stroke();c.globalAlpha=1}
+    if(n[2]<.18)continue;const u=app(M,q.u),v=app(M,q.v),g=app(M,q.c);c.save();c.transform(u[0]*R,-u[1]*R,-v[0]*R,v[1]*R,x+g[0]*R,y-g[1]*R);if(D.trama){c.save();c.beginPath();const C0=q.c;for(const v of q.p){const w=v.map((x,i)=>x-C0[i]);c.lineTo(dot(w,q.u),-dot(w,q.v))}c.clip();c.drawImage(grana(se,hit),-.72,-.72,1.44,1.44);c.restore()}const ink=d.num?(hit?D.segnoColpo:D.segno):'#fff';c.fillStyle=ink;
     if(d.num&&!R12){for(const [a,b] of PIP[k+1]){c.beginPath();c.arc(a*.29,b*.29,k?.105:.15,0,TAU);c.fill()}}
     else if(d.num){c.font='700 .62px BarlowC';c.textAlign='center';c.textBaseline='middle';c.fillText(k+1,0,.04)}
     else if(SEQ[k]==='K'){c.fillStyle='#f3c94a';c.beginPath();for(let j=0;j<10;j++){const a=j*Math.PI/5-Math.PI/2,w=j%2?.13:.32;c.lineTo(Math.cos(a)*w,Math.sin(a)*w)}c.fill()}
     else if(SEQ[k]==='W'){c.strokeStyle='#8f9a94';c.lineWidth=.07;c.beginPath();c.moveTo(-.17,-.17);c.lineTo(.17,.17);c.moveTo(.17,-.17);c.lineTo(-.17,.17);c.stroke()}else if(agio.cb)segno(c,SEQ[k]);
     c.restore()}}
+// un dado fermo da mostrare nell'equipaggiamento: lo stesso disegno della partita
+export function campione(cv,se,v,hit){const c=cv.getContext('2d'),n=cv.width,w=S6[v-1];c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,n,n);c.scale(n/64,n/64);die(c,{k:6,num:1,f:v-1},31,36,0,20,mul(rot([0,0,1],.3),[...w.u,...w.v,...w.n]),{se,hit,top:1})}
 const rng=s=>()=>{s=Math.imul(s^s>>>15,s|1);s^=s+Math.imul(s^s>>>7,s|61);return((s^s>>>14)>>>0)/4294967296};
 const seed=t=>{let h=2166136261;for(const c of String(t))h=Math.imul(h^c.charCodeAt(0),16777619);return h|1};
 // posizioni raccolte nella mano: spirale attorno al dito
