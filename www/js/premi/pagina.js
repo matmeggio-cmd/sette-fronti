@@ -33,7 +33,7 @@ export async function carriera(K,testa,lead='UK'){for(;;){const c=pulita(K.store
   <div class="num">${[[c.p,'Partite finite'],[c.v,'Vittorie'],[S.filter(x=>x.st).length,'Sfide superate'],[S.reduce((a,x)=>a+x.st,0),'Stelle']].map(([k,t])=>`<div><b>${k}</b><small>${t}</small></div>`).join('')}</div>
   <button class="rg eqb" data-a="equip"><canvas data-dado="${x.dadi}" width="128" height="128"></canvas><span><b>Equipaggiamento</b><small>Dadi, mimetiche, cornici. Premi: ${n.length} su ${T.length}</small></span></button>
   <h2>Medaglie</h2><p class="mut">Tocca una medaglia per aprire l’astuccio.</p>${vetrina(c,r,x.sfondo)}
-  <h2>Trofei</h2><p class="mut">Ogni trofeo apre un premio da indossare. Cambia solo l’aspetto, mai le regole.</p><div class="trs">${[...T.filter(k=>n.includes(k)),...T.filter(k=>!n.includes(k)&&!TROFEI[k][4]?.se),...T.filter(k=>!n.includes(k)&&TROFEI[k][4]?.se)].map(k=>trofeo(k,c)).join('')}</div>
+  <h2>Trofei</h2><p class="mut">Ogni trofeo apre un premio da indossare. Cambia solo l’aspetto, mai le regole.</p><div class="trl">${[...T.filter(k=>n.includes(k)),...T.filter(k=>!n.includes(k)&&!TROFEI[k][4]?.se),...T.filter(k=>!n.includes(k)&&TROFEI[k][4]?.se)].map(k=>trofeo(k,c)).join('')}</div>
   ${amici(K.store.get('settefronti.trofei'))}<h2>Gradi</h2><div class="gds">${GRADI.map(([g,t],k)=>`<div class="${k<=q.k?'on':''}">${mostrina(k)}<span>${t}<small>${g} punti</small></span></div>`).join('')}</div>`,'menu pag');pitta(K.full);
   const a=await K.click(K.full,a=>a==='x'||a==='equip'?a:undefined);if(a==='x')return;await equip(K,testa.replace('Carriera','Equipaggiamento'),lead)}}
 // ---------- equipaggiamento ----------
