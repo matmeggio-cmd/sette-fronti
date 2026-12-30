@@ -446,3 +446,7 @@ La battaglia usa tutto lo schermo: `campo()` in `battleview.js` mette scena, rit
 - `peso(n)` in `battleview.js` decide la forza della scossa (1-2, 3-5, da 6 perdite in su) e la grandezza del numero sul campo. L'interruttore è `cfg.scos`, salvato con l'aspetto; vale anche per gli esagoni (`Vista.salda`).
 - `map.attesa` evita di disegnare la mappa prima che ci sia una partita da mostrare: all'avvio è un disegno intero in meno.
 - Prova: `node test/tasti.mjs`.
+
+## Avviso di versione nuova
+
+`pwa.js` segue il service worker: quando una versione nuova è scaricata e aspetta, il menu mostra in alto «C'è una versione nuova» con «Aggiorna ora» e «Più tardi». Compare solo nel menu, mai durante una partita. «Aggiorna ora» manda `subentra` al service worker, che subentra solo se il gioco è aperto in una finestra sola; altrimenti risponde `altre` e il menu chiede di chiudere le altre. Al ritorno nell'app il controllo si ripete, al massimo ogni mezz'ora. Chi ha una versione più vecchia dell'avviso non può vederlo: per quella volta chiude il gioco del tutto e lo riapre. Prova: `node test/nuova.mjs [cartella] [lingua] [p=320x568]`.
