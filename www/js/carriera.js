@@ -21,6 +21,7 @@ export const MED={
   macerie:['Casa per casa','Vinci a Berlino nel 1945',['#66707f','#f4e9cf','#a8443b'],'porta',c=>[c.w.berlino?1:0,1]],
   nebbia:['Natale nella neve','Vinci nelle Ardenne nel 1944',['#4f8c5c','#eef3f4','#66707f'],'abete',c=>[c.w.ardenne?1:0,1]],
   alture:['Sopra lo stretto','Vinci a Gallipoli nel 1915',['#a8803f','#eef3f4','#5f8038'],'collina',c=>[c.w.gallipoli?1:0,1]],
+  ponte:['Il punto giusto','Vinci a Midway nel 1942',['#b8503a','#eef3f4','#3f6f9c'],'portaerei',c=>[c.w.midway?1:0,1]],
   mondo:['Giro del mondo','Vinci in ogni scenario',['#2f74c0','#f4e9cf','#2f74c0'],'globo',c=>[sc().filter(k=>c.w[k]).length,sc().length]],
   maestro:['Contro i migliori','Vinci al livello più difficile',['#17201f','#d9a514','#17201f'],'corona',c=>[c.hard?1:0,1]],
   lampo:['Campagna lampo','Vinci entro 5 round',['#d9772f','#17201f','#d9772f'],'lampo',c=>[c.fast?1:0,1]],

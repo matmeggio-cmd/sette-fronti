@@ -27,9 +27,9 @@ Nessuno aspetta il turno degli altri: si pianifica nello stesso momento, di nasc
 - **Carte nazionali.** Ogni nazione ha un mazzo segreto: 319 carte in tutto, da giocare coperte insieme agli ordini.
 - **Comandanti con un carattere.** Ognuno ha un'abilità, un modo di combattere e qualcosa da dire.
 - **Trofei a fine partita.** Premiano come hai giocato e come hai trattato gli altri.
-- **Medaglie ed equipaggiamento.** 27 medaglie e 22 trofei aprono dadi, mimetiche, cornici e titoli. Cambiano solo l'aspetto, mai le regole.
+- **Medaglie ed equipaggiamento.** 28 medaglie e 22 trofei aprono dadi, mimetiche, cornici e titoli. Cambiano solo l'aspetto, mai le regole.
 
-## Diciassette scenari
+## Diciotto scenari
 
 | Scenario | Di che si tratta |
 |---|---|
@@ -44,6 +44,7 @@ Nessuno aspetta il turno degli altri: si pianifica nello stesso momento, di nasc
 | **Sicilia 1943** | Una sola battaglia, in 42 zone: sbarca a sud, aggira l’Etna e arriva a Messina prima che il nemico passi lo stretto |
 | **Normandia 1944** | Una sola battaglia, in 35 zone: sbarca, unisci le spiagge, sfonda tra le siepi |
 | **Gallipoli 1915** | Battaglia tattica a esagoni: uno sbarco su spiagge strette, alture ben difese e le navi al largo. Riserve scelte da chi gioca. Per un giocatore, contro il computer |
+| **Midway 1942** | Battaglia tattica a esagoni, tutta in mare: portaerei, ricognitori e flotte nascoste fra le nubi. Riserve scelte da chi gioca. Per un giocatore, contro il computer |
 | **Ardenne 1944** | Battaglia tattica a esagoni: neve, nebbia e una corsa verso la Mosa. Riserve scelte da chi gioca. Per un giocatore, contro il computer |
 | **Berlino 1945** | Battaglia tattica a esagoni: dieci giorni, casa per casa, un reparto alla volta. Per un giocatore, contro il computer |
 | **Guerra fredda 1946** | Storia alternativa: e se la pace non reggesse? |

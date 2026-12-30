@@ -475,4 +475,132 @@ Yalova ¦ Yalova ¦ Yalova
 6 agosto ¦ 6 August ¦ 6 de agosto
 10 agosto ¦ 10 August ¦ 10 de agosto
 21 agosto ¦ 21 August ¦ 21 de agosto
+ponte pieno ¦ full deck ¦ cubierta llena
+{0}: forza {1} ¦ {0}: strength {1} ¦ {0}: fuerza {1}
+Troppo lontano per i ricognitori ¦ Too far for the scout planes ¦ Demasiado lejos para los aviones de reconocimiento
+Ricognitori in volo… ¦ Scout planes in the air… ¦ Aviones de reconocimiento en vuelo…
+Avvistato: {0} ¦ Sighted: {0} ¦ Avistado: {0}
+Avvistati {0} nemici ¦ {0} enemies sighted ¦ {0} enemigos avistados
+Mare vuoto, per ora ¦ Empty sea, for now ¦ Mar vacío, por ahora
+Ricognitori nemici ti hanno avvistato ¦ Enemy scout planes have sighted you ¦ Los aviones enemigos te han avistado
+Aerei nemici ¦ Enemy aircraft ¦ Aviones enemigos
+<b>Ricognitori.</b> Tocca una zona di mare chiara: scoprono tutto entro 2 caselle, tranne chi sta fra le nubi. ¦ <b>Scout planes.</b> Tap a bright area of sea: they reveal everything within 2 hexes, except ships in the clouds. ¦ <b>Reconocimiento.</b> Toca una zona clara del mar: los aviones descubren todo a 2 casillas, salvo lo que está entre las nubes.
+Midway 1942 ¦ Midway 1942 ¦ Midway 1942
+Mappa di Midway a esagoni ¦ Hex map of Midway ¦ Mapa hexagonal de Midway
+Due flotte si cercano nell’oceano. Chi trova l’altra per primo colpisce per primo. Scegli da che parte stare. ¦ Two fleets search for each other across the ocean. Whoever finds the other first strikes first. Choose your side. ¦ Dos flotas se buscan en el océano. Quien encuentra primero a la otra golpea primero. Elige tu bando.
+Attacca: quattro portaerei e le truppe per lo sbarco ¦ Attacks: four carriers and the landing troops ¦ Ataca: cuatro portaaviones y las tropas de desembarco
+Difende: tre portaerei, la base e più ricognitori ¦ Defends: three carriers, the base and more scout planes ¦ Defiende: tres portaaviones, la base y más aviones de reconocimiento
+giapponesi ¦ Japanese ¦ japoneses
+Portaerei americane affondate: {0} su 3 ¦ American carriers sunk: {0} of 3 ¦ Portaaviones estadounidenses hundidos: {0} de 3
+Midway <b>giapponese</b> ¦ Midway is <b>Japanese</b> ¦ Midway <b>japonesa</b>
+Portaerei USA affondate <b>{0}</b> su 3 ¦ US carriers sunk <b>{0}</b> of 3 ¦ Portaaviones de EE. UU. hundidos <b>{0}</b> de 3
+Il numero è la forza, da 1 a 10. Le voci sotto spiegano i dadi in più o in meno, prima di decidere. ¦ The number is strength, from 1 to 10. The entries below explain the extra or missing dice before you decide. ¦ El número es la fuerza, de 1 a 10. Las líneas de abajo explican los dados de más o de menos, antes de decidir.
+Prima di tutto cerca il nemico: tocca Ricognitori, poi una zona di mare chiara. ¦ First of all, look for the enemy: tap Scouts, then a bright area of sea. ¦ Antes de nada, busca al enemigo: toca Reconocimiento y luego una zona clara del mar.
+Le portaerei colpiscono fino a 5 caselle, ma dopo l’attacco restano con il ponte pieno, più fragili. Tieni navi di scorta accanto. Quando hai finito, tocca Fine turno. ¦ Carriers strike up to 5 hexes away, but after attacking their deck is full and they are more fragile. Keep escort ships next to them. When you are done, tap End turn. ¦ Los portaaviones golpean hasta 5 casillas, pero tras el ataque quedan con la cubierta llena y son más frágiles. Mantén barcos de escolta al lado. Cuando acabes, toca Fin del turno.
+Hai rifornimenti da spendere: tocca Riserve. Una squadriglia ridà forza a una portaerei, le navi nuove arrivano dal bordo. ¦ You have supplies to spend: tap Reserves. A squadron restores a carrier’s strength; new ships arrive from the edge. ¦ Tienes suministros para gastar: toca Reservas. Una escuadrilla devuelve fuerza a un portaaviones; los barcos nuevos llegan por el borde.
+La barra in alto conta le portaerei americane affondate: con 3, o con Midway, vince il Giappone. Tutte le regole sono nel menu ≡. ¦ The bar at the top counts American carriers sunk: with 3, or with Midway, Japan wins. All the rules are in the ≡ menu. ¦ La barra de arriba cuenta los portaaviones estadounidenses hundidos: con 3, o con Midway, gana Japón. Todas las reglas están en el menú ≡.
+Ricognitori: {0} ¦ Scouts: {0} ¦ Reconocimiento: {0}
+Ricognitori: usati ¦ Scouts: used ¦ Reconocimiento: usado
+Nubi sparse ¦ Scattered clouds ¦ Nubes dispersas
+{0}: i ricognitori sono pronti ¦ {0}: the scout planes are ready ¦ {0}: los aviones de reconocimiento están listos
+I giapponesi sono sbarcati a Midway e l’hanno conquistata: {0}. ¦ The Japanese landed on Midway and captured it: {0}. ¦ Los japoneses desembarcaron en Midway y la conquistaron: {0}.
+I giapponesi hanno affondato le tre portaerei americane: {0}. ¦ The Japanese sank all three American carriers: {0}. ¦ Los japoneses hundieron los tres portaaviones estadounidenses: {0}.
+Gli americani hanno difeso Midway e salvato almeno una portaerei. La flotta giapponese si ritira. ¦ The Americans defended Midway and saved at least one carrier. The Japanese fleet withdraws. ¦ Los estadounidenses defendieron Midway y salvaron al menos un portaaviones. La flota japonesa se retira.
+Forza perduta: giapponesi <b>{0}</b>, americani <b>{1}</b>. ¦ Strength lost: Japanese <b>{0}</b>, Americans <b>{1}</b>. ¦ Fuerza perdida: japoneses <b>{0}</b>, estadounidenses <b>{1}</b>.
+Il Giappone vince se conquista <b>Midway</b> con uno sbarco, oppure se affonda le <b>tre portaerei</b> americane, entro {0} turni. Altrimenti vincono gli Stati Uniti. ¦ Japan wins if it captures <b>Midway</b> with a landing, or sinks the <b>three American carriers</b>, within {0} turns. Otherwise the United States wins. ¦ Japón gana si conquista <b>Midway</b> con un desembarco, o si hunde los <b>tres portaaviones</b> estadounidenses, en {0} turnos. Si no, ganan los Estados Unidos.
+<b>Ogni turno</b> ciascuna nave può muovere una volta e attaccare una volta. L’ordine lo scegli tu. ¦ <b>Each turn</b> every ship can move once and attack once. You choose the order. ¦ <b>Cada turno</b> cada barco puede mover una vez y atacar una vez. Tú eliges el orden.
+<b>Flotte nascoste.</b> Vedi solo il mare vicino alle tue navi. A ogni turno manda i ricognitori: {0} per il Giappone, {1} per gli Stati Uniti. Scoprono tutto entro 2 caselle dal punto scelto. ¦ <b>Hidden fleets.</b> You only see the sea near your ships. Send scout planes every turn: {0} for Japan, {1} for the United States. They reveal everything within 2 hexes of the chosen point. ¦ <b>Flotas ocultas.</b> Solo ves el mar cerca de tus barcos. Envía aviones de reconocimiento cada turno: {0} para Japón, {1} para los Estados Unidos. Descubren todo a 2 casillas del punto elegido.
+<b>Nubi.</b> Chi sta fra le nubi si vede solo da accanto, e chi lo attacca lancia 2 dadi in meno. ¦ <b>Clouds.</b> Ships in the clouds are seen only from an adjacent hex, and whoever attacks them rolls 2 fewer dice. ¦ <b>Nubes.</b> Quien está entre las nubes solo se ve desde al lado, y quien lo ataca lanza 2 dados menos.
+<b>Portaerei.</b> Gli aerei colpiscono fino a 5 caselle. Dopo l’attacco il ponte è pieno di aerei da riarmare (segno della fiamma): fino al tuo turno successivo chi la attacca lancia 4 dadi in più, e i suoi caccia non la difendono. ¦ <b>Carriers.</b> Aircraft strike up to 5 hexes away. After attacking, the deck is full of planes to rearm (flame mark): until your next turn whoever attacks her rolls 4 more dice, and her fighters do not defend her. ¦ <b>Portaaviones.</b> Los aviones golpean hasta 5 casillas. Tras el ataque la cubierta está llena de aviones por rearmar (señal de la llama): hasta tu próximo turno quien lo ataca lanza 4 dados más, y sus cazas no lo defienden.
+<b>Scorta.</b> Ogni corazzata, incrociatore o cacciatorpediniere accanto toglie 1 dado agli attacchi di aerei e sommergibili, fino a 2, e spara agli aerei. ¦ <b>Escort.</b> Each adjacent battleship, cruiser or destroyer takes 1 die away from aircraft and submarine attacks, up to 2, and fires at the planes. ¦ <b>Escolta.</b> Cada acorazado, crucero o destructor al lado quita 1 dado a los ataques de aviones y submarinos, hasta 2, y dispara a los aviones.
+<b>Midway non affonda.</b> Bombe e cannoni la indeboliscono soltanto. La prendono solo le truppe da sbarco, dalla casella accanto. ¦ <b>Midway cannot sink.</b> Bombs and guns only weaken it. Only landing troops can take it, from the adjacent hex. ¦ <b>Midway no se hunde.</b> Las bombas y los cañones solo la debilitan. Solo la toman las tropas de desembarco, desde la casilla de al lado.
+<b>Dove è passato il nemico.</b> Un cerchio con il punto interrogativo segna l’ultimo avvistamento. Chi viene attaccato sa da dove è arrivato il colpo. ¦ <b>Where the enemy was.</b> A circle with a question mark shows the last sighting. Whoever is attacked knows where the strike came from. ¦ <b>Por dónde pasó el enemigo.</b> Un círculo con un signo de interrogación marca el último avistamiento. Quien es atacado sabe de dónde vino el golpe.
+<b>Le riserve le scegli tu.</b> Una squadriglia ridà 3 di forza a una portaerei o a Midway. Le navi nuove arrivano dal bordo della mappa e agiscono dal turno dopo. Portaerei nuove non ce ne sono. ¦ <b>You choose the reserves.</b> A squadron restores 3 strength to a carrier or to Midway. New ships arrive from the edge of the map and act from the next turn. There are no new carriers. ¦ <b>Las reservas las eliges tú.</b> Una escuadrilla devuelve 3 de fuerza a un portaaviones o a Midway. Los barcos nuevos llegan por el borde del mapa y actúan desde el turno siguiente. No hay portaaviones nuevos.
+<b>Riparazioni.</b> Una nave che non muove, non attacca e non ha nemici accanto recupera 1 di forza, la base di Midway 2. ¦ <b>Repairs.</b> A ship that does not move, does not attack and has no enemies next to it recovers 1 strength; the Midway base recovers 2. ¦ <b>Reparaciones.</b> Un barco que no mueve, no ataca y no tiene enemigos al lado recupera 1 de fuerza; la base de Midway, 2.
+Se la conquista, il Giappone vince. Possono sbarcare solo le truppe. ¦ If Japan captures it, Japan wins. Only troops can land. ¦ Si la conquista, gana Japón. Solo pueden desembarcar las tropas.
+Lo prende la prima nave che ci arriva. ¦ The first ship to get there takes it. ¦ Lo toma el primer barco que llega.
+Chi sta qui si vede solo da accanto, e chi lo attacca lancia 2 dadi in meno. ¦ Ships here are seen only from an adjacent hex, and whoever attacks them rolls 2 fewer dice. ¦ Quien está aquí solo se ve desde al lado, y quien lo ataca lanza 2 dados menos.
+Chi attacca una nave qui lancia 1 dado in meno. ¦ Whoever attacks a ship here rolls 1 fewer die. ¦ Quien ataca a un barco aquí lanza 1 dado menos.
+<b>Tocca a te.</b> {0} unità possono ancora agire. Toccane una. ¦ <b>Your turn.</b> {0} units can still act. Tap one. ¦ <b>Te toca.</b> {0} unidades aún pueden actuar. Toca una.
+<b>Tocca a te.</b> Una unità può ancora agire. ¦ <b>Your turn.</b> One unit can still act. ¦ <b>Te toca.</b> Una unidad aún puede actuar.
+<b>Tocca a te.</b> Tutte le unità hanno agito. ¦ <b>Your turn.</b> All units have acted. ¦ <b>Te toca.</b> Todas las unidades han actuado.
+<b>{0}</b> muove la sua flotta… ¦ <b>{0}</b> is moving the fleet… ¦ <b>{0}</b> mueve su flota…
+Nemico nascosto: la nave si è fermata ¦ Hidden enemy: the ship has stopped ¦ Enemigo oculto: el barco se ha detenido
+{0}: a fondo ¦ {0}: sunk ¦ {0}: a pique
+La tua nave è affondata. ¦ Your ship has been sunk. ¦ Tu barco se ha hundido.
+La nave nemica è affondata. ¦ The enemy ship has been sunk. ¦ El barco enemigo se ha hundido.
+Navi <b>{0}</b> ¦ Ships <b>{0}</b> ¦ Barcos <b>{0}</b>
+Sommergibili <b>{0}</b> ¦ Subs <b>{0}</b> ¦ Submarinos <b>{0}</b>
+Tiro <b>{0}</b> ¦ Range <b>{0}</b> ¦ Alcance <b>{0}</b>
+Navi e Sommergibili: un dado colpisce con quel numero o meno. Quello che non spendi resta per il prossimo turno. ¦ Ships and Subs: a die hits with that number or less. What you do not spend stays for the next turn. ¦ Barcos y Submarinos: un dado acierta con ese número o menos. Lo que no gastas queda para el próximo turno.
+Tocca una portaerei o la base evidenziata: riceve subito 3 di forza. ¦ Tap a highlighted carrier or the base: it gets 3 strength at once. ¦ Toca un portaaviones o la base resaltados: reciben enseguida 3 de fuerza.
+Tocca una casella evidenziata sul bordo: la nave arriva lì e agisce dal prossimo turno. ¦ Tap a highlighted hex on the edge: the ship arrives there and acts from the next turn. ¦ Toca una casilla resaltada del borde: el barco llega allí y actúa desde el próximo turno.
+Colpisce con gli aerei fino a 5 caselle. Dopo l’attacco il ponte è pieno: è più fragile fino al tuo prossimo turno. ¦ Strikes with aircraft up to 5 hexes away. After attacking the deck is full: she is more fragile until your next turn. ¦ Golpea con aviones hasta 5 casillas. Tras el ataque la cubierta está llena: es más frágil hasta tu próximo turno.
+I cannoni più grossi, fino a 2 caselle. Accanto a una portaerei la protegge dagli aerei. ¦ The biggest guns, up to 2 hexes. Next to a carrier it protects her from aircraft. ¦ Los cañones más grandes, hasta 2 casillas. Junto a un portaaviones lo protege de los aviones.
+Veloci e robusti: fanno da scorta e lanciano i ricognitori. ¦ Fast and sturdy: they escort and launch scout planes. ¦ Rápidos y robustos: escoltan y lanzan aviones de reconocimiento.
+I migliori contro i sommergibili. Accanto a una portaerei la proteggono. ¦ The best against submarines. Next to a carrier they protect her. ¦ Los mejores contra los submarinos. Junto a un portaaviones lo protegen.
+Siluri pericolosi da vicino. Solo i cacciatorpediniere lo colpiscono bene. ¦ Dangerous torpedoes at close range. Only destroyers hit it well. ¦ Torpedos peligrosos de cerca. Solo los destructores lo alcanzan bien.
+Le uniche che possono conquistare Midway. Deboli: vanno scortate. ¦ The only ones that can capture Midway. Weak: they need an escort. ¦ Las únicas que pueden conquistar Midway. Débiles: necesitan escolta.
+Aerei che colpiscono fino a 5 caselle. Non si muove e non affonda. ¦ Aircraft that strike up to 5 hexes away. It cannot move and cannot sink. ¦ Aviones que golpean hasta 5 casillas. No se mueve y no se hunde.
+Aerei nuovi per una portaerei o per la base. ¦ New aircraft for a carrier or for the base. ¦ Aviones nuevos para un portaaviones o para la base.
+Akagi ¦ Akagi ¦ Akagi
+Kaga ¦ Kaga ¦ Kaga
+Soryu ¦ Soryu ¦ Soryu
+Hiryu ¦ Hiryu ¦ Hiryu
+Haruna ¦ Haruna ¦ Haruna
+Cacciatorpediniere ¦ Destroyers ¦ Destructores
+Flotta d’invasione ¦ Invasion Fleet ¦ Flota de invasión
+Incrociatori di Kurita ¦ Kurita’s Cruisers ¦ Cruceros de Kurita
+I-168 ¦ I-168 ¦ I-168
+Enterprise ¦ Enterprise ¦ Enterprise
+Hornet ¦ Hornet ¦ Hornet
+Yorktown ¦ Yorktown ¦ Yorktown
+Incrociatori di Spruance ¦ Spruance’s Cruisers ¦ Cruceros de Spruance
+Base di Midway ¦ Midway Base ¦ Base de Midway
+Nautilus ¦ Nautilus ¦ Nautilus
+Mare aperto ¦ Open sea ¦ Mar abierto
+Banco di nubi ¦ Cloud bank ¦ Banco de nubes
+Atollo ¦ Atoll ¦ Atolón
+Midway ¦ Midway ¦ Midway
+Atollo Kure ¦ Kure Atoll ¦ Atolón Kure
+Perla e Hermes ¦ Pearl and Hermes ¦ Pearl y Hermes
+Punto Fortuna ¦ Point Luck ¦ Punto Fortuna
+4 giugno, alba ¦ 4 June, dawn ¦ 4 de junio, alba
+4 giugno, mattina ¦ 4 June, morning ¦ 4 de junio, mañana
+4 giugno, pomeriggio ¦ 4 June, afternoon ¦ 4 de junio, tarde
+4 giugno, sera ¦ 4 June, evening ¦ 4 de junio, noche
+5 giugno, alba ¦ 5 June, dawn ¦ 5 de junio, alba
+5 giugno, pomeriggio ¦ 5 June, afternoon ¦ 5 de junio, tarde
+6 giugno, alba ¦ 6 June, dawn ¦ 6 de junio, alba
+6 giugno, sera ¦ 6 June, evening ¦ 6 de junio, noche
+{0}ª riserva: squadriglia ¦ Reserve {0}: squadron ¦ {0}.ª reserva: escuadrilla
+{0}ª riserva: cacciatorpediniere ¦ Reserve {0}: destroyers ¦ {0}.ª reserva: destructores
+{0}ª riserva: incrociatori ¦ Reserve {0}: cruisers ¦ {0}.ª reserva: cruceros
+{0}ª riserva: sommergibile ¦ Reserve {0}: submarine ¦ {0}.ª reserva: submarino
+{0}ª riserva: truppe da sbarco ¦ Reserve {0}: landing troops ¦ {0}.ª reserva: tropas de desembarco
+Portaerei ¦ Carrier ¦ Portaaviones
+Corazzata ¦ Battleship ¦ Acorazado
+Incrociatori ¦ Cruisers ¦ Cruceros
+Sommergibile ¦ Submarine ¦ Submarino
+Truppe da sbarco ¦ Landing troops ¦ Tropas de desembarco
+Base aerea ¦ Air base ¦ Base aérea
+Squadriglia ¦ Squadron ¦ Escuadrilla
+Isoroku Yamamoto ¦ Isoroku Yamamoto ¦ Isoroku Yamamoto
+Marina imperiale giapponese ¦ Imperial Japanese Navy ¦ Marina Imperial Japonesa
+Portaerei unite ¦ Carriers together ¦ Portaaviones unidos
+una portaerei lancia 1 dado in più quando ne ha un’altra accanto ¦ a carrier rolls 1 more die when another one is next to her ¦ un portaaviones lanza 1 dado más cuando tiene otro al lado
+Chester Nimitz ¦ Chester Nimitz ¦ Chester Nimitz
+Flotta del Pacifico ¦ Pacific Fleet ¦ Flota del Pacífico
+Sapeva dove cercare ¦ He knew where to look ¦ Sabía dónde buscar
+3 ricognitori a turno, contro i 2 dei giapponesi ¦ 3 scout flights a turn, against 2 for the Japanese ¦ 3 vuelos de reconocimiento por turno, contra 2 de los japoneses
+Ponte pieno di aerei ¦ Deck full of planes ¦ Cubierta llena de aviones
+Piste e difese ¦ Runways and defences ¦ Pistas y defensas
+Nave di scorta ¦ Escort ship ¦ Barco de escolta
+Navi di scorta ¦ Escort ships ¦ Barcos de escolta
+Contraerea ¦ Anti-aircraft fire ¦ Antiaérea
+Caccia in volo ¦ Fighters in the air ¦ Cazas en vuelo
+Batterie della costa ¦ Coastal batteries ¦ Baterías costeras
+Cannoni di bordo ¦ Ship’s guns ¦ Cañones de a bordo
+Yamamoto: portaerei unite ¦ Yamamoto: carriers together ¦ Yamamoto: portaaviones unidos
+Aerei nemici su {0}: −{1}, perdono {2} ¦ Enemy aircraft on {0}: −{1}, they lose {2} ¦ Aviones enemigos sobre {0}: −{1}, pierden {2}
 `;
