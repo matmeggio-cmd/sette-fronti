@@ -421,3 +421,9 @@ Fuori dalla mappa `www/js/cornice.js` disegna il paesaggio riflesso, sfocato e s
 ## Stile da comando e campo di battaglia
 Pannelli scuri con filetti d'ottone: ultima sezione di `www/style.css`, e il tema scuro di `www/tattica.html` per le battaglie a esagoni. Un pannello con sfondo sfumato ha anche un `background-color` pieno: `fondo.js` lo legge per colorare la striscia dell'iPhone.
 La battaglia usa tutto lo schermo: `campo()` in `battleview.js` mette scena, ritratti, barre delle forze e dadi; `s.hud` in `scene.js` adatta le proporzioni. La TV (`#tvb`) tiene la disposizione a riquadri. Con «riduci movimento» il tremolio dei colpi non c'è.
+
+## Rilievo, miniature, notizie e momenti importanti
+- `www/js/rilievo.js` calcola una volta per mappa le ombre dei monti (`rilievo`) e le macchie del mare (`mare`), partendo dai segni del terreno già presenti: nessun dato in più da scrivere per una mappa nuova.
+- `mini()` in `mapview.js` disegna fanteria, artiglieria e carri con le figure di `units.js`, tenute in memoria. Navi e aerei usano il simbolo; con lo stile NATO lo usano tutti.
+- `toast(t)` mostra subito una risposta a chi tocca, `toast(t,1)` e `tell(t)` mettono la notizia in fila: un avviso alla volta.
+- `momento(i,n)` annuncia la caduta di una capitale o di una città chiave. Non compare nel tutorial, a velocità massima o con le animazioni spente, e non blocca i tocchi.
