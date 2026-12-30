@@ -417,3 +417,7 @@ Dalla schermata Home iOS può accorciare la pagina dell'altezza della barra dell
 
 ## Bordi delle mappe
 Fuori dalla mappa `www/js/cornice.js` disegna il paesaggio riflesso, sfocato e sfumato nel colore di sfondo. Si rifà solo quando cambia il disegno della mappa. Le mappe del mondo che si ripetono e il globo non ne hanno bisogno.
+
+## Stile da comando e campo di battaglia
+Pannelli scuri con filetti d'ottone: ultima sezione di `www/style.css`, e il tema scuro di `www/tattica.html` per le battaglie a esagoni. Un pannello con sfondo sfumato ha anche un `background-color` pieno: `fondo.js` lo legge per colorare la striscia dell'iPhone.
+La battaglia usa tutto lo schermo: `campo()` in `battleview.js` mette scena, ritratti, barre delle forze e dadi; `s.hud` in `scene.js` adatta le proporzioni. La TV (`#tvb`) tiene la disposizione a riquadri. Con «riduci movimento» il tremolio dei colpi non c'è.

@@ -294,7 +294,7 @@ p.tip.nor{display:block}
 /* ---------- stile da comando: pannelli scuri con filo d’ottone, campo di battaglia a tutta larghezza ---------- */
 :root{--ott:#c9a24e;--ott2:#f0d48a;--ac1:#1e373e;--ac2:#0e1d22}
 :is(#sheet,#inf,#lp,#rp,#chat,#pgs,#pro,#dlg,#full:not(.menu):not(.press):not(.svl)),#tvb{--paper:#132830;--ink:#f1ecdd;--mute:#bccfcf;--line:#35525a;color:var(--ink);color-scheme:dark}
-:is(#sheet,#inf,#lp,#rp,#chat,#pgs,#pro,#dlg,#full:not(.menu):not(.press):not(.svl)){background:repeating-linear-gradient(135deg,#ffffff05 0 2px,#0000 2px 5px),linear-gradient(180deg,var(--ac1),var(--ac2) 420px)}
+:is(#sheet,#inf,#lp,#rp,#chat,#pgs,#pro,#dlg,#full:not(.menu):not(.press):not(.svl)){background:repeating-linear-gradient(135deg,#ffffff05 0 2px,#0000 2px 5px),linear-gradient(180deg,var(--ac1),var(--ac2) 420px);background-color:var(--ac2)}
 #tvb{background:linear-gradient(180deg,var(--ac1),var(--ac2));border:.2vw solid var(--ott)}#tvb:has(.np){border:0}
 #sheet,#inf{border-top:3px solid var(--ott);border-radius:16px 16px 0 0;box-shadow:inset 0 1px 0 #ffeebb55,inset 0 14px 22px -14px #f0d48a33,0 -10px 30px #000a}
 .grab:before{background:var(--ott)}
@@ -302,12 +302,12 @@ p.tip.nor{display:block}
 /* isole di carta: su fondo chiaro tornano gli inchiostri scuri */
 :is(.crt,.prm,.day,.man,.mbl,.np,.lg i,.qr,.pst){--ink:#13211f;--mute:#4d5f5b;--line:#c9d1cb;color-scheme:light}:is(.crt,.prm,.day){color:#13211f}
 /* pulsanti con spessore */
-:is(#sheet,#inf,#chat,#pgs,#dlg,#full:not(.menu):not(.press):not(.svl)) :is(button,select):not(.grab):not(.chi):not(.rs):not(.mod):not(.mm){color:#f3eedd;background-color:#2b474f;background-image:linear-gradient(180deg,#37565e,#233e45);border:1px solid #0a1518;box-shadow:inset 0 1px 0 #ffffff3b,inset 0 0 0 1px #ffffff14,0 3px 0 #0a171b,0 5px 9px #0007}
-:is(#sheet,#inf,#chat,#pgs,#dlg,#full:not(.menu):not(.press):not(.svl)) button:not(.grab):not(.chi):not(.rs):not(.mod):not(.mm):active{transform:translateY(3px);box-shadow:inset 0 2px 5px #0008}
+:is(#sheet,#inf,#chat,#pgs,#dlg,#full:not(.menu):not(.press):not(.svl)) :is(button,select):not(.grab):not(.chi):not(.rs):not(.mod):not(.mano *){color:#f3eedd;background-color:#2b474f;background-image:linear-gradient(180deg,#37565e,#233e45);border:1px solid #0a1518;box-shadow:inset 0 1px 0 #ffffff3b,inset 0 0 0 1px #ffffff14,0 3px 0 #0a171b,0 5px 9px #0007}
+:is(#sheet,#inf,#chat,#pgs,#dlg,#full:not(.menu):not(.press):not(.svl)) button:not(.grab):not(.chi):not(.rs):not(.mod):not(.mano *):active{transform:translateY(3px);box-shadow:inset 0 2px 5px #0008}
 :is(#sheet,#inf,#chat,#dlg,#full) button.go:not(#a){color:#fff;background:linear-gradient(180deg,#cc3826,#b52418 60%,#981a10);border-color:#4a0c06;text-shadow:0 1px 1px #0008;box-shadow:inset 0 1px 0 #ffc6a888,inset 0 0 0 1px #ff9d7a33,0 3px 0 #5b100a,0 6px 12px #0008}
 :is(#sheet,#inf,#chat,#dlg,#full) button.go:not(#a):active{transform:translateY(3px);box-shadow:inset 0 2px 5px #0008}
-:is(#sheet,#inf,#chat,#pgs,#dlg,#full:not(.menu):not(.press):not(.svl)) button:is(.dark,.on,[aria-pressed=true]):not(#a):not(.grab):not(.chi):not(.rs):not(.mod):not(.mm){color:#231a06;background:linear-gradient(180deg,#f3d88f,#cfa548 60%,#c0953b);border-color:#4d390f;text-shadow:none;box-shadow:inset 0 1px 0 #fff8,0 3px 0 #59430f,0 6px 12px #0008}
-:is(#sheet,#inf,#chat,#pgs,#dlg,#full:not(.menu):not(.press):not(.svl)) button:is(.dark,.on,[aria-pressed=true]):not(#a):not(.grab):not(.chi):not(.rs):not(.mod):not(.mm) :is(small,.mut,span,b){color:#3b2d0c}
+:is(#sheet,#inf,#chat,#pgs,#dlg,#full:not(.menu):not(.press):not(.svl)) button:is(.dark,.on,[aria-pressed=true]):not(#a):not(.grab):not(.chi):not(.rs):not(.mod):not(.mano *){color:#231a06;background:linear-gradient(180deg,#f3d88f,#cfa548 60%,#c0953b);border-color:#4d390f;text-shadow:none;box-shadow:inset 0 1px 0 #fff8,0 3px 0 #59430f,0 6px 12px #0008}
+:is(#sheet,#inf,#chat,#pgs,#dlg,#full:not(.menu):not(.press):not(.svl)) button:is(.dark,.on,[aria-pressed=true]):not(#a):not(.grab):not(.chi):not(.rs):not(.mod):not(.mano *) :is(small,.mut,span,b){color:#3b2d0c}
 :is(#sheet,#inf,#chat,#pgs,#dlg,#full:not(.menu):not(.press):not(.svl)) button:disabled:not(#a){opacity:.5}
 :is(#sheet,#inf,#chat,#pgs,#dlg,#full:not(.menu):not(.press):not(.svl)) .bar{background:linear-gradient(180deg,#0e1d2200,#0e1d22 14px);box-shadow:none;padding-top:18px}
 #side button,#brea{color:#f3e4b8;border:0;background:linear-gradient(180deg,#2b4850,#132930);box-shadow:inset 0 1px 0 #ffffff40,0 0 0 1.5px var(--ott),0 0 0 3px #0b171b,0 5px 10px #0009;border-radius:11px}#side .on{color:#231a06;background:linear-gradient(180deg,#f3d88f,#c0953b)}#mini{box-shadow:0 0 0 1.5px var(--ott),0 0 0 3.500px #0b171b,0 5px 12px #0009}
@@ -340,3 +340,5 @@ p.tip.nor{display:block}
 @media(orientation:landscape) and (max-height:560px){.cmp{height:78dvh;min-height:250px}}
 @media(prefers-reduced-motion:reduce){.cmp.scossa .scn{animation:none}.fz i{transition:none}}
 .msg b small{color:#d3dedc}
+/* il colore pieno in fondo ai pannelli serve anche a fondo.js per la striscia dell’iPhone */
+.fv>span{min-width:0;overflow-wrap:anywhere}
