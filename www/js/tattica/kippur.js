@@ -71,6 +71,8 @@ export const GIORNI=['6 ottobre','7 ottobre','8 ottobre','10 ottobre','12 ottobr
 export const presa=(g,E)=>{const F=E.rifornite(g,'R'),r=k=>g.own[h(k)]==='R'&&F.has(h(k));return r('mit')&&r('gid')||r('bno')||r('ari')};
 export const doti=({u,e,da,L},A)=>{const k=lato(da,e.x);if(u.s==='R'&&ACQUA.has(k)&&!STRADE.has(k)&&FRONTE(da)===0&&!L)A.push(['Kamari: ponti sul Canale',3]);if(u.s==='D'&&u.t==='car'&&(u.mo||da!==u.x))A.push(['Harduf: carri in manovra',2])};
 // per lo Stratega: quanto è vicina la vittoria di chi attacca, sui due fronti; e i punti da tenere per primi
+// copertina sul Golan: centro e ampiezza del movimento, senza la strada centrale
+export const COPERTINA=[.82,.07];
 export const PESI=[4,4,1,.4,.3,5,5,2,1,.5];
 export const valuta=(g,E)=>{const F=E.rifornite(g,'R'),R=E.di(g,'R').filter(u=>F.has(u.x)&&!E.TIPI[u.t].l&&u.t!=='mis'),v=k=>Math.min(9,...R.map(u=>G.dist(u.x,h(k))+(u.f<4?1:0)));return(8-Math.min(v('bno'),v('ari')))*1.6+(8-Math.max(v('mit'),v('gid')))*1.4-8};
 export const meteo=()=>'sereno',deserto=1,ZC={R:'USSR',D:'USA'},ORLO={R:'#6b2f16',D:'#1f4460'},VELO={R:'#d8481a22',D:'#2f7fc000'},PARTE={R:'AX',D:'AL'},STELLA='#fff',A_TURNI=1;
