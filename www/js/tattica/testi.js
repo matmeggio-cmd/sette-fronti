@@ -603,7 +603,7 @@ Batterie della costa ¦ Coastal batteries ¦ Baterías costeras
 Cannoni di bordo ¦ Ship’s guns ¦ Cañones de a bordo
 Yamamoto: portaerei unite ¦ Yamamoto: carriers together ¦ Yamamoto: portaaviones unidos
 Aerei nemici su {0}: −{1}, perdono {2} ¦ Enemy aircraft on {0}: −{1}, they lose {2} ¦ Aviones enemigos sobre {0}: −{1}, pierden {2}
-Gli aerei nemici non possono colpire entro {0} caselle da qui. In combattimento è debole: va protetta. ¦ Enemy aircraft cannot strike within {0} hexes of here. Weak in combat: it needs protection. ¦ Los aviones enemigos no pueden atacar a menos de {0} casillas de aquí. En combate es débil: hay que protegerla.
+Gli aerei nemici non possono colpire entro {0} caselle da qui. In combattimento è debole: va protetta. ¦ Enemy aircraft cannot strike within {0} hexes of here. Weak in combat: it needs protection. ¦ Los aviones enemigos no pueden atacar a {0} casillas o menos de aquí. En combate es débil: hay que protegerla.
 {0}: in viaggio, arriva al prossimo turno ¦ {0}: on the road, arrives next turn ¦ {0}: en camino, llega el próximo turno
 Cambia fronte ¦ Switch front ¦ Cambiar de frente
 Coperto dai missili: gli aerei non passano ¦ Covered by missiles: aircraft cannot get through ¦ Cubierto por los misiles: los aviones no pasan
@@ -617,7 +617,7 @@ Difende due fronti e sposta le riserve dall’uno all’altro ¦ Defends two fro
 Egitto e Siria ¦ Egypt and Syria ¦ Egipto y Siria
 Israele ¦ Israel ¦ Israel
 Passi del Sinai presi: {0} su 2. Distanza dal Giordano: {1} ¦ Sinai passes taken: {0} of 2. Distance to the Jordan: {1} ¦ Pasos del Sinaí tomados: {0} de 2. Distancia al Jordán: {1}
-Passi <b>{0}</b> su 2, Giordano a <b>{1}</b> ¦ Passes <b>{0}</b> of 2, Jordan <b>{1}</b> away ¦ Pasos <b>{0}</b> de 2, Jordán a <b>{1}</b>
+Passi <b>{0}/2</b>, Giordano <b>{1}</b> ¦ Passes <b>{0}/2</b>, Jordan <b>{1}</b> ¦ Pasos <b>{0}/2</b>, Jordán <b>{1}</b>
 La barra in alto segna i passi del Sinai presi e quante caselle mancano al Giordano. Israele può spostare un reparto con Cambia fronte. Tutte le regole sono nel menu ≡. ¦ The bar at the top shows the Sinai passes taken and how many hexes are left to the Jordan. Israel can move a unit with Switch front. All the rules are in the ≡ menu. ¦ La barra de arriba muestra los pasos del Sinaí tomados y cuántas casillas faltan hasta el Jordán. Israel puede mover una unidad con Cambiar de frente. Todas las reglas están en el menú ≡.
 Aerei: {0} ¦ Aircraft: {0} ¦ Aviones: {0}
 Cielo sereno ¦ Clear skies ¦ Cielo despejado
@@ -700,4 +700,14 @@ Carri in manovra ¦ Tanks on the move ¦ Carros en maniobra
 i corazzati lanciano 2 dadi in più quando attaccano dopo essersi mossi ¦ tanks roll 2 extra dice when they attack after moving ¦ los blindados tiran 2 dados más cuando atacan después de moverse
 Kamari: ponti sul Canale ¦ Kamari: Canal bridges ¦ Kamari: puentes en el Canal
 Harduf: carri in manovra ¦ Harduf: tanks on the move ¦ Harduf: carros en maniobra
+MAR MEDITERRANEO ¦ MEDITERRANEAN SEA ¦ MAR MEDITERRÁNEO
+SINAI ¦ SINAI ¦ SINAÍ
+GOLAN ¦ GOLAN ¦ GOLÁN
+EGITTO ¦ EGYPT ¦ EGIPTO
+SIRIA ¦ SYRIA ¦ SIRIA
+GRANDE LAGO AMARO ¦ GREAT BITTER LAKE ¦ GRAN LAGO AMARGO
+LAGO DI TIBERIADE ¦ SEA OF GALILEE ¦ MAR DE GALILEA
+CANALE DI SUEZ ¦ SUEZ CANAL ¦ CANAL DE SUEZ
+GOLFO DI SUEZ ¦ GULF OF SUEZ ¦ GOLFO DE SUEZ
+STRADA DELLA RISERVA · 400 KM ¦ RESERVE ROAD · 400 KM ¦ CARRETERA DE LA RESERVA · 400 KM
 `;
