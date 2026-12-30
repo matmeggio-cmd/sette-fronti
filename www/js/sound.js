@@ -42,6 +42,8 @@ const BK={},caso={},voci=new Set();
 async function banco(n){if(BK[n]||banco[n])return;banco[n]=1;try{const b=await leggi(n),d=b.getChannelData(0);let i=0;const M=b.sampleRate*.11|0;while(i<M&&Math.abs(d[i])<.12)i++;
     // un impulso segna l'inizio: così si sa quanto ritardo ha aggiunto il decodificatore
     BK[n]={b,z:i<M?i/b.sampleRate-.01:0}}catch{setTimeout(()=>{banco[n]=0},8000)}}
+// carica in anticipo un banco: serve al film d'apertura, che non può aspettare
+export const scorta=n=>banco(n);
 const DOVE={};for(const n in FX)for(const k in FX[n])DOVE[k]=n;
 const MAX=26;
 // p: posizione da sinistra a destra, v: volume, r: altezza, q: ritardo in secondi, to: uscita, e: quanta sala

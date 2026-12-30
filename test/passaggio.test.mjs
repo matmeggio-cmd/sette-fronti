@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {verso,nome} from '../www/js/passaggio.js';
+test('passaggi: avanti, indietro e pagina che si ridisegna',()=>{const p=[];assert.equal(verso('home',p),0,'prima schermata');assert.equal(verso('Impara',p),1);assert.equal(verso('Impara',p),0,'ridisegno');assert.equal(verso('Come si gioca',p),1);assert.equal(verso('Impara',p),-1);assert.equal(verso('home',p),-1);assert.deepEqual(p,['home'])});
+test('passaggi: «indietro» verso una pagina mai vista resta un ritorno',()=>{const p=['home','Nuova partita'];assert.equal(verso('Scegli l’epoca',p,true),-1);assert.equal(verso('home',p,true),-1);assert.deepEqual(p,['home'])});
+test('passaggi: la pagina si riconosce dal titolo',()=>{assert.equal(nome('<h1 class="lg7">x</h1>','menu home tit'),'home');assert.equal(nome('<header><h1>Con <b>gli amici</b></h1></header>','menu pag'),'Con gli amici');assert.equal(nome('<h2>Come si gioca</h2>'),'Come si gioca')});
