@@ -43,6 +43,7 @@ Nobody waits for anyone else's turn. Everyone plans at the same moment, in secre
 | **War in the Pacific** | Carriers, islands and jungle |
 | **Sicily 1943** | A single battle, in 42 zones: land in the south, go around Mount Etna and reach Messina before the enemy crosses the strait |
 | **Normandy 1944** | A single battle, in 35 zones: land, link up the beaches, break out through the hedgerows |
+| **Gallipoli 1915** | Tactical battle on hexes: a landing on narrow beaches, well-defended heights and ships offshore, with reserves you choose. For one player, against the computer |
 | **Ardennes 1944** | Tactical battle on hexes: snow, fog and a race to the Meuse, with reserves you choose. For one player, against the computer |
 | **Berlin 1945** | Tactical battle on hexes: ten days, house by house, one unit at a time. For one player, against the computer |
 | **Cold War 1946** | Alternative history: what if peace did not hold? |

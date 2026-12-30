@@ -1,5 +1,5 @@
 // Comandanti dei teatri nuovi: nomi e note storiche, carattere, ritratti. Abilità e battute sono inventate.
-import {R,U} from './data.js';import {VOLTI} from './volti.js';
+import {R,U} from './data.js';import {VOLTI,volto,baf,lati} from './volti.js';
 export const CHI={
   VNN:['Võ Nguyên Giáp','Generale','Prima della guerra insegnava storia. Nel 1954 vinse a Dien Bien Phu e mise fine al dominio francese in Indocina.'],
   VNC:['Trần Văn Trà','Generale','Comandò le forze che combattevano attorno a Saigon. Nel 1975 fu tra i capi dell’offensiva finale sulla città.'],
@@ -105,6 +105,10 @@ const col=(a,b,t='#e5c25a')=>p('M36 75L50 83L64 75L66 84L50 92L34 84Z',a)+l('M50
  casco=(a,b,n=0)=>p('M27 34C25 14 37 7 50 7C63 7 75 14 73 34C66 31 58 30 50 30C42 30 34 31 27 34Z',a)+p('M55 7.400C66 9 75 16 73 34C68 31.800 62 30.600 57 30.200C61 22 60 14 55 7.400Z',b)+l('M27 34C34 31 42 30 50 30C58 30 66 31 73 34',1.6,'#0005')+l('M31 35C32 52 38 66 44 72M69 35C68 52 62 66 56 72',1.3,'#3a2c22')+Array.from({length:n},(_,j)=>star(50+(j-(n-1)/2)*7.500,22,3.4,'#f4f1e4')).join(''),
  kepi=(a,b,f,g=Y)=>p('M31 31L34 12C42 8 58 8 66 12L69 31Z',a)+p('M56 9.200C60 9.500 63.500 10.500 66 12L69 31H59C60 24 59 15 56 9.200Z',b)+p('M31 31L32.300 23C44 20 56 20 67.700 23L69 31Z',f)+[24.500,27.500].map(y=>l(`M33 ${y+1.500}Q50 ${y-2} 67 ${y+1.500}`,1.300,g)).join('')+p('M30.500 31.500C40 28.500 60 28.500 69.500 31.500C67 38 58 40 50 40C42 40 33 38 30.500 31.500Z','#17201f')+l('M35 33.500Q46 30.500 56 31',1.200,'#fff5');
 return{
+  // Hamilton comanda solo a Gallipoli: alto e asciutto, baffi grigi, berretto da generale con la fascia rossa
+  HAM:bust('#a8925f','#867246')+volto({t:15.4,z:15.8,j:11.4,jy:66.5,m:6.2,c:78,n:10,s:'#ecbd9a',d:'#cd9470',h:'#a39a8c',oy:46.5,g:7.9,a:3.9,o:2,pl:.7,bo:.9,ab:.2,sb:1.7,arc:1.3,cb:'#948a7b',ir:'#5f86a0',nx:3.5,ny:58.5,gob:.7,my:69,mw:5.6,mc:.1,lb:.4,nl:1.4,fro:2,x:baf('#aca294',8.6,62.5,3.2,.8)+lati('#a39a8c',15.4,48)})
+ +p('M36 75L50 88L41 97L27 83Z','#b7a170')+p('M64 75L50 88L59 97L73 83Z','#927e50')+p('M43 80L50 88L57 80L50 83Z','#efe6c8')+p('M47.600 86L50 84L52.400 86L52.800 100H47.200Z','#5d5232')+p('M29 82L37 80L38 87L31 89Z','#b3261b')+p('M71 82L63 80L62 87L69 89Z','#8c1d15')+rib(64,92,['#b3261b','#f4efdf','#2c5fa8','#e5c25a','#17201f','#e5c25a'])
+ +cap('#b7a170','#927e50','#b3261b','#3a2a1c',26,9.5)+l('M32.500 32.500Q50 28.600 67.500 32.500',1.4,'#e5c25a')+star(50,29.300,3.300,'#e5c25a'),
   VNN:bust('#7f8656','#626940')+VOLTI.VNN+col('#8b9360','#c79f3b','#b3261b')+star(38.500,83,1.8,Y)+star(61.500,83,1.8,'#b3261b')+sole('#8b9360','#6b7348')+o(50,21,4.200,'#b3261b')+star(50,21,3.600,Y),
   VNC:bust('#2b3436','#1b2224')+VOLTI.VNC+p('M34 74L50 86L66 74L68 84C60 93 40 93 32 84Z','#efe9dc')+l('M35 79L45 89M41 77.500L54 91M59 77.500L46 91M65 79L55 89M34 83.500Q50 95 66 83.500',1.500,'#33454a')
     +p('M50 5L86 33C70 38 30 38 14 33Z','#d9bd7c')+p('M50 5L86 33C76 36 66 37 57 37.300Z','#b3935a')+l('M50 5L30 34.500M50 5L42 36M50 5L58 36M50 5L70 34.500',.8,'#0003')+l('M22 28Q50 34 78 28',1,'#0003')+l('M32 35C34 52 40 68 46 73M68 35C66 52 60 68 54 73',1.2,'#efe9dc'),

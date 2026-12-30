@@ -376,4 +376,103 @@ Schnee Eifel ¦ Schnee Eifel ¦ Schnee Eifel
 Prüm ¦ Prüm ¦ Prüm
 Hamoir ¦ Hamoir ¦ Hamoir
 Bouillon ¦ Bouillon ¦ Bouillon
+Gallipoli 1915 ¦ Gallipoli 1915 ¦ Galípoli 1915
+Mappa di Gallipoli a esagoni ¦ Hex map of Gallipoli ¦ Mapa hexagonal de Galípoli
+Uno sbarco su spiagge strette, sotto alture ben difese. Scegli da che parte stare. ¦ A landing on narrow beaches, below well-defended heights. Choose your side. ¦ Un desembarco en playas estrechas, bajo alturas bien defendidas. Elige tu bando.
+Attacca dal mare, con le navi alle spalle ¦ Attacks from the sea, with the fleet behind it ¦ Ataca desde el mar, con la flota detrás
+Difende le alture e chiude la strada allo stretto ¦ Defends the heights and bars the way to the strait ¦ Defiende las alturas y cierra el paso al estrecho
+Alleati ¦ Allies ¦ Aliados
+Ottomani ¦ Ottomans ¦ Otomanos
+Alture prese dagli Alleati: {0} su 2 ¦ Heights taken by the Allies: {0} of 2 ¦ Alturas tomadas por los Aliados: {0} de 2
+Alleati a <b>Kilitbahir</b> ¦ Allies in <b>Kilitbahir</b> ¦ Aliados en <b>Kilitbahir</b>
+Alture alleate <b>{0}</b> su 2 ¦ Allied heights <b>{0}</b> of 2 ¦ Alturas aliadas <b>{0}</b> de 2
+La barra in alto conta le due alture decisive, Chunuk Bair e Achi Baba. Tutte le regole sono nel menu ≡. ¦ The bar at the top counts the two decisive heights, Chunuk Bair and Achi Baba. All the rules are in the ≡ menu. ¦ La barra de arriba cuenta las dos alturas decisivas, Chunuk Bair y Achi Baba. Todas las reglas están en el menú ≡.
+Navi: {0} ¦ Ships: {0} ¦ Barcos: {0}
+Navi: usate ¦ Ships: used ¦ Barcos: usados
+Navi ¦ Ships ¦ Barcos
+Dal {0}: 1 ¦ From {0}: 1 ¦ Desde el {0}: 1
+Suvla: {0} ¦ Suvla: {0} ¦ Suvla: {0}
+Suvla aperta ¦ Suvla open ¦ Suvla abierta
+{0}: i sommergibili allontanano la flotta, resta un bombardamento a turno ¦ {0}: submarines drive the fleet away, one bombardment a turn is left ¦ {0}: los submarinos alejan la flota, queda un bombardeo por turno
+{0}: gli Alleati possono sbarcare anche a Suvla ¦ {0}: the Allies can now land at Suvla too ¦ {0}: los Aliados ya pueden desembarcar también en Suvla
+{0}: la flotta è pronta al fuoco, due bombardamenti ¦ {0}: the fleet is ready to fire, two bombardments ¦ {0}: la flota está lista para disparar, dos bombardeos
+{0}: la flotta è pronta al fuoco, un bombardamento ¦ {0}: the fleet is ready to fire, one bombardment ¦ {0}: la flota está lista para disparar, un bombardeo
+Gli Alleati hanno preso Kilitbahir il {0}. Lo stretto è aperto. ¦ The Allies took Kilitbahir on {0}. The strait is open. ¦ Los Aliados tomaron Kilitbahir el {0}. El estrecho está abierto.
+Gli Alleati hanno preso Chunuk Bair e Achi Baba il {0}. Dalle alture si domina lo stretto. ¦ The Allies held Chunuk Bair and Achi Baba on {0}. The heights command the strait. ¦ Los Aliados tomaron Chunuk Bair y Achi Baba el {0}. Desde las alturas se domina el estrecho.
+Gli Ottomani hanno difeso lo stretto fino al {0}. ¦ The Ottomans defended the strait until {0}. ¦ Los otomanos defendieron el estrecho hasta el {0}.
+Forza perduta: Alleati <b>{0}</b>, Ottomani <b>{1}</b>. ¦ Strength lost: Allies <b>{0}</b>, Ottomans <b>{1}</b>. ¦ Fuerza perdida: Aliados <b>{0}</b>, otomanos <b>{1}</b>.
+Gli Alleati vincono se alla fine di un loro turno tengono <b>Kilitbahir</b>, oppure <b>Chunuk Bair e Achi Baba</b> insieme, entro il {0}. Altrimenti vincono gli Ottomani. ¦ The Allies win if, at the end of one of their turns, they hold <b>Kilitbahir</b>, or <b>Chunuk Bair and Achi Baba</b> together, by {0}. Otherwise the Ottomans win. ¦ Los Aliados ganan si al final de uno de sus turnos tienen <b>Kilitbahir</b>, o bien <b>Chunuk Bair y Achi Baba</b> a la vez, antes del final del {0}. Si no, ganan los otomanos.
+<b>Spiagge strette.</b> Le riserve alleate sbarcano solo sulle spiagge che tengono, una per spiaggia a turno: Capo Helles, Seddülbahir, Baia dell’Anzac e Gaba Tepe. Dal {0} anche a Suvla. Possono sbarcare accanto al nemico. ¦ <b>Narrow beaches.</b> Allied reserves land only on beaches they hold, one per beach each turn: Cape Helles, Seddülbahir, Anzac Cove and Gaba Tepe. From {0} also at Suvla. They can land next to the enemy. ¦ <b>Playas estrechas.</b> Las reservas aliadas desembarcan solo en las playas que tienen, una por playa y turno: cabo Helles, Seddülbahir, cala Anzac y Gaba Tepe. Desde el {0} también en Suvla. Pueden desembarcar junto al enemigo.
+<b>Alture.</b> Chi attacca in salita lancia 1 dado in meno, tranne l’artiglieria. I reparti ottomani fermi scavano 2 trincee a turno. ¦ <b>Heights.</b> Attacking uphill costs 1 die, except for artillery. Ottoman units that stay put dig 2 trenches a turn. ¦ <b>Alturas.</b> Quien ataca cuesta arriba lanza 1 dado menos, salvo la artillería. Las unidades otomanas quietas cavan 2 trincheras por turno.
+<b>Navi.</b> Gli Alleati hanno 2 bombardamenti a turno, 1 solo dal {0}. Colpiscono entro 2 caselle dalla costa ovest: le mine chiudono lo stretto. ¦ <b>Ships.</b> The Allies have 2 bombardments a turn, only 1 from {0}. They reach 2 hexes from the west coast: mines close the strait. ¦ <b>Barcos.</b> Los Aliados tienen 2 bombardeos por turno, solo 1 desde el {0}. Alcanzan 2 casillas desde la costa oeste: las minas cierran el estrecho.
+<b>Vedi solo</b> i nemici vicini ai tuoi reparti. ¦ <b>You only see</b> enemies near your units. ¦ <b>Solo ves</b> a los enemigos cerca de tus unidades.
+Se lo prendono, gli Alleati vincono. ¦ If the Allies take it, they win. ¦ Si los Aliados lo toman, ganan.
+Con l’altra altura fa vincere gli Alleati. ¦ Together with the other height it wins the battle for the Allies. ¦ Junto con la otra altura da la victoria a los Aliados.
+Spiaggia: gli Alleati possono sbarcare qui dal {0}. ¦ Beach: the Allies can land here from {0}. ¦ Playa: los Aliados pueden desembarcar aquí desde el {0}.
+Spiaggia: gli Alleati possono far sbarcare qui le riserve. ¦ Beach: the Allies can land reserves here. ¦ Playa: los Aliados pueden desembarcar aquí sus reservas.
+Fuoco dal mare ¦ Fire from the sea ¦ Fuego desde el mar
+Nessun nemico in vista vicino alla costa ¦ No enemy in sight near the coast ¦ Ningún enemigo a la vista cerca de la costa
+Le navi aprono il fuoco… ¦ The ships open fire… ¦ Los barcos abren fuego…
+Navi su {0}: −{1} ¦ Ships hit {0}: −{1} ¦ Barcos sobre {0}: −{1}
+<b>Bombardamento navale.</b> Tocca un nemico in rosso, entro 2 caselle dalla costa ovest. ¦ <b>Naval bombardment.</b> Tap an enemy in red, within 2 hexes of the west coast. ¦ <b>Bombardeo naval.</b> Toca un enemigo en rojo, a 2 casillas como máximo de la costa oeste.
+Truppe: un dado colpisce con quel numero o meno. Quello che non spendi resta per domani. ¦ Troops: a die hits on that number or less. What you don’t spend is kept for tomorrow. ¦ Tropas: un dado acierta con ese número o menos. Lo que no gastes queda para mañana.
+Ian Hamilton ¦ Ian Hamilton ¦ Ian Hamilton
+Mustafa Kemal ¦ Mustafa Kemal ¦ Mustafa Kemal
+Corpo di spedizione alleato ¦ Allied Expeditionary Force ¦ Fuerza expedicionaria aliada
+Impero ottomano ¦ Ottoman Empire ¦ Imperio otomano
+Dal mare ¦ From the sea ¦ Desde el mar
+Tenere le alture ¦ Hold the heights ¦ Mantener las alturas
+2 dadi in più quando si attacca da una casella sulla costa ovest ¦ 2 more dice when attacking from a hex on the west coast ¦ 2 dados más al atacar desde una casilla de la costa oeste
+2 dadi in più quando si difende sulle alture ¦ 2 more dice when defending on the heights ¦ 2 dados más al defender en las alturas
+Hamilton: dal mare ¦ Hamilton: from the sea ¦ Hamilton: desde el mar
+Kemal: tenere le alture ¦ Kemal: hold the heights ¦ Kemal: mantener las alturas
+Attacco in salita ¦ Uphill attack ¦ Ataque cuesta arriba
+Macchia ¦ Scrub ¦ Matorral
+Forte ¦ Fort ¦ Fuerte
+Mare ¦ Sea ¦ Mar
+Riva asiatica ¦ Asian shore ¦ Orilla asiática
+29ª Divisione ¦ 29th Division ¦ 29.ª División
+87ª Brigata ¦ 87th Brigade ¦ 87.ª Brigada
+Divisione navale ¦ Naval Division ¦ División naval
+1ª Divisione australiana ¦ 1st Australian Division ¦ 1.ª División australiana
+Divisione australiana e neozelandese ¦ Australian and New Zealand Division ¦ División australiana y neozelandesa
+Batterie da montagna indiane ¦ Indian mountain batteries ¦ Baterías de montaña indias
+26° Reggimento ¦ 26th Regiment ¦ 26.º Regimiento
+25° Reggimento ¦ 25th Regiment ¦ 25.º Regimiento
+20° Reggimento ¦ 20th Regiment ¦ 20.º Regimiento
+27° Reggimento ¦ 27th Regiment ¦ 27.º Regimiento
+57° Reggimento ¦ 57th Regiment ¦ 57.º Regimiento
+9ª Divisione ¦ 9th Division ¦ 9.ª División
+19ª Divisione ¦ 19th Division ¦ 19.ª División
+7ª Divisione ¦ 7th Division ¦ 7.ª División
+Artiglieria di Achi Baba ¦ Achi Baba artillery ¦ Artillería de Achi Baba
+Gendarmi di Anafarta ¦ Anafarta gendarmes ¦ Gendarmes de Anafarta
+Presidio di Kilitbahir ¦ Kilitbahir garrison ¦ Guarnición de Kilitbahir
+Obici dello stretto ¦ Strait howitzers ¦ Obuses del estrecho
+Presidio di Maidos ¦ Maidos garrison ¦ Guarnición de Maidos
+{0}ª riserva: ANZAC ¦ Reserve {0}: ANZAC ¦ Reserva {0}: ANZAC
+{0}ª riserva: truppe scelte ¦ Reserve {0}: picked troops ¦ Reserva {0}: tropas escogidas
+Chunuk Bair ¦ Chunuk Bair ¦ Chunuk Bair
+Achi Baba ¦ Achi Baba ¦ Achi Baba
+Kilitbahir ¦ Kilitbahir ¦ Kilitbahir
+Maidos ¦ Maidos ¦ Maidos
+Krithia ¦ Krithia ¦ Krithia
+Anafarta ¦ Anafarta ¦ Anafarta
+Gaba Tepe ¦ Gaba Tepe ¦ Gaba Tepe
+Seddülbahir ¦ Seddülbahir ¦ Seddülbahir
+Baia di Suvla ¦ Suvla Bay ¦ Bahía de Suvla
+Baia dell’Anzac ¦ Anzac Cove ¦ Cala Anzac
+Bigali ¦ Bigali ¦ Bigali
+Çanakkale ¦ Çanakkale ¦ Çanakkale
+Turşun ¦ Turşun ¦ Turşun
+Kumköy ¦ Kumköy ¦ Kumköy
+Yalova ¦ Yalova ¦ Yalova
+6 maggio ¦ 6 May ¦ 6 de mayo
+19 maggio ¦ 19 May ¦ 19 de mayo
+4 giugno ¦ 4 June ¦ 4 de junio
+28 giugno ¦ 28 June ¦ 28 de junio
+12 luglio ¦ 12 July ¦ 12 de julio
+6 agosto ¦ 6 August ¦ 6 de agosto
+10 agosto ¦ 10 August ¦ 10 de agosto
+21 agosto ¦ 21 August ¦ 21 de agosto
 `;

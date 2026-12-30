@@ -42,6 +42,7 @@ Nessuno aspetta il turno degli altri: si pianifica nello stesso momento, di nasc
 | **Guerra nel Pacifico** | Portaerei, isole e giungla |
 | **Sicilia 1943** | Una sola battaglia, in 42 zone: sbarca a sud, aggira l’Etna e arriva a Messina prima che il nemico passi lo stretto |
 | **Normandia 1944** | Una sola battaglia, in 35 zone: sbarca, unisci le spiagge, sfonda tra le siepi |
+| **Gallipoli 1915** | Battaglia tattica a esagoni: uno sbarco su spiagge strette, alture ben difese e le navi al largo. Riserve scelte da chi gioca. Per un giocatore, contro il computer |
 | **Ardenne 1944** | Battaglia tattica a esagoni: neve, nebbia e una corsa verso la Mosa. Riserve scelte da chi gioca. Per un giocatore, contro il computer |
 | **Berlino 1945** | Battaglia tattica a esagoni: dieci giorni, casa per casa, un reparto alla volta. Per un giocatore, contro il computer |
 | **Guerra fredda 1946** | Storia alternativa: e se la pace non reggesse? |

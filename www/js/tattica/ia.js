@@ -1,17 +1,17 @@
 // Il computer nella battaglia tattica: usa solo ciò che il suo lato vede, con le stesse stime mostrate a chi gioca.
 // Tre livelli, stessi dadi e stesse regole per tutti. Recluta: giudica male e attacca poco. Veterano: un reparto alla volta, in ordine.
 // Stratega: a ogni mossa guarda tutti i reparti insieme e comincia dall'attacco che apre la strada agli altri
-export function pensatore(E){const {G,T,CIELO,listino,porte,compra,TERRA,TIPI,PUNTI,altro,di,su,nemici,vede,raggio,rifornite,puo,conto,stima,torri,puoVolare,dadiAerei,muovi,attacca,avanza,incursione,chiudi}=E;
+export function pensatore(E){const {CHIAVI,G,T,CIELO,listino,porte,compra,TERRA,TIPI,PUNTI,altro,di,su,nemici,vede,raggio,rifornite,puo,conto,stima,torri,puoVolare,arriva,dadiAerei,muovi,attacca,avanza,incursione,chiudi}=E;
 const SD=.95,TD=.5;
 const PRE={art:1.25,raz:1.2,car:1.25,ass:1.15,par:1.15,fan:1,fuc:1,esp:.8,vol:.65};
 // quanto conviene un attacco: danni attesi, contro perdite attese; di più se il nemico può cadere o cedere un punto
 function vale(g,u,e,da,R,D,sp){const c=conto(g,u,e,da,R,D),q=stima(c),p=PUNTI.find(p=>p.i===e.x),cade=q.e>=e.f*.85?1:0,cede=q.e>=3&&q.e>q.a&&T[e.x]!=='forte'?1:0;
-  return Math.min(q.e,e.f)*PRE[e.t]*(1+(10-e.f)*.03)-Math.min(q.a,u.f)*PRE[u.t]*sp-(q.a>=u.f*.9?3:0)+cade*2.2+cede*1.2+(p?(cade+cede)*2.5*p.v+.35*p.v:0)}
+  return Math.min(q.e,e.f)*PRE[e.t]*(1+(10-e.f)*.03)-Math.min(q.a,u.f)*PRE[u.t]*sp-(q.a>=u.f*.9?3:0)+cade*2.2+cede*1.2+(p?(cade+cede)*2.5*p.v+.35*p.v:0)-(CHIAVI.has(da)&&da===u.x&&!TIPI[u.t].l?u.tr*.8:0)}
 const meta=(g,s)=>PUNTI.filter(p=>g.own[p.i]!==s);
 // una mossa alla volta: ritorna {k:'muovi'|'attacca'|'aerei', ...} oppure null quando ha finito
 const caos=(a,b,c)=>{let t=Math.imul(a^b*7919^c*104729,0x5bd1e995);t^=t>>>13;t=Math.imul(t,0x5bd1e995);return((t^t>>>15)>>>0)/4294967296-.5};
 function scegli(g,fatti=new Set(),liv=1){if(liv===2)return stratega(g,fatti);const s=g.q,at=s==='R',sp=at?.72:SD,V=vede(g,s),N=nemici(g,s,V),R=rifornite(g,s),D=rifornite(g,altro(s)),NX=new Set(N.map(e=>e.x));
-  if(puoVolare(g)&&N.length&&(liv||g.t%2)){const l=N.map(e=>[e,Math.min(dadiAerei(g,e)/3,e.f)*PRE[e.t]+(PUNTI.some(p=>p.i===e.x)?.8:0)+(N.length&&di(g,s).some(u=>G.dist(u.x,e.x)<=2)?.6:0)]).sort((a,b)=>b[1]-a[1])[0];if(l[1]>1.2)return{k:'aerei',e:l[0].id}}
+  if(puoVolare(g)&&N.some(e=>arriva(e.x))&&(liv||g.t%2)){const l=N.filter(e=>arriva(e.x)).map(e=>[e,Math.min(dadiAerei(g,e)/3,e.f)*PRE[e.t]+(PUNTI.some(p=>p.i===e.x)?.8:0)+(N.length&&di(g,s).some(u=>G.dist(u.x,e.x)<=2)?.6:0)]).sort((a,b)=>b[1]-a[1])[0];if(l[1]>1.2)return{k:'aerei',e:l[0].id}}
   const ordine=u=>(TIPI[u.t].l?0:u.t==='esp'?1:u.t==='car'?3:2),M=di(g,s).filter(u=>!fatti.has(u.id)&&!(u.mo&&u.at)).sort((a,b)=>ordine(a)-ordine(b)||b.f-a.f);
   for(const u of M){const raggi=raggio(g,u,NX),pos=Object.keys(raggi).map(Number);let best=null;
     for(const x of pos){let p=posto(g,s,u,x,N,at)+(liv?0:caos(g.t*31+u.id,x,7)*7);if(u.mo&&x!==u.x)continue;let a=null;if(!u.at)for(const e of N)if(puo(g,u,e,x)){const w=vale(g,u,e,x,R,D,sp)+(liv?0:caos(g.t,u.id,e.id)*3-.9);if(!a||w>a[1])a=[e,w]}
@@ -20,7 +20,7 @@ function scegli(g,fatti=new Set(),liv=1){if(liv===2)return stratega(g,fatti);con
   return null}
 // lo Stratega confronta ogni reparto con ogni posto e ogni bersaglio, e sceglie la mossa migliore di tutte
 function stratega(g,fatti){const s=g.q,at=s==='R',P=fatti.piano||(fatti.piano=pensa(g,s)),{sp,p:PA}=P,V=vede(g,s),N=nemici(g,s,V),R=rifornite(g,s),D=rifornite(g,altro(s)),NX=new Set(N.map(e=>e.x));
-  if(puoVolare(g)&&N.length){const l=N.map(e=>[e,Math.min(dadiAerei(g,e)/3,e.f)*PRE[e.t]+(PUNTI.find(p=>p.i===e.x)?.v||0)*.6+(di(g,s).filter(u=>G.dist(u.x,e.x)<=3).length)*.25+(e.f<=3?.8:0)]).sort((a,b)=>b[1]-a[1])[0];return{k:'aerei',e:l[0].id}}
+  if(puoVolare(g)&&N.some(e=>arriva(e.x))){const l=N.filter(e=>arriva(e.x)).map(e=>[e,Math.min(dadiAerei(g,e)/3,e.f)*PRE[e.t]+(PUNTI.find(p=>p.i===e.x)?.v||0)*.6+(di(g,s).filter(u=>G.dist(u.x,e.x)<=3).length)*.25+(e.f<=3?.8:0)]).sort((a,b)=>b[1]-a[1])[0];return{k:'aerei',e:l[0].id}}
   const M=di(g,s).filter(u=>!fatti.has(u.id)&&!(u.mo&&u.at));let best=null;
   for(const u of M){const r=raggio(g,u,NX);let qui=null,b=null;for(const k in r){const x=+k;if(u.mo&&x!==u.x)continue;const p=posto(g,s,u,x,N,at,P.w)+riposo(P,u,x,N,R);if(x===u.x)qui=p;let a=null;if(!u.at)for(const e of N)if(puo(g,u,e,x)){let w=vale(g,u,e,x,R,D,sp);
         if(!D.has(e.x))w+=.5;if(P.k&&!TIPI[u.t].l&&x===u.x)w-=u.tr*P.k;if(P.c&&x!==u.x)w-=P.c;if(!a||w>a[1])a=[e,w]}
@@ -42,6 +42,8 @@ function pensa(g,s){const V=vede(g,s),base={...g,log:[],u:g.u.filter(u=>u.s===s|
 function posto(g,s,u,x,N,at,W){const d=TERRA[T[x]].d,vic=N.filter(e=>!TIPI[e.t].l&&G.dist(e.x,x)===1).length,L=TIPI[u.t].l;let v=d*.22+(x===u.x?u.tr*.35:0);
   if(L){const m=Math.min(9,...N.map(e=>G.dist(e.x,x)));v-=vic*2.5;v-=Math.abs(m-TIPI[u.t].g)*.25}else v-=vic*(u.f<5?1.2:.25);
   const p=PUNTI.find(p=>p.i===x);
+  // nelle battaglie decise da poche alture chi le tiene non le lascia vuote
+  if(!L&&CHIAVI.has(x)&&(g.own[x]===s||!at))v+=x===u.x||u.f>4?6:2;
   if(at){const M=meta(g,s);if(p&&g.own[x]!==s)v+=4+p.v*2;else if(p&&N.some(e=>G.dist(e.x,x)<=2))v+=1.2*p.v;const k=M.length?Math.min(...M.map(q=>G.dist(q.i,x)*1.05-q.v*.7-(q.i===PUNTI[0].i&&g.t>5?1.2:0)+affollato(g,s,u,q.i))):0;v-=k*(L?.75:1.05);if(u.f<=3)v-=vic*2}
   else{for(const [j,q0] of PUNTI.entries()){const q=W?{i:q0.i,v:W[j]??q0.v}:q0,m=g.own[q.i]===s,k=G.dist(q.i,x),mi=Math.min(8,...N.map(e=>G.dist(e.x,q.i)));if(k===0&&!L)v+=m?q.v*1.3+(mi<=3?2.6:1.2):q.v*3;else if(k<=3)v+=(m?(mi<=3?.45:.2):.7)*q.v*(3-k)/2}
     const m=Math.min(9,...N.map(e=>G.dist(e.x,x)));if(!L&&m>3)v-=(m-3)*.12}
