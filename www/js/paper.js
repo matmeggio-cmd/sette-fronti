@@ -3,7 +3,7 @@ import {R,IDS,NAT,ORDER,SIDE,na,nv,rg,Up,TH} from './data.js';import {freddo} fr
 export const own=(h,j)=>ORDER[+h.o[j]]||'NEU';
 const AGG={GER:'tedesca',ITA:'italiana',JAP:'giapponese',USSR:'sovietica',UK:'inglese',USA:'americana',CHN:'cinese'};const ag=n=>AGG[n]||NAT[n].ag,man=n=>/^de/.test(ag(n))?na(n,'a'):ag(n);
 export function changes(g){const a=g.hist?.at(-2),b=g.hist?.at(-1);if(!a||!b||b.r!==g.round-1)return[];const v=i=>(R[i].cap?100:0)+(R[i].vc?50:0)+R[i].sv;return IDS.map((i,j)=>({i,f:own(a,j),t:own(b,j)})).filter(x=>!R[x.i].sea&&x.f!==x.t&&x.t!=='NEU').sort((x,y)=>v(y.i)-v(x.i))}
-const head=x=>{const r=R[x.i],c=r.vc||r.n;return NAT[x.f]?.cap===x.i&&NAT[x.f].s!==NAT[x.t].s?`Cade ${c}`:r.w===x.t?`${c} di nuovo in mano ${man(x.t)}`:r.vc?`Bandiera ${ag(x.t)} su ${c}`:`${c} in mano ${man(x.t)}`};
+export const head=x=>{const r=R[x.i],c=r.vc||r.n;return NAT[x.f]?.cap===x.i&&NAT[x.f].s!==NAT[x.t].s?`Cade ${c}`:r.w===x.t?`${c} di nuovo in mano ${man(x.t)}`:r.vc?`Bandiera ${ag(x.t)} su ${c}`:`${c} in mano ${man(x.t)}`};
 const crowd=(g,i)=>{const s={AX:{},AL:{}};for(const n in g.reg[i].u)if(NAT[n]?.s&&s[NAT[n].s])for(const t in g.reg[i].u[n])if(t!=='bun')s[NAT[n].s][t]=(s[NAT[n].s][t]||0)+g.reg[i].u[n][t];return s};
 // se nel posto c'è una sola parte, di fronte si vedono i nemici più vicini
 const face=(g,i)=>{const s=crowd(g,i),c={AX:g.order.filter(n=>NAT[n].s==='AX'&&g.reg[i].u[n]),AL:g.order.filter(n=>NAT[n].s==='AL'&&g.reg[i].u[n])};for(const k of['AX','AL'])if(!c[k].length){const j=R[i].adj.filter(j=>!R[j].sea).map(j=>[j,Object.values(crowd(g,j)[k]).reduce((a,b)=>a+b,0)]).sort((a,b)=>b[1]-a[1])[0];if(j?.[1]){s[k]=crowd(g,j[0])[k];c[k]=g.order.filter(n=>NAT[n].s===k&&g.reg[j[0]].u[n])}}return{s,c}};

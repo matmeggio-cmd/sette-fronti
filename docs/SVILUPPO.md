@@ -278,6 +278,13 @@ Uranio anche in Asia Centrale e, nel Pacifico, sulla costa ovest; +4 stress al b
 ## Alto comando e scenario 1943
 Quartieri generali, truppe scelte (un solo tipo con limiti per nazione, senza nomi né simboli delle SS), cacciacarri, corvette di scorta, super corazzate, produzione avanzata, guerra totale, industria pesante, fabbriche sotterranee, branchi di lupi, difesa della patria, coscrizione sovietica, mobilitazione sovietica (1939), cantieri del Pacifico, vittoria economica (1942 e 1943).
 
+### Trasporti
+`trasporti.js`, categoria `T`: in mare le truppe viaggiano solo su navi `tra`. Una nave porta 2 fanterie, oppure 1 fanteria e 1 mezzo pesante; costa 1 risorsa di ogni tipo, non combatte e senza scorta affonda.
+Le navi di partenza sono in `INIZIO`, più quelle che servono a chi inizia già in mare; `salpa` le mette in campo e le aggiunge anche ai salvataggi vecchi (`g.nv`).
+Le navi vuote entro 2 mari raggiungono da sole chi si imbarca, senza un ordine. Una nave carica si muove insieme alle truppe. Dopo lo sbarco la nave resta in mare.
+L'IA riduce i carichi ai posti disponibili, richiama le navi lontane e in produzione ne compra al massimo 2 a round, quante ne mancano nel piano rifatto in quel momento.
+Equilibrio rimisurato dopo questa regola, IA contro IA, 120-240 partite per caso con regole e carte attive: 1943 dadi colorati 51% all'Asse, Pacifico 53-55%, 1946 48% (dadi colorati), 1914 a sei facce 45%, Corea 52-55%. Il 1942 a sei facce con le carte resta sfavorevole all'Asse (31%, era 33%). `RITOCCHI` corregge le navi di partenza secondo i dadi; i punti di partenza della serata breve sono stati ritarati.
+
 ### Puntata iniziale ed equilibrio
 Rinforzi di partenza scelti per scenario, dadi e regole attive, mostrati nel menu. Definiti in `bid` dentro `modes.js`. Nel 1939 la produzione avanzata dell'Asse è ridotta.
 Vittorie dell'Asse sulle partite con un vincitore (nel 1946: del blocco orientale), IA contro IA, 50–200 partite per caso (margine circa 7–14 punti; ultima riga 240–480, margine 5–7). C = dadi colorati, 6 = classico a sei facce.
@@ -387,6 +394,10 @@ Primo scenario che racconta una battaglia invece di una guerra: 35 zone di terra
 - Rinforzi iniziali: `SIC` in `guerre.js` dà un livello per dadi, vittoria e regole accese. Sopra zero arrivano rinforzi all'Asse, sotto zero agli Alleati (`PASSI`).
 - Equilibrio IA contro IA, vittorie dell'Asse su 100 partite per caso, con 0, 2, 3, 4 e tutte le regole: dadi con i numeri 54, 52, 52, 56, 52% (città) e 52, 60, 58, 50, 40% (obiettivi); dadi colorati 53, 47, 61, 57, 49% e 51, 53, 60, 47, 56%.
 
+## Scelte di «Nuova partita»
+
+`scelte.js`, chiave `settefronti.scelte`: si salva a ogni tocco, non solo quando la guerra comincia. Mappa, difficoltà, dadi, regole aggiuntive, passaggio del dispositivo e tempo per decidere valgono per tutte le mappe; nazioni e obiettivo si ricordano mappa per mappa. `ul` è l'ultima mappa aperta, anche tattica, e riempie «L'ultima scelta». Una partita ripresa usa le scelte con cui era nata. Una battaglia tattica parte dalla difficoltà del menu finché non se ne sceglie una lì. I valori sconosciuti si scartano (`pulite`), perché possono arrivare da un file importato.
+
 ## Battaglie tattiche a esagoni: Berlino 1945 e Ardenne 1944
 
 Si scelgono come le altre, da «Gioca», nella Seconda guerra mondiale (`TATTICHE` e `EPOCHE.ww.t` in `modes.js`). La pagina è una sola: `tattica.html` è Berlino, `tattica.html#ardenne` sono le Ardenne, con `:riprendi` si torna alla battaglia in corso. Carriera, onorificenze, «Carica partita», copia di sicurezza, lingua, suoni e aspetto sono quelli del gioco. Salvataggi: `settefronti.berlino.1` e `settefronti.ardenne.1`.
@@ -400,3 +411,30 @@ Si scelgono come le altre, da «Gioca», nella Seconda guerra mondiale (`TATTICH
 - Vittorie di chi attacca, IA contro IA. Berlino: Veterano contro Veterano 53%. Ardenne: Veterano contro Veterano 48%, Recluta contro Veterano 3%, Stratega contro Veterano 75%, Veterano contro Stratega 17% (gli ultimi due su 12 partite). Non dicono quanto sia difficile per una persona.
 - Testi in `testi.js`, italiano ¦ inglese ¦ spagnolo. Nel codice si scrive L`Vale ${n} punti` e la riga è `Vale {0} punti`; `npm test` controlla che nessuna manchi.
 - `node test/tattica.mjs [cartella] [R|D] [it|en|es] [livello]` parte dal menu, compra riserve e gioca una partita intera; con `BAT=ardenne` gioca le Ardenne.
+
+## Striscia in fondo su iPhone
+Dalla schermata Home iOS può accorciare la pagina dell'altezza della barra dell'ora. `www/js/fondo.js` misura la differenza (`--g`): sfondi e mappa la coprono, i pulsanti restano sopra. Ogni nuovo elemento `position:fixed` che tocca il fondo deve usare `bottom:calc(0px - var(--g,0px))`. Prova: `node test/fondo.mjs`.
+
+## Bordi delle mappe
+Fuori dalla mappa `www/js/cornice.js` disegna il paesaggio riflesso, sfocato e sfumato nel colore di sfondo. Si rifà solo quando cambia il disegno della mappa. Le mappe del mondo che si ripetono e il globo non ne hanno bisogno.
+
+## Stile da comando e campo di battaglia
+Pannelli scuri con filetti d'ottone: ultima sezione di `www/style.css`, e il tema scuro di `www/tattica.html` per le battaglie a esagoni. Un pannello con sfondo sfumato ha anche un `background-color` pieno: `fondo.js` lo legge per colorare la striscia dell'iPhone.
+La battaglia usa tutto lo schermo: `campo()` in `battleview.js` mette scena, ritratti, barre delle forze e dadi; `s.hud` in `scene.js` adatta le proporzioni. La TV (`#tvb`) tiene la disposizione a riquadri. Con «riduci movimento» il tremolio dei colpi non c'è.
+
+## Rilievo, miniature, notizie e momenti importanti
+- `www/js/rilievo.js` calcola una volta per mappa le ombre dei monti (`rilievo`) e le macchie del mare (`mare`), partendo dai segni del terreno già presenti: nessun dato in più da scrivere per una mappa nuova.
+- `mini()` in `mapview.js` disegna fanteria, artiglieria e carri con le figure di `units.js`, tenute in memoria. Navi e aerei usano il simbolo; con lo stile NATO lo usano tutti.
+- `toast(t)` mostra subito una risposta a chi tocca, `toast(t,1)` e `tell(t)` mettono la notizia in fila: un avviso alla volta.
+- `momento(i,n)` annuncia la caduta di una capitale o di una città chiave. Non compare nel tutorial, a velocità massima o con le animazioni spente, e non blocca i tocchi.
+
+## Pannelli
+- `show(html,basso)` in `ui.js`: con `basso` il pannello parte ridotto a testata, linguette e pulsanti. Le linguette nascono dai titoli `h3`; `data-b` è il nome corto, `data-n` il numero nel bollino rosso.
+- Sugli schermi larghi (`LAT`, stessa condizione in `style.css`) il pannello sta a sinistra, non si riduce mai e `map.ox` sposta l'inquadratura.
+- Il campo di battaglia si accorcia secondo il numero di righe (`--rg`), così gli elenchi restano interi.
+
+## Tastiera, scosse, avvio
+- Frecce, `+`, `−` ed `Esc` valgono solo quando la mappa è scoperta; `map.tasti(dx,dy)` la fa scorrere finché si tiene premuto. Nelle battaglie a esagoni ci pensa `tattica/gioco.js`.
+- `peso(n)` in `battleview.js` decide la forza della scossa (1-2, 3-5, da 6 perdite in su) e la grandezza del numero sul campo. L'interruttore è `cfg.scos`, salvato con l'aspetto; vale anche per gli esagoni (`Vista.salda`).
+- `map.attesa` evita di disegnare la mappa prima che ci sia una partita da mostrare: all'avvio è un disegno intero in meno.
+- Prova: `node test/tasti.mjs`.

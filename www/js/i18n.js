@@ -21,7 +21,7 @@ function build(D){X=D;mem=new Map();ent={};un={};low={};P=[];
   for(const k in D.s){if(/[{[]/.test(k)){const id=[];const re=esc(k).replace(/\\\[(.+?)\\\]/g,(_,x)=>'(?:'+x.replace(/\\\|/g,'|')+')').replace(/\\\{(\d)(#|@|\\\*)?\\\}/g,(_,j,f)=>{id.push([+j,f?.at(-1)]);return f==='#'?'([+−-]?\\d+(?:[.,]\\d+)?)':f==='@'?'((?:(?:da|ne|a|su|de)(?:l|i|gli|lla|lle|llo) |(?:da|ne|a|su|de)ll’|(?:da|in|a|di|su) ).+?)':'(.+?)'});const Rx=x=>new RegExp('^'+x+'$','siu');P.push({re:Rx(re),alt:id.some(x=>x[1]==='@')&&re.includes('(.+?)')?re:0,id,to:D.s[k],w:k.replace(/\{.*?\}|\|.*?\]/g,'').length})}else low[k.toLowerCase()]=D.s[k]}
   const PQ='((?:(?:da|ne|a|su|de)(?:l|i|gli|lla|lle|llo) |(?:da|ne|a|su|de)ll’|(?:da|in|a|di|su) ).+?)',FAM=['da','ne','de','a','su'].map(x=>`((?:${x}(?:l|i|gli|lla|lle|llo) |${x}ll’|${x==='ne'?'in':x==='de'?'di':x} ).+?)`);
   // i nomi possono contenere preposizioni («caccia a reazione», «Altopiano dei Bolovens»): se la prima divisione non torna si provano le altre
-  Alt=q=>q.alt?q.res||(q.res=[q.alt.replaceAll('(.+?)','(.+)'),...FAM.flatMap(f=>[q.alt.replaceAll(PQ,f),q.alt.replaceAll(PQ,f).replaceAll('(.+?)','(.+)')])].map(x=>new RegExp('^'+x+'$','su'))):[];
+  Alt=q=>q.alt?q.res||(q.res=[q.alt.replaceAll('(.+?)','(.+)'),...FAM.flatMap(f=>[q.alt.replaceAll(PQ,f),q.alt.replaceAll(PQ,f).replaceAll('(.+?)','(.+)')]),...(q.alt.split(PQ).length>2?FAM.map(f=>q.alt.replace(PQ,()=>f).replaceAll(PQ,()=>FAM[0])):[])].map(x=>new RegExp('^'+x+'$','su'))):[];
   P.sort((a,b)=>b.w-a.w)}
 const give=(e,p)=>X.form(e,p);
 const letters=/\p{L}/u;let depth=0;
@@ -36,6 +36,8 @@ function find(s,f){
   const p1=s.match(/^([^.:]{3,40}\.) (?=[\p{Lu}«\d])(.+)$/su);if(p1){const a=tr(p1[1],''),b=tr(p1[2],'');if(!a[1]&&!b[1])return[a[0]+' '+b[0],0]}
   const m=s.match(/^([^:]{3,32}): (.+)$/su);if(m&&(ent[m[1]]||X.s[m[1]])){const a=tr(m[1],''),b=tr(m[2],'');if(!b[1])return[a[0]+': '+b[0],0];best=best||[a[0]+': '+b[0],b[1]]}
   const c=s.match(/^([^\p{L}\d+−]*)(.*?)([^\p{L}\d]*)$/su);if(c&&(c[1]||c[3])&&c[2])for(const [a,x,b] of[['',s.slice(0,-1),s.at(-1)],[c[1],c[2]+c[3],''],['',c[1]+c[2],c[3]],[c[1],c[2],c[3]]]){if(x===s||a+x+b!==s||b&&/[\p{L}\d]/u.test(b))continue;const t=tr(x,f);if(!t[1])return[a+t[0]+b,0];if(!best||t[1]<best[1])best=[a+t[0]+b,t[1]]}
+  // un nome può contenere « e » («Rada di Utah e Omaha»): si prova una divisione alla volta
+  if(s.split(' e ').length>2)for(let i=s.indexOf(' e ');i>0;i=s.indexOf(' e ',i+1)){const a=tr(s.slice(0,i),''),b=a[1]?a:tr(s.slice(i+3),'');if(!a[1]&&!b[1])return[a[0]+X.and+b[0],0]}
   for(const d of[/(?<=[.!?…]) (?=[\p{Lu}«\d])/u,/( · )/,/(; )/,/(, )/,/( e )/]){const a=s.split(d);if(a.length<2)continue;const o=a.map(x=>/^( · |; |, )$/.test(x)?[x,0]:x===' e '?[X.and,0]:tr(x,'')),n=o.reduce((q,x)=>q+x[1],0),j=o.map(x=>x[0]).join(d.source[0]==='('&&d.source[1]!=='?'?'':' ');if(!n)return[j,0];if(!best||n<best[1])best=[j,n]}
   if(!best)globalThis.SFmiss?.(s);return best||[s,1]}
 export function T(s){if(lang==='it'||typeof s!=='string'||!letters.test(s))return s;const m=s.match(/^(\s*)(.*?)(\s*)$/su),nb=/(\d)\u00a0/.test(m[2]),r=[...tr(m[2].replace(/\u00a0/g,' '),'')];if(nb)r[0]=r[0].replace(/(\d) (?=\p{L})/gu,'$1\u00a0');if(r[1])globalThis.SFmiss?.(m[2],1);return m[1]+r[0]+m[3]}

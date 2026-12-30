@@ -1,6 +1,6 @@
 // Agio: colori distinguibili senza distinguere le tinte, testo più grande, vibrazione. Scelte di ogni dispositivo, non della partita.
 import {NAT,R,IDS} from './data.js';import {TEATRI} from './teatri.js';import {SCEN,alCambio,attuale} from './modes.js';import {native} from './net.js';
-export const agio={cb:false,tx:1,vib:true},TX=[1,1.18,1.36];
+export const agio={cb:false,tx:1,vib:true,scos:true},TX=[1,1.18,1.36];
 // ---------- colori: uno schieramento caldo e uno freddo; dentro lo schieramento cambia la luminosità ----------
 const ORI={};for(const n in NAT)ORI[n]=NAT[n].c;
 export const CALDI=['#c9541c','#ecb92f','#7a3212'],FREDDI=['#2d74b5','#86c1e6','#27406f','#bfdde2'];
