@@ -4,7 +4,7 @@ const K=2,memo=new Map();
 const reticolo=(w,h,cella,seme)=>{const n=Math.max(2,Math.round(w/cella)),m=Math.ceil(h/cella)+9,V=new Float32Array(n*m);let s=seme;for(let k=0;k<V.length;k++){s=(s*16807)%2147483647;V[k]=s/2147483647}const c=w/n;return(x,y)=>{const a=x/c,b=y/c,i=a|0,j=b|0;let u=a-i,v=b-j;u=u*u*(3-2*u);v=v*v*(3-2*v);const p=i%n,q=(i+1)%n,r=j*n,t=r+n;return(V[r+p]*(1-u)+V[r+q]*u)*(1-v)+(V[t+p]*(1-u)+V[t+q]*u)*v}};
 // sfocatura a media mobile, separabile
 const sfuma=(A,w,h,r)=>{const B=new Float32Array(A.length),d=2*r+1;for(let y=0;y<h;y++){let s=0;const o=y*w;for(let x=-r;x<=r;x++)s+=A[o+Math.max(0,Math.min(w-1,x))];for(let x=0;x<w;x++){B[o+x]=s/d;s+=A[o+Math.min(w-1,x+r+1)]-A[o+Math.max(0,x-r)]}}for(let x=0;x<w;x++){let s=0;for(let y=-r;y<=r;y++)s+=B[Math.max(0,Math.min(h-1,y))*w+x];for(let y=0;y<h;y++){A[y*w+x]=s/d;s+=B[Math.min(h-1,y+r+1)*w+x]-B[Math.max(0,y-r)*w+x]}}return A};
-export function rilievo(M,segni){const g=memo.get(M.th);if(g)return g;const w=Math.ceil(M.w/K),h=Math.ceil(M.h/K),e=document.createElement('canvas');e.width=w;e.height=h;const c=e.getContext('2d',{willReadFrequently:true});c.fillStyle='#000';c.fillRect(0,0,w,h);c.lineCap='round';
+export function rilievo(M,segni,terra){const g=memo.get(M.th);if(g)return g;const w=Math.ceil(M.w/K),h=Math.ceil(M.h/K),e=document.createElement('canvas');e.width=w;e.height=h;const c=e.getContext('2d',{willReadFrequently:true});c.fillStyle='#000';c.fillRect(0,0,w,h);c.lineCap='round';
   // le cime vicine formano una catena
   const m=segni.filter(q=>q[0]==='m');c.strokeStyle='#fff';c.fillStyle='#fff';for(let i=0;i<m.length;i++){const [,x,y,s]=m[i];c.beginPath();c.arc(x/K,y/K,7*s/K*1.5,0,7);c.fill();m.map((q,j)=>[Math.hypot(q[1]-x,q[2]-y),j]).filter(q=>q[1]!==i&&q[0]<62).sort((a,b)=>a[0]-b[0]).slice(0,2).forEach(([,j])=>{c.lineWidth=(s+m[j][3])*4.2/K*1.5;c.beginPath();c.moveTo(x/K,y/K);c.lineTo(m[j][1]/K,m[j][2]/K);c.stroke()})}
   const D=c.getImageData(0,0,w,h),A=new Float32Array(w*h);for(let k=0;k<A.length;k++)A[k]=D.data[k*4]/255;sfuma(sfuma(A,w,h,5),w,h,4);
@@ -13,7 +13,7 @@ export function rilievo(M,segni){const g=memo.get(M.th);if(g)return g;const w=Ma
   const L=D.data;for(let y=0,k=0;y<h;y++)for(let x=0;x<w;x++,k++){const dx=H[y*w+(x+1)%w]-H[y*w+(x+w-1)%w],dy=(y<h-1?H[k+w]:H[k])-(y?H[k-w]:H[k]),l=(dx*.72+dy*.7),o=k*4,neve=A[k]>.5&&H[k]>15.5?Math.min(.55,(H[k]-15.5)*.12):0;
     // in salita verso la luce schiarisce, dall’altra parte ombra fredda
     if(l>0){L[o]=L[o+1]=255;L[o+2]=232;L[o+3]=255*Math.min(.5,l*.17+neve)}else{L[o]=10;L[o+1]=22;L[o+2]=38;L[o+3]=255*Math.min(.56,-l*.21)}}
-  c.putImageData(D,0,0);if(memo.size>1)memo.clear();memo.set(M.th,e);return e}
+  c.putImageData(D,0,0);if(terra){/* solo sulla terra, ritagliato una volta per tutte */c.globalCompositeOperation='destination-in';c.scale(1/K,1/K);c.fill(terra,'evenodd');/* orlo della costa: chiaro verso la luce, scuro dall’altra parte */c.globalCompositeOperation='source-over';c.clip(terra,'evenodd');c.lineJoin='round';c.lineWidth=2.4;c.strokeStyle='#fff7dc66';c.translate(1,1.2);c.stroke(terra);c.strokeStyle='#0a161a59';c.translate(-2,-2.4);c.stroke(terra)}if(memo.size>1)memo.clear();memo.set(M.th,e);return e}
 const rnd=s=>()=>{s=(s*16807)%2147483647;return s/2147483647};
 // boschi a chiome tonde e dune: segni nitidi a ogni ingrandimento
 export function segno(c,[t,x,y,s]){const r=rnd((x*31+y*17|0)+11);

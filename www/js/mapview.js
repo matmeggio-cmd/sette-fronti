@@ -38,14 +38,14 @@ export class MapView{
   setGame(g){this.g=g;this.hl={};this.sel=null;this.arrows=[];this.fx=[];this.own=null;this.rev=[];this.draw()}
   color(i){if(this.g&&!inPlay(this.g,i))return '#4d6063';const o=this.g?this.g.reg[i].own:R[i].o;return NAT[o].c}
   paint(c,z){ // terre e mari in coordinate mappa
-    c.lineJoin='round';c.strokeStyle='#ffffff14';c.lineWidth=1;if(FRAME){c.fillStyle=TH().col[1];c.fillRect(0,0,W,H);c.fillStyle=TH().col[0];c.fill(FRAME)}if(GRAT)c.stroke(GRAT);else{c.beginPath();for(const y of lines[0]){c.moveTo(0,y);c.lineTo(W,y)}for(const x of lines[1]){c.moveTo(x,0);c.lineTo(x,H)}c.stroke()}c.imageSmoothingQuality='high';if(!FRAME)c.drawImage(mare(MAP),0,0,W,H);
+    c.lineJoin='round';c.strokeStyle='#ffffff14';c.lineWidth=1;if(FRAME){c.fillStyle=TH().col[1];c.fillRect(0,0,W,H);c.fillStyle=TH().col[0];c.fill(FRAME)}if(GRAT)c.stroke(GRAT);else{c.beginPath();for(const y of lines[0]){c.moveTo(0,y);c.lineTo(W,y)}for(const x of lines[1]){c.moveTo(x,0);c.lineTo(x,H)}c.stroke()}if(!FRAME)c.drawImage(mare(MAP),0,0,W,H);
     for(const [w,a] of[[34,'#5fa3a81c'],[22,'#6db3b524'],[12,'#86c6c433'],[5,'#bfe4dc55']]){c.strokeStyle=a;c.lineWidth=w;c.stroke(LAND)}
     c.setLineDash([7,5]);c.strokeStyle='#a9d3d6';c.globalAlpha=.5;c.lineWidth=1.1;for(const i of IDS)if(R[i].sea)c.stroke(P[i]);c.globalAlpha=1;c.setLineDash([]);
     if(this.g)for(const i of IDS)if(R[i].sea&&!inPlay(this.g,i)){c.fillStyle='#0e2a33b0';c.fill(P[i],'evenodd')}
     c.fillStyle='#0c232a90';c.save();c.translate(3.5,6);c.fill(LAND,'evenodd');c.restore();/* spessore della terra, come un tabellone */c.fillStyle='#24332f';c.save();c.translate(.9,2.6);c.fill(LAND,'evenodd');c.restore();
     c.fillStyle=TH().terra||'#55676a';c.fill(dead,'evenodd');for(const i of IDS)if(!R[i].sea){c.fillStyle=this.color(i);c.fill(P[i],'evenodd')}
     if(agio.cb){c.fillStyle=trama(c);for(const i of IDS)if(!R[i].sea){const o=this.g?this.g.reg[i].own:R[i].o;if(o!=='NEU'&&NAT[o].s==='AX'&&(!this.g||inPlay(this.g,i)))c.fill(P[i],'evenodd')}}
-    {const L=MAP.relief||relief;c.save();c.clip(LAND,'evenodd');c.imageSmoothingQuality='high';c.drawImage(rilievo(MAP,L),0,0,W,H);for(const q of L)segno(c,q)||glyph(c,q);/* orlo della costa: chiaro verso la luce, scuro dall’altra parte */c.lineWidth=2.2;c.strokeStyle='#fff7dc55';c.save();c.translate(1,1.2);c.stroke(LAND);c.restore();c.strokeStyle='#0a161a4d';c.save();c.translate(-1,-1.2);c.stroke(LAND);c.restore();c.restore()}
+    {const L=MAP.relief||relief;c.drawImage(rilievo(MAP,L,LAND),0,0,W,H);for(const q of L)segno(c,q)||glyph(c,q);}
     for(const i of IDS){if(R[i].sea)continue;c.save();c.clip(P[i],'evenodd');c.strokeStyle='#ffffff38';c.lineWidth=7;c.stroke(P[i]);c.restore();c.strokeStyle='#16282a';c.lineWidth=z>2?.8:1.3;c.stroke(P[i])}
     c.save();c.clip(LAND,'evenodd');c.fillStyle=c.createPattern(GR,'repeat');c.fillRect(0,0,W,H);c.restore();
     if(LINE){c.lineCap='round';for(const [s,w] of[['#13211f90',5],['#f6e7b8',2.4]]){c.strokeStyle=s;c.lineWidth=w;c.setLineDash([9,8]);c.stroke(LINE)}c.setLineDash([])}if(FRAME){c.strokeStyle='#8fb3c4';c.lineWidth=3;c.stroke(FRAME)}}
