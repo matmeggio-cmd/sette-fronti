@@ -484,7 +484,7 @@ Avvistati {0} nemici ¦ {0} enemies sighted ¦ {0} enemigos avistados
 Mare vuoto, per ora ¦ Empty sea, for now ¦ Mar vacío, por ahora
 Ricognitori nemici ti hanno avvistato ¦ Enemy scout planes have sighted you ¦ Los aviones enemigos te han avistado
 Aerei nemici ¦ Enemy aircraft ¦ Aviones enemigos
-<b>Ricognitori.</b> Tocca una zona di mare chiara: scoprono tutto entro 2 caselle, tranne chi sta fra le nubi. ¦ <b>Scout planes.</b> Tap a bright area of sea: they reveal everything within 2 hexes, except ships in the clouds. ¦ <b>Reconocimiento.</b> Toca una zona clara del mar: los aviones descubren todo a 2 casillas, salvo lo que está entre las nubes.
+<b>Ricognitori.</b> Tocca una zona di mare chiara: scoprono tutto entro 2 caselle, tranne chi sta fra le nubi. ¦ <b>Scout planes.</b> Tap a bright area of sea: they reveal everything within 2 hexes, except ships in the clouds. ¦ <b>Vuelos de reconocimiento.</b> Toca una zona clara del mar: los aviones descubren todo a 2 casillas, salvo lo que está entre las nubes.
 Midway 1942 ¦ Midway 1942 ¦ Midway 1942
 Mappa di Midway a esagoni ¦ Hex map of Midway ¦ Mapa hexagonal de Midway
 Due flotte si cercano nell’oceano. Chi trova l’altra per primo colpisce per primo. Scegli da che parte stare. ¦ Two fleets search for each other across the ocean. Whoever finds the other first strikes first. Choose your side. ¦ Dos flotas se buscan en el océano. Quien encuentra primero a la otra golpea primero. Elige tu bando.
@@ -493,14 +493,14 @@ Difende: tre portaerei, la base e più ricognitori ¦ Defends: three carriers, t
 giapponesi ¦ Japanese ¦ japoneses
 Portaerei americane affondate: {0} su 3 ¦ American carriers sunk: {0} of 3 ¦ Portaaviones estadounidenses hundidos: {0} de 3
 Midway <b>giapponese</b> ¦ Midway is <b>Japanese</b> ¦ Midway <b>japonesa</b>
-Portaerei USA affondate <b>{0}</b> su 3 ¦ US carriers sunk <b>{0}</b> of 3 ¦ Portaaviones de EE. UU. hundidos <b>{0}</b> de 3
+Portaerei USA affondate <b>{0}</b> su 3 ¦ US carriers sunk <b>{0}</b> of 3 ¦ Portaav. hundidos <b>{0}</b> de 3
 Il numero è la forza, da 1 a 10. Le voci sotto spiegano i dadi in più o in meno, prima di decidere. ¦ The number is strength, from 1 to 10. The entries below explain the extra or missing dice before you decide. ¦ El número es la fuerza, de 1 a 10. Las líneas de abajo explican los dados de más o de menos, antes de decidir.
-Prima di tutto cerca il nemico: tocca Ricognitori, poi una zona di mare chiara. ¦ First of all, look for the enemy: tap Scouts, then a bright area of sea. ¦ Antes de nada, busca al enemigo: toca Reconocimiento y luego una zona clara del mar.
+Prima di tutto cerca il nemico: tocca Ricognitori, poi una zona di mare chiara. ¦ First of all, look for the enemy: tap Scouts, then a bright area of sea. ¦ Antes de nada, busca al enemigo: toca Vuelos y luego una zona clara del mar.
 Le portaerei colpiscono fino a 5 caselle, ma dopo l’attacco restano con il ponte pieno, più fragili. Tieni navi di scorta accanto. Quando hai finito, tocca Fine turno. ¦ Carriers strike up to 5 hexes away, but after attacking their deck is full and they are more fragile. Keep escort ships next to them. When you are done, tap End turn. ¦ Los portaaviones golpean hasta 5 casillas, pero tras el ataque quedan con la cubierta llena y son más frágiles. Mantén barcos de escolta al lado. Cuando acabes, toca Fin del turno.
 Hai rifornimenti da spendere: tocca Riserve. Una squadriglia ridà forza a una portaerei, le navi nuove arrivano dal bordo. ¦ You have supplies to spend: tap Reserves. A squadron restores a carrier’s strength; new ships arrive from the edge. ¦ Tienes suministros para gastar: toca Reservas. Una escuadrilla devuelve fuerza a un portaaviones; los barcos nuevos llegan por el borde.
 La barra in alto conta le portaerei americane affondate: con 3, o con Midway, vince il Giappone. Tutte le regole sono nel menu ≡. ¦ The bar at the top counts American carriers sunk: with 3, or with Midway, Japan wins. All the rules are in the ≡ menu. ¦ La barra de arriba cuenta los portaaviones estadounidenses hundidos: con 3, o con Midway, gana Japón. Todas las reglas están en el menú ≡.
-Ricognitori: {0} ¦ Scouts: {0} ¦ Reconocimiento: {0}
-Ricognitori: usati ¦ Scouts: used ¦ Reconocimiento: usado
+Ricognitori: {0} ¦ Scouts: {0} ¦ Vuelos: {0}
+Ricognitori: usati ¦ Scouts: used ¦ Vuelos: usados
 Nubi sparse ¦ Scattered clouds ¦ Nubes dispersas
 {0}: i ricognitori sono pronti ¦ {0}: the scout planes are ready ¦ {0}: los aviones de reconocimiento están listos
 I giapponesi sono sbarcati a Midway e l’hanno conquistata: {0}. ¦ The Japanese landed on Midway and captured it: {0}. ¦ Los japoneses desembarcaron en Midway y la conquistaron: {0}.

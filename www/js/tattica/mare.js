@@ -11,7 +11,7 @@ function nuova(seme=1){const g=M.nuova(seme);g.own=T.map(()=>'M');for(const p of
 // ---------- vista: poche caselle attorno alle navi, più il mare guardato dai ricognitori. Dentro le nubi si vede solo da accanto ----------
 function vede(g,s){const o=new Set(),nu=i=>T[i]==='nubi';for(const u of di(g,s))for(const i of G.entro(u.x,TIPI[u.t].v))if(!nu(i)||G.dist(i,u.x)<=1)o.add(i);for(const c of g.oc[s])for(const i of G.entro(c,OCCHIO))if(!nu(i))o.add(i);return o}
 const nemici=(g,s,V=vede(g,s))=>di(g,altro(s)).filter(u=>V.has(u.x));
-const puoVolare=g=>g.ae>0&&!g.fine,arriva=(g,i,s=g.q)=>di(g,s).some(u=>lancia(u)&&G.dist(u.x,i)<=LONTANO);
+const puoVolare=g=>g.ae>0&&!g.fine&&di(g,g.q).some(lancia),arriva=(g,i,s=g.q)=>di(g,s).some(u=>lancia(u)&&G.dist(u.x,i)<=LONTANO);
 function esplora(g,i){if(!puoVolare(g)||!arriva(g,i))return null;const s=g.q,P=new Set(nemici(g,s).map(e=>e.id));let da=-1,k=99;for(const u of di(g,s))if(lancia(u)&&G.dist(u.x,i)<k){k=G.dist(u.x,i);da=u.x}g.ae--;g.oc[s].push(i);const V=vede(g,s);g.av[s]=g.av[s].filter(a=>!V.has(a[0]));return{i,da,n:nemici(g,s,V).filter(e=>!P.has(e.id)).map(e=>e.id)}}
 // ---------- movimento: due passi per casella; accanto a un nemico visto ci si ferma. A Midway sbarcano solo le truppe ----------
 const raggio=(g,u,N=new Set(nemici(g,u.s).map(e=>e.x)),amici)=>{const o={[u.x]:{r:TIPI[u.t].m,da:-1}};if(u.mo||u.f<=0)return o;const Q=[u.x];while(Q.length){const a=Q.shift(),r=o[a].r;if(r<2||a!==u.x&&G.V[a].some(j=>j>=0&&N.has(j)))continue;for(const b of G.V[a])if(b>=0&&!o[b]&&!N.has(b)&&(b!==ISOLA||u.t==='tra')){o[b]={r:r-2,da:a};Q.push(b)}}if(!amici)for(const i in o)if(+i!==u.x&&su(g,+i)?.s===u.s)delete o[i];return o};
