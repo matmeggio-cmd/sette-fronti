@@ -46,4 +46,4 @@ gallipoli:{
   spiaggia:i=>{const s=B.SPIAGGE.find(s=>s.h.includes(i));return!s?'':s.da?L`Spiaggia: gli Alleati possono sbarcare qui dal ${N(GIORNI[s.da-1])}.`:L`Spiaggia: gli Alleati possono far sbarcare qui le riserve.`},
   fuoco:{nome:()=>L`Navi`,usato:()=>L`Navi: usate`,vai:()=>L`Fuoco dal mare`,lontani:()=>L`Nessun nemico in vista vicino alla costa`,arrivo:()=>L`Le navi aprono il fuoco…`,su:(n,k)=>L`Navi su ${n}: −${k}`,scegli:()=>L`<b>Bombardamento navale.</b> Tocca un nemico in rosso, entro 2 caselle dalla costa ovest.`},
   ordini:()=>'',fermo:()=>''}
-}[id];
+}[id==='midway'?'gallipoli':id]; // i testi di Midway arrivano dopo l'approvazione della mappa
