@@ -833,6 +833,8 @@ s:{
  "Il Kentucky è stato invaso: {0} si schiera con {1}, e accorrono 3 fanterie.": "Kentucky has been invaded: {0} sides with {1}, and 3 infantry rush in.",
  "Il Mississippi è dell’Unione: la Confederazione è divisa in due.": "The Mississippi belongs to the Union: the Confederacy is split in two.",
  "Il Mississippi non è più chiuso: la Confederazione è di nuovo unita.": "The Mississippi is no longer closed: the Confederacy is whole again.",
+ "Forti di New Orleans": "New Orleans forts",
+ "Batterie di Memphis": "Memphis batteries",
  "Accampamenti tranquilli": "Quiet camps",
  "Uragano sulla costa": "Hurricane on the coast",
  "Binari divelti nella notte": "Tracks torn up at night",

@@ -833,6 +833,8 @@ s:{
  "Il Kentucky è stato invaso: {0} si schiera con {1}, e accorrono 3 fanterie.": "Kentucky ha sido invadido: {0} se une a {1}, y acuden 3 infanterías.",
  "Il Mississippi è dell’Unione: la Confederazione è divisa in due.": "El Misisipi es de la Unión: la Confederación queda dividida en dos.",
  "Il Mississippi non è più chiuso: la Confederazione è di nuovo unita.": "El Misisipi ya no está cerrado: la Confederación vuelve a estar unida.",
+ "Forti di New Orleans": "Fuertes de Nueva Orleans",
+ "Batterie di Memphis": "Baterías de Memphis",
  "Accampamenti tranquilli": "Campamentos tranquilos",
  "Uragano sulla costa": "Huracán en la costa",
  "Binari divelti nella notte": "Vías arrancadas de noche",
