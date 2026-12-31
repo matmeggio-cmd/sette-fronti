@@ -94,6 +94,10 @@ export function cade(L){const k=guest?.4:1;L.slice(0,5).forEach(x=>{if(x.b==='a'
 const volo=s=>/eli|cobra/.test(s)?'elicottero':/jet|b52/.test(s)?'reattore':/bip|zep/.test(s)?'biplano':'aereo';
 // l'inizio di uno scontro: chi arriva si annuncia
 export function arrivo({mare,aria,s='',terra}){const k=guest?.4:1;if(mare)suona(mare==='ss'?'sonar':'nave',{p:-.3,v:.55*k,max:1,e:.2});else if(terra)suona({arm:'carri',mec:'camion',inf:'marcia'}[terra],{p:-.2,v:.5*k,max:1});if(aria)suona(volo(s),{p:.3,v:.6*k,q:.5,max:1,r:/bmb|b29|zep/.test(s)?.8:1})}
+// lo scontro visto sulla mappa: ogni arma con la sua voce, poi il colpo quando cade. f: come lo disegna effetti.js, p: da che parte
+export function zuffa(f,p=0){if(!ctx())return;const k=(guest?.4:1)*.75,d=(f.d||1500)/1e3,M=MOD(),v=[['f',M?'mitra_m':'mitra',.55],['c','cannone',.75],['a','obice',.7],['n','navale',.75],['s','siluro',.8],['v',M?'reattore':th==='gg'?'biplano':'aereo',.55],['b',th==='gf'||th==='vn'?'reattore':'aereo',.6]];
+  for(const [L,q,o] of[[f.A||'',0,0],[f.D||'',.1,.35]])v.filter(x=>L.includes(x[0])).slice(-2).forEach(([t,n,g],j)=>suona(n,{p:LIM(p+(o?.35:-.35),-1,1),v:g*k*(o?.7:1),q:(q+j*.05)*d,max:3,e:.3,r:t==='b'?.8:1}));
+  const t=.3*d;if((f.A||'').includes('b'))suona('fischio',{p,v:.5*k,q:Math.max(0,t-.5),max:1});suona(/[cabns]/.test(f.A||'')?'boom':'scoppio',{p,v:.85*k,q:t,max:2,e:.35});if(f.mare)suona('acqua',{p,v:.6*k,q:t+.12,max:2});if(f.pd||f.pa)suona('scoppio',{p,v:.45*k,q:t+.4,r:.9,max:3,e:.3});abbassa(.5,d,.05,.6)}
 // ---------- effetti con un nome ----------
 const N=(k,o)=>()=>suona(k,o);
 const SFX={tap:N('tap',{v:.75,max:2}),tic:N('tic',{v:.9}),order:N('order',{v:.9,max:2}),foglio:N('foglio',{v:.9,max:2}),strappo:N('strappo'),card:N('card',{max:1}),knock:o=>suona('knock',{v:(o.v??.55)*(.5+Rn()*.5),r:.92+Rn()*.2,max:7,p:o.p||0}),dice:N('dice',{max:1}),scuoti:N('scuoti',{v:.8,max:2}),build:N('build',{v:.8,max:2,e:.2}),monete:N('monete',{v:.9,max:2}),msg:N('msg',{max:1}),telefono:N('telefono',{max:1}),telex:N('telex',{max:1}),sirena:N('sirena',{max:1,e:.2}),
