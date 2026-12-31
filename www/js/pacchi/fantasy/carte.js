@@ -33,6 +33,6 @@ P('FOM',{
  fybruma:{t:'Una bruma che striscia',d:'Scegli un territorio nemico entro 2 regioni da una tua creatura volante: chi lo difende lancia 2 dadi in meno, per questo round.',...mira(vicino(2,'tac','bmb'))},
  fyvampa:{t:'Una vampa sui tetti',d:'Colpisci una fucina nemica entro 2 regioni da una tua creatura volante: 1 danno, e il nemico perde 1 di ogni risorsa.',...colpisci},
  fypatto:{t:'Un patto con il buio',d:'Ricevi subito 5 mana e 1 punto di stress.',ia:'caminetto',do:(g,n)=>{g.nat[n].oil+=5;g.nat[n].stress+=1;return`${Up(na(n))} ${nv(n,'riceve','ricevono')} 5 mana e 1 punto di stress.`}},
- fylapidi:{t:'Lapidi come muri',d:'+3 dadi quando difendi con almeno 3 fanterie.',...dif(3,con(3,'inf'))},
+ fylapidi:{t:'Lapidi come muri',d:'+4 dadi quando difendi la Cripta dei Re, Nebbiascura o la Palude dei Sospiri.',...dif(4,qui(['fycri','fyneb','fypal']))},
  fyeclissi:{t:'Eclissi',d:'Per questo round scende la notte lunga: la Corona di Cenere attacca con 2 dadi in più. Non si somma alla notte dei round 3, 6 e 9.',ia:'caminetto',se:g=>![3,6,9].includes(g.round),do:g=>{g.sp.ecl=g.round;return'Eclissi: per questo round la Corona di Cenere attacca con 2 dadi in più.'}}});
 return C};
