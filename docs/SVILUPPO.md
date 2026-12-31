@@ -443,7 +443,7 @@ Pacchetto `www/js/pacchi/samurai/` (id `samurai`, era `medio`, epoca `medioevo`)
 - Strada del Tokaido: da Musashi a Yamashiro fino a 4 unità per ordine avanzano di 2 tappe, se quella in mezzo è amica e libera (`gallerie`).
 - IA: `peso` le fa contare le mura, `pregio` la manda sui castelli, `presidio` e `verso` tengono truppe nelle province incerte.
 - Vittoria: 11 città chiave su 16, oppure Kiyosu ed Edo (Ovest), Sawayama e Osaka (Est); dopo 10 round vince chi ha guadagnato più valore strategico.
-- Equilibrio IA contro IA: @@
+- Equilibrio vittorie dell'Ovest su 200 partite per caso, con 0, 2 (eventi e comandanti), 2 (tecnologie e unità), 4 e tutte le regole: dadi con i numeri 52, 54, 50, 55, 50% (città) e 51, 53, 49, 55, 50% (capitali); dadi colorati 49, 54, 55, 47, 53% e 49, 54, 55, 46, 53%. Nessuna partita senza vincitore. Con le capitali quasi tutte le partite arrivano al round 10. Con i comandanti accesi l'Ovest gioca meglio: per questo in `bid` i rinforzi vanno all'Est.
 - Prove: `test/regole-samurai.test.mjs`.
 
 ## Scelte di «Nuova partita»
