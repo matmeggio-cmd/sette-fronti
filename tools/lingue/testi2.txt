@@ -76,6 +76,7 @@ ferma per i danni ¦ stopped by damage ¦ parada por los daños
 {0#} in arrivo ¦ {0} on the way ¦ {0} en camino
 Ferrovia ¦ Railway ¦ Ferrocarril
 isola senza ferrovia ¦ island with no railway ¦ isla sin ferrocarril
+qui non passano strade ¦ no roads pass through here ¦ por aquí no pasan caminos
 binari sabotati dai partigiani, solo per questo round ¦ tracks sabotaged by partisans, this round only ¦ vías saboteadas por los partisanos, solo en esta ronda
 ferma finché non ripari i danni delle bombe ¦ stopped until you repair the bomb damage ¦ parado hasta que repares los daños de las bombas
 ferma: morale in zona {0} ¦ stopped: morale in the {0} zone ¦ parado: moral en zona {0}
