@@ -3,7 +3,7 @@ const W=(n,d)=>[n,d],AL=['EYO','EGL'],AX=['ELA','ETU','EPE'];
 export default {
  teatro:{n:'Guerra delle due rose',ord:['EYO','ELA','EGL','ETU','EPE'],no:['par','ftr','tac','bmb','b29','cv','bb','ss'],inv:null,col:['#3d6b78','#21424e'],terra:'#8a8f6c',
   ev:{inverno:null,nebbia:null,calmo:W('Strade asciutte','Nessun evento in questo round.'),tempesta:W('Vento contrario','Nessuna incursione sui convogli in questo round.'),oro:W('Fiera della lana','Ogni casata riceve 2 denaro.'),partigiani:W('Banditi nel bosco','Le strade di un territorio occupato sono chiuse per questo round.'),fervore:W('Ballate nelle taverne','La casata più provata riceve 2 medaglie.'),sciopero:W('Pecore malate','Ogni casata perde 1 provvista.')},
-  tech:{jet:null,sub:null,hvb:null,raz:W('Punte d’acciaio','+1 dado agli arcieri'),pan:W('Armature milanesi','+1 dado a uomini d’arme e cavalieri del re'),ind:W('Armaioli di contea','1 unità in più per ogni fucina'),syn:W('Dazio sulla lana','+2 denaro a round')}},
+  tech:{jet:null,sub:null,hvb:null,raz:W('Punte d’acciaio','+1 dado agli arcieri lunghi'),pan:W('Armature milanesi','+1 dado a uomini d’arme e cavalieri del re'),ind:W('Armaioli di contea','1 unità in più per ogni fucina'),syn:W('Dazio sulla lana','+2 denaro a round')}},
  monumenti:{rslon:'castello',rswar:'castello',rsgwy:'castello',rspem:'castello',rsnth:'castello',rsmid:'castello',rsshr:'castello',rsyor:'cattedrale',rsken:'cattedrale',rslin:'cattedrale',rsnor:'cattedrale',rsnhp:'mulino',rssuf:'mulino',rsess:'mulino'},
  quadro:[860,680,860],
  scen:({setup,all,some,held,quante})=>({

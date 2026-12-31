@@ -60,7 +60,7 @@ La casata più provata riceve 2 medaglie. ¦ The most strained house receives 2 
 Pecore malate ¦ Sick sheep ¦ Ovejas enfermas
 Ogni casata perde 1 provvista. ¦ Every house loses 1 supply. ¦ Cada casa pierde 1 de provisiones.
 Punte d’acciaio ¦ Steel arrowheads ¦ Puntas de acero
-+1 dado agli arcieri ¦ +1 die for longbowmen ¦ +1 dado para los arqueros
++1 dado agli arcieri lunghi ¦ +1 die for longbowmen ¦ +1 dado para los arqueros
 Armature milanesi ¦ Milanese armor ¦ Armaduras de Milán
 +1 dado a uomini d’arme e cavalieri del re ¦ +1 die for men-at-arms and king’s knights ¦ +1 dado para hombres de armas y caballeros del rey
 Armaioli di contea ¦ County armorers ¦ Armeros del condado

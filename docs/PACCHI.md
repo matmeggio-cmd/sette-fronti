@@ -122,3 +122,5 @@ La prima guerra a pacchetto è `fantasy` («Terre di Aurenda»): copia la sua ca
 Misura dell'equilibrio: `node tools/equilibrio.mjs <id> 200 "" 2` stampa tutti i casi; con un filtro, per esempio `"dcol-vc|tutte"`, solo quelli.
 
 Mappe da province vere: nel file `tools/teatri/<id>.mjs` si scrive `FINI=1` tra le costanti esportate. Usa `province-fini.json.gz` (precisione 0,01°, tutti i paesi del mondo): senza, coste e confini escono a scalini.
+
+Fiumi: `FIUMI=[[larghezza,[[lon,lat],…]],…]` tra le costanti del teatro disegna corsi d’acqua morbidi, ritagliati sulla terra. È facoltativo: senza, la mappa resta com’è. Esempio in `tools/teatri/vichinghi.mjs`.

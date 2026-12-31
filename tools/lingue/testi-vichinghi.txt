@@ -1,0 +1,215 @@
+# Vichinghi, 865
+Vichinghi ¦ Vikings ¦ Vikingos
+Anno 865. La Grande Armata sbarca in Inghilterra. Le navi lunghe risalgono i fiumi, e i re devono scegliere: combattere o pagare. ¦ The year 865. The Great Army lands in England. Longships row up the rivers, and kings must choose: fight or pay. ¦ Año 865. El Gran Ejército desembarca en Inglaterra. Las naves largas remontan los ríos, y los reyes deben elegir: luchar o pagar.
+Popoli del Nord: York e Londra. Regni d’Occidente: Thetford, Hedeby e Jelling. ¦ Northern Peoples: York and London. Western Kingdoms: Thetford, Hedeby and Jelling. ¦ Pueblos del Norte: York y Londres. Reinos de Occidente: Thetford, Hedeby y Jelling.
+# Vittoria con un numero di città diverso per schieramento
+Su {0#} città chiave, a fine round ne servono {1#} ({2}) o {3#} ({4}) per vincere. ¦ Of {0} key cities, {1} ({2}) or {3} ({4}) are needed at the end of a round to win. ¦ De {0} ciudades clave, al final de la ronda hacen falta {1} ({2}) o {3} ({4}) para ganar.
+# Unità
+la scorta del re, con spada e cotta di maglia ¦ the king’s escort, with sword and mail shirt ¦ la escolta del rey, con espada y cota de malla
+non si muovono, sono forti in difesa e fermano le navi sui fiumi ¦ cannot move, strong in defense, and stop ships on the rivers ¦ no se mueven, son fuertes en defensa y detienen los barcos en los ríos
+ognuna porta 2 schiere di guerrieri, oppure 1 di guerrieri e 1 scelta ¦ each carries 2 warrior bands, or 1 warrior band and 1 elite band ¦ cada uno lleva 2 bandas de guerreros, o 1 de guerreros y 1 escogida
+veloci da costruire, risalgono i fiumi ¦ quick to build, they can row up rivers ¦ rápidas de construir, remontan los ríos
+le più grandi, anche loro risalgono i fiumi ¦ the largest, they can row up rivers too ¦ las más grandes, también remontan los ríos
+# Regole speciali
+Navi lunghe: con almeno 1 nave lunga o nave drago alla foce, e nessuna nave nemica, fino a 4 unità vichinghe per ordine partono da una costa amica di quel mare e colpiscono lungo tutto il fiume. Una palizzata nemica ferma le navi: oltre non si passa. ¦ Longships: with at least 1 longship or dragon ship at the river mouth, and no enemy ship, up to 4 Viking units per order leave a friendly coast on that sea and strike anywhere along the river. An enemy palisade stops the ships: they cannot go past it. ¦ Naves largas: con al menos 1 nave larga o nave dragón en la desembocadura, y ningún barco enemigo, hasta 4 unidades vikingas por orden salen de una costa amiga de ese mar y golpean a lo largo de todo el río. Una empalizada enemiga detiene las naves: más allá no se pasa.
+Danegeld: un regno che a fine round ha almeno 6 denaro, e un fiume con la foce in mano ai Vichinghi, ne paga 3 alla loro flotta. Nel round dopo nessuna nave risale quel fiume. ¦ Danegeld: a kingdom that ends the round with at least 6 silver, and with a river whose mouth the Vikings hold, pays 3 to their fleet. In the next round no ship rows up that river. ¦ Danegeld: un reino que termina la ronda con al menos 6 de dinero, y con un río cuya desembocadura está en manos de los vikingos, paga 3 a su flota. En la ronda siguiente ninguna nave remonta ese río.
+Burh di Alfredo: dal round 4, in 8 territori del Wessex e degli Angli, chi difende lancia 1 dado in più per ogni burh vicino ancora presidiato, fino a 3. ¦ Alfred’s burhs: from round 4, in 8 territories of Wessex and the Angles, the defender rolls 1 extra die for each neighboring burh that still has a garrison, up to 3. ¦ Burhs de Alfredo: desde la ronda 4, en 8 territorios de Wessex y de los Anglos, quien defiende lanza 1 dado más por cada burh vecino que aún tenga guarnición, hasta 3.
+burh vicini ¦ neighboring burhs ¦ burhs vecinos
+il Tamigi ¦ the Thames ¦ el Támesis
+il Trent ¦ the Trent ¦ el Trent
+il Severn ¦ the Severn ¦ el Severn
+la Senna ¦ the Seine ¦ el Sena
+la Loira ¦ the Loire ¦ el Loira
+il Reno ¦ the Rhine ¦ el Rin
+lo Shannon ¦ the Shannon ¦ el Shannon
+foce del fiume: {0}. I Vichinghi controllano la foce. ¦ river mouth: {0}. The Vikings control the mouth. ¦ desembocadura: {0}. Los vikingos controlan la desembocadura.
+foce del fiume: {0}. La foce è chiusa ai Vichinghi. ¦ river mouth: {0}. The mouth is closed to the Vikings. ¦ desembocadura: {0}. La desembocadura está cerrada a los vikingos.
+tregua pagata con l’argento: in questo round nessuna nave risale {0}. ¦ a truce bought with silver: this round no ship rows up {0}. ¦ tregua pagada con plata: en esta ronda ninguna nave remonta {0}.
+nessuna nave vichinga minaccia {0}. ¦ no Viking ship threatens {0}. ¦ ninguna nave vikinga amenaza {0}.
+i Vichinghi possono arrivare qui lungo {0}, con 4 unità per ordine. ¦ the Vikings can get here along {0}, with 4 units per order. ¦ los vikingos pueden llegar aquí por {0}, con 4 unidades por orden.
+una palizzata più a valle ferma le navi lungo {0}. ¦ a palisade downstream stops the ships along {0}. ¦ una empalizada río abajo detiene las naves en {0}.
+Palizzata sul fiume ¦ River palisade ¦ Empalizada en el río
+le navi vichinghe non possono andare oltre. ¦ Viking ships cannot go any farther. ¦ las naves vikingas no pueden ir más allá.
+costruiscine una qui per fermare le navi dirette più a monte. ¦ build one here to stop ships heading farther upstream. ¦ construye una aquí para detener las naves que van río arriba.
+Burh ¦ Burh ¦ Burh
+dal round 4 chi difende lancia 1 dado in più per ogni burh vicino con truppe, fino a 3. ¦ from round 4 the defender rolls 1 extra die for each neighboring burh with troops, up to 3. ¦ desde la ronda 4 quien defiende lanza 1 dado más por cada burh vecino con tropas, hasta 3.
+chi difende lancia 1 dado in più grazie ai burh vicini. ¦ the defender rolls 1 extra die thanks to the neighboring burhs. ¦ quien defiende lanza 1 dado más gracias a los burhs vecinos.
+chi difende lancia {0#} dadi in più grazie ai burh vicini. ¦ the defender rolls {0} extra dice thanks to the neighboring burhs. ¦ quien defiende lanza {0} dados más gracias a los burhs vecinos.
+nessun burh vicino può mandare aiuto. ¦ no neighboring burh can send help. ¦ ningún burh vecino puede enviar ayuda.
+Fiumi aperti ¦ Open rivers ¦ Ríos abiertos
+nessuno: ogni foce è chiusa ai Vichinghi. ¦ none: every river mouth is closed to the Vikings. ¦ ninguno: todas las desembocaduras están cerradas a los vikingos.
+Danegeld ¦ Danegeld ¦ Danegeld
+tregua in questo round lungo {0}. ¦ truce this round along {0}. ¦ tregua en esta ronda en {0}.
+nessuna tregua. Paga chi chiude il round con almeno 6 denaro e una foce in mano ai Vichinghi. ¦ no truce. Any kingdom that ends the round with at least 6 silver and a river mouth in Viking hands pays. ¦ ninguna tregua. Paga quien termina la ronda con al menos 6 de dinero y una desembocadura en manos de los vikingos.
+Burh di Alfredo ¦ Alfred’s burhs ¦ Burhs de Alfredo
+dal round 4. ¦ from round 4. ¦ desde la ronda 4.
+{0#} su 8 in mano ai Regni. ¦ {0} out of 8 held by the Kingdoms. ¦ {0} de 8 en manos de los Reinos.
+Danegeld: {0} [paga|pagano] 3 denaro {1}. Nel prossimo round nessuna nave risale {2}. ¦ Danegeld: {0} [pays|pay] 3 silver {1}. Next round no ship rows up {2}. ¦ Danegeld: {0} [paga|pagan] 3 de dinero {1}. En la próxima ronda ninguna nave remonta {2}.
+Alfredo fortifica i borghi: da questo round i burh vicini si aiutano a vicenda. ¦ Alfred fortifies the towns: from this round neighboring burhs help one another. ¦ Alfredo fortifica las villas: desde esta ronda los burhs vecinos se ayudan entre sí.
+# Notizie dal Fronte
+Bandiera dei Danesi su {0} ¦ Danish flag over {0:n} ¦ Bandera danesa {0:in}
+{0} in mano ai Danesi ¦ {0} in Danish hands ¦ {0}, en manos danesas
+in mano ai Danesi ¦ in Danish hands ¦ en manos danesas
+Bandiera dei Norvegesi su {0} ¦ Norwegian flag over {0:n} ¦ Bandera noruega {0:in}
+{0} in mano ai Norvegesi ¦ {0} in Norwegian hands ¦ {0}, en manos noruegas
+in mano ai Norvegesi ¦ in Norwegian hands ¦ en manos noruegas
+Bandiera del Wessex su {0} ¦ Wessex flag over {0:n} ¦ Bandera de Wessex {0:in}
+{0} in mano al Wessex ¦ {0} in Wessex hands ¦ {0}, en manos de Wessex
+in mano al Wessex ¦ in Wessex hands ¦ en manos de Wessex
+Bandiera degli Angli su {0} ¦ Anglian flag over {0:n} ¦ Bandera angla {0:in}
+{0} in mano agli Angli ¦ {0} in Anglian hands ¦ {0}, en manos anglas
+in mano agli Angli ¦ in Anglian hands ¦ en manos anglas
+Bandiera dei Franchi su {0} ¦ Frankish flag over {0:n} ¦ Bandera franca {0:in}
+{0} in mano ai Franchi ¦ {0} in Frankish hands ¦ {0}, en manos francas
+in mano ai Franchi ¦ in Frankish hands ¦ en manos francas
+# Eventi e tecnologie
+Mare calmo ¦ Calm sea ¦ Mar en calma
+Burrasca di primavera ¦ Spring storm ¦ Temporal de primavera
+Fiera di Pasqua ¦ Easter fair ¦ Feria de Pascua
+Guadi allagati ¦ Flooded fords ¦ Vados inundados
+Canti nella sala ¦ Songs in the hall ¦ Cantos en la sala
+Moria del bestiame ¦ Cattle plague ¦ Peste del ganado
+Archi di tasso ¦ Yew bows ¦ Arcos de tejo
++1 dado agli arcieri ¦ +1 die for archers ¦ +1 dado a los arqueros
+Cotte di maglia ¦ Mail shirts ¦ Cotas de malla
++1 dado a schiere scelte e arieti ¦ +1 die for elite bands and battering rams ¦ +1 dado a las bandas escogidas y los arietes
+Fabbri di corte ¦ Court smiths ¦ Herreros de la corte
+Argento d’Oriente ¦ Silver from the East ¦ Plata de Oriente
+# Doti
+Grande Armata: +2 dadi quando attaccano con almeno 5 schiere di guerrieri. ¦ Great Army: +2 dice when they attack with at least 5 warrior bands. ¦ Gran Ejército: +2 dados cuando atacan con al menos 5 bandas de guerreros.
+Nati sul mare: +2 dadi nelle battaglie navali. ¦ Born at sea: +2 dice in naval battles. ¦ Nacidos en el mar: +2 dados en las batallas navales.
+Nebbie di Athelney: +2 dadi quando difende Hampshire, Wiltshire o Somerset. ¦ Mists of Athelney: +2 dice when it defends Hampshire, Wiltshire or Somerset. ¦ Nieblas de Athelney: +2 dados cuando defiende Hampshire, Wiltshire o Somerset.
+Leva di Mercia: nei round pari, 1 schiera di guerrieri gratuita in Mercia. ¦ Levy of Mercia: in even rounds, 1 free warrior band in Mercia. ¦ Leva de Mercia: en las rondas pares, 1 banda de guerreros gratis en Mercia.
+Cavalieri franchi: +2 dadi quando attaccano con almeno 2 schiere scelte. ¦ Frankish horsemen: +2 dice when they attack with at least 2 elite bands. ¦ Jinetes francos: +2 dados cuando atacan con al menos 2 bandas escogidas.
+# Obiettivi
+Il regno di York: Deira e Bernicia ¦ The kingdom of York: Deira and Bernicia ¦ El reino de York: Deira y Bernicia
+Mercanti della costa: Frisia o Fiandre ¦ Merchants of the coast: Frisia or Flanders ¦ Mercaderes de la costa: Frisia o Flandes
+Il mare in mezzo: Strathclyde e Ulster ¦ The sea between: Strathclyde and Ulster ¦ El mar en medio: Strathclyde y Ulster
+Vigne sulla Loira: Angiò o Turenna ¦ Vineyards on the Loire: Anjou or Touraine ¦ Viñas del Loira: Anjou o Turena
+Un solo regno: Londra e Anglia orientale ¦ One kingdom: London and East Anglia ¦ Un solo reino: Londres y Anglia Oriental
+I re gallesi rendono omaggio: Galles ¦ The Welsh kings pay homage: Wales ¦ Los reyes galeses rinden homenaje: Gales
+Pagani fuori da Thetford: Anglia orientale ¦ Pagans out of Thetford: East Anglia ¦ Paganos fuera de Thetford: Anglia Oriental
+Dal Humber al Clyde: Deira e Strathclyde ¦ From the Humber to the Clyde: Deira and Strathclyde ¦ Del Humber al Clyde: Deira y Strathclyde
+Oltre l’Eider: Hedeby ¦ Across the Eider: Hedeby ¦ Más allá del Eider: Hedeby
+La marca di Bretagna: Bretagna e Neustria ¦ The Breton March: Brittany and Neustria ¦ La marca de Bretaña: Bretaña y Neustria
+# Carte
+La Grande Armata ¦ The Great Army ¦ El Gran Ejército
++3 dadi quando attaccate con almeno 4 schiere di guerrieri. ¦ +3 dice when you attack with at least 4 warrior bands. ¦ +3 dados cuando atacáis con al menos 4 bandas de guerreros.
+I cavalli degli Angli ¦ Horses of the Angles ¦ Los caballos de los Anglos
+2 drappelli a cavallo arrivano subito in Anglia orientale o in Deira. ¦ 2 mounted bands arrive at once in East Anglia or Deira. ¦ 2 bandas a caballo llegan enseguida a Anglia Oriental o a Deira.
+Le campane tacciono ¦ The Bells Fall Silent ¦ Las campanas callan
+Un nemico a tua scelta perde fino a 3 denaro e 1 provvista. ¦ An enemy of your choice loses up to 3 silver and 1 supply. ¦ Un enemigo a tu elección pierde hasta 3 de dinero y 1 suministro.
+Campo d’inverno ¦ Winter Camp ¦ Campamento de invierno
++4 dadi quando difendete con almeno 1 palizzata, oppure in Mercia, in Deira o in Anglia orientale. ¦ +4 dice when you defend with at least 1 palisade, or in Mercia, Deira or East Anglia. ¦ +4 dados cuando defendéis con al menos 1 empalizada, o en Mercia, en Deira o en Anglia Oriental.
+Lo stendardo del corvo ¦ The Raven Banner ¦ El estandarte del cuervo
+Donne, aratri e semi ¦ Women, Plows and Seeds ¦ Mujeres, arados y semillas
+1 schiera di guerrieri nasce subito in ognuno dei tuoi 2 territori più esposti. ¦ 1 warrior band appears at once in each of your 2 most exposed territories. ¦ 1 banda de guerreros nace enseguida en cada uno de tus 2 territorios más expuestos.
+Pietra di sole ¦ Sunstone ¦ Piedra de sol
+Sbarco all’alba ¦ Landing at Dawn ¦ Desembarco al alba
++3 dadi quando attaccate un territorio con non più di 4 vostre unità di terra. ¦ +3 dice when you attack a territory with no more than 4 of your land units. ¦ +3 dados cuando atacáis un territorio con un máximo de 4 unidades de tierra vuestras.
+Fratelli delle isole ¦ Brothers from the Isles ¦ Hermanos de las islas
+3 schiere di guerrieri arrivano subito a Dublino, nelle Orcadi o nelle Ebridi. ¦ 3 warrior bands arrive at once in Dublin, Orkney or the Hebrides. ¦ 3 bandas de guerreros llegan enseguida a Dublín, a las Orcadas o a las Hébridas.
+Il mercato di Dublino ¦ The Market of Dublin ¦ El mercado de Dublín
+Ricevi subito 3 denaro e 1 ferro. Serve Dublino in mano ai Popoli del Nord. ¦ Receive 3 silver and 1 iron at once. The Northern Peoples must hold Dublin. ¦ Recibes enseguida 3 de dinero y 1 de hierro. Dublín debe estar en manos de los Pueblos del Norte.
+Cantiere nel fiordo ¦ Shipyard in the Fjord ¦ Astillero en el fiordo
+2 navi lunghe arrivano subito nel Mare di Norvegia o nel Mare d’Irlanda, se non ci sono navi nemiche. ¦ 2 longships arrive at once in the Norwegian Sea or the Irish Sea, if there are no enemy ships. ¦ 2 naves largas llegan enseguida al Mar de Noruega o al Mar de Irlanda, si no hay barcos enemigos.
+Lo scaldo canta ¦ The Skald Sings ¦ El escaldo canta
+Pietra di Egberto ¦ Egbert’s Stone ¦ La piedra de Egberto
++4 dadi quando combatti in Wiltshire o in Somerset. ¦ +4 dice when you fight in Wiltshire or Somerset. ¦ +4 dados cuando combates en Wiltshire o en Somerset.
+Le focacce bruciate ¦ The Burnt Cakes ¦ Las tortas quemadas
+Metà in casa, metà in campo ¦ Half at Home, Half in the Field ¦ La mitad en casa, la mitad en campaña
+Sessanta remi ¦ Sixty Oars ¦ Sesenta remos
+1 nave drago arriva subito nella Manica o nel Mare Celtico, se non ci sono navi nemiche. ¦ 1 dragon ship arrives at once in the English Channel or the Celtic Sea, if there are no enemy ships. ¦ 1 nave dragón llega enseguida al Canal de la Mancha o al Mar Céltico, si no hay barcos enemigos.
+Candele e pergamene ¦ Candles and Parchment ¦ Velas y pergaminos
+Il battesimo del nemico ¦ The Enemy’s Baptism ¦ El bautismo del enemigo
++3 dadi quando attacchi l’Anglia orientale, Londra o la Mercia. ¦ +3 dice when you attack East Anglia, London or Mercia. ¦ +3 dados cuando atacas Anglia Oriental, Londres o Mercia.
+Una fortezza in un’estate ¦ A Fortress in One Summer ¦ Una fortaleza en un verano
+1 palizzata nasce subito in un vostro territorio. ¦ 1 palisade appears at once in one of your territories. ¦ 1 empalizada nace enseguida en uno de vuestros territorios.
+Campane da York ¦ Bells from York ¦ Campanas desde York
++4 dadi quando difendete la Deira, la Bernicia o il Lindsey. ¦ +4 dice when you defend Deira, Bernicia or Lindsey. ¦ +4 dados cuando defendéis Deira, Bernicia o Lindsey.
+Bestiame dal confine ¦ Cattle from the Border ¦ Ganado de la frontera
+Ricevi subito 5 provviste. ¦ Receive 5 supplies at once. ¦ Recibes enseguida 5 suministros.
+Pali nel guado ¦ Stakes in the Ford ¦ Estacas en el vado
+Un territorio nemico confinante con il tuo perde 1 schiera di guerrieri. Deve averne almeno 2. ¦ An enemy territory bordering yours loses 1 warrior band. It must have at least 2. ¦ Un territorio enemigo que limita con el tuyo pierde 1 banda de guerreros. Debe tener al menos 2.
+Fratello e sorella ¦ Brother and Sister ¦ Hermano y hermana
++3 dadi quando attaccate un territorio insieme a un alleato. ¦ +3 dice when you attack a territory together with an ally. ¦ +3 dados cuando atacáis un territorio junto con un aliado.
+Offa conia ancora ¦ Offa’s Coins Still Ring ¦ Offa sigue acuñando
+Il ponte di Pîtres ¦ The Bridge at Pîtres ¦ El puente de Pîtres
+Affondi la nave nemica meno preziosa nella Manica, nel Golfo di Biscaglia o nel Mare dei Frisoni. ¦ You sink the least valuable enemy ship in the English Channel, the Bay of Biscay or the Frisian Sea. ¦ Hundes el barco enemigo menos valioso en el Canal de la Mancha, el Golfo de Vizcaya o el Mar de los Frisones.
+Carica della scara ¦ Charge of the Scara ¦ La carga de la scara
++4 dadi quando attaccate con almeno 2 schiere scelte. ¦ +4 dice when you attack with at least 2 elite bands. ¦ +4 dados cuando atacáis con al menos 2 bandas escogidas.
+Il giuramento di Strasburgo ¦ The Oath of Strasbourg ¦ El juramento de Estrasburgo
++3 dadi quando difendete un territorio insieme a un alleato. ¦ +3 dice when you defend a territory together with an ally. ¦ +3 dados cuando defendéis un territorio junto con un aliado.
+Olio bollente dalle torri ¦ Boiling Oil from the Towers ¦ Aceite hirviendo desde las torres
++4 dadi quando difendete Parigi, la Neustria o la Turenna. ¦ +4 dice when you defend Paris, Neustria or Touraine. ¦ +4 dados cuando defendéis París, Neustria o Turena.
+Roberto accorre ¦ Robert Rides to Help ¦ Roberto acude
+Fino a 3 schiere di guerrieri passano subito da Parigi a un altro tuo territorio. ¦ Up to 3 warrior bands move at once from Paris to another of your territories. ¦ Hasta 3 bandas de guerreros pasan enseguida de París a otro de tus territorios.
+Spade del Reno ¦ Swords of the Rhine ¦ Espadas del Rin
+Ricevi subito 4 ferro. Serve la Lotaringia in mano ai Regni d’Occidente. ¦ Receive 4 iron at once. The Western Kingdoms must hold Lotharingia. ¦ Recibes enseguida 4 de hierro. Lotaringia debe estar en manos de los Reinos de Occidente.
+# Comandanti
+Ivar Senz’ossa ¦ Ivar the Boneless ¦ Ivar el Deshuesado
+Capo della Grande Armata ¦ Leader of the Great Army ¦ Jefe del Gran Ejército
+Guidò la Grande Armata sbarcata in Inghilterra nell’865. Prese York e il regno di Northumbria. Nessuno sa con certezza da dove venga il suo soprannome. ¦ He led the Great Army that landed in England in 865. He took York and the kingdom of Northumbria. Nobody knows for certain where his nickname comes from. ¦ Dirigió el Gran Ejército que desembarcó en Inglaterra en 865. Tomó York y el reino de Northumbria. Nadie sabe con certeza de dónde viene su apodo.
+Tiene unita l’armata e punta alle città. ¦ Keeps the army together and goes for the cities. ¦ Mantiene unido el ejército y va a por las ciudades.
+Abbiamo portato le navi. E anche le famiglie. ¦ We brought the ships. And the families too. ¦ Hemos traído las naves. Y también a las familias.
+Qui si passa l’inverno. ¦ We spend the winter here. ¦ Aquí pasaremos el invierno.
+Contate l’argento, poi le teste. ¦ Count the silver, then the heads. ¦ Contad la plata, y luego las cabezas.
+Il mare riporta sempre qualcuno a casa. ¦ The sea always brings someone home. ¦ El mar siempre devuelve a alguien a casa.
+L’armata è grande. Domani lo sarà ancora. ¦ The army is great. Tomorrow it will be still. ¦ El ejército es grande. Mañana lo seguirá siendo.
+York avrà un nuovo re, e parlerà danese. ¦ York will have a new king, and he will speak Danish. ¦ York tendrá un nuevo rey, y hablará danés.
+I corvi, stavolta, hanno scelto male. ¦ The ravens chose badly this time. ¦ Los cuervos, esta vez, han elegido mal.
+Un patto rotto pesa più di uno scudo bagnato. ¦ A broken pact weighs more than a wet shield. ¦ Un pacto roto pesa más que un escudo mojado.
+Olaf il Bianco ¦ Olaf the White ¦ Olaf el Blanco
+Re di Dublino ¦ King of Dublin ¦ Rey de Dublín
+Capo dei Vichinghi d’Irlanda. Nell’870, insieme a Ivar, prese Dumbarton dopo quattro mesi di assedio. ¦ Leader of the Vikings of Ireland. In 870, together with Ivar, he took Dumbarton after a four-month siege. ¦ Jefe de los vikingos de Irlanda. En 870, junto con Ivar, tomó Dumbarton tras cuatro meses de asedio.
+Colpo di vento ¦ Gust of Wind ¦ Golpe de viento
+Colpisce da lontano e ama le coste sguarnite. ¦ Strikes from afar and loves undefended coasts. ¦ Golpea desde lejos y le gustan las costas desguarnecidas.
+Il vento è buono. Per noi. ¦ The wind is good. For us. ¦ El viento es bueno. Para nosotros.
+Dentro, fuori, e già lontani. ¦ In, out, and already far away. ¦ Dentro, fuera, y ya estamos lejos.
+Bel porto. Lo terremo. ¦ Nice harbor. We’ll keep it. ¦ Bonito puerto. Nos lo quedamos.
+Ai remi, ragazzi, senza fretta. ¦ To the oars, lads, no rush. ¦ A los remos, muchachos, sin prisa.
+La marea torna due volte al giorno. Anche noi. ¦ The tide returns twice a day. So do we. ¦ La marea vuelve dos veces al día. Nosotros también.
+Da Dublino alle Orcadi, una sola rotta. ¦ From Dublin to Orkney, a single sea road. ¦ De Dublín a las Orcadas, una sola ruta.
+Troppa terra, poco mare. ¦ Too much land, too little sea. ¦ Demasiada tierra, poco mar.
+Ti avevo offerto idromele. Ridammi il corno. ¦ I offered you mead. Give me back the horn. ¦ Te ofrecí hidromiel. Devuélveme el cuerno.
+Alfredo il Grande ¦ Alfred the Great ¦ Alfredo el Grande
+Re del Wessex ¦ King of Wessex ¦ Rey de Wessex
+Nascosto nelle paludi di Athelney, tornò e vinse a Edington nell’878. Costruì borghi fortificati e navi, e fece tradurre libri in inglese. ¦ Hidden in the marshes of Athelney, he came back and won at Edington in 878. He built fortified towns and ships, and had books translated into English. ¦ Escondido en los pantanos de Athelney, volvió y venció en Edington en 878. Construyó villas fortificadas y barcos, e hizo traducir libros al inglés.
+Ritorno dalle paludi ¦ Back from the Marshes ¦ Regreso de los pantanos
++2 dadi quando difende con meno unità del nemico ¦ +2 dice when defending with fewer units than the enemy ¦ +2 dados cuando defiende con menos unidades que el enemigo
+Cede poco, si riprende e contrattacca. ¦ Yields little, recovers and strikes back. ¦ Cede poco, se recupera y contraataca.
+Ho perso battaglie e bruciato focacce. Il regno, no. ¦ I have lost battles and burnt cakes. The kingdom, never. ¦ He perdido batallas y quemado tortas. El reino, no.
+Fatelo scrivere, in inglese. ¦ Have it written down, in English. ¦ Que lo escriban, y en inglés.
+Un borgo alla volta. ¦ One town at a time. ¦ Una villa cada vez.
+Conosco un’isola in mezzo al fango. ¦ I know an island in the middle of the mud. ¦ Conozco una isla en medio del barro.
+Si impara anche da questo, se si legge bene. ¦ Even this can teach us, if we read it well. ¦ También de esto se aprende, si se lee bien.
+Ora costruiamo scuole. ¦ Now we build schools. ¦ Ahora construyamos escuelas.
+Il libro resta aperto a metà. ¦ The book lies open, half read. ¦ El libro se queda abierto por la mitad.
+Avevi giurato sull’anello. Ricordo ogni parola. ¦ You swore on the ring. I remember every word. ¦ Juraste sobre el anillo. Recuerdo cada palabra.
+Etelfleda ¦ Æthelflæd ¦ Etelfleda
+Signora dei Merciani ¦ Lady of the Mercians ¦ Señora de los mercianos
+Figlia di Alfredo. Governò la Mercia da sola dal 911 e la difese con una catena di fortezze. Nel 917 prese Derby ai Danesi. ¦ Alfred’s daughter. She ruled Mercia alone from 911 and defended it with a chain of fortresses. In 917 she took Derby from the Danes. ¦ Hija de Alfredo. Gobernó Mercia sola desde 911 y la defendió con una cadena de fortalezas. En 917 tomó Derby a los Daneses.
+Catena di fortezze ¦ Chain of Fortresses ¦ Cadena de fortalezas
+Fortifica, aspetta e avanza un passo per volta. ¦ Fortifies, waits and advances one step at a time. ¦ Fortifica, espera y avanza paso a paso.
+Le porte sono chiuse. Le mie, almeno. ¦ The gates are shut. Mine, at least. ¦ Las puertas están cerradas. Las mías, al menos.
+Domattina qui sorge un muro. ¦ By morning a wall will stand here. ¦ Mañana aquí se alzará un muro.
+Suonate le campane di Tamworth. ¦ Ring the bells of Tamworth. ¦ Tocad las campanas de Tamworth.
+Un muro caduto si rialza più alto. ¦ A fallen wall rises again, higher. ¦ Un muro caído se levanta más alto.
+Tornate dentro. Il pane è caldo. ¦ Come back inside. The bread is warm. ¦ Volved adentro. El pan está caliente.
+La Mercia non ha più bisogno di pagare. ¦ Mercia no longer needs to pay. ¦ Mercia ya no necesita pagar.
+Mancava una sola fortezza. ¦ We were just one fortress short. ¦ Faltaba una sola fortaleza.
+Mio padre mi avvertì di te. ¦ My father warned me about you. ¦ Mi padre me advirtió sobre ti.
+Carlo il Calvo ¦ Charles the Bald ¦ Carlos el Calvo
+Re dei Franchi occidentali ¦ King of the West Franks ¦ Rey de los Francos occidentales
+Nipote di Carlo Magno. Pagò più volte i Vichinghi perché se ne andassero, e fece costruire ponti fortificati per chiudere i fiumi. ¦ Charlemagne’s grandson. He paid the Vikings several times to leave, and had fortified bridges built to close the rivers. ¦ Nieto de Carlomagno. Pagó varias veces a los vikingos para que se marcharan, e hizo construir puentes fortificados para cerrar los ríos.
+Ponti e cavalli ¦ Bridges and Horses ¦ Puentes y caballos
++2 dadi quando attacca con almeno 2 schiere scelte o drappelli a cavallo ¦ +2 dice when attacking with at least 2 elite or mounted bands ¦ +2 dados cuando ataca con al menos 2 bandas escogidas o a caballo
+Paga quando deve, carica quando può. ¦ Pays when he must, charges when he can. ¦ Paga cuando debe, carga cuando puede.
+Calvo? Contate i cavalli, non i capelli. ¦ Bald? Count my horses, not my hairs. ¦ ¿Calvo? Contad los caballos, no los cabellos.
+La Senna è di nuovo tranquilla. ¦ The Seine is quiet again. ¦ El Sena vuelve a estar tranquilo.
+Un ponte in più, un problema in meno. ¦ One more bridge, one less problem. ¦ Un puente más, un problema menos.
+Quanto argento resta nel forziere? ¦ How much silver is left in the chest? ¦ ¿Cuánta plata queda en el cofre?
+Anche mio nonno ebbe giornate così. ¦ My grandfather had days like this too. ¦ Mi abuelo también tuvo días así.
+L’impero respira. E incassa. ¦ The empire breathes. And collects. ¦ El imperio respira. Y cobra.
+Ho pagato tutti, tranne la fortuna. ¦ I paid everyone, except fortune. ¦ Pagué a todos, menos a la fortuna.
+Con i parenti ci ero abituato. Da te non me l’aspettavo. ¦ From my relatives I was used to it. From you I didn’t expect it. ¦ De mis parientes ya estaba acostumbrado. De ti no me lo esperaba.
