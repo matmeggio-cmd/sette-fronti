@@ -1,0 +1,208 @@
+# Le Terre di Aurenda
+Terre di Aurenda ¦ Lands of Aurenda ¦ Tierras de Aurenda
+Elfi, nani e uomini contro orchi e ombre. In mezzo dorme un drago, e non dormirà a lungo. ¦ Elves, dwarves and humans against orcs and shades. A dragon sleeps between them, and it won’t sleep for long. ¦ Elfos, enanos y humanos contra orcos y sombras. En medio duerme un dragón, y no dormirá mucho más.
+Corona di Cenere: Monte Sopito e Martelfondo. Patto dell’Alba: Monte Sopito e Bocca di Brace. ¦ Crown of Ash: Mount Slumber and Deephammer. Dawn Pact: Mount Slumber and Embermouth. ¦ Corona de Ceniza: Monte Dormido y Martillohondo. Pacto del Alba: Monte Dormido y Boca de Brasas.
+Fantasy ¦ Fantasy ¦ Fantasía
+Terre immaginarie ¦ Imaginary lands ¦ Tierras imaginarias
+Elfi, orchi, nani e draghi. ¦ Elves, orcs, dwarves and dragons. ¦ Elfos, orcos, enanos y dragones.
+# Regole speciali
+Il drago antico: dal round 4 chi controlla il Monte Sopito sveglia il drago. A ogni round il drago brucia 2 unità di terra nemiche nel territorio più difeso, entro 2 territori dal monte. ¦ The ancient dragon: from round 4, whoever holds Mount Slumber wakes the dragon. Each round it burns 2 enemy land units in the most heavily defended territory within 2 territories of the mountain. ¦ El dragón antiguo: desde la ronda 4, quien controla el Monte Dormido despierta al dragón. En cada ronda quema 2 unidades de tierra enemigas en el territorio más defendido, a un máximo de 2 territorios del monte.
+La notte lunga: nei round 3, 6 e 9 non sorge il sole. La Corona di Cenere lancia 2 dadi in più quando attacca. ¦ The long night: in rounds 3, 6 and 9 the sun does not rise. The Crown of Ash rolls 2 extra dice when attacking. ¦ La noche larga: en las rondas 3, 6 y 9 no sale el sol. La Corona de Ceniza lanza 2 dados más cuando ataca.
+Foreste antiche: nei 5 territori di bosco fitto chi difende per il Patto dell’Alba lancia 3 dadi in più. Se tra gli attaccanti c’è un drago la foresta brucia, e il vantaggio finisce per sempre. ¦ Ancient forests: in the 5 deep forest territories, defenders of the Dawn Pact roll 3 extra dice. If a dragon is among the attackers the forest burns, and the advantage is gone for good. ¦ Bosques antiguos: en los 5 territorios de bosque espeso, quien defiende por el Pacto del Alba lanza 3 dados más. Si entre los atacantes hay un dragón, el bosque arde y la ventaja se pierde para siempre.
+Vie sotto la montagna: i nani passano da una miniera all’altra, fino a 4 unità di terra per ordine, anche se la miniera di arrivo è in mano nemica. Le miniere sono Vena Rossa, Cave di Sale, Miniera Vuota e Pozzo Secco. ¦ Roads under the mountain: dwarves move from one mine to another, up to 4 land units per order, even if the enemy holds the mine they come out of. The mines are Red Vein, the Salt Quarries, the Empty Mine and Dry Well. ¦ Caminos bajo la montaña: los enanos pasan de una mina a otra, hasta 4 unidades de tierra por orden, aunque la mina de llegada esté en manos enemigas. Las minas son Veta Roja, las Canteras de Sal, la Mina Vacía y Pozo Seco.
+La notte lunga: per questo round non sorge il sole, e la Corona di Cenere attacca con 2 dadi in più. ¦ The long night: this round the sun does not rise, and the Crown of Ash attacks with 2 extra dice. ¦ La noche larga: en esta ronda no sale el sol, y la Corona de Ceniza ataca con 2 dados más.
+Il drago antico si sveglia nel Monte Sopito. ¦ The ancient dragon wakes on Mount Slumber. ¦ El dragón antiguo despierta en el Monte Dormido.
+Il drago antico vola {0@}: 1 unità distrutta. ¦ The ancient dragon flies {0:su}: 1 unit destroyed. ¦ El dragón antiguo vuela {0:su}: 1 unidad destruida.
+Il drago antico vola {0@}: {1#} unità distrutte. ¦ The ancient dragon flies {0:su}: {1} units destroyed. ¦ El dragón antiguo vuela {0:su}: {1} unidades destruidas.
+La foresta brucia {0@}: il vantaggio di chi la difende finisce per sempre. ¦ The forest burns {0:in}: its defenders lose their advantage for good. ¦ El bosque arde {0:in}: quien lo defiende pierde su ventaja para siempre.
+Il drago antico ¦ The ancient dragon ¦ El dragón antiguo
+dorme ancora. Dal round 4 combatte per chi controlla il monte. ¦ still asleep. From round 4 it fights for whoever holds the mountain. ¦ aún duerme. Desde la ronda 4 lucha por quien controla el monte.
+è sveglio e a ogni round brucia 2 unità nemiche qui intorno. ¦ awake, and each round it burns 2 enemy units around here. ¦ está despierto y en cada ronda quema 2 unidades enemigas en los alrededores.
+è sveglio, ma nessuno lo comanda. ¦ awake, but no one commands it. ¦ está despierto, pero nadie lo manda.
+dorme fino al round 4. ¦ asleep until round 4. ¦ duerme hasta la ronda 4.
+combatte per la Corona di Cenere. ¦ fights for the Crown of Ash. ¦ lucha por la Corona de Ceniza.
+combatte per il Patto dell’Alba. ¦ fights for the Dawn Pact. ¦ lucha por el Pacto del Alba.
+è sveglio, ma nessuno controlla il Monte Sopito. ¦ awake, but no one holds Mount Slumber. ¦ está despierto, pero nadie controla el Monte Dormido.
+Ombra del drago ¦ Dragon’s shadow ¦ Sombra del dragón
+se nulla cambia, al prossimo round il drago brucia qui 2 unità. ¦ if nothing changes, next round the dragon burns 2 units here. ¦ si nada cambia, en la próxima ronda el dragón quemará aquí 2 unidades.
+Foresta antica ¦ Ancient forest ¦ Bosque antiguo
+chi la difende per il Patto dell’Alba lancia 3 dadi in più. Un drago può bruciarla. ¦ defenders of the Dawn Pact roll 3 extra dice. A dragon can burn it. ¦ quien lo defiende por el Pacto del Alba lanza 3 dados más. Un dragón puede quemarlo.
+Foresta bruciata ¦ Burnt forest ¦ Bosque quemado
+non protegge più nessuno. ¦ it no longer protects anyone. ¦ ya no protege a nadie.
+Miniera ¦ Mine ¦ Mina
+da qui i nani raggiungono le altre miniere passando sotto terra. ¦ from here the dwarves reach the other mines underground. ¦ desde aquí los enanos llegan a las otras minas bajo tierra.
+La notte lunga ¦ The long night ¦ La noche larga
+è adesso: la Corona di Cenere attacca con 2 dadi in più. ¦ it is now: the Crown of Ash attacks with 2 extra dice. ¦ es ahora: la Corona de Ceniza ataca con 2 dados más.
+arriva nel round {0#}. ¦ comes in round {0}. ¦ llega en la ronda {0}.
+non tornerà più. ¦ will not return. ¦ no volverá más.
+notte lunga ¦ long night ¦ noche larga
+foresta antica ¦ ancient forest ¦ bosque antiguo
+sotto la montagna ¦ under the mountain ¦ bajo la montaña
+# Eventi e ricerche
+Cielo sereno ¦ Clear skies ¦ Cielo despejado
+Nessun evento in questo round. ¦ No event this round. ¦ Ningún evento en esta ronda.
+Nebbia stregata ¦ Bewitched fog ¦ Niebla embrujada
+Le creature volanti possono muoversi di una sola regione. ¦ Flying creatures can move only one region. ¦ Las criaturas voladoras solo pueden moverse una región.
+Pioggia di stelle ¦ Rain of stars ¦ Lluvia de estrellas
+Ogni nazione riceve 2 mana. ¦ Each nation gets 2 mana. ¦ Cada nación recibe 2 de maná.
+Radici sulla strada ¦ Roots on the road ¦ Raíces en el camino
+Le strade di un territorio occupato sono chiuse per questo round. ¦ The roads of one occupied territory are closed this round. ¦ Los caminos de un territorio ocupado están cerrados en esta ronda.
+Canto intorno al fuoco ¦ Song around the fire ¦ Canto junto al fuego
+Topi nei granai ¦ Mice in the granaries ¦ Ratones en los graneros
+Selle leggere ¦ Light saddles ¦ Sillas ligeras
++1 dado ai grifoni ¦ +1 die for griffins ¦ +1 dado a los grifos
+Scaglie di ferro ¦ Iron scales ¦ Escamas de hierro
++1 dado ai serpenti marini ¦ +1 die for sea serpents ¦ +1 dado a las serpientes marinas
+Dardi infuocati ¦ Flaming bolts ¦ Dardos en llamas
++1 dado alle baliste ¦ +1 die for ballistas ¦ +1 dado a las balistas
+Briglie runiche ¦ Runic bridles ¦ Bridas rúnicas
++1 dado a draghi e viverne ¦ +1 die for dragons and wyverns ¦ +1 dado a dragones y guivernos
+Corazze da bestia ¦ Beast armor ¦ Corazas de bestia
++1 dado alle bestie corazzate ¦ +1 die for armored beasts ¦ +1 dado a las bestias acorazadas
+Mantici a vento ¦ Wind bellows ¦ Fuelles de viento
+1 unità in più per ogni fucina ¦ 1 extra unit for each forge ¦ 1 unidad más por cada fragua
+Pozzi di mana ¦ Mana wells ¦ Pozos de maná
++2 mana a round ¦ +2 mana per round ¦ +2 de maná por ronda
+le più efficaci contro terra e navi ¦ the most effective against land units and ships ¦ los más eficaces contra tierra y barcos
+impediscono ai serpenti marini di immergersi ¦ stop sea serpents from diving ¦ impiden que las serpientes marinas se sumerjan
+# Obiettivi
+Il bosco resta verde: Felcebruna, Boscolume e Radura dei Cervi ¦ The woods stay green: Brownfern, Glimmerwood and Deer Glade ¦ El bosque sigue verde: Helechopardo, Bosqueluz y Claro de los Ciervos
+Oltre la nebbia: Nebbiascura o Palude dei Sospiri ¦ Beyond the mist: Darkmist or Marsh of Sighs ¦ Más allá de la niebla: Nieblaoscura o Pantano de los Suspiros
+Le gallerie perdute: Miniera Vuota ¦ The lost tunnels: Empty Mine ¦ Los túneles perdidos: Mina Vacía
+Tre porte chiuse: Porta di Rame, Passo del Corno e Vena Rossa ¦ Three closed doors: Copper Gate, Horn Pass and Red Vein ¦ Tres puertas cerradas: Puerta de Cobre, Paso del Cuerno y Veta Roja
+Il golfo è nostro: Mezzaluna e Tende Nere ¦ The gulf is ours: Halfmoon and Black Tents ¦ El golfo es nuestro: Medialuna y Tiendas Negras
+La città libera: Mezzaluna ¦ The free city: Halfmoon ¦ La ciudad libre: Medialuna
+Zanne sul fiume: Guado Vecchio o Torrechiara ¦ Tusks on the river: Old Ford or Cleartower ¦ Colmillos en el río: Vado Viejo o Torreclara
+Il mercato brucia: Mezzaluna ¦ The market burns: Halfmoon ¦ El mercado arde: Medialuna
+Il gelo scende dai monti: Passo del Corno o Porta di Rame ¦ Frost comes down the mountains: Horn Pass or Copper Gate ¦ El hielo baja de los montes: Paso del Cuerno o Puerta de Cobre
+Il re del drago: Monte Sopito e Miniera Vuota ¦ The dragon’s king: Mount Slumber and Empty Mine ¦ El rey del dragón: Monte Dormido y Mina Vacía
+# Punti di forza
+Arcieri fra i rami: +2 dadi quando difende con almeno 3 fanterie. ¦ Archers in the branches: +2 dice when defending with at least 3 infantry. ¦ Arqueros entre las ramas: +2 dados cuando defiende con al menos 3 infanterías.
+Porte di pietra: +2 dadi quando difende un territorio dei nani. ¦ Doors of stone: +2 dice when defending a dwarf territory. ¦ Puertas de piedra: +2 dados cuando defiende un territorio de los enanos.
+Gente di mare: +2 dadi nelle battaglie navali. ¦ Seafarers: +2 dice in naval battles. ¦ Gente de mar: +2 dados en las batallas navales.
+Carica dei lupi: +2 dadi quando attacca con almeno 2 cavalcature veloci. ¦ Wolf charge: +2 dice when attacking with at least 2 swift mounts. ¦ Carga de los lobos: +2 dados cuando ataca con al menos 2 monturas veloces.
+I caduti si rialzano: nei round pari, 1 fanteria gratuita alla Cripta dei Re. ¦ The fallen rise again: in even rounds, 1 free infantry in the Crypt of Kings. ¦ Los caídos se levantan: en las rondas pares, 1 infantería gratis en la Cripta de los Reyes.
+# Comandanti
+Ilvane dei Cervi ¦ Ilvane of the Deer ¦ Ilvane de los Ciervos
+Custode dei boschi ¦ Keeper of the woods ¦ Guardiana de los bosques
+Parla poco e ricorda tutto. Da trecento inverni nessun esercito ha attraversato Felcebruna senza il suo permesso. ¦ Says little and remembers everything. For three hundred winters no army has crossed Brownfern without Ilvane’s leave. ¦ Habla poco y lo recuerda todo. Desde hace trescientos inviernos ningún ejército ha cruzado Helechopardo sin su permiso.
+Gundo Barbarame ¦ Gundo Copperbeard ¦ Gundo Barbacobre
+Mastro delle porte ¦ Master of the gates ¦ Maestro de las puertas
+Ha scavato metà delle gallerie sotto i monti. L’altra metà, dice, gliel’hanno rubata. ¦ Dug half the tunnels under the mountains. The other half, he says, was stolen from him. ¦ Excavó la mitad de los túneles bajo los montes. La otra mitad, dice, se la robaron.
+Aldemaro di Altamarea ¦ Aldemar of Hightide ¦ Aldemaro de Altamarea
+Re navigatore ¦ Sailor king ¦ Rey navegante
+Era un pescatore prima di essere un re. Conosce ogni scoglio del golfo e ogni debito della corona. ¦ He was a fisherman before he was a king. He knows every rock in the gulf and every debt of the crown. ¦ Fue pescador antes que rey. Conoce cada roca del golfo y cada deuda de la corona.
+Urzag Dentelungo ¦ Urzag Longtooth ¦ Urzag Dientelargo
+Capo dei capi ¦ Chief of chiefs ¦ Jefe de jefes
+Ha unito dodici tribù promettendo a tutte la stessa città. Ora gli serve quella città. ¦ He united twelve tribes by promising them all the same city. Now he needs that city. ¦ Unió doce tribus prometiendo a todas la misma ciudad. Ahora necesita esa ciudad.
+Vasmoro il Pallido ¦ Vasmoro the Pale ¦ Vasmoro el Pálido
+Signore della cenere ¦ Lord of ash ¦ Señor de la ceniza
+Fu un re, e non ha mai accettato di smettere. Cerca il drago antico da più di mille anni. ¦ He was once a king, and never agreed to stop. He has sought the ancient dragon for more than a thousand years. ¦ Fue rey, y nunca aceptó dejar de serlo. Busca al dragón antiguo desde hace más de mil años.
+Passo silenzioso ¦ Silent step ¦ Paso silencioso
++2 dadi quando attacca con non più di 4 unità ¦ +2 dice when attacking with no more than 4 units ¦ +2 dados cuando ataca con 4 unidades como máximo
+Colpisce con pochi e poi sparisce fra gli alberi. ¦ Strikes with a few and vanishes among the trees. ¦ Golpea con pocos y desaparece entre los árboles.
+Il bosco vi ha già visti. Voi no. ¦ The woods have already seen you. You haven’t seen them. ¦ El bosque ya os ha visto. Vosotros a él, no.
+Le foglie si sono richiuse. ¦ The leaves have closed again. ¦ Las hojas se han cerrado de nuevo.
+Un altro sentiero è di nuovo nostro. ¦ Another path is ours again. ¦ Otro sendero vuelve a ser nuestro.
+Gli alberi ricordano. Torneremo. ¦ The trees remember. We’ll be back. ¦ Los árboles recuerdan. Volveremos.
+Raccogliete le frecce, si riparte. ¦ Gather the arrows, we’re moving on. ¦ Recoged las flechas, nos vamos.
+Stanotte si può cantare di nuovo. ¦ Tonight we can sing again. ¦ Esta noche se puede volver a cantar.
+Il bosco ricrescerà. Noi, forse. ¦ The woods will grow back. We might. ¦ El bosque volverá a crecer. Nosotros, quizá.
+Anche un ramo storto fa ombra. Il tuo, no. ¦ Even a crooked branch gives shade. Yours doesn’t. ¦ Hasta una rama torcida da sombra. La tuya, no.
+Muro di scudi ¦ Shield wall ¦ Muro de escudos
++2 dadi quando difende con almeno 4 unità ¦ +2 dice when defending with at least 4 units ¦ +2 dados cuando defiende con al menos 4 unidades
+Tiene le porte e conta i colpi. ¦ Holds the gates and counts the blows. ¦ Guarda las puertas y cuenta los golpes.
+La porta è chiusa. Potete bussare con la testa. ¦ The gate is shut. You may knock with your heads. ¦ La puerta está cerrada. Podéis llamar con la cabeza.
+Buona pietra. Ora è nostra. ¦ Good stone. Ours now. ¦ Buena piedra. Ahora es nuestra.
+Mettetelo sul conto. ¦ Put it on the bill. ¦ Apuntadlo en la cuenta.
+Chiudete la galleria dietro di voi! ¦ Close the tunnel behind you! ¦ ¡Cerrad el túnel al salir!
+Una porta si rifà. Un fratello no. ¦ A gate can be rebuilt. A brother can’t. ¦ Una puerta se rehace. Un hermano, no.
+Aprite le botti, e poi le porte. ¦ Open the barrels, then the gates. ¦ Abrid los barriles, y luego las puertas.
+Abbiamo scavato troppo poco, e troppo tardi. ¦ We dug too little, and too late. ¦ Excavamos muy poco, y muy tarde.
+Un nano questo lo scrive nella pietra. ¦ A dwarf carves this in stone. ¦ Un enano esto lo escribe en piedra.
+Vento in poppa ¦ Fair wind ¦ Viento en popa
++2 dadi quando attacca con almeno 2 cavalcature veloci o grifoni ¦ +2 dice when attacking with at least 2 swift mounts or griffins ¦ +2 dados cuando ataca con al menos 2 monturas veloces o grifos
+Si muove in fretta e aiuta gli alleati. ¦ Moves fast and helps his allies. ¦ Se mueve deprisa y ayuda a los aliados.
+Il mare insegna: chi aspetta l’onda, la prende in faccia. ¦ The sea teaches: wait for the wave and you get it in the face. ¦ El mar enseña: quien espera la ola, la recibe en la cara.
+Issate la bandiera, e poi il pranzo. ¦ Raise the flag, then lunch. ¦ Izad la bandera, y luego a comer.
+Terra! E questa volta è nostra. ¦ Land! And this time it’s ours. ¦ ¡Tierra! Y esta vez es nuestra.
+Si torna in porto, non a fondo. ¦ Back to port, not to the bottom. ¦ Volvemos a puerto, no al fondo.
+Contate le barche. Poi le persone. Anzi, il contrario. ¦ Count the boats. Then the people. No, the other way round. ¦ Contad los barcos. Luego las personas. No, al revés.
+Domani torno a pescare. ¦ Tomorrow I go back to fishing. ¦ Mañana vuelvo a pescar.
+La marea scende per tutti, anche per i re. ¦ The tide goes out for everyone, even kings. ¦ La marea baja para todos, también para los reyes.
+Ho visto granchi più dritti di te. ¦ I’ve seen crabs straighter than you. ¦ He visto cangrejos más rectos que tú.
+Tutti insieme ¦ All together ¦ Todos juntos
++2 dadi quando attacca con almeno 5 unità ¦ +2 dice when attacking with at least 5 units ¦ +2 dados cuando ataca con al menos 5 unidades
+Attacca sempre, dove c’è più rumore. ¦ Always attacks, wherever it’s loudest. ¦ Ataca siempre, donde hay más ruido.
+Dodici tribù, un solo urlo. Sentite? ¦ Twelve tribes, one roar. Hear it? ¦ Doce tribus, un solo grito. ¿Lo oís?
+Quella torre adesso è legna. ¦ That tower is firewood now. ¦ Esa torre ahora es leña.
+Mangiate in fretta, si riparte! ¦ Eat quickly, we’re moving! ¦ ¡Comed rápido, nos vamos!
+Chi ha detto ritirata? Ah, io. ¦ Who said retreat? Oh, me. ¦ ¿Quién ha dicho retirada? Ah, yo.
+Ne restano abbastanza per domani. ¦ Enough of us left for tomorrow. ¦ Quedan bastantes para mañana.
+Una città per tutti. Come promesso. ¦ One city for everyone. As promised. ¦ Una ciudad para todos. Como prometí.
+Avevo promesso troppo a troppi. ¦ I promised too much to too many. ¦ Prometí demasiado a demasiados.
+Fra orchi si tradisce guardandosi in faccia. ¦ Orcs betray each other face to face. ¦ Entre orcos se traiciona mirándose a la cara.
+Chi cade serve ancora ¦ The fallen still serve ¦ Quien cae sigue sirviendo
+Avanza lentamente e non si ferma mai. ¦ Advances slowly and never stops. ¦ Avanza despacio y nunca se detiene.
+Il sole è un’abitudine. Ve la toglierò. ¦ The sun is a habit. I’ll break you of it. ¦ El sol es una costumbre. Os la quitaré.
+Alzatevi. Sì, anche voi. ¦ Rise. Yes, you too. ¦ Levantaos. Sí, vosotros también.
+Un’altra candela spenta. ¦ Another candle out. ¦ Otra vela apagada.
+Ho aspettato mille anni. Aspetto ancora. ¦ I have waited a thousand years. I can wait. ¦ He esperado mil años. Espero un poco más.
+La cenere non si ferisce. ¦ Ash cannot be wounded. ¦ La ceniza no se hiere.
+Finalmente, silenzio. ¦ Silence, at last. ¦ Por fin, silencio.
+Di nuovo… al buio. ¦ Back… into the dark. ¦ Otra vez… a oscuras.
+Hai rotto un patto con chi non dimentica. Peccato per te. ¦ You broke a pact with one who never forgets. A pity for you. ¦ Has roto un pacto con quien no olvida. Peor para ti.
+# Carte
+Pioggia di frecce ¦ Rain of arrows ¦ Lluvia de flechas
++3 dadi quando difendi un territorio con almeno 1 balista. ¦ +3 dice when you defend a territory with at least 1 ballista. ¦ +3 dados cuando defiendes un territorio con al menos 1 balista.
+Le radici camminano ¦ The roots walk ¦ Las raíces caminan
+Canto della luna piena ¦ Song of the full moon ¦ Canto de la luna llena
+Corni nel bosco ¦ Horns in the woods ¦ Cuernos en el bosque
+2 cavalcature veloci arrivano subito a Fogliachiara, nella Radura dei Cervi o a Boscolume. ¦ 2 swift mounts arrive at once in Brightleaf, Deer Glade or Glimmerwood. ¦ 2 monturas veloces llegan enseguida a Hojaclara, al Claro de los Ciervos o a Bosqueluz.
+Il bosco ricresce ¦ The woods grow back ¦ El bosque renace
+Tutte le foreste bruciate tornano verdi e ricevi 1 mana e 2 provviste. ¦ All burnt forests turn green again, and you get 1 mana and 2 supplies. ¦ Todos los bosques quemados reverdecen y recibes 1 de maná y 2 suministros.
+Le foreste bruciate tornano verdi. ¦ The burnt forests turn green again. ¦ Los bosques quemados reverdecen.
+Il bosco dona 1 mana e 2 provviste. ¦ The woods give 1 mana and 2 supplies. ¦ El bosque regala 1 de maná y 2 suministros.
+Occhi tra i rami ¦ Eyes in the branches ¦ Ojos entre las ramas
+Asce in cerchio ¦ Axes in a ring ¦ Hachas en círculo
+La forgia non dorme ¦ The forge never sleeps ¦ La forja no duerme
+2 bestie corazzate arrivano subito a Martelfondo o nella Porta di Rame. ¦ 2 armored beasts arrive at once in Deephammer or Copper Gate. ¦ 2 bestias acorazadas llegan enseguida a Martillohondo o a la Puerta de Cobre.
+Una vena d’argento ¦ A vein of silver ¦ Una veta de plata
+Ricevi subito 1 mana e 4 ferro. ¦ You get 1 mana and 4 iron at once. ¦ Recibes enseguida 1 de maná y 4 de hierro.
+Chiudete i portoni! ¦ Shut the gates! ¦ ¡Cerrad los portones!
++4 dadi quando difendi Martelfondo, la Porta di Rame o il Passo del Corno. ¦ +4 dice when you defend Deephammer, Copper Gate or Horn Pass. ¦ +4 dados cuando defiendes Martillohondo, la Puerta de Cobre o el Paso del Cuerno.
+Talpe da guerra ¦ War moles ¦ Topos de guerra
++4 dadi quando attacchi un territorio con una miniera. ¦ +4 dice when you attack a territory with a mine. ¦ +4 dados cuando atacas un territorio con una mina.
+Birra scura per tutti ¦ Dark ale for everyone ¦ Cerveza negra para todos
+Vele contro il sole ¦ Sails against the sun ¦ Velas contra el sol
++4 dadi nelle battaglie navali. ¦ +4 dice in naval battles. ¦ +4 dados en las batallas navales.
+Lance all’alba ¦ Lances at dawn ¦ Lanzas al alba
++3 dadi quando attacchi con almeno 2 cavalcature veloci. ¦ +3 dice when you attack with at least 2 swift mounts. ¦ +3 dados cuando atacas con al menos 2 monturas veloces.
+La fiera d’autunno ¦ The autumn fair ¦ La feria de otoño
+Ricevi subito 1 mana, 1 ferro e 3 provviste. ¦ You get 1 mana, 1 iron and 3 supplies at once. ¦ Recibes enseguida 1 de maná, 1 de hierro y 3 suministros.
+Ali sopra il campo ¦ Wings over the field ¦ Alas sobre el campo
++3 dadi nelle battaglie di terra in cui hai almeno 1 grifone. ¦ +3 dice in land battles where you have at least 1 griffin. ¦ +3 dados en las batallas de tierra en las que tienes al menos 1 grifo.
+Il fabbro del villaggio ¦ The village smith ¦ El herrero del pueblo
+Apri per sempre una fucina in un tuo territorio che non ce l’ha. ¦ Open a permanent forge in one of your territories that lacks one. ¦ Abre para siempre una fragua en un territorio tuyo que no la tenga.
+Tamburi nella polvere ¦ Drums in the dust ¦ Tambores en el polvo
+Il branco ha fame ¦ The pack is hungry ¦ La manada tiene hambre
+Dopo la tua prima conquista del round, le bestie corazzate superstiti occupano anche un territorio vicino rimasto senza difensori. ¦ After your first conquest of the round, your surviving armored beasts also take a neighboring territory left undefended. ¦ Tras tu primera conquista de la ronda, las bestias acorazadas supervivientes ocupan también un territorio vecino que haya quedado sin defensores.
+Razzia ai granai ¦ Raid on the granaries ¦ Saqueo de los graneros
+Un nemico a tua scelta perde fino a 3 provviste. ¦ An enemy of your choice loses up to 3 supplies. ¦ Un enemigo a tu elección pierde hasta 3 suministros.
+Chi ha svegliato i troll? ¦ Who woke the trolls? ¦ ¿Quién ha despertado a los trolls?
+1 gigante arriva subito a Karguz o a Urgrul. ¦ 1 giant arrives at once in Karguz or Urgrul. ¦ 1 gigante llega enseguida a Karguz o a Urgrul.
+L’orda si raduna ¦ The horde gathers ¦ La horda se reúne
+Le ossa hanno parlato ¦ The bones have spoken ¦ Los huesos han hablado
+I morti non dormono ¦ The dead don’t sleep ¦ Los muertos no duermen
+Una bruma che striscia ¦ A creeping mist ¦ Una bruma que se arrastra
+Scegli un territorio nemico entro 2 regioni da una tua creatura volante: chi lo difende lancia 2 dadi in meno, per questo round. ¦ Choose an enemy territory within 2 regions of one of your flying creatures: its defenders roll 2 fewer dice this round. ¦ Elige un territorio enemigo a un máximo de 2 regiones de una criatura voladora tuya: quien lo defiende lanza 2 dados menos en esta ronda.
+Una vampa sui tetti ¦ A blaze on the rooftops ¦ Una llamarada en los tejados
+Colpisci una fucina nemica entro 2 regioni da una tua creatura volante: 1 danno, e il nemico perde 1 di ogni risorsa. ¦ Hit an enemy forge within 2 regions of one of your flying creatures: 1 damage, and the enemy loses 1 of each resource. ¦ Golpea una fragua enemiga a un máximo de 2 regiones de una criatura voladora tuya: 1 daño, y el enemigo pierde 1 de cada recurso.
+Un patto con il buio ¦ A pact with the dark ¦ Un pacto con la oscuridad
+Ricevi subito 5 mana e 1 punto di stress. ¦ You get 5 mana and 1 stress point at once. ¦ Recibes enseguida 5 de maná y 1 punto de estrés.
+Le Ombre ricevono 5 mana e 1 punto di stress. ¦ The Shades get 5 mana and 1 stress point. ¦ Las Sombras reciben 5 de maná y 1 punto de estrés.
+Lapidi come muri ¦ Tombstones like walls ¦ Lápidas como muros
+Eclissi ¦ Eclipse ¦ Eclipse
+Per questo round scende la notte lunga: la Corona di Cenere attacca con 2 dadi in più. Non si somma alla notte dei round 3, 6 e 9. ¦ The long night falls this round: the Crown of Ash attacks with 2 extra dice. It does not add to the night of rounds 3, 6 and 9. ¦ En esta ronda cae la noche larga: la Corona de Ceniza ataca con 2 dados más. No se suma a la noche de las rondas 3, 6 y 9.
+Eclissi: per questo round la Corona di Cenere attacca con 2 dadi in più. ¦ Eclipse: this round the Crown of Ash attacks with 2 extra dice. ¦ Eclipse: en esta ronda la Corona de Ceniza ataca con 2 dados más.
++4 dadi quando difendi la Cripta dei Re, Nebbiascura o la Palude dei Sospiri. ¦ +4 dice when you defend the Crypt of Kings, Darkmist or the Marsh of Sighs. ¦ +4 dados cuando defiendes la Cripta de los Reyes, Nieblaoscura o el Pantano de los Suspiros.

@@ -1,6 +1,6 @@
 {0#} unità trattenute dal nemico ¦ {0} units pinned by the enemy ¦ {0} unidades retenidas por el enemigo
 {0#} unità trattenuta dal nemico ¦ {0} unit pinned by the enemy ¦ {0} unidad retenida por el enemigo
-{0} [invade|invadono] {1}, finora neutrale: +1 stress. ¦ {0} invades {1}, neutral until now: +1 stress. ¦ {0} invade {1}, hasta ahora neutral: +1 de estrés.
+{0} [invade|invadono] {1}, finora neutrale: +1 stress. ¦ {0} [invades|invade] {1}, neutral until now: +1 stress. ¦ {0} [invade|invaden] {1}, hasta ahora neutral: +1 de estrés.
 {0} rompe il patto nippo-sovietico: +6 stress. ¦ {0} breaks the Soviet-Japanese pact: +6 stress. ¦ {0} rompe el pacto soviético-japonés: +6 de estrés.
 {0} {1#} dadi: {2} ¦ {0} {1} dice: {2} ¦ {0} {1} dados: {2}
 inverno ¦ winter ¦ invierno
@@ -38,24 +38,24 @@ Perdite {0}: {1}. ¦ Losses {0}: {1}. ¦ Bajas {0}: {1}.
 Perdite: {0} ({1*} punti, +{2#} stress). ¦ Losses: {0} ({1} points, +{2} stress). ¦ Bajas: {0} ({1} puntos, +{2} de estrés).
 Riparazioni pagate: {0#}. ¦ Repairs paid: {0}. ¦ Reparaciones pagadas: {0}.
 nessuna ¦ none ¦ ninguna
-{0} [resiste e si allea|resistono e si alleano] con {1}. ¦ {0} resists and joins forces with {1:n}. ¦ {0} resiste y se alía {1:con}.
-{0} [cattura|catturano] il reattore {1}: due ricerche gratuite. ¦ {0} seizes the reactor {1:in}: two free research stages. ¦ {0} captura el reactor {1}: dos investigaciones gratis.
-{0} [cattura|catturano] il laboratorio nemico: {1#} ricerche gratuite. ¦ {0} seizes the enemy laboratory: {1} free research stages. ¦ {0} captura el laboratorio enemigo: {1} investigaciones gratis.
-{0} [conquista|conquistano] {1}: +{2#} medaglia. ¦ {0} captures {1}: +{2} medal. ¦ {0} conquista {1}: +{2} medalla.
-{0} [conquista|conquistano] {1}: +{2#} medaglie. ¦ {0} captures {1}: +{2} medals. ¦ {0} conquista {1}: +{2} medallas.
+{0} [resiste e si allea|resistono e si alleano] con {1}. ¦ {0} [resists and joins|resist and join] forces with {1:n}. ¦ {0} [resiste y se alía|resisten y se alían] {1:con}.
+{0} [cattura|catturano] il reattore {1}: due ricerche gratuite. ¦ {0} [seizes|seize] the reactor {1:in}: two free research stages. ¦ {0} [captura|capturan] el reactor {1}: dos investigaciones gratis.
+{0} [cattura|catturano] il laboratorio nemico: {1#} ricerche gratuite. ¦ {0} [seizes|seize] the enemy laboratory: {1} free research stages. ¦ {0} [captura|capturan] el laboratorio enemigo: {1} investigaciones gratis.
+{0} [conquista|conquistano] {1}: +{2#} medaglia. ¦ {0} [captures|capture] {1}: +{2} medal. ¦ {0} [conquista|conquistan] {1}: +{2} medalla.
+{0} [conquista|conquistano] {1}: +{2#} medaglie. ¦ {0} [captures|capture] {1}: +{2} medals. ¦ {0} [conquista|conquistan] {1}: +{2} medallas.
 Per {0}, +{1#} stress. ¦ For {0:n}, +{1} stress. ¦ Para {0:n}, +{1} de estrés.
-Cade la capitale: {0} [saccheggia|saccheggiano] {1}. ¦ The capital falls: {0} plunders {1}. ¦ Cae la capital: {0} saquea {1}.
-{0} [occupa|occupano] {1}. ¦ {0} occupies {1}. ¦ {0} ocupa {1}.
+Cade la capitale: {0} [saccheggia|saccheggiano] {1}. ¦ The capital falls: {0} [plunders|plunder] {1}. ¦ Cae la capital: {0} [saquea|saquean] {1}.
+{0} [occupa|occupano] {1}. ¦ {0} [occupies|occupy] {1}. ¦ {0} [ocupa|ocupan] {1}.
 Il patto nippo-sovietico si dissolve. ¦ The Soviet-Japanese pact dissolves. ¦ El pacto soviético-japonés se disuelve.
 {0}: aerei perduti {1}, senza un campo dove atterrare. ¦ {0}: aircraft lost {1:in}, with no airfield to land on. ¦ {0}: aviones perdidos {1:in}, sin un aeródromo donde aterrizar.
 {0}: lancio {1} annullato, la bomba rientra. ¦ {0}: drop {1} cancelled, the bomb returns. ¦ {0}: lanzamiento {1} anulado, la bomba regresa.
 Guerra totale: {0} in più per {1}. ¦ Total war: {0} extra for {1:n}. ¦ Guerra total: {0} más {1:per}.
 {0}: {1} in campo {2@}. ¦ {0}: {1} deployed {2:in}. ¦ {0}: {1} en juego {2:in}.
 Il fronte interno {0} peggiora: zona {1}. ¦ The home front {0} worsens: {1} zone. ¦ El frente interno {0} empeora: zona {1}.
-{0} [risolleva|risollevano] il morale: zona {1}. ¦ {0} lifts its morale: {1} zone. ¦ {0} levanta la moral: zona {1}.
+{0} [risolleva|risollevano] il morale: zona {1}. ¦ {0} [lifts its|lift their] morale: {1} zone. ¦ {0} [levanta|levantan] la moral: zona {1}.
 {0}: 1 unità diserta. ¦ {0}: 1 unit deserts. ¦ {0}: deserta 1 unidad.
 {0}: {1#} unità disertano. ¦ {0}: {1} units desert. ¦ {0}: desertan {1} unidades.
-{0} [commercia|commerciano] con {1}: {2}. ¦ {0} trades with {1:n}: {2}. ¦ {0} comercia {1:con}: {2}.
+{0} [commercia|commerciano] con {1}: {2}. ¦ {0} [trades|trade] with {1:n}: {2}. ¦ {0} [comercia|comercian] {1:con}: {2}.
 non controllato ¦ not controlled ¦ no controlado
 limite raggiunto ¦ limit reached ¦ límite alcanzado
 non è un centro di reclutamento ¦ not a recruitment centre ¦ no es un centro de reclutamiento

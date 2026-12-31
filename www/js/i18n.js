@@ -6,7 +6,7 @@ export const LANGS={it:'Italiano',en:'English',es:'Español'};
 const KEY='settefronti.lingua';
 const load=()=>{try{return localStorage.getItem(KEY)}catch{return null}};
 export const guess=()=>{const s=load();if(LANGS[s])return s;for(const l of globalThis.navigator?.languages||[]){const k=String(l).slice(0,2).toLowerCase();if(LANGS[k])return k}return'en'};
-let Alt=()=>[],lang='it',X=null,mem=new Map(),raw=new WeakMap(),P=[],low={},ent={},un={};
+let PL=new Set(),Alt=()=>[],lang='it',X=null,mem=new Map(),raw=new WeakMap(),P=[],low={},ent={},un={};
 // nomi delle unità nel teatro mondiale, presi al caricamento
 const BU=Object.fromEntries(Object.keys(U).map(t=>[t,[uq(t,1).slice(2),uq(t,2).slice(2),U[t].n]]));
 export const cur=()=>lang;
@@ -20,6 +20,8 @@ const chiave=()=>lang+lexk;
 const PREP=['','di','a','da','in','su','con','per'],SI=PARTI;
 const Up=s=>s.replace(/\p{L}/u,c=>c.toUpperCase()),Lo=s=>/^\p{Lu}{2}|^\p{Lu}-/u.test(s)?s:s[0].toLowerCase()+s.slice(1),esc=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
 function build(D){X=D;mem=new Map();ent={};un={};low={};P=[];
+  // popoli al plurale dei pacchi («gli Elfi conquistano»): nelle traduzioni [captures|capture] sceglie la seconda forma quando il soggetto {0} è uno di loro
+  PL=new Set(ORDER.filter(n=>Object.values(PACCHI).some(p=>p.naz[n])&&/^(i|gli|le)$/.test(NAT[n].a)&&/^(the (?!United )|los |las )/.test(D.nat[n])).map(n=>na(n).toLowerCase()));
   const put=(it,to,p)=>{if(!(it in ent))ent[it]=[to,p]};
   for(const i of IDS){put(R[i].n,D.reg[i],'bare');if(R[i].vc)put(R[i].vc,D.vc[i]||D.reg[i],'bare')}for(const n of ORDER)put(NAT[n].n,D.nat[n],'bare');for(const s in SI)put(s,D.side[s],'bare');put('Neutrale',D.neutral,'bare');
   for(const p of PREP){for(const n of[...ORDER,'NEU'])put(na(n,p),n==='NEU'?D.neutrals:D.nat[n],p);for(const i of IDS)put(rg(i,p),D.reg[i],p);for(const s in SI)put(uni(SI[s],p,s),D.side[s],p)}
@@ -38,7 +40,7 @@ function find(s,f){
   if(s in X.s)return[X.s[s],0];const e=ent[s]||ent[Lo(s)];if(e){const p=f||e[1],o=give(e[0],p);return[/^\p{Lu}/u.test(s)&&!ent[s]?Up(o):o,0]}
   const l=low[s.toLowerCase()];if(l!==undefined)return[/^\p{Ll}/u.test(s)?Lo(l):Up(l),0];
   const parts=s.split(/, | e /);if(parts.every(x=>{const m=x.match(/^[+−-]?(\d+)[ \u00a0](.+)$/);return m&&un[m[2]]})){const o=parts.map(x=>{const m=x.match(/^([+−-]?)(\d+)([ \u00a0])(.+)$/);return m[1]+m[2]+m[3]+un[m[4]][+m[2]===1?0:1]});return[o.length>1?o.slice(0,-1).join(', ')+X.and+o.at(-1):o[0],0]}
-  let best=null;for(const q of P){if(!q.re.test(s))continue;for(const re of[q.re,...Alt(q)]){const m=s.match(re);if(!m)continue;const v={};let miss=0;q.id.forEach(([j,h],k)=>{v[j]=[m[k+1],h]});const o=q.to.replace(/\{(\d)(?::(\w+))?\}/g,(_,j,g)=>{const [x,h]=v[j];if(h==='#')return x;if(h==='*')return X.s[x]||x;const t=tr(x,g||'');miss+=t[1];return t[0]});const y=[/^\p{Lu}/u.test(s)?Up(o):o,miss];if(!miss)return y;if(!best||miss<best[1])best=y}}
+  let best=null;for(const q of P){if(!q.re.test(s))continue;for(const re of[q.re,...Alt(q)]){const m=s.match(re);if(!m)continue;const v={};let miss=0;q.id.forEach(([j,h],k)=>{v[j]=[m[k+1],h]});const o=q.to.replace(/\{(\d)(?::(\w+))?\}/g,(_,j,g)=>{const [x,h]=v[j];if(h==='#')return x;if(h==='*')return X.s[x]||x;const t=tr(x,g||'');miss+=t[1];return t[0]}).replace(/\[([^|\]]*)\|([^\]]*)\]/g,(_,a,b)=>PL.has(String(v[0]?.[0]).toLowerCase())?b:a);const y=[/^\p{Lu}/u.test(s)?Up(o):o,miss];if(!miss)return y;if(!best||miss<best[1])best=y}}
   for(let i=s.lastIndexOf(' ');i>0;i=s.lastIndexOf(' ',i-1)){const q=ent[s.slice(i+1)];if(!q||q[1]==='bare')continue;const l=tr(s.slice(0,i),'');if(!l[1])return[l[0]+' '+give(q[0],q[1]),0]}
   const p1=s.match(/^([^.:]{3,40}\.) (?=[\p{Lu}«\d])(.+)$/su);if(p1){const a=tr(p1[1],''),b=tr(p1[2],'');if(!a[1]&&!b[1])return[a[0]+' '+b[0],0]}
   const m=s.match(/^([^:]{3,32}): (.+)$/su);if(m&&(ent[m[1]]||X.s[m[1]])){const a=tr(m[1],''),b=tr(m[2],'');if(!b[1])return[a[0]+': '+b[0],0];best=best||[a[0]+': '+b[0],b[1]]}

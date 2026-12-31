@@ -102,10 +102,10 @@ Proponi una tregua segreta ¦ Propose a secret truce ¦ Proponer una tregua secr
 Stai per tradire: {0}. ¦ You are about to betray: {0}. ¦ Estás a punto de traicionar: {0}.
 Il patto segreto si rompe: +{0#} stress e −{1#} medaglie. Domani lo sapranno tutti. ¦ The secret pact is broken: +{0} stress and −{1} medals. Tomorrow everyone will know. ¦ El pacto secreto se rompe: +{0} de estrés y −{1} medallas. Mañana lo sabrán todos.
 Tradimento! ¦ Betrayal! ¦ ¡Traición!
-{0} [rompe|rompono] il patto segreto con {1}. ¦ {0} breaks the secret pact with {1}. ¦ {0} rompe el pacto secreto con {1}.
-Tradimento: {0} [rompe|rompono] il patto segreto con {1}. ¦ Betrayal: {0} breaks the secret pact with {1}. ¦ Traición: {0} rompe el pacto secreto con {1}.
+{0} [rompe|rompono] il patto segreto con {1}. ¦ {0} [breaks|break] the secret pact with {1}. ¦ {0} [rompe|rompen] el pacto secreto con {1}.
+Tradimento: {0} [rompe|rompono] il patto segreto con {1}. ¦ Betrayal: {0} [breaks|break] the secret pact with {1}. ¦ Traición: {0} [rompe|rompen] el pacto secreto con {1}.
 Patto con {0} rispettato fino in fondo: +1 medaglia. ¦ Pact with {0} honoured to the end: +1 medal. ¦ Pacto con {0} respetado hasta el final: +1 medalla.
-{0} [rifiuta|rifiutano] la tregua. ¦ {0} refuses the truce. ¦ {0} rechaza la tregua.
+{0} [rifiuta|rifiutano] la tregua. ¦ {0} [refuses|refuse] the truce. ¦ {0} [rechaza|rechazan] la tregua.
 Patto segreto con {0}: tregua fino al round {1#}. ¦ Secret pact with {0}: truce until round {1}. ¦ Pacto secreto con {0}: tregua hasta la ronda {1}.
 Nessuna risposta alla proposta di tregua: {0}. ¦ No reply to the truce proposal: {0}. ¦ Sin respuesta a la propuesta de tregua: {0}.
 # regole

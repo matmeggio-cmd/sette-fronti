@@ -339,6 +339,7 @@ if __name__=='__main__':
     for k,x in A:print(f"amb {k:9} lufs {livello(x):.1f} picco {np.abs(x).max():.2f} chiusura {np.abs(x[:,0]-x[:,-1]).max()/np.abs(np.diff(x)).max():.2f} larghezza {1-np.corrcoef(x)[0,1]:.2f}")
     D=json.load(open(QUI+'/durate.json')) if os.path.exists(QUI+'/durate.json') else {}
     open(WWW+'js/cues.js','w').write("// Generato da tools/audio: durata esatta dei cicli (0: si suona una volta) e posizione di ogni suono nei banchi [inizio, durata]\nexport const LEN="+json.dumps(D,separators=(',',':'))+";\nexport const FX="+json.dumps({n:I for n,I,_ in B},separators=(',',':'))+";\nexport const AMB=24;\n")
+    import effetti_ere;effetti_ere.indice() # i banchi delle altre epoche restano com'erano
     if out:
         os.makedirs(out,exist_ok=True)
         for nome,I,y in B:np.save(f'{out}/{nome}.npy',y);json.dump(I,open(f'{out}/{nome}.json','w'))
