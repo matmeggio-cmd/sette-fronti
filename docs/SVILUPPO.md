@@ -504,6 +504,23 @@ Guerra a pacchetto (`www/js/pacchi/secessione/`, id `secessione`, era ed epoca `
 - Figure nuove dell'era, usabili da tutti: `batteria` (batteria a cavallo) e `cannone6` (cannone con i serventi in kepì), in `imperi-figure.js`.
 - Prove: `test/regole-secessione.test.mjs`.
 
+## Guerra civile russa: 1919
+
+Guerra a pacchetto (`www/js/pacchi/russia/`, id `russia`, epoca `gg`, senza `era`): 42 territori, 8 mari, 37 città chiave, 5 nazioni, 30 carte. Rossi (Armata Rossa di Mosca, Guardie di Pietrogrado) contro Bianchi (Armate del Sud, Armata di Siberia) e Polonia. È il primo pacchetto moderno: le vesti che non ridefinisce sono quelle della Grande Guerra (`vesteDi:'gg'`). Mancano aereo tattico, bombardiere, paracadutisti, portaerei e corazzate.
+
+- Mappa: `tools/teatri/russia.mjs`, confini di oggi (`FINI=1`) riuniti in regioni storiche. La proiezione si stringe a est di 56° e a nord di 60°, così la Siberia non diventa enorme. Le province dei paesi in gioco rimaste fuori stanno in `Resto`, terra morta.
+- Tono: la descrizione, le note dei comandanti e le regole ricordano fame, tifo, ostaggi, gas a Tambov e pogrom. Stemmi: stella, stella e ancora, tricolore, croce di sant'Andrea, aquila. Nei titoli del giornale i Bianchi sono «antibolscevichi»: «bandiera bianca» voleva dire resa.
+- Treni blindati: quattro linee (`LINEE`). In battaglia, ogni treno amico nella stazione prima o dopo sulla stessa linea dà 1 dado, fino a 3. Non aiuta se la stazione è contesa o la ferrovia è sabotata.
+- Rivolte contadine: dal round 2, in ogni schieramento una delle 12 `CAMPAGNE` rimasta vuota diventa neutrale con 2 fanterie. L'IA lascia una guarnigione con il gancio facoltativo `guarnigione(g,n,i)`.
+- Cambiare bandiera: tra eserciti russi, chi vince a terra arruola 1 fanteria ogni 3 perse dal nemico, fino a 2. La Polonia è esclusa.
+- Territori neutrali: Guljaj-Pole (Machno), Transcaucasia, Estonia e Lettonia.
+- Quanto scattano, in 160 partite dell'IA: almeno una rivolta in 149, in media 5,4 a partita; almeno un cambio di bandiera in tutte, in media 8,5 fanterie; a fine round i treni aiutano in media in 5,6 territori; Guljaj-Pole viene occupata in 106.
+- Vittoria: 22 città chiave i Rossi, 23 i Bianchi; oppure due città tra Omsk, Ekaterinodar e Varsavia contro Mosca, o Pietrogrado e Caricyn. Durata massima 10 round.
+- Equilibrio IA contro IA, vittorie dei Rossi su 200 partite per caso, con 0, 2, 2b, 4 e tutte le regole: dadi con i numeri 46, 43, 46, 50, 47% (città) e 50, 48, 49, 55, 52% (capitali); dadi colorati 44, 45, 52, 56, 49% e 50, 55, 55, 55, 47%. Partite senza vincitore: 0; durata media 5,8–9,7 round. I rinforzi iniziali sono in `bid`. Il caso più sensibile è quello dei dadi colorati a capitali con eventi e comandanti: una fanteria in più o in meno a Mosca sposta circa 14 punti.
+- Partita in una sera: 700 partite per tipo di dadi, base −11 e −8 (il vantaggio va ai Rossi); con i dadi colorati le correzioni misurate sono state ridotte, perché con tutte le regole i Rossi scendevano al 38%. A controllo, 200 partite per caso: i Rossi vincono il 53 e il 45% (dadi con i numeri, senza regole e con tutte), il 51 e il 46% (colorati).
+- Figure nuove, usabili da ogni guerra moderna, in `www/js/ere/rivoluzione.js` (non è un'epoca, porta solo disegni): `cavcivile`, `lanciere`, `tacanka`, `trenoblind`, `kronstadt`; copricapi `budenov`, `papacha`, `rogat` da mettere in `el`. In `scene.js` quattro orizzonti da mettere in `lm`: `rus`, `sta`, `gug`, `pol`.
+- Prove: `test/regole-russia.test.mjs`.
+
 ## Futuro: I mondi del Faro
 
 Guerra a pacchetto `pianeti` (`www/js/pacchi/pianeti/`, era `futuro`, anno 2300): 38 territori su 9 mondi, 6 zone di spazio al posto dei mari, 4 popoli, 24 carte. Patto dell'Eclisse (Consorzio, Murmuri) contro Lega del Faro (Coloni, Nomadi); la Lanterna, stazione intorno a una stella morta, è neutrale e vale una città chiave.
