@@ -14,7 +14,7 @@ export default {
   dd:V('Triremi','trireme','triremi','veloci da costruire, buone in ogni flotta','trireme'),
   cr:V('Quinqueremi','quinquereme','quinqueremi','','quinquereme'),
   bb:V('Navi ammiraglie','nave ammiraglia','navi ammiraglie','','ammiraglia')},
- base:{oplita:'inf',legionario:'inf',falangita:'inf',persiano:'inf',catapulta:'art',cavleg:'mec',cavpes:'arm',carrofal:'arm',elefante:'htk',marinaio:'mar',mura:'bun',oneraria:'tra',trireme:'dd',quinquereme:'cr',ammiraglia:'bb'},
+ base:{oplita:'inf',legionario:'inf',falangita:'inf',persiano:'inf',gallo:'inf',catapulta:'art',cavleg:'mec',cavpes:'arm',carrofal:'arm',elefante:'htk',marinaio:'mar',mura:'bun',oneraria:'tra',trireme:'dd',quinquereme:'cr',ammiraglia:'bb'},
  // parole che a schermo cambiano: stesso genere, stesso numero e stesso articolo dell'originale
  lessico:{it:{petrolio:'denaro',ferrovia:'strada',ferrovie:'strade',treno:'convoglio',treni:'convogli',fabbrica:'fucina',fabbriche:'fucine',binari:'percorsi'},
   en:{oil:'silver',railway:'road',railways:'roads',railroad:'road',railroads:'roads',rail:'road',train:'column',trains:'columns',factory:'forge',factories:'forges'},
