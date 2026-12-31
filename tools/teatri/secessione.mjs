@@ -55,7 +55,7 @@ export const T={
  cwind:{n:'Indiana-Michigan',o:'TOV',sv:2,r:[0,1,2],...N('Indiana','Michigan'),at:[-86.1,40.3]},
  cwchi:{n:'Chicago',o:'TOV',sv:3,r:[2,2,2],ind:1,vc:'Chicago',...N('Illinois nord','Wisconsin'),at:[-88.8,41.3]},
  cwcai:{n:'Illinois meridionale',o:'TOV',sv:2,r:[0,1,1],vc:'Cairo',...N('Illinois'),at:[-89,38.6]},
- cwstl:{n:'St. Louis',o:'TOV',sv:4,r:[2,2,2],ind:1,cap:1,vc:'St. Louis',...N('Missouri'),at:[-91.5,38.5]},
+ cwstl:{n:'Saint Louis',o:'TOV',sv:4,r:[2,2,2],ind:1,cap:1,vc:'Saint Louis',...N('Missouri'),at:[-91.5,38.5]},
  cwiow:{n:'Iowa-Nebraska',o:'TOV',sv:1,r:[0,0,2],...N('Iowa','Nebraska','Minnesota'),at:[-94,41.7]},
  cwkan:{n:'Kansas',o:'TOV',sv:1,r:[0,0,1],...N('Kansas'),at:[-97.2,38.5]},
  cwmow:{n:'Missouri occidentale',o:'TTE',sv:1,r:[0,1,0],...N('Missouri ovest'),at:[-93.7,38]},
