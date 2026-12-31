@@ -18,11 +18,11 @@ guerriglia ¦ guerrilla war ¦ guerrilla
 L’imperatore ¦ The Emperor ¦ El emperador
 Blocco continentale ¦ Continental System ¦ Bloqueo continental
 se la Guardia combatte qui la prima battaglia del round, la Francia lancia 3 dadi in più. ¦ if the Guard fights its first battle of the round here, France rolls 3 extra dice. ¦ si la Guardia combate aquí la primera batalla de la ronda, Francia lanza 3 dados más.
-porto chiuso: il Regno Unito non ci guadagna nulla. ¦ closed port: the United Kingdom earns nothing here. ¦ puerto cerrado: el Reino Unido no gana nada aquí.
-porto aperto: rende 1 risorsa a round al Regno Unito. ¦ open port: gives the United Kingdom 1 resource per round. ¦ puerto abierto: da al Reino Unido 1 recurso por ronda.
+porto chiuso, il Regno Unito non ci guadagna nulla. ¦ closed port, the United Kingdom earns nothing here. ¦ puerto cerrado, el Reino Unido no gana nada aquí.
+porto aperto, rende 1 risorsa a round al Regno Unito. ¦ open port, gives the United Kingdom 1 resource per round. ¦ puerto abierto, da al Reino Unido 1 recurso por ronda.
 dal round 3 la Francia dovrà tenere qui almeno 3 unità di terra. ¦ from round 3 France must keep at least 3 land units here. ¦ desde la ronda 3 Francia deberá mantener aquí al menos 3 unidades de tierra.
-rivolta in corso: non rende nulla, non riceve truppe nuove, e chi lo attacca lancia 2 dadi in più. Servono 3 unità di terra francesi. ¦ in revolt: it yields nothing, gets no new troops, and attackers roll 2 extra dice. It takes 3 French land units to hold it. ¦ en revuelta: no rinde nada, no recibe tropas nuevas, y quien lo ataca lanza 2 dados más. Hacen falta 3 unidades de tierra francesas.
-la Francia presidia bene: con meno di 3 unità di terra il territorio insorge. ¦ well garrisoned by France: with fewer than 3 land units the territory rises up. ¦ bien guarnecido por Francia: con menos de 3 unidades de tierra el territorio se subleva.
+il territorio è in rivolta. Non rende nulla, non riceve truppe nuove, e chi lo attacca lancia 2 dadi in più. Servono 3 unità di terra francesi. ¦ the territory is in revolt. It yields nothing, gets no new troops, and attackers roll 2 extra dice. It takes 3 French land units to hold it. ¦ el territorio está en revuelta. No rinde nada, no recibe tropas nuevas, y quien lo ataca lanza 2 dados más. Hacen falta 3 unidades de tierra francesas.
+la Francia presidia bene. Con meno di 3 unità di terra il territorio insorge. ¦ well garrisoned by France. With fewer than 3 land units the territory rises up. ¦ bien guarnecido por Francia. Con menos de 3 unidades de tierra el territorio se subleva.
 può ancora guidare una battaglia in questo round. ¦ can still lead one battle this round. ¦ aún puede dirigir una batalla en esta ronda.
 può ancora guidare 2 battaglie in questo round. ¦ can still lead 2 battles this round. ¦ aún puede dirigir 2 batallas en esta ronda.
 ha già combattuto in questo round. ¦ has already fought this round. ¦ ya ha combatido en esta ronda.

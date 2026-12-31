@@ -6,7 +6,9 @@ export const proj=(o,l)=>{const r=rho(l),t=n*(o-L0)*rad;return[K*r*Math.sin(t)+9
 export const DEAD=['Morocco','Algeria','Tunisia','Libya','Andorra','Switzerland','Liechtenstein','Norway','Sweden','Finland','Aland','Georgia','Isle of Man','Anatolia'];
 // Turchia: solo la parte europea si gioca
 const TU=JSON.parse(gunzipSync(fs.readFileSync(new URL('./province-fini.json.gz',import.meta.url)))).Turkey,EU=['Edirne','Kirklareli','Tekirdag','Istanbul'];
-export const PV={Turkey:TU.filter(p=>EU.includes(p[0])),Anatolia:TU.filter(p=>!EU.includes(p[0]))};
+export const PV={Turkey:TU.filter(p=>EU.includes(p[0])),Anatolia:TU.filter(p=>!EU.includes(p[0])),
+  // comuni e quartieri troppo piccoli per la griglia: Londra e la Slovenia di nord-est
+  Toppe:[['lon',[[[-.45,51.3,.3,51.3,.3,51.7,-.45,51.7]]]],['slo',[[[15.75,46.4,16.35,46.4,16.3,46.8,16.12,46.88,15.98,46.8,15.75,46.7]]]]]};
 const AT='Austria',DE='Germany',PL='Poland',CZ='Czech Republic',SK='Slovakia',HU='Hungary',RO='Romania',UA='Ukraine',IT='Italy',FR='France',RU='Russia',TR='Turkey',GB='United Kingdom',ES='Spain',HR='Croatia',SI='Slovenia',BE='Belgium',NL='Netherlands';
 const D=(...l)=>({[DE]:l});
 export const T={
@@ -23,7 +25,7 @@ export const T={
   npmad:{n:'Castiglia',o:'ZFR',sv:2,r:[1,1,1],vc:'Madrid',c:[ES],s:[[-3.7,40.3],[-5.5,41.5],[-6.8,43],[-4,42.6],[-6,39.6],[-2.6,40]],at:[-4.4,41.2]},
   npcat:{n:'Catalogna-Aragona',o:'ZFR',sv:1,r:[0,1,1],vc:'Saragozza',c:[ES],s:[[1.3,41.7],[-.7,41.3],[-.5,39.6],[-1.6,42.7]],at:[-.3,41.4]},
   npand:{n:'Andalusia',o:'ZFR',sv:2,r:[1,0,2],vc:'Cadice',c:[ES],s:[[-4.8,37.4],[-1.8,38],[-3,37.4]],at:[-4,37.7]},
-  nplon:{n:'Londra',o:'ZUK',sv:5,r:[2,1,2],ind:1,cap:1,vc:'Londra',c:[GB],s:[[-.3,51.7],[-3,51],[-1.3,52.4],[-3.8,52.2],[1,52.5]],at:[-1.2,51.9]},
+  nplon:{n:'Londra',o:'ZUK',sv:5,r:[2,1,2],ind:1,cap:1,vc:'Londra',c:[GB],pv:{Toppe:['lon']},s:[[-.3,51.7],[-3,51],[-1.3,52.4],[-3.8,52.2],[1,52.5]],at:[-1.2,51.9]},
   npsco:{n:'Scozia-Irlanda',o:'ZUK',sv:3,r:[1,2,1],ind:1,c:[GB,'Ireland'],s:[[-2,54.3],[-3.8,56.5],[-1.2,53.8],[-7,54]],at:[-3.5,55.6]},
   nppor:{n:'Portogallo',o:'ZUK',sv:2,r:[1,0,1],vc:'Lisbona',c:['Portugal'],s:[[-8,39.5]],at:[-8,39.8]},
   npnap:{n:'Regno di Napoli',o:'ZUK',sv:2,r:[0,0,1],vc:'Napoli',c:[IT],s:[[14.8,40.9],[16.5,41],[16.3,39.2],[14.2,41.9]],at:[15.4,40.9]},
@@ -33,7 +35,7 @@ export const T={
   npmor:{n:'Moravia',o:'ZAU',sv:1,r:[0,0,1],vc:'Austerlitz',c:[CZ],s:[[17.2,49.3],[17.8,49.8]],at:[17.1,49.35]},
   nptir:{n:'Tirolo-Salisburgo',o:'ZAU',sv:1,r:[0,1,0],c:[AT,IT],s:[[11.3,46.8],[13.2,47.3],[13.8,46.7],[11.2,46.4],[10,47.2]],at:[12.2,46.95]},
   npven:{n:'Veneto',o:'ZAU',sv:2,r:[1,0,1],vc:'Venezia',c:[IT],s:[[12.2,45.6],[13.2,46],[11,45.4]],at:[12,45.6]},
-  npill:{n:'Illiria',o:'ZAU',sv:1,r:[0,0,1],c:[SI,HR],s:[[15,45.5]],pv:{[IT]:['Trieste','Gorizia']},at:[15.6,45.6]},
+  npill:{n:'Illiria',o:'ZAU',sv:1,r:[0,0,1],c:[SI,HR],s:[[15,45.5]],pv:{[IT]:['Trieste','Gorizia'],Toppe:['slo']},at:[15.6,45.6]},
   npung:{n:'Ungheria',o:'ZAU',sv:3,r:[1,1,2],ind:1,vc:'Buda',c:[HU,SK,RO],s:[[19.5,47.5],[23.6,46.9],[22,46],[24.5,46.2]],pv:{'Republic of Serbia':['Severno-Backi','Zapadno-Backi','Južno-Backi','Srednje-Banatski','Severno-Banatski','Južno-Banatski']},at:[20,47.2]},
   npgal:{n:'Galizia',o:'ZAU',sv:2,r:[0,0,1],vc:'Cracovia',c:[PL,UA],s:[[20.6,49.9],[22.3,50],[24.2,49.4],[25.3,49.3],[24.6,48.6],[25.9,48.2]],pv:{},at:[23,49.7]},
   npber:{n:'Berlino',o:'ZPR',sv:4,r:[1,2,2],ind:1,cap:1,vc:'Berlino',c:[DE,PL],s:[[15.3,52.3],[15.4,53.6]],pv:D('Berlin','Brandenburg','Mecklenburg-Vorpommern','Sachsen-Anhalt'),at:[13.4,52.7]},
