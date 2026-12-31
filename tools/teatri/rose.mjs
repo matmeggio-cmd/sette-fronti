@@ -19,7 +19,7 @@ export const T={
   // nord
   rsnth:Z('Northumberland','EPE',4,[2,2,2],[-2.05,55.27],'Northumberland|North Tyneside|Newcastle upon Tyne',{ind:1,cap:1,vc:'Alnwick'}),
   rsdur:Z('Durham','EPE',2,[1,2,1],[-1.75,54.72],'Durham|South Tyneside|Sunderland|Hartlepool|Gateshead|Darlington|Stockton-on-Tees'),
-  rscum:Z('Cumberland','EPE',2,[1,1,1],[-2.95,54.62],'Cumbria'),
+  rscum:Z('Cumberland','EGL',2,[1,1,1],[-2.95,54.62],'Cumbria'),
   rsmid:Z('Richmondshire','EGL',4,[2,3,2],[-1.85,54.27],'Valli',{ind:1,cap:1,vc:'Middleham'}),
   rsyor:Z('Yorkshire','EPE',3,[2,1,2],[-1.02,54.02],'North Yorkshire|East Riding of Yorkshire|Kingston upon Hull|York|Redcar and Cleveland|Middlesbrough',{ind:1,vc:'York'}),
   rswri:Z('West Riding','EGL',3,[1,2,2],[-1.55,53.67],'Leeds|Bradford|Wakefield|Barnsley|Doncaster|Rotherham|Sheffield|Calderdale|Kirklees'),

@@ -13,8 +13,8 @@ test('re: rendita a chi lo tiene, due dadi in più dove si trova',()=>{
  E.add(g,'rslin','ELA','inf',3);E.add(g,'rslin','EYO','inf',3);assert.doesNotMatch(note(g,'rslin'),/il re è con noi/);
  const r=q=>{const h=nuova();h.sp.re=q;return[E.income(h,'EYO'),E.income(h,'ELA')]},[a,b]=r('rsoxf'),[c,d]=r('rslon');assert.deepEqual(c.map((x,k)=>x-a[k]),[2,0,2]);assert.deepEqual(b.map((x,k)=>x-d[k]),[2,0,2])});
 test('re: chi conquista il suo territorio lo cattura e Warwick cambia parte',()=>{
- const g=pronta();E.add(g,'rsoxf','EYO','inf',5);E.capture(g,'rsoxf','EYO');assert.deepEqual(g.sp.cat,[[1,'AX']]);E.add(g,'rsken','EYO','inf',1);E.add(g,'rsdev','ETU','inf',1);
- round(g,2);assert.equal(g.sp.war,'AL');assert.equal(terra(g,'rsdev','ETU'),3);assert.equal(terra(g,'rsken','EYO'),1)});
+ const g=pronta();E.add(g,'rsoxf','EYO','inf',5);E.capture(g,'rsoxf','EYO');assert.deepEqual(g.sp.cat,[[1,'AL']]);E.add(g,'rsken','EYO','inf',1);E.add(g,'rsdev','ETU','inf',1);
+ round(g,2);assert.equal(g.sp.war,'AX');assert.equal(terra(g,'rsdev','ETU'),3);assert.equal(terra(g,'rsken','EYO'),1)});
 test('Warwick: 2 fanti, 3 con Calais, nessuno se il porto è nemico o sotto attacco',()=>{
  const p=f=>{const g=vuota(nuova());E.add(g,'rsken','EYO','inf',1);f(g);round(g,2);return terra(g,'rsken','EYO')};
  assert.equal(p(()=>{}),4,'con Calais');assert.equal(p(g=>{g.reg.rscal.own='ELA'}),3);assert.equal(p(g=>{g.reg.rsken.u={};g.reg.rsken.own='ELA'}),0);assert.equal(p(g=>E.add(g,'rsken','ELA','inf',1)),1);
@@ -25,8 +25,8 @@ test('nobili: si uniscono a chi vince una battaglia vicina contro almeno 4 unit�
  assert.equal(p(2).reg.rsche.own,'NEU','scontro troppo piccolo');assert.equal(p(4,'rsken').reg.rsche.own,'NEU','troppo lontano')});
 test('corona: il re e Londra per 3 round di fila, in ogni tipo di vittoria',()=>{
  for(const victory of['vc','cap']){const g=nuova({victory});g.sp.re='rslon';const fine=()=>{E.endRound(g);return g.over};
-  assert.ok(!fine());assert.deepEqual(g.sp.cor,['AX',1]);g.reg.rslon.own='ELA';g.reg.rslon.u={};g.sp.re='rsnhp';assert.ok(!fine());assert.equal(g.sp.cor,null,'il conto riparte');
+  assert.ok(!fine());assert.deepEqual(g.sp.cor,['AL',1]);g.reg.rslon.own='ELA';g.reg.rslon.u={};g.sp.re='rsnhp';assert.ok(!fine());assert.equal(g.sp.cor,null,'il conto riparte');
   g.reg.rslon.own='EYO';g.sp.re='rslon';for(let k=0;k<2;k++)assert.ok(!fine(),`${victory} ${k}`);const o=fine();assert.ok(o);assert.match(o.why,/incoronazione/)}});
-test('carta Angers: Warwick torna con Lancaster anche se tiene il re',()=>{const g=vuota(nuova());E.add(g,'rsken','EYO','inf',1);E.add(g,'rsdev','ETU','inf',1);CARTE.rsanger.do(g,'ELA');round(g,2);assert.equal(terra(g,'rsdev','ETU'),3);assert.equal(terra(g,'rsken','EYO'),1);round(g,4);assert.equal(g.sp.war,'AX')});
+test('carta Angers: Warwick torna con Lancaster anche se tiene il re',()=>{const g=vuota(nuova());E.add(g,'rsken','EYO','inf',1);E.add(g,'rsdev','ETU','inf',1);CARTE.rsanger.do(g,'ELA');round(g,2);assert.equal(terra(g,'rsdev','ETU'),3);assert.equal(terra(g,'rsken','EYO'),1);round(g,4);assert.equal(g.sp.war,'AL')});
 test('in dieci partite dell’IA ogni regola entra in gioco',()=>{let c=0,n=0,a=0;for(let s=0;s<10;s++){const g=nuova({seed:s*7919+1});for(let k=0;k<8&&!g.over;k++)playRound(g);c+=(g.sp.cat||[]).length;n+=Object.keys(g.sp.nob).length;a+=Object.keys(g.sp.arr||{}).length}assert.ok(c>=2&&n>=8&&a>=20,`${c} ${n} ${a}`)});
 test('note e situazione raccontano lo stato delle regole',()=>{const g=nuova();for(const i of['rsoxf','rslon','rsken','rsdev','rscal','rsche','rsbed','rsnor'])assert.ok(noteDi(g,i).length,i);assert.equal(statoDi(g).length,3)});

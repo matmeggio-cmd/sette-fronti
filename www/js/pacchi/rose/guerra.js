@@ -1,5 +1,5 @@
 // Teatro, schieramento, obiettivi e vantaggio della partita in una sera.
-const W=(n,d)=>[n,d],AX=['EYO','EGL'],AL=['ELA','ETU','EPE'];
+const W=(n,d)=>[n,d],AL=['EYO','EGL'],AX=['ELA','ETU','EPE'];
 export default {
  teatro:{n:'Guerra delle due rose',ord:['EYO','ELA','EGL','ETU','EPE'],no:['par','ftr','tac','bmb','b29','cv','bb','ss'],inv:null,col:['#3d6b78','#21424e'],terra:'#8a8f6c',
   ev:{inverno:null,nebbia:null,calmo:W('Strade asciutte','Nessun evento in questo round.'),tempesta:W('Vento contrario','Nessuna incursione sui convogli in questo round.'),oro:W('Fiera della lana','Ogni casata riceve 2 denaro.'),partigiani:W('Banditi nel bosco','Le strade di un territorio occupato sono chiuse per questo round.'),fervore:W('Ballate nelle taverne','La casata più provata riceve 2 medaglie.'),sciopero:W('Pecore malate','Ogni casata perde 1 provvista.')},
@@ -7,8 +7,8 @@ export default {
  monumenti:{rslon:'castello',rswar:'castello',rsgwy:'castello',rspem:'castello',rsnth:'castello',rsmid:'castello',rsshr:'castello',rsyor:'cattedrale',rsken:'cattedrale',rslin:'cattedrale',rsnor:'cattedrale',rsnhp:'mulino',rssuf:'mulino',rsess:'mulino'},
  quadro:[860,680,860],
  scen:({setup,all,some,held,quante})=>({
-  scen:{n:'Guerra delle due rose',d:'Inghilterra, 1455. Due rami della stessa famiglia vogliono la corona. Il re passa di mano in mano, e molti nobili stanno alla finestra.',t:'Partita breve',nat:[...AX,...AL],sides:Object.fromEntries([...AX.map(n=>[n,'AX']),...AL.map(n=>[n,'AL'])]),names:{AX:'Casa di York',AL:'Casa di Lancaster'},vc:{AX:12,AL:15},max:8,du:3,bid:{d6:[['EYO','rsnhp',{inf:1},m=>m.cmd],['EYO','rslon',{inf:1},m=>m.crt]],dcol:[['EYO','rslon',{inf:2}],['EYO','rsnhp',{inf:1,art:1}],['EGL','rswri',{inf:1}]]},focus:'rswar',zoom:.8,own:{},
-   cap:{AX:g=>all(g,'AX',['rswar','rsyor']),AL:g=>all(g,'AL',['rslon','rsshr'])},capT:'Casa di York: Coventry e York. Casa di Lancaster: Londra e Ludlow.',
+  scen:{n:'Guerra delle due rose',d:'Inghilterra, 1455. Due rami della stessa famiglia vogliono la corona. Il re passa di mano in mano, e molti nobili stanno alla finestra.',t:'Partita breve',nat:[...AX,...AL],sides:Object.fromEntries([...AL.map(n=>[n,'AL']),...AX.map(n=>[n,'AX'])]),names:{AL:'Casa di York',AX:'Casa di Lancaster'},vc:{AL:12,AX:15},max:8,du:3,bid:{d6:[['EYO','rslon',{inf:1},m=>m.cmd||m.adv]],dcol:[['EYO','rsnhp',{inf:1,art:1}]]},focus:'rswar',zoom:.8,own:{},
+   cap:{AL:g=>all(g,'AL',['rswar','rsyor']),AX:g=>all(g,'AX',['rslon','rsshr'])},capT:'Casa di York: Coventry e York. Casa di Lancaster: Londra e Ludlow.',
    sp:['Il re prigioniero: re Enrico segue l’esercito più forte tra il suo territorio e quelli amici vicini. Chi conquista il territorio dove si trova lo cattura. Chi ha il re riceve 2 denaro e 2 provviste a round, e lancia 2 dadi in più dove si trova lui. Chi tiene insieme il re e Londra alla fine di 3 round di fila vince la guerra.',
     'Warwick, il creatore di re: sta sempre con chi non ha il re. Dal round 2 manda ogni volta 2 reparti di fanti: nel Kent per York, nel Devon per Lancaster. Se il suo schieramento tiene Calais i reparti sono 3. Se il porto di arrivo è in mano nemica, non sbarca.',
     'Nobili alla finestra: Stanley nel Cheshire, Grey nel Bedfordshire e Mowbray nel Norfolk aspettano di vedere chi vince. Se uno schieramento vince una battaglia contro almeno 4 unità di terra in un territorio confinante, il nobile si unisce a lui con le sue terre e le sue truppe.'],
@@ -19,9 +19,9 @@ export default {
     ETU:{rspem:'4inf 2art 1arm',rspow:'3inf 1art',rsgwy:'2inf 1bun',rsdev:'3inf 1art',rscor:'1inf',rsmbr:'1dd 1tra'},
     EPE:{rsnth:'4inf 1art 1arm 1mec',rsdur:'3inf 1art',rsyor:'4inf 1art 1arm 1mec',rsmno:'1dd'}})},
   obj:{
-   EYO:[['La marca del Galles: Gloucestershire e Powys',g=>all(g,'AX',['rsglo','rspow'])],['Il fratello dell’est: Norfolk o Bedfordshire',g=>some(g,'AX',['rsnor','rsbed'])]],
-   EGL:[['Signore del Nord: Yorkshire e Durham',g=>all(g,'AX',['rsyor','rsdur'])],['Il ducato che porta il suo nome: Gloucestershire',g=>held(g,'AX','rsglo')]],
-   ELA:[['Ludlow al sacco: Shropshire',g=>held(g,'AL','rsshr')],['La strada per la capitale: Northamptonshire e Bedfordshire',g=>all(g,'AL',['rsnhp','rsbed'])]],
-   ETU:[['Tutto il Galles: Glamorgan e Herefordshire',g=>all(g,'AL',['rsgla','rsher'])],['Una porta sul Kent: Sussex o Kent',g=>some(g,'AL',['rssus','rsken'])]],
-   EPE:[['Conto aperto con i Neville: Richmondshire',g=>held(g,'AL','rsmid')],['Il confine sicuro: Cumberland e West Riding',g=>all(g,'AL',['rscum','rswri'])]]}}),
+   EYO:[['La marca del Galles: Gloucestershire e Powys',g=>all(g,'AL',['rsglo','rspow'])],['Il fratello dell’est: Norfolk o Bedfordshire',g=>some(g,'AL',['rsnor','rsbed'])]],
+   EGL:[['Signore del Nord: Yorkshire e Durham',g=>all(g,'AL',['rsyor','rsdur'])],['Il ducato che porta il suo nome: Gloucestershire',g=>held(g,'AL','rsglo')]],
+   ELA:[['Ludlow al sacco: Shropshire',g=>held(g,'AX','rsshr')],['La strada per la capitale: Northamptonshire e Bedfordshire',g=>all(g,'AX',['rsnhp','rsbed'])]],
+   ETU:[['Tutto il Galles: Glamorgan e Herefordshire',g=>all(g,'AX',['rsgla','rsher'])],['Una porta sul Kent: Sussex o Kent',g=>some(g,'AX',['rssus','rsken'])]],
+   EPE:[['Conto aperto con i Neville: Richmondshire',g=>held(g,'AX','rsmid')],['Il confine sicuro: Cumberland e West Riding',g=>all(g,'AX',['rscum','rswri'])]]}}),
  sera:{d6:[0,{}],dcol:[0,{}]}};
