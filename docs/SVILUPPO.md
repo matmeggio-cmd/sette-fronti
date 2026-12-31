@@ -446,6 +446,21 @@ Pacchetto `www/js/pacchi/samurai/` (id `samurai`, era `medio`, epoca `medioevo`)
 - Equilibrio vittorie dell'Ovest su 200 partite per caso, con 0, 2 (eventi e comandanti), 2 (tecnologie e unità), 4 e tutte le regole: dadi con i numeri 52, 54, 50, 55, 50% (città) e 51, 53, 49, 55, 50% (capitali); dadi colorati 49, 54, 55, 47, 53% e 49, 54, 55, 46, 53%. Nessuna partita senza vincitore. Con le capitali quasi tutte le partite arrivano al round 10. Con i comandanti accesi l'Ovest gioca meglio: per questo in `bid` i rinforzi vanno all'Est.
 - Prove: `test/regole-samurai.test.mjs`.
 
+## Napoleone: l'Europa del 1805
+
+Guerra a pacchetto (`www/js/pacchi/napoleone/`, id `napoleone`, era ed epoca `imperi`): 42 territori, 13 mari, 5 nazioni, 30 carte. Francia contro Regno Unito, Austria, Russia e Prussia. La mappa usa le province precise (`FINI=1`); due toppe coprono i comuni troppo piccoli di Londra e della Slovenia.
+
+- L'imperatore: a ogni round, nella prima battaglia di terra con la Guardia francese, +3 dadi alla Francia; se la perde, +2 stress. Con la carta «Le aquile al sole» le battaglie sono 2 (`g.sp.imp`).
+- Blocco continentale: 10 porti; ognuno non francese rende 1 risorsa a round al Regno Unito (`oltremare`).
+- Guerriglia: dal round 3 un territorio iberico francese con meno di 3 unità di terra è `chiuso` (niente rendite, niente truppe nuove) e chi lo attacca ha +2 dadi.
+- Prussia neutrale fino al round 3, prima se cadono Danimarca o Moravia. L'inverno russo è solo un evento e una carta.
+- IA: `preda` per i neutrali, `peso` contro la Guardia e verso le rivolte, `presidio` in Spagna. Nelle partite di prova l'imperatore perde 0,6–0,9 volte a partita; Londra, San Pietroburgo e Mosca cadono di rado.
+- Vittoria: 20 città chiave la Francia, 30 la Coalizione; oppure Vienna e Berlino contro Alsazia-Renania e Lombardia-Piemonte. Dopo 10 round la Francia vince con almeno 13 città.
+- Equilibrio IA contro IA, vittorie della Francia su 200 partite per caso, con 0, 2, 2b, 4 e tutte le regole: dadi con i numeri 55, 55, 55, 55, 53% (città) e 54, 51, 55, 53, 49% (capitali); dadi colorati 50, 50, 54, 54, 46% e 48, 50, 51, 53, 45%. Nessuna partita senza vincitore; durata media 7,7–9,7 round.
+- Partita in una sera: 700 partite per tipo di dadi, base 18 e 6.
+- Figure proprie: `giubba`, `bianco`, `pavlov`, `moschettiere`, in `imperi-figure.js`, a disposizione delle altre guerre dell'era.
+- Prove: `test/regole-napoleone.test.mjs`.
+
 ## Scelte di «Nuova partita»
 
 `scelte.js`, chiave `settefronti.scelte`: si salva a ogni tocco, non solo quando la guerra comincia. Mappa, difficoltà, dadi, regole aggiuntive, passaggio del dispositivo e tempo per decidere valgono per tutte le mappe; nazioni e obiettivo si ricordano mappa per mappa. `ul` è l'ultima mappa aperta, anche tattica, e riempie «L'ultima scelta». Una partita ripresa usa le scelte con cui era nata. Una battaglia tattica parte dalla difficoltà del menu finché non se ne sceglie una lì. I valori sconosciuti si scartano (`pulite`), perché possono arrivare da un file importato.
