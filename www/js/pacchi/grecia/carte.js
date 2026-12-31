@@ -15,7 +15,7 @@ P('YDE',{
  gcdelo:{t:'La festa di Delo',d:'Perdi subito fino a 4 punti di stress.',...calma(4)},
  gcsquadra:{t:'Le navi di Chio',d:'2 triremi arrivano subito nel Mare Egeo, nel Mare di Tracia o nel Mare Icario, se non ci sono navi nemiche.',...mare(['gcege','gctra','gcica'],'dd',2)},
  gcfuochi:{t:'Fuochi sulle torri',d:'Scegli un tuo territorio: se viene attaccato, prima della battaglia accorrono fino a 3 tue unità di terra dai territori vicini.',...cifra},
- gcalba:{t:'Sbarco all’alba',d:'+3 dadi quando attacchi un territorio con uno sbarco.',...att(3,sbarco)}});
+ gcalba:{t:'Alba sulla spiaggia',d:'+3 dadi quando attacchi un territorio con uno sbarco.',...att(3,sbarco)}});
 P('YSP',{
  gcflauti:{t:'Al passo dei flauti',d:'+3 dadi quando attacchi con almeno 1 reparto di opliti scelti.',...att(3,con(1,'htk'))},
  gciloti:{t:'Settecento iloti armati',d:'3 fanterie arrivano subito a Sparta, in Messenia o in Arcadia.',...rin(['gcspa','gcmes','gcarc'],'inf',3)},
