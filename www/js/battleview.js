@@ -5,7 +5,7 @@ export const model=(b,start,now,d6)=>({reg:b.reg,sea:b.sea?1:0,att:b.att,d6:d6?1
 // chi comanda: ritratto e nome di ogni nazione impegnata
 export const heads=(L,alt)=>{L=L.filter(n=>NAT[n]);return L.length&&L[0]!=='NEU'?`<div class="hds">${L.map(n=>`<div>${face(n)}<span><b>${who(n)}</b><small>${NAT[n].n}</small></span></div>`).join('')}</div>`:`<small>${alt}</small>`};
 // quanto deve fare il dado per colpire
-export const valore=(t,att)=>`<i class="vd" role="img" aria-label="${att?'attacco '+U[t].a:'difesa '+U[t].d}">≤${att?U[t].a:U[t].d}</i>`;
+export const valore=(t,att)=>`<i class="vd" role="img" aria-label="${att?'attacco '+U[t].a:'difesa '+U[t].d}"><svg viewBox="0 0 10 14" aria-hidden="true"><path d="M8.6 1.6 2 5.4 8.6 9.2M2 12.6H8.6"/></svg>${att?U[t].a:U[t].d}</i>`;
 export const colHtml=(m,q,cmp)=>`<div class="sd ${q}"><h3>${SIDE[q]}${m.att===q?', attacco':', difesa'}</h3>${heads(m.c[q],R[m.reg].n)}${Object.keys(m.s[q]).filter(t=>U[t]).map(t=>{const r=m.r?.[q]?.[t]|0,n=(m.m[q][t]||0)+r;return`<div class="ln ${n?'':'lost'}">${svg(t)}${r&&cmp?`<small class="ris" role="img" aria-label="${r===1?'1 cade dopo aver risposto':r+' cadono dopo aver risposto'}">−${r}</small>`:''}<span class="grow"><b>${n}</b> ${U[t].n}${r&&!cmp?`<br><small class="ris">${r===1?'1 cade dopo aver risposto':r+' cadono dopo aver risposto'}</small>`:''}${m.d6&&!cmp?`<br><small>${m.att===q?'attacco '+U[t].a:'difesa '+U[t].d}</small>`:''}</span>${m.d6&&cmp?valore(t,m.att===q):''}</div>`}).join('')}</div>`;
 const hitHtml=m=>`${m.by?`<b>${m.by}</b>${m.hit?': ':''}`:''}${m.hit}`;
 // pronostici di chi guarda; a battaglia finita si vede chi ha indovinato
