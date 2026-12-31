@@ -461,6 +461,22 @@ Guerra a pacchetto (`www/js/pacchi/napoleone/`, id `napoleone`, era ed epoca `im
 - Figure proprie: `giubba`, `bianco`, `pavlov`, `moschettiere`, in `imperi-figure.js`, a disposizione delle altre guerre dell'era.
 - Prove: `test/regole-napoleone.test.mjs`.
 
+## Futuro: I mondi del Faro
+
+Guerra a pacchetto `pianeti` (`www/js/pacchi/pianeti/`, era `futuro`, anno 2300): 38 territori su 9 mondi, 6 zone di spazio al posto dei mari, 4 popoli, 24 carte. Patto dell'Eclisse (Consorzio, Murmuri) contro Lega del Faro (Coloni, Nomadi); la Lanterna, stazione intorno a una stella morta, è neutrale e vale una città chiave.
+
+- Mappa: `python3 tools/teatri/pianeti.py` scrive `pianeti-terreno.json`, chiama `terreno.py` e dipinge le superfici in `www/img-pianeti.webp` (`solo-colori` rifà solo quelle). Il resto lo disegna `www/js/spazio.js`: stelle, orbite, anelli, nomi curvi dei mondi, raggio, scudi, portali. Serve la chiave `cielo` in `pianeti-terra.js`, e il gancio `cielo(g)` per lo stato del round.
+- Portali: quattro archi, collegati a due a due; la coppia cambia a ogni round con un ciclo di tre. Fino a 8 unità di terra per ordine (`largaGalleria`), anche verso un arco nemico.
+- Raggio del Faro: illumina due zone opposte e avanza di una a ogni round. Chi sbarca da lì lancia 3 dadi in meno. La carta «Specchi contro il Faro» lo spegne per un round (`g.sp.buio`).
+- Scudi planetari: 4 dadi in meno a chi sbarca su Smeralda o su Ocra, finché il difensore tiene la cupola sulla luna vicina. Portali e capsule lo aggirano; non si somma al raggio.
+- In campo, su 40 partite tra IA: circa 5 attacchi dai portali, 5 sbarchi e 2 battaglie sotto il raggio a partita. Lo scudo pesa quasi solo come minaccia: l'IA lo evita e i dadi in meno arrivano in circa una partita su venti.
+- Lessico: `lessico.js` traduce mare, porto, sommergibile, treno in spazio, astroporto, nave fantasma, monorotaia, nelle tre lingue.
+- Battaglie: `teatro.suoli` dà a ogni mondo cielo, suolo e piante suoi.
+- Vittoria: 7 città chiave su 11, oppure Lanterna più Città Marea (Patto) o Fonderia Nove (Lega); al più 10 round. Con 8 città nessuno vinceva prima del tempo; con la Lanterna poco difesa (4 fanterie) finiva spesso al round 2.
+- Equilibrio IA contro IA, vittorie del Patto su 200 partite per caso, con 0, 2, 2b, 4 e tutte le regole: dadi con i numeri 49, 53, 50, 49, 53% (città) e 45, 47, 49, 50, 54% (capitali); dadi colorati 48, 51, 54, 47, 47% e 48, 51, 53, 47, 48%. Su altri 200 semi, mai usati per la taratura, i casi rimisurati stanno tra 43 e 54%. Nessuna partita senza vincitore.
+- Partita in una sera: 700 partite per tipo di dado, Patto al 50% dopo la correzione.
+- Prove: `test/regole-pianeti.test.mjs`.
+
 ## Scelte di «Nuova partita»
 
 `scelte.js`, chiave `settefronti.scelte`: si salva a ogni tocco, non solo quando la guerra comincia. Mappa, difficoltà, dadi, regole aggiuntive, passaggio del dispositivo e tempo per decidere valgono per tutte le mappe; nazioni e obiettivo si ricordano mappa per mappa. `ul` è l'ultima mappa aperta, anche tattica, e riempie «L'ultima scelta». Una partita ripresa usa le scelte con cui era nata. Una battaglia tattica parte dalla difficoltà del menu finché non se ne sceglie una lì. I valori sconosciuti si scartano (`pulite`), perché possono arrivare da un file importato.

@@ -293,7 +293,7 @@ Una regione contesa rende la metà. ¦ A contested region yields half. ¦ Una re
 Ogni nazione scrive gli ordini in segreto. ¦ Each nation writes its orders in secret. ¦ Cada nación escribe sus órdenes en secreto.
 Tocca un tuo territorio, scegli le unità, poi la destinazione evidenziata. ¦ Tap one of your territories, choose the units, then the highlighted destination. ¦ Toca un territorio tuyo, elige las unidades y luego el destino resaltado.
 Oppure tieni premuto sul territorio e trascina fino alla destinazione. ¦ Or press and hold the territory and drag to the destination. ¦ O mantén pulsado el territorio y arrastra hasta el destino.
-Fino a 9 ordini (6 per Italia e Cina), massimo 8 unità ciascuno, di una sola categoria. ¦ Up to 9 orders (6 for Italy and China), at most 8 units each, all of one category. ¦ Hasta 9 órdenes (6 para Italia y China), máximo 8 unidades cada una, de una sola categoría.
+Fino a 9 ordini (6 per Italia e Cina), ciascuno con tutte le unità che vuoi, di una sola categoria. ¦ Up to 9 orders (6 for Italy and China), each with as many units as you like, all of one category. ¦ Hasta 9 órdenes (6 para Italia y China), cada una con todas las unidades que quieras, de una sola categoría.
 Offrendo petrolio puoi scegliere se muovere tra i primi o tra gli ultimi. ¦ By bidding oil you can choose to move among the first or the last. ¦ Ofreciendo petróleo puedes elegir si mover entre los primeros o entre los últimos.
 Le unità di terra si spostano di 1 territorio, oppure in treno a qualsiasi distanza tra territori amici. ¦ Land units move 1 territory, or any distance by train between friendly territories. ¦ Las unidades terrestres se mueven 1 territorio, o en tren a cualquier distancia entre territorios amigos.
 Sui binari chiari si viaggia; una croce rossa segna dove la linea è interrotta da bombe, partigiani, combattimenti o morale basso. ¦ Trains run on the light tracks; a red cross marks where the line is cut by bombs, partisans, fighting or low morale. ¦ Por las vías claras se viaja; una cruz roja marca dónde la línea está cortada por bombas, partisanos, combates o moral baja.
@@ -357,3 +357,5 @@ Negli scenari {0#} e {1#}, chi possiede miniera, impianto, reattore e ricerca co
 chi è in guerra riceve risorse in più a ogni round. ¦ nations at war receive extra resources every round. ¦ quien está en guerra recibe recursos extra en cada ronda.
 Nello scenario del 1939 quelle dell’Asse sono dimezzate. ¦ In the 1939 scenario those of the Axis are halved. ¦ En el escenario de 1939, los del Eje se reducen a la mitad.
 Rendita di guerra ¦ War income ¦ Renta de guerra
+Tutte ¦ All ¦ Todas
+Metà ¦ Half ¦ Mitad

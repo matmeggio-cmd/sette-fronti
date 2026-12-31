@@ -438,7 +438,7 @@ Feldmaresciallo, Germania
 Ferrovia
 Fine round
 Fino a 6 fanterie a Mosca, 1 provvista l’una, una sola volta
-Fino a 9 ordini (6 per Italia e Cina), massimo 8 unità ciascuno, di una sola categoria. Offrendo petrolio puoi scegliere se muovere tra i primi o tra gli ultimi.
+Fino a 9 ordini (6 per Italia e Cina), ciascuno con tutte le unità che vuoi, di una sola categoria. Offrendo petrolio puoi scegliere se muovere tra i primi o tra gli ultimi.
 Finora era in mano americana. Valore strategico: 3.
 Finora era in mano americana. Valore strategico: 4.
 Finora era in mano cinese. Valore strategico: 2.
@@ -2284,3 +2284,5 @@ Patto con la Cina
 Proposta della Cina
 Patto con gli Stati Uniti
 Proposta degli Stati Uniti
+Tutte
+Metà
