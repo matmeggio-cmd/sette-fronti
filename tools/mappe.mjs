@@ -37,7 +37,7 @@ export async function build(id){const M=await import(`./teatri/${id}.mjs`),{T,S,
   for(const k of tk)if(T[k].at){const [x,y]=P(T[k].at).map(Math.round);if(G[y*W+x]!==tk.indexOf(k))console.log('  centro fuori:',k,'->',ids[G[y*W+x]]||G[y*W+x]);else cn[k]=[x,y,0]}
   const path=(polys,f=1)=>polys.map(p=>p.map(r=>{let o='',l=null;for(const c of r){const q=[Math.round(c[0]*2)/2,Math.round(c[1]*2)/2];if(l&&Math.hypot(q[0]-l[0],q[1]-l[1])<f)continue;o+=(l?'L':'M')+q[0]+' '+q[1];l=q}return o+'Z'}).join('')).join('');
   const q=3,cw=Math.ceil(W/q),ch=Math.ceil(H/q),sea={};sk.forEach((k,i)=>{const v=new Float32Array(cw*ch);for(let y=0;y<ch;y++)for(let x=0;x<cw;x++)v[y*cw+x]=G[Math.min(H-1,y*q+1)*W+Math.min(W-1,x*q+1)]===tk.length+i?1:0;const c=contours().size([cw,ch]).thresholds([.5])(v)[0];sea[k]=path(c.coordinates.map(p=>p.map(r=>r.map(([x,y])=>[x*q,y*q]))),4)});
-  const terr={};for(const k of tk){const t=T[k];terr[k]={n:t.n,o:t.o,w:t.w||t.o,sv:t.sv,r:t.r,ind:t.ind||0,cap:t.cap||0,vc:t.vc,mob:t.mob||0,tr:t.tr,g:t.g,cl:t.cl,lm:t.lm,isl:0,p:path(geo[k],1.4),x:cn[k][0],y:cn[k][1],adj:adj[k]}}
+  const terr={};for(const k of tk){const t=T[k];terr[k]={n:t.n,o:t.o,w:t.w||t.o,sv:t.sv,r:t.r,ind:t.ind||0,cap:t.cap||0,vc:t.vc,mob:t.mob||0,tr:t.tr,g:t.g,cl:t.cl,lm:t.lm,isl:t.isl||0,p:path(geo[k],1.4),x:cn[k][0],y:cn[k][1],adj:adj[k]}}
   for(const k of sk){if(!cn[k])throw Error('mare vuoto '+k);terr[k]={sea:1,n:S[k][0],p:sea[k],x:cn[k][0],y:cn[k][1],adj:adj[k]}}
   const hw=Math.floor(W/4),hh=Math.floor(H/4),rle=[];let pv=null,n=0;for(let y=0;y<hh;y++)for(let x=0;x<hw;x++){const v=G[(y*4+2)*W+x*4+2];if(v===pv)n++;else{if(n)rle.push(pv,n);pv=v;n=1}}rle.push(pv,n);
   let sd=7;const rn=()=>{sd=(sd*16807)%2147483647;return sd/2147483647-.5};
