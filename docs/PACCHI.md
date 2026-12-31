@@ -29,10 +29,15 @@ Le regole, i costi, i dadi e le guerre esistenti non cambiano mai. Un pacchetto 
 
 ### Ganci di `regole` (tutti facoltativi)
 
-`inizio(g)` stato iniziale dentro `g.sp`; `ordini(g,n)` ordini in più o in meno; `round(g)` a inizio round; `bonus(g,b,give,h)` dadi in battaglia, `give(lato,dadi,motivo)`; `dopo(g,b)` fine battaglia; `preso(g,i,nuovo,vecchio)`; `fine(g)` → `{w,why}` o niente; `chiuso(g,i)` territorio isolato; `fuoriTiro(g,n,i)` dove non si può andare; `pista`, `volo`, `magra`, `oltremare`, `freddo`.
+`inizio(g)` stato iniziale dentro `g.sp`; `ordini(g,n)` ordini in più o in meno; `round(g)` a inizio round; `bonus(g,b,give,h)` dadi in battaglia, `give(lato,dadi,motivo)`; `dopo(g,b)` fine battaglia; `preso(g,i,nuovo,vecchio)`; `fine(g)` → `{w,why}` o niente; `chiuso(g,i)` territorio isolato; `fuoriTiro(g,n,i)` dove non si può andare; `pista`, `volo`, `magra`, `oltremare`, `freddo`; `gallerie(g,n,i)` → territori lontani dove le truppe di terra possono sbucare da `i` (anche nemici), `largaGalleria` unità al massimo per ordine (4). L'IA li usa da sola.
 IA: `pregio(g,i)` valore del territorio, `peso(g,n,i)` difesa in più, `presidio(n,i)`, `verso(g,n,i)` direzione, `foga(g,n,i)` prudenza (1 normale), `cauto(g,n,i)`, `rotta(g,n,mare)` flotta.
 Schermo: `note(g,i)` → `[[titolo,testo]]` nella scheda del territorio; `stato(g)` → idem in «Situazione».
 Ogni regola speciale si racconta in `sp`, si vede nella scheda del territorio, compare tra i motivi dei dadi ed è capita dall'IA. Due o tre regole forti, non di più. Lo stato sta in `g.sp`, è JSON e passa in rete.
+
+### Mondi inventati: mappa e disegni
+
+`tools/teatri/terreno.py <id>` da solo (senza quote vere) disegna una mappa libera quando `<id>-terreno.json` ha la chiave `finta`: contorni a grandi linee, golfi, catene di monti, coni e conche in punti della mappa; `libera.py` ci mette coste frastagliate, creste e colline a partire dal `seme`. Spiegazione dei campi in cima a `libera.py`, esempio in `fantasy-terreno.json`. Altri campi: `mosso` e `onda` (confini meno dritti), `fiumi` con `c` alto (30) per farli diventare confine, `finta.cime` (quota da cui si disegna una vetta), `finta.selva` (zone coperte di bosco).
+In `disegno`: `macchie` `[x,y,raggio,colore,forza]` per cenere, neve o sabbia, e `simboli` `[tipo,x,y,scala]`: tipi in `www/js/simboli.js` (monte, miniera, drago, faro, rovina, tomba, teschio, tenda, cristallo, pietre, veliero, mostro); se ne possono aggiungere.
 
 ## Sigle
 

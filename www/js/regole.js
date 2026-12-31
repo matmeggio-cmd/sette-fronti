@@ -135,4 +135,6 @@ export function fine(g){if(pk())return pk().fine?.(g)||null;const d=g.sp?.def;if
 // prudenza dell'IA: con l'allarme a 2 chi ha più colpe non tocca le città chiave
 export const cauto=(g,n,i)=>{if(pk())return !!pk().cauto?.(g,n,i);const d=g.sp?.def;if(!d||!R[i].vc)return false;const q=E.side(n),o=E.foe(q);return patria(i)===o&&d.v<=3&&d[q]+1>d[o]};
 // valore in più di una zona di mare per la flotta dell'IA; note della scheda di un territorio; stato della guerra mostrato in «Situazione»
+// passaggi segreti: da un territorio amico le truppe di terra possono sbucare anche in questi, lontani
+export const gallerie=(g,n,i)=>{const q=pk();return q?.gallerie&&!R[i].sea&&E.friendlyTerr(g,n,i)?q.gallerie(g,n,i)||[]:[]},largaGalleria=()=>pk()?.largaGalleria||4;
 export const rotta=(g,n,j)=>pk()?.rotta?.(g,n,j)||0,noteDi=(g,i)=>pk()?.note?.(g,i)||[],statoDi=g=>pk()?.stato?.(g)||[];

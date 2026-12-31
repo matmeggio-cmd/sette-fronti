@@ -1,5 +1,5 @@
 // Disegno delle battaglie singole, viste da vicino: spiagge, paludi, boschi, città. Ciò che è fermo si disegna una volta sola nella base; dal vivo restano confini, nomi, pedine e un po’ di fumo.
-import {MAP,R,IDS,NAT,TH,onMap} from './data.js';import NO from './mappe/no-terra.js';import ST from './mappe/st-terra.js';import CP from './mappe/cp-terra.js';import FA from './mappe/fa-terra.js';import AL from './mappe/al-terra.js';import SI from './mappe/si-terra.js';import {T} from './i18n.js';import {PACCHI} from './pacchi.js';import {agio,trama} from './agio.js';import {sacca} from './regole.js';
+import {MAP,R,IDS,NAT,TH,onMap} from './data.js';import NO from './mappe/no-terra.js';import ST from './mappe/st-terra.js';import CP from './mappe/cp-terra.js';import FA from './mappe/fa-terra.js';import AL from './mappe/al-terra.js';import SI from './mappe/si-terra.js';import {T} from './i18n.js';import {PACCHI} from './pacchi.js';import {agio,trama} from './agio.js';import {sacca} from './regole.js';import {simboli,macchie} from './simboli.js';
 export const M=0,TERRE={no:NO,st:ST,cp:CP,fa:FA,al:AL,si:SI,...Object.fromEntries(Object.values(PACCHI).filter(q=>q.carta).map(q=>[q.id,q.carta]))},on=()=>!!TERRE[MAP.th];let TE=NO;
 export const nc=n=>NAT[n].c;
 // la costa inglese sta sul bordo: la mappa può scendere sotto la barra in alto
@@ -57,12 +57,12 @@ c.drawImage(largo(LAND),0,0,W,H);for(const [w,f] of MARE.slice(6)){c.strokeStyle
   c.fillStyle=TH().terra||'#55676a';c.fill(dead,'evenodd');for(const i of IDS)if(!R[i].sea){c.fillStyle=m.color(i);c.fill(P[i],'evenodd')}
   // Stalingrado: i territori chiusi nella sacca sono più scuri
   const Z=g&&sacca(g);if(Z?.size){c.fillStyle='#14202052';for(const i of Z)c.fill(P[i],'evenodd')}
-  c.save();c.clip(LAND);paludi(c);boschi(c);if(TE.vulcano)vulcano(c,...TE.vulcano);
+  c.save();c.clip(LAND);macchie(c,TE.macchie);paludi(c);boschi(c);if(TE.vulcano)vulcano(c,...TE.vulcano);
   // ombre leggere delle colline
   if(img.complete&&img.naturalWidth){c.globalCompositeOperation='overlay';c.globalAlpha=.36;c.drawImage(img,0,0,W,H);c.globalAlpha=1;c.globalCompositeOperation='source-over'}
   c.lineCap='round';for(const [w,p] of FI){c.strokeStyle='#1f444c';c.lineWidth=w+1.5;c.stroke(p)}for(const [w,p] of FI){c.strokeStyle='#6fa9ad';c.lineWidth=w;c.stroke(p)}c.restore();
   for(const i of IDS)if(!R[i].sea){c.save();c.clip(P[i],'evenodd');c.strokeStyle='#ffffff38';c.lineWidth=7;c.stroke(P[i]);c.restore()}
-  mine(c);rotta(c);scritte(c);spiagge(c,P);c.strokeStyle='#16282a';c.lineWidth=1.3;c.stroke(LAND);porti(c);crateri(c,segni(m));
+  mine(c);simboli(c,TE.simboli);rotta(c);scritte(c);spiagge(c,P);c.strokeStyle='#16282a';c.lineWidth=1.3;c.stroke(LAND);porti(c);crateri(c,segni(m));
   if(agio.cb){c.fillStyle=trama(c);for(const i of IDS)if(!R[i].sea){const o=g?g.reg[i].own:R[i].o;if(o!=='NEU'&&NAT[o].s==='AX')c.fill(P[i],'evenodd')}}
   c.save();c.clip(LAND,'evenodd');c.fillStyle=c.createPattern(GR,'repeat');c.fillRect(0,0,W,H);c.restore();
   // primo turno: luce dell'alba da est
