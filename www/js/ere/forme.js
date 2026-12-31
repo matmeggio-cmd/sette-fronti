@@ -32,7 +32,7 @@ export const alaPelle=({R,G,W,T,E},[mD,mM,mL],ossa,sp=2,curva=.1)=>{const Q=[],m
   T.forEach(t=>{const c=arc(t);Q.push([arto([[...W,sp*.75],[(W[0]+2*c[0]+t[0])/4,(W[1]+2*c[1]+t[1])/4,sp*.5],[...t,.3]]),ossa[1]])});
   Q.push(...vol([[...R,sp*2.4],[...mid(R,G,.5),sp*1.9],[...G,sp*1.25]],ossa),...vol([[...G,sp*1.3],[...mid(G,W,.45),sp*1.35],[...W,sp*.85]],ossa));return Q};
 // ala piumata: B bordo d'attacco dalla spalla alla punta; angoli e lunghezze delle penne dalla spalla alla punta
-export const alaPiume=(B,a0,a1,l0,l1,n,[c1,c2,c3],w=3.4)=>{const Q=[],fila=(n,k,w,a,b,o)=>{for(let i=n-1;i>=0;i--){const t=o+(1-o)*i/(n-1),[x,y]=lungo(B,t),g=a0+(a1-a0)*t,l=(l0+(l1-l0)*t+Math.sin(t*Math.PI)*Math.abs(l1-l0)*.15)*k,c=Math.cos(g),s=Math.sin(g),P=[[x,y,w*.7],[x+c*l*.6,y+s*l*.6,w],[x+c*l,y+s*l,w*.45]];Q.push([arto(P),a],[striscia(P,1,.35),b])}};fila(n,1,w,...c1,.04);fila(Math.round(n*.9),.62,w*1.05,...c2,.02);fila(Math.round(n*.8),.32,w*1.05,c3[0],c3[1],0);Q.push(...vol(B,[c3[0],c3[1],c3[2]||c3[1]]));return Q};
+export const alaPiume=(B,a0,a1,l0,l1,n,[c1,c2,c3],w=3.4)=>{const Q=[],fila=(n,k,w,a,b,o)=>{for(let i=n-1;i>=0;i--){const t=o+(1-o)*i/(n-1),[x,y]=lungo(B,t),g=a0+(a1-a0)*t,l=(l0+(l1-l0)*t+Math.sin(t*Math.PI)*Math.abs(l1-l0)*.15)*k,c=Math.cos(g),s=Math.sin(g),P=[[x,y,w*.7],[x+c*l*.6,y+s*l*.6,w],[x+c*l*.86,y+s*l*.86,w*.8],[x+c*l,y+s*l,w*.2]];Q.push([arto(P),a],[striscia(P,1,.35),b])}};fila(n,1,w,...c1,.04);fila(Math.round(n*.9),.62,w*1.05,...c2,.02);fila(Math.round(n*.8),.32,w*1.05,c3[0],c3[1],0);Q.push(...vol(B,[c3[0],c3[1],c3[2]||c3[1]]));return Q};
 // vela gonfia verso destra
 export const vela=(x,y,w,h,g,[D,M,L],righe=0)=>{const a=x-w/2,b=x+w/2,q=(X,k)=>X+g*4*k*(1-k),R=(k0,k1,f)=>[`M${r(q(a,0)+w*k0)} ${r(y)}H${r(a+w*k1)}Q${r(a+w*k1+g*2)} ${r(y+h*.5)} ${r(a+w*k1)} ${r(y+h)}H${r(a+w*k0)}Q${r(a+w*k0+g*2)} ${r(y+h*.5)} ${r(a+w*k0)} ${r(y)}Z`,f];return[R(0,1,M),R(0,.3,L),R(.72,1,D),...Array.from({length:righe},(_,i)=>R((i*2+1)/(righe*2+1),(i*2+2)/(righe*2+1),'#efe7cf'))]};
 // sposta, gira o ingrandisce un gruppo già disegnato (matrici composte)
@@ -45,3 +45,9 @@ export const NAZ=p=>[p.D,p.M,p.L],NAZS=p=>[p.X,p.D,p.M],NAVE=p=>[p.sD,p.sM,p.sL]
 export const stivale=(x,y,a,[D,M,L],k=1)=>{const s=forma('-3.4,-5.5! 3.2,-5.5! 3.8,-1.5 9.5,1 10.5,4! -3.8,4!',x,y,a,k);return[[s.d,M],[s.f(4,0,'-2.5,2 -1.5,-1'),D],[s.f(1,3,'6,1.2 2,-1'),L]]};
 // testa di profilo: naso a destra
 export const testa=(x,y,[D,M,L],k=1,a=0)=>{const s=forma('-4.6,-1 -3.4,-5 1,-6 4.4,-3.8 4.8,-1.4 6.7,.9! 4.9,1.6 5,3.2 3.8,5.4 .8,5.6 -1.2,4.4 -1.6,7! -5,6! -4.8,2',x,y,a,k);return[[s.d,M],[s.f(5,12,'0,2.6 2.4,.4'),D],[s.f(1,4,'2.4,-2.6 -.6,-3.2'),L]]};
+// forma con ombra e luce: om e lu sono fette [i,j,'punti interni']
+export const tre=(s,[D,M,L],om,lu,...a)=>{const q=forma(s,...a);return[[q.d,M],...(om?[[q.f(...om),D]]:[]),...(lu?[[q.f(...lu),L]]:[])]};
+// come tre, ma tutta a spigoli: lamiere, rocce, corazze
+const vivo=s=>s.replace(/(\d)(?=\s|$)/g,'$1!');
+export const pan=(s,c,om,lu,...a)=>tre(vivo(s),c,om&&[om[0],om[1],vivo(om[2]||'')],lu&&[lu[0],lu[1],vivo(lu[2]||'')],...a);
+export const braccio=(A,G,M,w,c,pelle)=>[...vol([[...A,w],[...G,w*.85],[...M,w*.62]],c,[.8,.3]),...(pelle?[[arto([[...M,w*.62],[M[0]+(M[0]-G[0])*.12,M[1]+(M[1]-G[1])*.12,w*.62]],1),pelle[1]]]:[])];
