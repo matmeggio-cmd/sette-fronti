@@ -3,10 +3,10 @@ const v=(t,k,o={})=>({t,k,...o});
 export default {
  naz:{
   ZFR:{n:'Francia',a:'la',c:'#3f63a8',th:9,cap:'nppar',el:'cap',ag:'francese',no:'',mx:{inf:7,art:3.4,mec:1.4,arm:1.8,htk:1,mar:.2,bun:.4,dd:.3,cr:.4,bb:.2}},
-  ZUK:{n:'Regno Unito',a:'il',c:'#b9483d',th:8,cap:'nplon',el:'cap',ag:'britannica',no:'',mx:{inf:4,art:1.6,mec:.6,arm:.6,htk:.4,mar:1.2,bun:.4,dd:1,cr:1,bb:.4}},
-  ZAU:{n:'Austria',a:'l’',c:'#d9cfae',th:7,cap:'npvie',el:'cap',ag:'austriaca',no:'mar bb',mx:{inf:6,art:2.6,mec:1.4,arm:1,htk:.4,bun:.6,dd:.2}},
-  ZRU:{n:'Russia',a:'la',c:'#5f8f58',th:9,cap:'nppie',el:'cap',ag:'russa',no:'mar',mx:{inf:7,art:3,mec:1.6,arm:.8,htk:.5,bun:.6,dd:.2,cr:.2},fig:{mec:'ulano'}},
-  ZPR:{n:'Prussia',a:'la',c:'#5a6473',th:7,cap:'npber',el:'cap',ag:'prussiana',no:'mar cr bb',mx:{inf:6,art:2.6,mec:1.6,arm:1.2,htk:.6,bun:.5,dd:.2},fig:{mec:'ulano'}}},
+  ZUK:{n:'Regno Unito',a:'il',c:'#b9483d',th:8,cap:'nplon',el:'cap',ag:'britannica',no:'',mx:{inf:4,art:1.6,mec:.6,arm:.6,htk:.4,mar:1.2,bun:.4,dd:1,cr:1,bb:.4},fig:{inf:'giubba',mar:'giubba'}},
+  ZAU:{n:'Austria',a:'l’',c:'#d9cfae',th:7,cap:'npvie',el:'cap',ag:'austriaca',no:'mar bb',mx:{inf:6,art:2.6,mec:1.4,arm:1,htk:.4,bun:.6,dd:.2},fig:{inf:'bianco'}},
+  ZRU:{n:'Russia',a:'la',c:'#5f8f58',th:9,cap:'nppie',el:'cap',ag:'russa',no:'mar',mx:{inf:7,art:3,mec:1.6,arm:.8,htk:.5,bun:.6,dd:.2,cr:.2},fig:{inf:'pavlov',mec:'ulano'}},
+  ZPR:{n:'Prussia',a:'la',c:'#5a6473',th:7,cap:'npber',el:'cap',ag:'prussiana',no:'mar cr bb',mx:{inf:6,art:2.6,mec:1.6,arm:1.2,htk:.6,bun:.5,dd:.2},fig:{inf:'moschettiere',mec:'ulano'}}},
  arti:{la:'npgua npbav npmil nptos npmad npcat npsco npsic npboe npmor npgal npsas npsle npkon nplit npmin npode npdan npser npval npcos',il:'npbel nppor npnap nptir npven','l’':'npren npola npand npill npung npkie',lo:'nphan'},
  nel:'npnap npven nptir npode',
  schieramenti:{Francia:'la',Coalizione:'la'},
