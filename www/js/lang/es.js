@@ -368,7 +368,7 @@ s:{
  "Paziente e prudente. Vinse a Sekigahara il 21 ottobre 1600 e nel 1603 diventò shogun. La sua famiglia governò per più di 250 anni.": "Paciente y prudente. Venció en Sekigahara el 21 de octubre de 1600 y en 1603 se convirtió en sogún. Su familia gobernó más de 250 años.",
  "Perse l’occhio destro da bambino, per il vaiolo. Portava una falce di luna sull’elmo. Nel 1613 mandò un’ambasciata fino a Roma.": "De niño perdió el ojo derecho por la viruela. Llevaba una media luna en el yelmo. En 1613 envió una embajada hasta Roma.",
  "Conti in ordine": "Cuentas en orden",
- "+2 dadi quando difende con almeno 5 unità": "+2 dados cuando defiende con al menos 5 unidades",
+ "+2 dadi quando difende con almeno 6 unità": "+2 dados cuando defiende con al menos 6 unidades",
  "Tiene insieme l’esercito e difende le strade.": "Mantiene unido al ejército y defiende los caminos.",
  "Ho contato i tuoi soldati. Due volte.": "He contado a tus soldados. Dos veces.",
  "Segnatelo nel registro: è nostro.": "Anotadlo en el registro: es nuestro.",

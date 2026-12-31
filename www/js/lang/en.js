@@ -368,7 +368,7 @@ s:{
  "Paziente e prudente. Vinse a Sekigahara il 21 ottobre 1600 e nel 1603 diventò shogun. La sua famiglia governò per più di 250 anni.": "Patient and careful. He won at Sekigahara on 21 October 1600 and became shogun in 1603. His family ruled for more than 250 years.",
  "Perse l’occhio destro da bambino, per il vaiolo. Portava una falce di luna sull’elmo. Nel 1613 mandò un’ambasciata fino a Roma.": "He lost his right eye to smallpox as a child. He wore a crescent moon on his helmet. In 1613 he sent an embassy all the way to Rome.",
  "Conti in ordine": "Accounts in Order",
- "+2 dadi quando difende con almeno 5 unità": "+2 dice when defending with at least 5 units",
+ "+2 dadi quando difende con almeno 6 unità": "+2 dice when defending with at least 6 units",
  "Tiene insieme l’esercito e difende le strade.": "Holds the army together and defends the roads.",
  "Ho contato i tuoi soldati. Due volte.": "I have counted your soldiers. Twice.",
  "Segnatelo nel registro: è nostro.": "Write it in the ledger: it’s ours.",
