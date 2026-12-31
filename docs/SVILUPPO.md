@@ -407,6 +407,19 @@ Primo scenario che racconta una battaglia invece di una guerra: 35 zone di terra
 - Rinforzi iniziali: `SIC` in `guerre.js` dà un livello per dadi, vittoria e regole accese. Sopra zero arrivano rinforzi all'Asse, sotto zero agli Alleati (`PASSI`).
 - Equilibrio IA contro IA, vittorie dell'Asse su 100 partite per caso, con 0, 2, 3, 4 e tutte le regole: dadi con i numeri 54, 52, 52, 56, 52% (città) e 52, 60, 58, 50, 40% (obiettivi); dadi colorati 53, 47, 61, 57, 49% e 51, 53, 60, 47, 56%.
 
+## Fantasy: le Terre di Aurenda
+
+La prima guerra a pacchetto (`www/js/pacchi/fantasy/`, id ed epoca `fantasy`): un mondo inventato con 40 territori e 6 mari, 5 popoli, 30 carte. Corona di Cenere (Orchi, Ombre) contro Patto dell'Alba (Elfi, Nani, Uomini); il Monte Sopito e la città di Mezzaluna sono neutrali e tutti li vogliono. La mappa nasce da `tools/teatri/fantasy-terreno.json` con quote generate da `libera.py`: niente dati geografici veri.
+
+- Drago antico: dal round 4 chi tiene il Monte Sopito brucia 2 unità di terra nemiche a ogni round, nel territorio più difeso entro 2 dal monte. La mappa avverte dove colpirà.
+- Notte lunga: round 3, 6 e 9, +2 dadi alla Corona di Cenere in attacco. La carta «Eclissi» la porta in un altro round.
+- Foreste antiche: 5 territori elfici danno +3 dadi a chi difende per il Patto; un drago tra gli attaccanti le brucia per sempre (`g.sp.arse`), la carta «Il bosco ricresce» le riporta.
+- Vie sotto la montagna: i Nani passano fra 4 miniere, due in casa e due nemiche, con 4 unità per ordine.
+- IA: `preda` e `pregio` la mandano sul monte e su Mezzaluna, `peso` le fa contare la foresta, `foga` la spinge di notte, `presidio` tiene il monte e le miniere.
+- Vittoria: 9 città chiave su 12, oppure Monte Sopito più Martelfondo (Corona) o Bocca di Brace (Patto); dopo 10 round vince chi ha guadagnato più valore strategico.
+- Equilibrio IA contro IA, vittorie della Corona su 200 partite per caso, con 0, 2, 4 e tutte le regole: dadi con i numeri 43, 55, 54, 56% (città) e 50, 55, 57, 52% (capitali); dadi colorati 54, 54, 52, 48% e 53, 52, 49, 49%.
+- Prove: `test/regole-fantasy.test.mjs`.
+
 ## Scelte di «Nuova partita»
 
 `scelte.js`, chiave `settefronti.scelte`: si salva a ogni tocco, non solo quando la guerra comincia. Mappa, difficoltà, dadi, regole aggiuntive, passaggio del dispositivo e tempo per decidere valgono per tutte le mappe; nazioni e obiettivo si ricordano mappa per mappa. `ul` è l'ultima mappa aperta, anche tattica, e riempie «L'ultima scelta». Una partita ripresa usa le scelte con cui era nata. Una battaglia tattica parte dalla difficoltà del menu finché non se ne sceglie una lì. I valori sconosciuti si scartano (`pulite`), perché possono arrivare da un file importato.

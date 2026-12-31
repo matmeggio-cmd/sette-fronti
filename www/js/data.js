@@ -49,6 +49,8 @@ export const VC=IDS.filter(i=>R[i].vc);
 const SG={sce:'reparto scelto',tdk:'cacciacarri',gen:'quartier generale',esc:'corvetta',shb:'super corazzata',inf:'fanteria',art:'artiglieria',arm:'corazzato',ftr:'caccia',bmb:'bombardiere',ss:'sommergibile',cr:'incrociatore',cv:'portaerei',bb:'corazzata',cf:'caccia imbarcato',b29:'B-29',mec:'meccanizzato',mar:'reparto di marines',par:'reparto di paracadutisti',htk:'carro pesante',bun:'bunker',tac:'bombardiere tattico',dd:'cacciatorpediniere',tra:'trasporto'};
 const PL={inf:'fanterie',art:'artiglierie',b29:'B-29',mar:'reparti di marines',par:'reparti di paracadutisti',sce:'reparti scelti'};
 const UN=Object.fromEntries(Object.keys(U).map(t=>[t,[U[t].n,SG[t],PL[t],HINT[t]]]));
+// nome con la maiuscola accanto a un numero: «1 Torre incantata», ma «1 Fanteria»
+export const un1=(t,c)=>c!==1||/^(fanteria|artiglieria|reparto|squadr|battaglion|branco|ciurma|capsula)/.test(SG[t])?U[t].n:SG[t][0].toUpperCase()+SG[t].slice(1);
 export const uq=(t,c)=>`${c} ${c===1?SG[t]:PL[t]||U[t].n.toLowerCase()}`;
 // ---------- italiano: articoli e preposizioni articolate per nazioni, territori e mari ----------
 const ART={la:'la ger fra pol nor fin bie gre lib sib gbr nzl gui cor man cis mal bir tur spa sve mon gro ven','l’':'ita ucr alg kaz est egi ira ind afe afo auo aue ala ics ara afg arg',il:'can cao meo saf sud con mad mes bra gia',i:'blc',gli:'ura use usc usw',le:'haw ido fil car mar sal',lo:'cno'},AN={GER:'la',ITA:'l’',JAP:'il',USSR:'l’',UK:'l’',USA:'gli',CHN:'la',NEU:'i'};

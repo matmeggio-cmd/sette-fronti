@@ -63,6 +63,8 @@ const strada=(g,i)=>{if(g.cfg.victory!=='cap'||R[i].sea||g.reg[i].own==='NEU')re
 const PESO={al:{AX:3,AL:1},si:{AX:0,AL:2}};
 // rinforzi verso la zona più vicina all'obiettivo; chi perde a tempo scaduto rischia di più quando il tempo stringe
 export const verso=(g,n,i)=>pk()?pk().verso?.(g,n,i)||0:(MAP.th==='al'||MAP.th==='si'&&E.side(n)==='AL')&&g.cfg.victory==='cap'?Math.max(0,7-lontano(E.side(n),i))*VERSO:0;
+// neutrali che l’IA può invadere: di solito nessuno
+export const preda=(g,n,i)=>!!pk()?.preda?.(g,n,i);
 export const foga=(g,n,i)=>pk()?pk().foga?.(g,n,i)||1:MAP.th==='si'?(g.cfg.victory==='cap'&&E.side(n)==='AL'&&g.round>4&&lontano('AL',i)<2?FOGA:1):MAP.th==='al'&&g.cfg.victory==='cap'&&E.side(n)==='AX'&&lontano('AX',i)<4?(g.round>5?FOGA:.9):1;
 const VERSO=2,FOGA=.6;
 // artiglierie con cui uno schieramento può aprire la strada: nella zona e in quelle accanto

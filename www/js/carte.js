@@ -84,7 +84,7 @@ export const CARTE={
   quota:{n:'USA',t:'Sopra le nuvole',d:'In questo round la contraerea non può abbattere i tuoi bombardieri, che fanno più danni alle fabbriche.'},
   caminetto:{n:'USA',t:'Discorso al caminetto',d:'Ricevi subito 2 medaglie.',do:medaglie},
   aiuti:{n:'USA',t:'Navi piene di aiuti',d:'Un alleato a tua scelta riceve 1 petrolio, 2 ferro e 1 provvista. La Cina non riceve petrolio.',...aiuti([1,2,1])}};
-Object.assign(CARTE,altre({R,U,E,S,num,terra,mine,miei,costa,nemico,occupati,binari,dai,arriva,esposti,amico,rg,land,medaglie,portata,rivali,cifra:cifrato,taglio,fiacca,calma,distendi,spedisci,affonda,colpisci:{...colpisci,ia:'picchiata'},fabbrica,trappola,razzia,aiuti}));
+Object.assign(CARTE,altre({na,nv,Up,lst,R,U,E,S,num,terra,mine,miei,costa,nemico,occupati,binari,dai,arriva,esposti,amico,rg,land,medaglie,portata,rivali,cifra:cifrato,taglio,fiacca,calma,distendi,spedisci,affonda,colpisci:{...colpisci,ia:'picchiata'},fabbrica,trappola,razzia,aiuti}));
 export const MAZZI={};for(const k in CARTE)(MAZZI[CARTE[k].n]=MAZZI[CARTE[k].n]||[]).push(k);
 export const INIZIO=2,OGNI=2;
 // carte che in uno scenario non avrebbero mai effetto: restano fuori dal mazzo

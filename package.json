@@ -9,6 +9,7 @@
     "mappe": "node tools/mappe.mjs",
     "music": "cd tools/audio && python3 musica.py && python3 effetti.py",
     "suoni": "cd tools/audio && python3 effetti.py",
+    "suoni:ere": "cd tools/audio && python3 effetti_ere.py",
     "rails": "node tools/rails.mjs",
     "map": "node tools/build-map.mjs",
     "test": "node --test test/*.test.mjs",

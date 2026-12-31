@@ -91,7 +91,7 @@ Ferrovie ferme {0@} per questo round ¦ Railways halted {0} this round ¦ Ferroc
 Fabbrica danneggiata {0@} ¦ Factory damaged {0} ¦ Fábrica dañada {0}
 Una nuova fabbrica {0@} ¦ A new factory {0} ¦ Una nueva fábrica {0}
 Affonda {0} {1@} ¦ Sunk: {0} {1} ¦ Hundido: {0} {1}
-{0} [riceve|ricevono] {1} ¦ {0} receives {1} ¦ {0} recibe {1}
+{0} [riceve|ricevono] {1} ¦ {0} [receives|receive] {1} ¦ {0} [recibe|reciben] {1}
 Nuove fanterie: {0} ¦ New infantry: {0} ¦ Nuevas infanterías: {0}
 Riserve pronte a correre {0@} ¦ Reserves ready to rush {0} ¦ Reservas listas para acudir {0}
 accorre 1 unità {0@} ¦ 1 unit rushes in {0} ¦ acude 1 unidad {0}
@@ -348,7 +348,7 @@ Forni nei cortili ¦ Backyard Furnaces ¦ Hornos en los patios
 Ricevi subito 3 ferro e 1 provvista. ¦ Receive 3 iron and 1 supply at once. ¦ Recibe de inmediato 3 de hierro y 1 suministro.
 Pista nella giungla ¦ Trail in the Jungle ¦ Camino en la jungla
 Scegli un territorio nemico tra Thailandia-Indocina, Corea del Sud e Birmania: le ferrovie si fermano e chi lo difende lancia 2 dadi in meno, per questo round. ¦ Choose an enemy territory among Thailand-Indochina, South Korea and Burma: its railways stop and its defenders roll 2 fewer dice this round. ¦ Elige un territorio enemigo entre Tailandia-Indochina, Corea del Sur y Birmania: los ferrocarriles se detienen y quien lo defiende lanza 2 dados menos en esta ronda.
-{0} [perde|perdono] {1} ¦ {0} loses {1} ¦ {0} pierde {1}
+{0} [perde|perdono] {1} ¦ {0} [loses|lose] {1} ¦ {0} [pierde|pierden] {1}
 per due round il nemico non incassa nulla {0@} ¦ for two rounds the enemy collects nothing {0} ¦ durante dos rondas el enemigo no ingresa nada {0}
 {0#} punti di stress ¦ {0} stress points ¦ {0} puntos de estrés
 1 punto di stress ¦ 1 stress point ¦ 1 punto de estrés

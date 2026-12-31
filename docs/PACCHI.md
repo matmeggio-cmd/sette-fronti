@@ -17,7 +17,7 @@ Le regole, i costi, i dadi e le guerre esistenti non cambiano mai. Un pacchetto 
 | `vesti` | cambi ai nomi delle unità dell'era, `[nome, singolare, plurale, suggerimento, figura]` | `VESTI` |
 | `teatro` | `{n,ord,no:[unità che non esistono],dal,inv,ev,tech,col,terra,senzaStrade}` | `TEATRI` |
 | `doti` | doti delle nazioni | `DOTI` |
-| `insegne` | insegna di ogni nazione, dati o `({O,star,ROUND})=>({…})`, ventiquattro unità con centro 0 | `ROUND` in `art.js` |
+| `insegne` | insegna di ogni nazione, dati o `({O,star,ROUND})=>({…})`, quadrato di 24 unità con centro in 12,12 (`O(r)` è già centrato) | `ROUND` in `art.js` |
 | `scen(H)` | restituisce `{scen, obj}`: voce di `SCEN` (con `d,t,nat,sides,names,peace,vc,max,goal,tempo,bid,focus,zoom,own,cap,capT,inc,sp,set`, e `du` 0–4 per la durata) e obiettivi segreti per nazione | `guerre.js` |
 | `sera` | `{d6:[n,{mod:±}],dcol:[…]}` vantaggio della partita in una sera | `SERA` in `modes.js` |
 | `chi`, `carattere(kit)`, `ritratti(kit)` | comandante: nome, grado, nota; abilità, stile e battute; disegno 100×100. `kit` dei ritratti contiene `volto`, `baf`, `lati`, `occh`, `bust`, `rib`, `cap`… | `comandanti.js`, `volti.js` |
@@ -29,7 +29,7 @@ Le regole, i costi, i dadi e le guerre esistenti non cambiano mai. Un pacchetto 
 
 ### Ganci di `regole` (tutti facoltativi)
 
-`inizio(g)` stato iniziale dentro `g.sp`; `ordini(g,n)` ordini in più o in meno; `round(g)` a inizio round; `bonus(g,b,give,h)` dadi in battaglia, `give(lato,dadi,motivo)`; `dopo(g,b)` fine battaglia; `preso(g,i,nuovo,vecchio)`; `fine(g)` → `{w,why}` o niente; `chiuso(g,i)` territorio isolato; `fuoriTiro(g,n,i)` dove non si può andare; `pista`, `volo`, `magra`, `oltremare`, `freddo`; `gallerie(g,n,i)` → territori lontani dove le truppe di terra possono sbucare da `i` (anche nemici), `largaGalleria` unità al massimo per ordine (4). L'IA li usa da sola.
+`inizio(g)` stato iniziale dentro `g.sp`; `ordini(g,n)` ordini in più o in meno; `round(g)` a inizio round; `bonus(g,b,give,h)` dadi in battaglia, `give(lato,dadi,motivo)`; `dopo(g,b)` fine battaglia; `preso(g,i,nuovo,vecchio)`; `fine(g)` → `{w,why}` o niente; `chiuso(g,i)` territorio isolato; `fuoriTiro(g,n,i)` dove non si può andare; `pista`, `volo`, `magra`, `oltremare`, `freddo`; `gallerie(g,n,i)` → territori lontani dove le truppe di terra possono sbucare da `i` (anche nemici), `largaGalleria` unità al massimo per ordine (4). L'IA li usa da sola; `preda(g,n,i)` → vero se l'IA può invadere il territorio neutrale `i`. **Senza questo gancio l'IA non attacca mai un neutrale**.
 IA: `pregio(g,i)` valore del territorio, `peso(g,n,i)` difesa in più, `presidio(n,i)`, `verso(g,n,i)` direzione, `foga(g,n,i)` prudenza (1 normale), `cauto(g,n,i)`, `rotta(g,n,mare)` flotta.
 Schermo: `note(g,i)` → `[[titolo,testo]]` nella scheda del territorio; `stato(g)` → idem in «Situazione».
 Ogni regola speciale si racconta in `sp`, si vede nella scheda del territorio, compare tra i motivi dei dadi ed è capita dall'IA. Due o tre regole forti, non di più. Lo stato sta in `g.sp`, è JSON e passa in rete.
@@ -39,7 +39,7 @@ Ogni regola speciale si racconta in `sp`, si vede nella scheda del territorio, c
 `tools/teatri/terreno.py <id>` da solo (senza quote vere) disegna una mappa libera quando `<id>-terreno.json` ha la chiave `finta`: contorni a grandi linee, golfi, catene di monti, coni e conche in punti della mappa; `libera.py` ci mette coste frastagliate, creste e colline a partire dal `seme`. Spiegazione dei campi in cima a `libera.py`, esempio in `fantasy-terreno.json`. Altri campi: `mosso` e `onda` (confini meno dritti), `fiumi` con `c` alto (30) per farli diventare confine, `finta.cime` (quota da cui si disegna una vetta), `finta.selva` (zone coperte di bosco).
 In `disegno`: `macchie` `[x,y,raggio,colore,forza]` per cenere, neve o sabbia, e `simboli` `[tipo,x,y,scala]`: tipi in `www/js/simboli.js` (monte, miniera, drago, faro, rovina, tomba, teschio, tenda, cristallo, pietre, veliero, mostro); se ne possono aggiungere.
 
-Nelle epoche `antica`, `medio` e `fantasy` le linee si disegnano da sole come strade con i carri e le fabbriche come fucine; `teatro.strade` (true/false) lo forza.
+Come si disegnano strade, carri, fabbriche, icone delle risorse, fondale e armi lo decide `js/epoca.js` dall'epoca della guerra: un pacchetto cambia solo `teatro.scena` o `teatro.icone`, se serve.
 
 ## Sigle
 
@@ -65,7 +65,7 @@ Tutte uniche nel gioco intero (c'è una prova). Territori: cinque lettere minusc
 
 ## Lingue
 
-Nomi: `tools/lingue/pacchi/<id>.mjs`, `export default {en:{nat,reg,vc,side,veste},es:{…}}` con le stesse forme di `tools/lingue/en.js` ed `es.js`. Frasi: `tools/lingue/testi-<id>.txt`, righe `it ¦ en ¦ es`. Le parole dell'era: `tools/lingue/ere/<era>.mjs` con `{en:{veste:{unità:[…]}},es:{…}}`.
+Nomi: `tools/lingue/pacchi/<id>.mjs`, `export default {en:{nat,reg,vc,side,veste},es:{…}}` con le stesse forme di `tools/lingue/en.js` ed `es.js`. Frasi: `tools/lingue/testi-<id>.txt`, righe `it ¦ en ¦ es`. Con un popolo al plurale («gli Elfi conquistano») le frasi comuni scelgono da sole il verbo: nelle traduzioni `[captures|capture]`, prima il singolare. Il nome tradotto deve cominciare con `the`, `los` o `las`. Le parole dell'era: `tools/lingue/ere/<era>.mjs` con `{en:{veste:{unità:[…]}},es:{…}}`.
 Il codice usa sempre le parole del motore (petrolio, ferrovia, fabbrica): a schermo le cambia il `lessico`. Nei testi propri si scrive già la parola giusta.
 
 ## Fatto quando
@@ -76,3 +76,29 @@ Il codice usa sempre le parole del motore (petrolio, ferrovia, fabbrica): a sche
 4. Equilibrio IA contro IA con `node test/sim.mjs 200 <dcol|d6> <vc|cap> <id> <regole>`: tra 42 e 58% per lato con zero, due, quattro e tutte le regole, dadi `d6` e `dcol`, vittoria `vc` e `cap`; `nessuno` sotto il 5%. Si corregge con schieramento, ordini, rendite e `bid`, mai con le regole generali.
 5. `SOLO=<id> node test/teatri.mjs <cartella>` senza errori in it-IT, en-GB ed es-ES, e le immagini **guardate**: niente testi tagliati, figure giuste, nomi leggibili.
 6. Testi originali e storicamente esatti, brevi e semplici. Nessun simbolo nazista. Nessun nome, mappa, testo o numero preso da altri giochi, nessun mondo di proprietà altrui.
+
+## Consigli dal pilota
+
+La prima guerra a pacchetto è `fantasy` («Terre di Aurenda»): copia la sua cartella e cambia i contenuti.
+
+**Ordine che ha funzionato.** Mappa, `nazioni.js`, `guerra.js`, `regole.js`, carte senza disegni; poi subito l'equilibrio; solo dopo disegni, ritratti e lingue. Cambiare un nome a lavoro finito obbliga a ritoccare quattro file.
+
+**Comandi.**
+- Mappa inventata: `python3 tools/teatri/terreno.py <id>`, `V=1 node tools/mappe.mjs <id>`, `node tools/rails.mjs <id>`, `npm run -s sw`.
+- Fotografie: `node tools/prova-pacco.mjs <id> <cartella> [tavole,mappa,partita] [lingua] [round] [nazione]`. `tavole` mostra ritratti, carte, insegne e unità; `mappa` la mappa intera e tre ingrandimenti; `partita` gioca davvero con dadi e carte a 390×760 e 1300×800 e fotografa ogni schermata nuova. Sono tre lavori separati: insieme superano i due minuti.
+- Frasi da tradurre: `node tools/frasi-mancanti.mjs <id> [en|es] [parola]` gioca 10 partite e stampa ciò che manca; con una parola mostra le traduzioni che la contengono, da rileggere.
+- Partita in una sera: `node tools/serata.mjs <id> d6 700 1 > dati.txt` (e `dcol`), poi `python3 tools/serata.py dati.txt`: «base» e correzioni vanno in `sera` così come sono.
+
+**Trappole trovate.**
+- L'IA ignora i territori neutrali se manca il gancio `preda`: la regola del drago, legata a un monte neutrale, non scattava mai. Conta quante volte ogni regola scatta in 40 partite, prima di crederla utile.
+- `goal` vuol dire «città che servono all'attaccante a tempo scaduto». In una guerra senza un vero attaccante va tolto, altrimenti chi parte con più città vince aspettando. Senza `goal` e senza `tempo` vince chi ha guadagnato più valore strategico.
+- La soglia `vc` va messa 3 o 4 città sopra quelle di partenza: con 2 le partite finiscono al round 3.
+- Prima si pareggia con lo schieramento, poi si rifinisce con `bid` e le sue condizioni (`quante(m)`, `m.vic`, `m.cmd`). Una sola fanteria al fronte sposta di 3–6 punti; 100 partite hanno un errore di circa 5 punti, quindi conferma sempre con 200.
+- Insegne: quadrato di 24 con il centro in 12,12. Con il centro in 0 si vede solo un cerchio.
+- Due carte della stessa guerra non possono avere lo stesso effetto (`carte.test.mjs`).
+- Una figura può servire due unità dello stesso genere (`fig:{inf:'orco',mar:'orco'}`).
+- `g.landed` e `g.done` nascono in `turnOrder` e `launchCarriers`: nelle prove delle regole chiamali prima di `runBattle`.
+- Nei conflitti di unione `www/sw.js`, `www/js/pacchi.js` e `www/js/lang/` non si risolvono a mano: `npm run -s sw` li rifà.
+
+
+Misura dell'equilibrio: `node tools/equilibrio.mjs <id> 200 "" 2` stampa tutti i casi; con un filtro, per esempio `"dcol-vc|tutte"`, solo quelli.
