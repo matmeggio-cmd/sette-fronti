@@ -33,12 +33,12 @@ def quote(C):
     for x,y,h,r in F.get('coni',[]):E+=h*np.exp(-np.hypot(xx-x,yy-y)/r)*(1+.18*creste)
     for x,y,h,r in F.get('conche',[]):E-=h*np.exp(-(np.hypot(xx-x,yy-y)/r)**2)
     E+=8*fini+rumore(rn,W,H,60,3)*F.get('colline',26);E=np.maximum(E,1.5);E[~terra]=0;return E.astype(np.float32)
-def cime(C,E,centri,passo=40):
+def cime(C,E,centri):
     """Le vette da disegnare sulla mappa: i punti piu' alti, distanti fra loro e lontani dalle citta'. "cime" nel json: quota minima."""
-    H,W=E.shape;q=nd.gaussian_filter(E,4);m=C['finta'].get('cime',330);yy,xx=np.where((q>=nd.maximum_filter(q,15))&(q>m));o=[]
+    H,W=E.shape;q=nd.gaussian_filter(E,4);m=C['finta'].get('cime',330);passo=C['finta'].get('passo',31);yy,xx=np.where((q>=nd.maximum_filter(q,15))&(q>m));o=[]
     for k in np.argsort(-q[yy,xx]):
         x,y=int(xx[k]),int(yy[k])
-        if all((x-a)**2+((y-b)*1.5)**2>passo**2 for _,a,b,_ in o) and all(abs(x-a)>46 or not -46<y-b<34 for a,b in centri):o.append(['monte',x,y,round(float(min(1.5,.7+(q[y,x]-m)/900)),2)])
+        if all((x-a)**2+((y-b)*1.5)**2>passo**2 for _,a,b,_ in o) and all(abs(x-a)>40 or not -44<y-b<32 for a,b in centri):o.append(['monte',x,y,round(float(min(1.5,.7+(q[y,x]-m)/900)),2)])
     return sorted(o,key=lambda r:r[2])
 def selve(C,lab,nomi,centri):
     """Boschi fitti nelle zone elencate in "selva": macchie [x,y,a,b] che riempiono la zona e lasciano libera la citta'."""

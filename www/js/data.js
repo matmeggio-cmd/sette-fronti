@@ -72,6 +72,8 @@ const subs=[];
 // f viene chiamata subito e a ogni cambio di mappa
 export const onMap=f=>{subs.push(f);f()};
 export const TH=()=>TEATRI[MAP.th];
+// guerre senza treni né ciminiere: strade, carri e fucine al posto di binari, treni e fabbriche. teatro.strade lo decide, se l’epoca non basta
+export const strade=()=>TH().strade??['antica','medio','fantasy'].includes(TH().era);
 // teatro di una nazione e figura con cui vi appare un'unità
 const TN={};for(const k in TEATRI)for(const n of TEATRI[k].ord)TN[n]=k;
 export const teatroDi=n=>TN[n]||MAP.th,veste=(t,k=MAP.th)=>VESTI[k][t]?.[4]||t;

@@ -213,7 +213,11 @@ Es=nd.gaussian_filter(E,C.get('sfuma',5));gy,gx=np.gradient(Es);d=np.tanh((gx*.7
 R=f'{QUI}/../../www';Image.fromarray(np.clip(v*128,0,255).astype(np.uint8)).save(f'{R}/img-{ID}.webp',quality=80)
 def corto(l):
     r=rdp([tuple(p) for p in l],.45);return [round(v,1) for p in r for v in p]
-PAL=''.join('M'+'L'.join('%.0f %.0f'%P(*p) for p in l)+'Z' for l in C.get('palude',[])) or 'M0 0'
+def tondo(l): # nei mondi inventati i bordi della palude sono morbidi
+    if FINTA:
+        for _ in range(3):l=[q for a,b in zip(l,l[1:]+l[:1]) for q in((a[0]*.75+b[0]*.25,a[1]*.75+b[1]*.25),(a[0]*.25+b[0]*.75,a[1]*.25+b[1]*.75))]
+    return l
+PAL=''.join('M'+'L'.join('%.0f %.0f'%p for p in tondo([P(*q) for q in l]))+'Z' for l in C.get('palude',[])) or 'M0 0'
 # campi minati: file di mine ai due lati del confine fra zone avverse
 if 'mine' in C:
     A,B=[np.isin(lab,[nomi.index(k) for k in l]) for l in C['mine']];a=nd.gaussian_filter(A.astype(np.float32),6);gy,gx=np.gradient(a);F=[]

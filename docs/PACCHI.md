@@ -39,6 +39,8 @@ Ogni regola speciale si racconta in `sp`, si vede nella scheda del territorio, c
 `tools/teatri/terreno.py <id>` da solo (senza quote vere) disegna una mappa libera quando `<id>-terreno.json` ha la chiave `finta`: contorni a grandi linee, golfi, catene di monti, coni e conche in punti della mappa; `libera.py` ci mette coste frastagliate, creste e colline a partire dal `seme`. Spiegazione dei campi in cima a `libera.py`, esempio in `fantasy-terreno.json`. Altri campi: `mosso` e `onda` (confini meno dritti), `fiumi` con `c` alto (30) per farli diventare confine, `finta.cime` (quota da cui si disegna una vetta), `finta.selva` (zone coperte di bosco).
 In `disegno`: `macchie` `[x,y,raggio,colore,forza]` per cenere, neve o sabbia, e `simboli` `[tipo,x,y,scala]`: tipi in `www/js/simboli.js` (monte, miniera, drago, faro, rovina, tomba, teschio, tenda, cristallo, pietre, veliero, mostro); se ne possono aggiungere.
 
+Nelle epoche `antica`, `medio` e `fantasy` le linee si disegnano da sole come strade con i carri e le fabbriche come fucine; `teatro.strade` (true/false) lo forza.
+
 ## Sigle
 
 Tutte uniche nel gioco intero (c'è una prova). Territori: cinque lettere minuscole con il prefisso della guerra. Nazioni: tre maiuscole. Carte: chiave minuscola con il prefisso.
