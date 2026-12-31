@@ -431,7 +431,7 @@ La seconda guerra punica dal 218 a.C. (`www/js/pacchi/roma/`, era `antica`): 42 
 - Quante volte scattano, 40 partite tra IA: neve 55, scontri con discesa dalle Alpi in quasi tutte, sconfitte romane 143 e vittorie 96, città che cambiano campo 19 (una partita su due).
 - Vittoria: 12 città chiave su 16, o 10 a Cartagine dopo 10 round; con «capitali» Cartagine vuole Roma oppure due tra Piacenza, Arezzo, Capua, Taranto e Siracusa, i Romani Cartagine oppure Nuova Cartagine, Sagunto e Cirta.
 - Equilibrio tra IA, vittorie di Cartagine su 200 partite per caso, con 0, 2, 4 e tutte le regole: dadi con i numeri 44, 49, 44, 49% (città) e 47, 49, 50, 47% (capitali); dadi colorati 51, 50, 47, 50% e 46, 52, 46, 47%. Nessuna partita senza vincitore.
-- Partita in una sera: `sera` ricavata da 700 partite per tipo di dadi.
+- Partita in una sera: `sera` ricavata da 1000 partite per tipo di dadi. A controllo, 100 partite per caso: Cartagine vince tra il 43 e il 64% (il massimo con i dadi colorati e tutte le regole).
 - Prove: `test/regole-roma.test.mjs`. Le parole dell'era in inglese e spagnolo stanno in `tools/lingue/ere/antica.mjs` e all'inizio di `testi-roma.txt`; valgono anche per le altre guerre antiche.
 
 ## Scelte di «Nuova partita»
