@@ -8,7 +8,7 @@ const rnd=s=>()=>{s=(s*16807)%2147483647;return s/2147483647};
 export const img=new Image();onMap(()=>{if(!on()||TE===TERRE[MAP.th]&&img.src)return;TE=TERRE[MAP.th];img.src=`img-${MAP.th}.webp`;G=mare=null;for(const k in memo)delete memo[k];PAL=new Path2D(TE.pal);FI=TE.fiumi.map(([n,w,l])=>{const p=new Path2D();p.moveTo(l[0],l[1]);for(let k=2;k<l.length;k+=2)p.lineTo(l[k],l[k+1]);return[w,p]});LINEE=new Set(TE.linee.flatMap(k=>[k,k.split('-').reverse().join('-')]))});
 // crateri dove si è combattuto, fumo dove è successo da poco
 const segni=(m,rec)=>{const o={},g=m.g,c=g?.sp?.cr||{};for(const i in c)if(!rec||g.round-c[i][1]<2)o[i]=c[i][0];return o};
-export const firma=m=>on()&&m.g?m.g.round+JSON.stringify(m.g.sp?.cr||0)+img.complete+(TE.scritte?T(TE.scritte[0][0]):'')+(TE.cielo?JSON.stringify(pk()?.cielo?.(m.g)||0):''):'';
+export const firma=m=>on()&&m.g?m.g.round+JSON.stringify(m.g.sp?.cr||0)+img.complete+(TE.scritte?T(TE.scritte[0][0]):'')+(TE.cielo?JSON.stringify(pk()?.cielo?.(m.g)||0)+T(TE.cielo.nomi?.[0]?.[0]||''):''):'';
 let G,sea,mask,bosco,PAL,FI=[],mare;
 function prep(){if(G)return;G=new Int16Array(MAP.hw*MAP.hh);let p=0;for(let k=0;k<MAP.rle.length;k+=2){G.fill(MAP.rle[k],p,p+MAP.rle[k+1]);p+=MAP.rle[k+1]}
   sea=(x,y)=>{const a=x/4|0,b=y/4|0;if(a<0||b<0||a>=MAP.hw||b>=MAP.hh)return false;const v=G[b*MAP.hw+a];return v===-1||v>=0&&!!R[IDS[v]].sea};

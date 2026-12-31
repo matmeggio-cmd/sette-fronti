@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""I mondi del Faro: nove mondi attorno a una stella morta. Uso: python3 tools/teatri/pianeti.py
+"""I mondi del Faro: nove mondi attorno a una stella morta. Uso: python3 tools/teatri/pianeti.py [solo-colori]
 1. scrive pianeti-terreno.json: ogni mondo e' un disco (la stazione un anello), con le sue regioni attorno ai centri dati qui sotto;
 2. chiama terreno.py, che ne ricava i confini (pianeti-zone.json) e pianeti-terra.js;
 3. dipinge www/img-pianeti.webp a colori: polvere di stelle e superfici dei mondi, illuminate dal Faro.
@@ -28,8 +28,9 @@ def json_terreno():
         for k,(a,d) in m['z'].items():zone[q(k)]=[[round(m['c'][0]+math.cos(math.radians(a))*d*m['r']),round(m['c'][1]+math.sin(math.radians(a))*d*m['r'])]]
     Z=lambda k:zone['pi'+k][0]
     dis={'boschi':[],'linee':[],'alto':9999,'simboli':[],
-     # lo spazio (js/spazio.js): mondi [x, y, raggio, buco, alone], anelli [x, y, raggio, da, a, schiacciamento, giro], stella e lune in orbita
+     # lo spazio (js/spazio.js): mondi [x, y, raggio, buco, alone], nomi [testo, x, y, raggio, 1 se sta sotto], anelli [x, y, raggio, da, a, schiacciamento, giro], stella e lune in orbita
      'cielo':{'faro':list(FARO),'seme':7,'mondi':[[*m['c'],m['r'],m.get('buco',0),m['a']] for m in MONDI.values()],'anelli':[[410,1000,214,1.22,1.86,.27,-.3]],
+      'nomi':[['Smeralda',352,372,276,1],['Perla',700,142,124,1],['Cobalto',1046,238,200,1],['Brina',1836,350,266,1],['Corolla',410,1000,240,0],['Fornace',1150,1136,196,0],['Scoria',1516,1222,122,0],['Ocra',1862,1004,276,0]],
       'orbite':[['smeralda',0],['cobalto',0],['brina',0],['corolla',0],['fornace',0],['ocra',0],['perla','smeralda'],['scoria','ocra']]}}
     dis['cielo']['orbite']=[[*MONDI[a]['c'],*(MONDI[b]['c'] if b else FARO)] for a,b in dis['cielo']['orbite']]
     t={'nome':'I mondi del Faro','w':W,'h':H,'seme':19,'mosso':1.5,'onda':5,'pendio':0,'finta':{'seme':5,'frastaglio':0,'cime':9999,'terre':[cerchio(m['c'],m['r']) for m in MONDI.values()],'acque':[cerchio(m['c'],m['buco']) for m in MONDI.values() if m.get('buco')]},'fiumi':[],'disegno':dis,'zone':zone}

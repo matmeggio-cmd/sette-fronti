@@ -1,7 +1,7 @@
 // Mappe nello spazio: chi ha la chiave `cielo` nei dati del terreno (docs/PACCHI.md) si disegna qui invece che con mare, coste e colline.
-// cielo: {faro:[x,y], seme, mondi:[[x,y,raggio,buco,alone]], anelli:[[x,y,raggio,da,a,schiacciamento,giro]], orbite:[[x,y,centro x,centro y]]}
+// cielo: {faro:[x,y], seme, mondi:[[x,y,raggio,buco,alone]], anelli:[[x,y,raggio,da,a,schiacciamento,giro]], orbite:[[x,y,centro x,centro y]], nomi:[[testo,x,y,raggio,sotto]]}
 // Il gancio `cielo(g)` delle regole dice che cosa mostrare in questo round: {luce:[zone], portali:[[a,b]], scudi:[indice del mondo]}.
-import {MAP,R,IDS,NAT} from './data.js';
+import {MAP,R,IDS} from './data.js';import {T} from './i18n.js';
 const TAU=Math.PI*2,rnd=s=>()=>{s=(s*16807)%2147483647;return s/2147483647};
 const alone=(c,x,y,r,st)=>{const g=c.createRadialGradient(x,y,0,x,y,r);for(const [p,f] of st)g.addColorStop(p,f);c.fillStyle=g;c.fillRect(x-r,y-r,2*r,2*r)};
 export const TINTE=['#7fe3ff','#d9a6ff','#a8f0b0'];
@@ -28,7 +28,10 @@ export function cielo(c,C,{P,LAND,img,col,st={},W=MAP.w,H=MAP.h,piccola=0}){cons
   c.strokeStyle='#060a16';c.lineWidth=piccola?4:1.6;for(const i of IDS)if(!R[i].sea)c.stroke(P[i]);
   pulsar(c,C.faro,C.mondi.find(m=>m[3])?.[3]||60);anelli(c,C.anelli,1);
   for(const k of st.scudi||[]){const [x,y,r]=C.mondi[k];for(const [w,o] of[[16,.16],[7,.35],[2,.95]]){c.strokeStyle='#8feaff';c.globalAlpha=o;c.lineWidth=piccola?w*1.6:w;c.beginPath();c.arc(x,y,r+15,0,TAU);c.stroke()}if(!piccola){c.globalAlpha=.55;c.lineWidth=1.2;for(let j=0;j<48;j++){const a=j/48*TAU;c.beginPath();c.moveTo(x+Math.cos(a)*(r+10),y+Math.sin(a)*(r+10));c.lineTo(x+Math.cos(a+.065)*(r+15),y+Math.sin(a+.065)*(r+15));c.lineTo(x+Math.cos(a)*(r+20),y+Math.sin(a)*(r+20));c.stroke()}}c.globalAlpha=1}
+  if(!piccola)for(const n of C.nomi||[])nome(c,n);
   if(!piccola)(st.portali||[]).forEach(([a,b],k)=>portale(c,C,a,b,TINTE[k%3]))}
+// il nome di un mondo segue la curva del pianeta, una lettera alla volta
+function nome(c,[t,x,y,r,giu]){const s=T(t).toUpperCase(),d=giu?-1:1;c.save();c.font='600 23px BarlowC';c.textAlign='center';c.textBaseline='middle';c.lineJoin='round';c.lineWidth=5;c.strokeStyle='#060a18b0';c.fillStyle='#dbe8ff';const w=[...s].map(q=>c.measureText(q).width+9),L=w.reduce((a,b)=>a+b)/r;let a=(giu?Math.PI/2:-Math.PI/2)-d*L/2;[...s].forEach((q,k)=>{a+=d*w[k]/r/2;c.save();c.translate(x+Math.cos(a)*r,y+Math.sin(a)*r);c.rotate(a+(giu?-Math.PI/2:Math.PI/2));c.globalAlpha=.9;c.strokeText(q,0,0);c.fillText(q,0,0);c.restore();a+=d*w[k]/r/2});c.restore()}
 // due portali collegati: un filo di luce che passa fra i mondi e un anello acceso a ogni capo
 function portale(c,C,a,b,f){const p=lato(C,a),q=lato(C,b),mx=(p[0]+q[0])/2+(C.faro[0]-(p[0]+q[0])/2)*.12,my=(p[1]+q[1])/2+(C.faro[1]-(p[1]+q[1])/2)*.12;c.lineCap='round';for(const [w,o,d] of[[9,.14,[]],[2.4,.85,[1,9]]]){c.strokeStyle=f;c.globalAlpha=o;c.lineWidth=w;c.setLineDash(d);c.beginPath();c.moveTo(...p);c.quadraticCurveTo(mx,my,...q);c.stroke()}c.setLineDash([]);c.globalAlpha=1;
   for(const [x,y] of[p,q]){alone(c,x,y,34,[[0,f+'b0'],[.5,f+'50'],[1,f+'00']]);c.lineWidth=6;c.strokeStyle='#0a1020';c.beginPath();c.ellipse(x,y,12,17,0,0,TAU);c.stroke();c.fillStyle='#f4fdff';c.globalAlpha=.85;c.fill();c.globalAlpha=1;c.lineWidth=3;c.strokeStyle=f;c.stroke()}}
