@@ -536,8 +536,8 @@ Marian Spychalski ¦ Marian Spychalski ¦ Marian Spychalski
 Zhu De ¦ Zhu De ¦ Zhu De
 Aleksej Brusilov ¦ Aleksei Brusilov ¦ Alekséi Brusílov
 Rodion Malinovskij ¦ Rodion Malinovsky ¦ Rodión Malinovski
-Fino a 9 ordini (6 per {0}), massimo 8 unità ciascuno, di una sola categoria. ¦ Up to 9 orders (6 for {0}), at most 8 units each, all of one category. ¦ Hasta 9 órdenes (6 para {0}), máximo 8 unidades cada una, de una sola categoría.
-Fino a 9 ordini, massimo 8 unità ciascuno, di una sola categoria. ¦ Up to 9 orders, at most 8 units each, all of one category. ¦ Hasta 9 órdenes, máximo 8 unidades cada una, de una sola categoría.
+Fino a 9 ordini (6 per {0}), ciascuno con tutte le unità che vuoi, di una sola categoria. ¦ Up to 9 orders (6 for {0}), each with as many units as you like, all of one category. ¦ Hasta 9 órdenes (6 para {0}), cada una con todas las unidades que quieras, de una sola categoría.
+Fino a 9 ordini, ciascuno con tutte le unità che vuoi, di una sola categoria. ¦ Up to 9 orders, each with as many units as you like, all of one category. ¦ Hasta 9 órdenes, cada una con todas las unidades que quieras, de una sola categoría.
 assalto dall’aria ¦ air assault ¦ asalto aéreo
 La tradizione dei giochi di strategia da tavolo. ¦ The tradition of strategy board games. ¦ La tradición de los juegos de estrategia de mesa.
 Sette Fronti è un gioco indipendente, non collegato ad alcun editore o ad altri giochi. ¦ Seven Fronts is an independent game, not connected with any publisher or with other games. ¦ Siete Frentes es un juego independiente, sin relación con ninguna editorial ni con otros juegos.
