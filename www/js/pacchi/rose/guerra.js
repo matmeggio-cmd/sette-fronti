@@ -7,7 +7,7 @@ export default {
  monumenti:{rslon:'castello',rswar:'castello',rsgwy:'castello',rspem:'castello',rsnth:'castello',rsmid:'castello',rsshr:'castello',rsyor:'cattedrale',rsken:'cattedrale',rslin:'cattedrale',rsnor:'cattedrale',rsnhp:'mulino',rssuf:'mulino',rsess:'mulino'},
  quadro:[860,680,860],
  scen:({setup,all,some,held,quante})=>({
-  scen:{n:'Guerra delle due rose',d:'Inghilterra, 1455. Due rami della stessa famiglia vogliono la corona. Il re passa di mano in mano, e molti nobili stanno alla finestra.',t:'Partita breve',nat:[...AX,...AL],sides:Object.fromEntries([...AL.map(n=>[n,'AL']),...AX.map(n=>[n,'AX'])]),names:{AL:'Casa di York',AX:'Casa di Lancaster'},vc:{AL:12,AX:15},max:8,du:3,bid:{d6:[['EYO','rslon',{inf:1},m=>m.cmd||m.adv]],dcol:[['EYO','rsnhp',{inf:1,art:1}]]},focus:'rswar',zoom:.8,own:{},
+  scen:{n:'Guerra delle due rose',d:'Inghilterra, 1455. Due rami della stessa famiglia vogliono la corona. Il re passa di mano in mano, e molti nobili stanno alla finestra.',t:'Partita breve',nat:[...AX,...AL],sides:Object.fromEntries([...AL.map(n=>[n,'AL']),...AX.map(n=>[n,'AX'])]),names:{AL:'Casa di York',AX:'Casa di Lancaster'},vc:{AL:12,AX:15},max:8,du:3,bid:{d6:[['EYO','rslon',{inf:1},m=>m.cmd||m.adv]],dcol:[['EYO','rsnhp',{inf:1,art:1}],['ELA','rsglo',{inf:2}]]},focus:'rswar',zoom:.8,own:{},
    cap:{AL:g=>all(g,'AL',['rswar','rsyor']),AX:g=>all(g,'AX',['rslon','rsshr'])},capT:'Casa di York: Coventry e York. Casa di Lancaster: Londra e Ludlow.',
    sp:['Il re prigioniero: re Enrico segue l’esercito più forte tra il suo territorio e quelli amici vicini. Chi conquista il territorio dove si trova lo cattura. Chi ha il re riceve 2 denaro e 2 provviste a round, e lancia 2 dadi in più dove si trova lui. Chi tiene insieme il re e Londra alla fine di 3 round di fila vince la guerra.',
     'Warwick, il creatore di re: sta sempre con chi non ha il re. Dal round 2 manda ogni volta 2 reparti di fanti: nel Kent per York, nel Devon per Lancaster. Se il suo schieramento tiene Calais i reparti sono 3. Se il porto di arrivo è in mano nemica, non sbarca.',
@@ -24,4 +24,4 @@ export default {
    ELA:[['Ludlow al sacco: Shropshire',g=>held(g,'AX','rsshr')],['La strada per la capitale: Northamptonshire e Bedfordshire',g=>all(g,'AX',['rsnhp','rsbed'])]],
    ETU:[['Tutto il Galles: Glamorgan e Herefordshire',g=>all(g,'AX',['rsgla','rsher'])],['Una porta sul Kent: Sussex o Kent',g=>some(g,'AX',['rssus','rsken'])]],
    EPE:[['Conto aperto con i Neville: Richmondshire',g=>held(g,'AX','rsmid')],['Il confine sicuro: Cumberland e West Riding',g=>all(g,'AX',['rscum','rswri'])]]}}),
- sera:{d6:[0,{}],dcol:[0,{}]}};
+ sera:{d6:[3,{adv:2,obj:-3,tech:-2,cmd:3}],dcol:[13,{}]}};

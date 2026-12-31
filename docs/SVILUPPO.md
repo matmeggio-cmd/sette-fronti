@@ -505,6 +505,20 @@ Guerra a pacchetto `pianeti` (`www/js/pacchi/pianeti/`, era `futuro`, anno 2300)
 - Partita in una sera: 700 partite per tipo di dado, Patto al 50% dopo la correzione.
 - Prove: `test/regole-pianeti.test.mjs`.
 
+## Guerra delle due rose: 1455
+
+Guerra a pacchetto (`www/js/pacchi/rose/`, id `rose`, era `medio`, epoca `medioevo`): 37 territori (36 contee e terre vicine più il Lothian scozzese) e 8 mari, 5 casate, 30 carte. Casa di Lancaster (Lancaster, Tudor, Percy) contro Casa di York (York, Gloucester). È pensata più corta delle altre: 8 round al massimo. La mappa nasce da `tools/teatri/rose.mjs` con `FINI=1`, da province vere, con una lente sul Sud-Est; il Richmondshire è staccato dallo Yorkshire e Calais dal Pas-de-Calais. Lancaster è lo schieramento `AX` e York `AL`: così i colori dei pannelli (rosso e blu) seguono le casate.
+
+- Il re prigioniero (`g.sp.re`, all'inizio nell'Oxfordshire): dal round 2 segue l'esercito più numeroso tra il suo territorio e quelli amici vicini, contando solo i territori di confine. Chi lo tiene riceve 2 denaro e 2 provviste e lancia 2 dadi in più dove si trova. Re e Londra insieme alla fine di 3 round di fila (`g.sp.cor`) danno la vittoria, in ogni modalità (`fine`).
+- Warwick, creatore di re: sta con chi non ha il re e dal round 2 sbarca 2 reparti di fanti a round, 3 se il suo schieramento tiene Calais: nel Kent per York, nel Devon per Lancaster. Porto nemico o sotto attacco: nessuno sbarco. La carta «In ginocchio ad Angers» lo lega a Lancaster per 2 round (`g.sp.pat`).
+- Nobili alla finestra: Stanley (Cheshire), Grey (Bedfordshire) e Mowbray (Norfolk) sono neutrali; passano a chi vince una battaglia confinante contro almeno 4 unità di terra. Se attaccati, passano al nemico. Il Lothian resta neutrale e fermo.
+- IA: `pregio`, `peso` e `verso` la mandano verso il re e Londra; `presidio` tiene truppe a Londra e nel porto di Warwick.
+- In campo, su 60 partite tra IA per tipo di dadi: il re è catturato 0,4 volte a partita (0,65 con i dadi colorati), i nobili che scelgono sono 1,9 e 0,8, Warwick sbarca 15 e 12 reparti.
+- Vittoria: 15 città chiave su 19 Lancaster, 12 York; oppure Londra e Ludlow (Lancaster), Coventry e York (York); oppure l'incoronazione; dopo 8 round vince chi ha guadagnato più valore strategico.
+- Equilibrio, vittorie di Lancaster su 200 partite per caso, con 0, 2 (eventi e comandanti), 2 (tecnologie e unità), 4 e tutte le regole: dadi con i numeri 47, 47, 50, 44, 52% (città) e 44, 46, 50, 43, 52% (capitali); dadi colorati 46, 47, 44, 47, 47% e 45, 46, 42, 46, 46%. Nessuna partita senza vincitore; durata media 5,7–7 round. È una guerra sensibile: un solo reparto in più a Londra o nel Northamptonshire sposta fino a 15 punti, quindi ogni ritocco va rimisurato.
+- Partita in una sera: 700 partite per tipo di dadi, base 3 e 13.
+- Prove: `test/regole-rose.test.mjs`.
+
 ## Scelte di «Nuova partita»
 
 `scelte.js`, chiave `settefronti.scelte`: si salva a ogni tocco, non solo quando la guerra comincia. Mappa, difficoltà, dadi, regole aggiuntive, passaggio del dispositivo e tempo per decidere valgono per tutte le mappe; nazioni e obiettivo si ricordano mappa per mappa. `ul` è l'ultima mappa aperta, anche tattica, e riempie «L'ultima scelta». Una partita ripresa usa le scelte con cui era nata. Una battaglia tattica parte dalla difficoltà del menu finché non se ne sceglie una lì. I valori sconosciuti si scartano (`pulite`), perché possono arrivare da un file importato.
