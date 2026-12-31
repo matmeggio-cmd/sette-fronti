@@ -21,7 +21,7 @@ Generatore ¦ Generator ¦ Generador
 tiene acceso lo scudo di Smeralda, finché resta alla Lega del Faro. ¦ keeps Emerald’s shield up while the Beacon League holds it. ¦ mantiene encendido el escudo de Esmeralda mientras sea de la Liga del Faro.
 tiene acceso lo scudo di Ocra, finché resta al Patto dell’Eclisse. ¦ keeps Ochre’s shield up while the Eclipse Pact holds it. ¦ mantiene encendido el escudo de Ocre mientras sea del Pacto del Eclipse.
 Raggio del Faro ¦ Beacon’s beam ¦ Rayo del Faro
-è qui adesso: chi sbarca da questa zona lancia 3 dadi in meno. ¦ it is here now: whoever lands from this zone rolls 3 fewer dice. ¦ está aquí ahora: quien desembarca desde esta zona lanza 3 dados menos.
+è qui adesso. Chi sbarca da questa zona lancia 3 dadi in meno. ¦ it is here now. Whoever lands from this zone rolls 3 fewer dice. ¦ está aquí ahora. Quien desembarca desde esta zona lanza 3 dados menos.
 arriva qui nel prossimo round. ¦ it gets here next round. ¦ llega aquí en la próxima ronda.
 questa zona è in ombra, anche nel prossimo round. ¦ this zone is in shadow, next round too. ¦ esta zona está en sombra, también en la próxima ronda.
 {0} e {1}; {2} e {3}. Nel prossimo round: {4} e {5}; {6} e {7}. ¦ {0} and {1}; {2} and {3}. Next round: {4} and {5}; {6} and {7}. ¦ {0} y {1}; {2} y {3}. En la próxima ronda: {4} y {5}; {6} y {7}.
@@ -182,3 +182,4 @@ Corolla ¦ Corolla ¦ Corola
 Fornace ¦ Furnace ¦ Fragua
 Scoria ¦ Cinder ¦ Escoria
 Ocra ¦ Ochre ¦ Ocre
+nati tra le stelle ¦ born among the stars ¦ nacidos entre las estrellas

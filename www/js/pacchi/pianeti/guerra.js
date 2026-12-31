@@ -19,4 +19,4 @@ export default {
    RNO:[['La stazione è di tutti: Lanterna e Banchina Ombra',g=>all(g,'AL',['pilan','piomb'])],['Fuoco spento: Bocca Nera o Lago di Fuoco',g=>some(g,'AL',['piboc','pifuo'])]],
    RCN:[['Nessun inquilino: Rifugio di Basalto',g=>held(g,'AX','pibas')],['Diritti di scavo: Officina Alba o Lanterna',g=>some(g,'AX',['pialb','pilan'])]],
    RMU:[['Tutta l’acqua canta: Città Marea o Barriera Bianca',g=>some(g,'AX',['pimar','pibar'])],['Silenzio, finalmente: Lanterna e Officina Alba',g=>all(g,'AX',['pilan','pialb'])]]}}),
- sera:{d6:[0,{}],dcol:[0,{}]}};
+ sera:{d6:[-2,{crt:-4,tech:2}],dcol:[-3,{crt:3,ev:7,obj:-2,tech:-2}]}};

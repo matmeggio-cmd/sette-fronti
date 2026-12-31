@@ -33,7 +33,7 @@ export default ({R,IDS,NAT,U,ORDER,E,na,rg,Up})=>{
    const s=scudo(g,i),x=SCUDI.find(s=>s[2].includes(i)),y=SCUDI.find(s=>s[0]===i);
    if(x)o.push(s?['Scudo planetario',`chi sbarca qui dallo spazio lancia 4 dadi in meno. Si spegne conquistando ${rg(x[0])}. Portali e capsule lo aggirano.`]:['Scudo spento',`${rg(x[0]).replace(/^./,c=>c.toUpperCase())} è in mano nemica: qui si sbarca senza svantaggi.`]);
    if(y)o.push(['Generatore',`tiene acceso lo scudo di ${y[3]}, finché resta ${y[1]==='AX'?'al Patto dell’Eclisse':'alla Lega del Faro'}.`]);
-   if(R[i].sea)o.push(luce(g).includes(i)?['Raggio del Faro','è qui adesso: chi sbarca da questa zona lancia 3 dadi in meno.']:luce(g,g.round+1).includes(i)?['Raggio del Faro','arriva qui nel prossimo round.']:['Raggio del Faro','questa zona è in ombra, anche nel prossimo round.']);
+   if(R[i].sea)o.push(luce(g).includes(i)?['Raggio del Faro','è qui adesso. Chi sbarca da questa zona lancia 3 dadi in meno.']:luce(g,g.round+1).includes(i)?['Raggio del Faro','arriva qui nel prossimo round.']:['Raggio del Faro','questa zona è in ombra, anche nel prossimo round.']);
    return o},
   stato(g){const [a,b]=luce(g),d=luce(g,g.round+1);return[
    ['Portali',`${COPPIE[g.round%3].map(([a,b])=>due(a,b)).join('; ')}. Nel prossimo round: ${COPPIE[(g.round+1)%3].map(([a,b])=>due(a,b)).join('; ')}.`],
