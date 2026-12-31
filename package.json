@@ -15,7 +15,7 @@
     "sim": "node test/sim.mjs 40 dcol vc",
     "ui": "node test/ui.mjs /tmp dcol 2",
     "lingue": "node tools/lingue.mjs",
-    "sw": "node tools/lingue.mjs && node tools/sw.mjs",
+    "sw": "node tools/pacchi.mjs && node tools/lingue.mjs && node tools/sw.mjs",
     "play": "npx --yes serve www",
     "ios": "npx cap sync ios && npx cap open ios"
   },

@@ -54,7 +54,7 @@ export const airReach=(i,d=2)=>{const o={[i]:0};let f=[i];for(let k=1;k<=d;k++){
 export const maxOrders=(g,n)=>g.cfg.mo||(NAT[n].max||9)-(g.nat[n].zone>=3?3:0)-Z.sorpresa(g,n);
 const railOk=(g,n,i)=>friendlyTerr(g,n,i)&&!g.reg[i].bomb&&!C.sabotato(g,i)&&g.nat[g.reg[i].own].zone<2&&!R[i].isl;
 export function railReach(g,n,from){ // la ferrovia non entra dove ci sono unità terrestri nemiche
-  const o=new Set();if(MAP.th==='fa'||!railOk(g,n,from))return o;const q=[from];const seen=new Set(q);
+  const o=new Set();if(MAP.th==='fa'||TH().senzaStrade||!railOk(g,n,from))return o;const q=[from];const seen=new Set(q);
   while(q.length){const a=q.shift();for(const b of R[a].adj){if(R[b].sea||seen.has(b)||!railOk(g,n,b)||foes(g,b,n,'L')||!allowed(g,n,b,'L'))continue;seen.add(b);o.add(b);q.push(b)}}
   return o}
 // Patti e dottrina di Stalin

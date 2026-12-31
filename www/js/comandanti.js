@@ -1,5 +1,5 @@
 // Comandanti dei teatri nuovi: nomi e note storiche, carattere, ritratti. Abilità e battute sono inventate.
-import {R,U} from './data.js';import {VOLTI,volto,baf,lati} from './volti.js';
+import {R,U} from './data.js';import {VOLTI,volto,baf,lati} from './volti.js';import * as AV from './volti.js';import {PACCHI} from './pacchi.js';
 export const CHI={
   VNN:['Võ Nguyên Giáp','Generale','Prima della guerra insegnava storia. Nel 1954 vinse a Dien Bien Phu e mise fine al dominio francese in Indocina.'],
   VNC:['Trần Văn Trà','Generale','Comandò le forze che combattevano attorno a Saigon. Nel 1975 fu tra i capi dell’offensiva finale sulla città.'],
@@ -96,6 +96,7 @@ export const CAR={
   OUK:k('Grande bombardamento','+2 dadi quando attacca con almeno 1 aereo e 1 corazzato','Prepara il colpo, poi manda avanti i carri.',[1.04,1.04],.04,x=>T(x)&&N(x,'ftr','cf','tac','bmb')>0&&N(x,'arm')>0,'Poche parole. C’è una spiaggia da prendere.',['Strada libera. Avanti con ordine.','Bel lavoro, e senza rumore.'],['Caen può aspettare un giorno. Non due.','Riproviamo da un altro lato.'],'Mi basta che i miei uomini tornino a casa.','Il piano era buono. Il terreno, meno.','Preferisco i nemici che si vedono.'),
   OUS:k('Il generale dei soldati','+2 dadi quando attacca con almeno 3 fanterie e 1 corazzato','Avanza con la fanteria e i carri insieme.',[1,1.03],.04,x=>T(x)&&N(x,'inf')>2&&N(x,'arm')>0,'Pensate agli uomini. Al resto pensano i camion.',['Un’altra siepe. Un altro campo. Avanti.','Il porto è nostro: ora arriva tutto.'],['Restiamo sulla spiaggia. Da qui non si torna indietro.','Contiamo gli uomini, poi ripartiamo.'],'Hanno vinto i soldati. Io ho solo indicato la strada.','Ho chiesto troppo a chi aveva già dato tutto.','Un soldato semplice avrebbe più onore.')};
 // ---------- ritratti ----------
+for(const q in PACCHI){Object.assign(CHI,PACCHI[q].chi);Object.assign(CAR,PACCHI[q].carattere({T,D,N,k,R,U}))}
 export const ritratti=({p,l,o,star,bust,rib,cap})=>{
 const Y='#e5c25a';
 const col=(a,b,t='#e5c25a')=>p('M36 75L50 83L64 75L66 84L50 92L34 84Z',a)+l('M50 84V101',1.4,'#0004')+p('M35 78.500L43 82L42.500 87.500L33.500 84Z',t)+p('M65 78.500L57 82L57.500 87.500L66.500 84Z',b),
@@ -104,7 +105,7 @@ const col=(a,b,t='#e5c25a')=>p('M36 75L50 83L64 75L66 84L50 92L34 84Z',a)+l('M50
  sole=(a,b)=>p('M20 33C24 26 32 26 34 20C37 9 63 9 66 20C68 26 76 26 80 33C66 39 34 39 20 33Z',a)+p('M54 11.800C61 13 65 16 66 20C68 26 76 26 80 33C73 36 64 37.300 56 37.600C60 28 58 18 54 11.800Z',b)+l('M33.500 25.500Q50 30.500 66.500 25.500',1.6,'#0004'),
  casco=(a,b,n=0)=>p('M27 34C25 14 37 7 50 7C63 7 75 14 73 34C66 31 58 30 50 30C42 30 34 31 27 34Z',a)+p('M55 7.400C66 9 75 16 73 34C68 31.800 62 30.600 57 30.200C61 22 60 14 55 7.400Z',b)+l('M27 34C34 31 42 30 50 30C58 30 66 31 73 34',1.6,'#0005')+l('M31 35C32 52 38 66 44 72M69 35C68 52 62 66 56 72',1.3,'#3a2c22')+Array.from({length:n},(_,j)=>star(50+(j-(n-1)/2)*7.500,22,3.4,'#f4f1e4')).join(''),
  kepi=(a,b,f,g=Y)=>p('M31 31L34 12C42 8 58 8 66 12L69 31Z',a)+p('M56 9.200C60 9.500 63.500 10.500 66 12L69 31H59C60 24 59 15 56 9.200Z',b)+p('M31 31L32.300 23C44 20 56 20 67.700 23L69 31Z',f)+[24.500,27.500].map(y=>l(`M33 ${y+1.500}Q50 ${y-2} 67 ${y+1.500}`,1.300,g)).join('')+p('M30.500 31.500C40 28.500 60 28.500 69.500 31.500C67 38 58 40 50 40C42 40 33 38 30.500 31.500Z','#17201f')+l('M35 33.500Q46 30.500 56 31',1.200,'#fff5');
-return{
+return{...Object.assign({},...Object.values(PACCHI).map(q=>q.ritratti({p,l,o,star,bust,rib,cap,Y,col,crav,sole,casco,kepi,volto,baf,lati,...AV}))),
   // i due comandanti di Kippur sono inventati: non somigliano a nessuno
   KAM:bust('#a98f5c','#836c41')+volto({t:16.6,z:17.4,j:13.8,jy:67,m:7.2,c:77.5,n:11.6,s:'#c98f62',d:'#a26b43',h:'#2b2320',oy:46.8,g:8,a:4,o:2.1,pl:.9,bo:1,ab:.2,sb:2.4,arc:1,cb:'#2b2320',ir:'#5a3a22',nx:4.2,ny:58.8,gob:.4,my:68.5,mw:6.2,mc:.3,lb:.6,nl:1.6,fro:1,x:baf('#2b2320',8.2,62.6,3.6,.6)+lati('#3a302b',16.6,48)})
    +p('M36 75L50 88L41 97L27 83Z','#b99f69')+p('M64 75L50 88L59 97L73 83Z','#927a4b')+p('M43 80L50 88L57 80L50 83Z','#e9dfc2')+p('M29 82L37 80L38 87L31 89Z','#2f5a3a')+p('M71 82L63 80L62 87L69 89Z','#234630')+rib(65,92,['#2f5a3a','#f4efdf','#b85a2f','#e5c25a','#17201f','#e5c25a'])

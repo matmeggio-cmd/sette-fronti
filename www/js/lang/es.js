@@ -1,7 +1,7 @@
 // Generato da tools/lingue.mjs: non modificare a mano
 // Español
 const F={bare:'',di:'de ',a:'a ',da:'de ',desde:'desde ',in:'en ',su:'sobre ',con:'con ',per:'para '};
-export default {and:' y ',form:(e,p)=>p==='bare'?e.replace(/^(el|la|los|las) /,''):((F[p]||'')+e).replace(/^de el /,'del ').replace(/^a el /,'al '),
+const D={and:' y ',form:(e,p)=>p==='bare'?e.replace(/^(el|la|los|las) /,''):((F[p]||'')+e).replace(/^de el /,'del ').replace(/^a el /,'al '),
 nat:{IGE:'Alemania',IIT:'Italia',IUS:'Estados Unidos',IUK:'Inglaterra',HGE:'Alemania',HIT:'Italia',HUK:'Inglaterra',HAN:'Australia-Nueva Zelanda',FAR:'Argentina',FAV:'la Aviación argentina',FFL:'la Flota británica',FBR:'la Fuerza de desembarco',PGE:'Alemania',PAU:'Austria-Hungría',PIT:'Italia',PTE:'el Tercer Ejército',SGE:'Alemania',SRO:'Rumanía',SVA:'el Frente del Don',SST:'el Frente de Stalingrado',OGE:'Alemania',OUK:'Inglaterra',OUS:'Estados Unidos',
 USSR:'la Unión Soviética',GER:'Alemania',UK:'Inglaterra',ITA:'Italia',JAP:'Japón',CHN:'China',USA:'Estados Unidos',
 VNN:'Vietnam del Norte',VNC:'el Viet Cong',VNA:'Estados Unidos',VNS:'Vietnam del Sur',VNK:'Corea del Sur',KRN:'Corea del Norte',KRC:'China',KRS:'Corea del Sur',KRA:'Estados Unidos',KRB:'Inglaterra',WGE:'Alemania',WAU:'Austria-Hungría',WOT:'el Imperio otomano',WFR:'Francia',WUK:'Inglaterra',WRU:'Rusia',WIT:'Italia',CUS:'Estados Unidos',CUK:'Inglaterra',CFR:'Francia',CSU:'la Unión Soviética',CPW:'el Pacto de Varsovia',CCN:'China'},neutral:'Neutral',neutrals:'los neutrales',
@@ -3578,3 +3578,5 @@ s:{
  "Sostituisci": "Sustituir",
  "Non c’è abbastanza spazio: salvataggio non importato": "No hay espacio suficiente: datos no importados"
 }};
+const P={"nat":{},"reg":{},"vc":{},"side":{},"veste":{}};for(const x in P)Object.assign(D[x],P[x]);
+export default D;

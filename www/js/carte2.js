@@ -1,7 +1,8 @@
 // Carte nazionali degli altri teatri: Grande Guerra, Corea, Vietnam, Guerra fredda, Normandia, Caporetto, Falkland/Malvine, El Alamein, Stalingrado, Sicilia. Sei carte per nazione, coerenti con lo scenario.
 // Gli effetti comuni arrivano da carte.js (K); fx = effetto speciale già previsto dal motore; ia = come l'IA valuta la carta.
-import {freddo,SENT} from './regole.js';
-export default K=>{const {R,U,E,S,num,terra,mine,miei,costa,nemico,occupati,binari,dai,arriva,esposti,amico,rg,land,taglio,fiacca,calma,distendi,spedisci,affonda,colpisci,fabbrica,trappola}=K;
+import {freddo,SENT} from './regole.js';import {PACCHI} from './pacchi.js';
+// attrezzi comuni a tutti i mazzi: anche i pacchi li usano. P(nazione,{carta}) aggiunge le carte a C
+export const attrezzi=K=>{const {R,U,E,S,num,terra,mine,miei,costa,nemico,occupati,binari,dai,arriva,esposti,amico,rg,land,taglio,fiacca,calma,distendi,spedisci,affonda,colpisci,fabbrica,trappola}=K;
 const C={},P=(n,o)=>{for(const k in o)C[k]={n,...o[k]}},qui=l=>x=>l.includes(x.i);
 const att=(d,f=()=>1)=>({dd:d,f:x=>x.att&&!x.sea&&f(x)}),dif=(d,f=()=>1)=>({dd:d,f:x=>!x.att&&!x.sea&&f(x)}),mar=(d,f=()=>1)=>({dd:d,f:x=>x.sea&&f(x)});
 const con=(k,...t)=>x=>num(x.mio,...t)>=k,pochi=x=>terra(x.mio).length>0&&terra(x.mio).length<5,ally=x=>x.L.some(y=>y.n!==x.n),cielo=x=>x.en.some(y=>U[y.t].k==='A'),sbarco=x=>!!x.g.landed?.[x.i];
@@ -11,6 +12,8 @@ const sab=f=>binari((g,n)=>occupati(g,n,f)),mira=f=>({mir:1,mete:(g,n)=>occupati
 const vicino=(d,...t)=>(g,n,i)=>K.portata(g,n,t,d).has(i);
 const DA={dife:'+3 dadi quando difendi un territorio insieme a un alleato.',art3:'+3 dadi quando attacchi con almeno 3 artiglierie.',pochi:'+3 dadi quando attacchi un territorio con non più di 4 tue unità di terra.',ally:'+3 dadi quando attacchi un territorio insieme a un alleato.',inf3:'+3 dadi quando difendi con almeno 3 fanterie.',art1:'+3 dadi quando difendi un territorio con almeno 1 artiglieria.',aer:'+3 dadi quando difendi un territorio attaccato anche dagli aerei.',cifra:'Scegli un tuo territorio: se viene attaccato, prima della battaglia accorrono fino a 3 tue unità di terra dai territori vicini.',esp:'1 fanteria nasce subito in ognuno dei tuoi 2 territori più esposti.',volo:'In questo round i tuoi aerei volano una regione più lontano.',fab:'Apri per sempre una fabbrica in un tuo territorio che non ce l’ha.',ris:'3 fanterie arrivano subito in un tuo territorio.',calma:'Perdi subito fino a 4 punti di stress.',med:'Ricevi subito 2 medaglie.',jet:'+3 dadi nelle battaglie di terra in cui hai almeno 1 caccia.',col:'Colpisci una fabbrica nemica entro 2 regioni da un tuo caccia o bombardiere: 1 danno, e il nemico perde 1 di ogni risorsa.',sfonda:'Dopo la tua prima conquista del round, i corazzati superstiti occupano anche un territorio vicino rimasto senza difensori.',mira:'chi lo difende lancia 2 dadi in meno, per questo round.',ferma:'le ferrovie si fermano e chi lo difende lancia 2 dadi in meno, per questo round.'};
 const pari=(d,f)=>({dd:d,f:x=>!x.sea&&f(x)}),cifra={fx:'cifra',ia:'cifra',mete:K.cifra,do:()=>''},insieme={d:DA.ally,...att(3,ally)},gemme={d:DA.esp,do:esposti};
+return{...K,C,P,qui,att,dif,mar,con,pochi,ally,cielo,sbarco,rin,dono,medaglie,sab,mira,vicino,DA,pari,cifra,insieme,gemme}};
+export default K=>{const {R,U,E,S,num,terra,mine,miei,costa,nemico,occupati,binari,dai,arriva,esposti,amico,rg,land,taglio,fiacca,calma,distendi,spedisci,affonda,colpisci,fabbrica,trappola,C,P,qui,att,dif,mar,con,pochi,ally,cielo,sbarco,rin,dono,medaglie,sab,mira,vicino,DA,pari,cifra,insieme,gemme}=attrezzi(K);
 // ---------- Grande Guerra ----------
 P('WGE',{
   aladestra:{t:'Ala destra',d:'+3 dadi quando attacchi il Belgio, la Piccardia o Verdun-Champagne.',...att(3,qui(['gbel','gpic','gver']))},
@@ -343,4 +346,5 @@ P('IUK',{
   cannonipiana:{t:'Cannoni sulla piana',d:DA.art3,...att(3,con(3,'art'))},
   daimalta:{t:'Decolli da Malta',d:'Scegli un territorio nemico entro 2 regioni da un tuo aereo: '+DA.mira,...mira(vicino(2,'ftr','bmb','tac'))},
   aranceto:{t:'Tè nell’aranceto',d:DA.dife,...dif(3,ally)}});
+for(const q in PACCHI)PACCHI[q].carte(Object.assign(attrezzi(K),{C,P}));
 return C};

@@ -1,5 +1,7 @@
+import {PACCHI} from './pacchi.js';
 // Le scene delle carte degli altri teatri: Grande Guerra, Vietnam, Corea, Guerra fredda, Normandia, Caporetto, Falkland/Malvine, El Alamein, Stalingrado, Sicilia. I pezzi del disegno arrivano da mazzo.js.
-export default K=>{const {p,ln,o,u,boom,fumo,fab,albero,palma,neve,stelle,raggi,binari,cassa,medaglia,onde,mirino,isola,fondo,I,NAT}=K;
+// pezzi di disegno comuni: anche i pacchi li usano per le loro carte
+export const pezzi=K=>{const {p,ln,o,u,boom,fumo,fab,albero,palma,neve,stelle,raggi,binari,cassa,medaglia,onde,mirino,isola,fondo,I,NAT}=K;
 const cielo=(a,b='#ffffff14',x=80,y=50)=>p('M0 0H160V104H0Z',a)+raggi(x,y,b),terreno=(f,y=78)=>p(`M0 ${y}Q50 ${y-7} 90 ${y}T160 ${y-2}V104H0Z`,f);
 const asta=(x,y,n,h=40,d=1)=>ln(`M${x} ${y}V${y-h}`,I,2.6)+p(`M${x} ${y-h}H${x+24*d}L${x+18*d} ${y-h+8}L${x+24*d} ${y-h+16}H${x}Z`,NAT[n].c);
 const filo=y=>ln(`M0 ${y}Q20 ${y-7} 40 ${y}T80 ${y}T120 ${y}T160 ${y}`,'#5a4636',1.8)+[14,46,78,110,142].map(x=>ln(`M${x-7} ${y+9}L${x+7} ${y-9}M${x+7} ${y+9}L${x-7} ${y-9}`,'#5a4636',2.4)).join('');
@@ -32,7 +34,9 @@ const etna=(x=112,y=76,k=1)=>a(x,y,k,p('M-62 0L-14-42Q0-46 14-42L62 0Z','#6a6470
  ulivo=(x,y,k=1)=>a(x,y,k,p('M-3 0Q-6-12-2-20H3Q1-10 4 0Z','#6a5236')+[[-10,-26,10],[8,-28,11],[-1,-36,10],[0,-24,9]].map(([u,v,r])=>o(u,v,r,'#7f9468')).join('')+o(-6,-31,5,'#98ab80')),
  casa=(x,y,w,h,c='#f1e6cc')=>p(`M${x} ${y}V${y-h}H${x+w}V${y}Z`,c)+p(`M${x-2} ${y-h}L${x+w/2} ${y-h-7}L${x+w+2} ${y-h}Z`,'#b5583c')+p(`M${x+w*.4} ${y}V${y-h*.42}H${x+w*.66}V${y}Z`,'#5a4030')+p(`M${x+w*.14} ${y-h*.62}h${w*.18}v${h*.2}h${-w*.18}Z`,'#4d7f8c'),
  muretto=(y,x0=0,x1=160)=>Array.from({length:Math.ceil((x1-x0)/13)},(_,k)=>[0,1].map(r=>`<rect x="${x0+k*13+(r?-6:0)}" y="${y-r*6.500}" width="12" height="6" rx="2.200" fill="${(k+r)%3?'#d8cba6':'#c0b189'}"/>`).join('')).join('');
-return{
+return{...K,cielo,terreno,asta,filo,trincea,monti,nave,foglio,ponte,fiume,canne,cuore,a,star7,luna,razzo,elmo,jet,scia,torre,parabola,pugno,rovina,terranera,trimotore,dune,deserto,etna,colli,sicilia,fico,ulivo,casa,muretto}};
+export default K=>{const {p,ln,o,u,boom,fumo,fab,albero,palma,neve,stelle,raggi,binari,cassa,medaglia,onde,mirino,isola,fondo,I,NAT,cielo,terreno,asta,filo,trincea,monti,nave,foglio,ponte,fiume,canne,cuore,a,star7,luna,razzo,elmo,jet,scia,torre,parabola,pugno,rovina,terranera,trimotore,dune,deserto,etna,colli,sicilia,fico,ulivo,casa,muretto}=pezzi(K);
+return{...Object.assign({},...Object.values(PACCHI).map(q=>q.scene(pezzi(K)))),
   // ---------- Grande Guerra ----------
   aladestra:n=>fondo('giorno',130,20)+[60,74,88].map((x,k)=>ln(`M${10+k*14} 70Q${50+k*6} ${24+k*10} ${120-k*6} ${40+k*8}`,'#c42d22',4)+p(`M${128-k*6} ${42+k*8}l-13-7l1 14Z`,'#c42d22')).join('')+u('inf',n,28,98,28)+u('inf',n,58,98,28)+u('mec',n,108,98,50),
   nube:n=>fondo('alba',24,20)+p('M0 82H160V104H0Z','#6a5a3e')+filo(88)+[[60,66,16],[82,58,20],[108,64,22],[134,60,20],[150,72,16],[92,76,16],[122,78,16]].map(([x,y,r])=>o(x,y,r,'#c9c34fbb')).join('')+[18,34].map(x=>p(`M${x-5} 96V74Q${x} 68 ${x+5} 74V96Z`,'#4d5f5b')+ln(`M${x} 72Q${x+10} 64 ${x+22} 68`,'#c9c34f',4)).join(''),

@@ -1,5 +1,5 @@
 // Pedine sagomate, simboli NATO, coccarde e rilievi: tutto disegnato per questo gioco.
-import {MAP,NAT,veste} from './data.js';import {ICONE,BASE} from './vesti.js';
+import {MAP,NAT,veste} from './data.js';import {ICONE,BASE} from './vesti.js';import {PACCHI} from './pacchi.js';
 const w=(x,y,r)=>`M${x-r} ${y}a${r} ${r} 0 1 0 ${2*r} 0a${r} ${r} 0 1 0 ${-2*r} 0Z`;
 const MAN='M8.6 5.6C8.6 1.9 15 1.9 15 5.6H16.2V6.7H14.6V8.4H9.8V6.7H7.6V5.6ZM8.2 9.2H15.2L17 12.4L21.8 9.6L22.5 10.8L15.6 15.2L15 14.8';
 export const ART={
@@ -48,6 +48,7 @@ Object.assign(ROUND,{VNN:[[O(11),'#c1271c'],[star(9.500,3.800),'#f2c53d']],VNC:[
   KRN:[[O(11),'#26437c'],[O(8.600),'#f4f2ea'],[O(7.200),'#c1271c'],[star(6.200,2.500),'#f4f2ea']],KRC:CI,CCN:CI,KRA:ROUND.USA,CUS:ROUND.USA,KRB:ROUND.UK,WUK:ROUND.UK,CUK:ROUND.UK,OGE:ROUND.GER,OUK:ROUND.UK,OUS:ROUND.USA,SGE:ROUND.GER,HGE:ROUND.GER,IGE:ROUND.GER,IIT:ROUND.ITA,IUS:ROUND.USA,IUK:ROUND.UK,HIT:ROUND.ITA,HUK:ROUND.UK,HAN:ROUND.UK,SRO:[[O(11),'#26437c'],[O(7.600),'#f2c53d'],[O(4),'#c1271c']],PGE:[[O(11),'#e9ebe6'],[cr,'#15181b']],PAU:[[O(11),'#b8271c'],['M1.800 8.300H22.200A11 11 0 0 1 22.200 15.700H1.800A11 11 0 0 1 1.800 8.300Z','#f4f2ea']],PIT:[[O(11),'#b8271c'],[O(7.600),'#f4f2ea'],[O(4),'#2f7d46']],PTE:[[O(11),'#b8271c'],[O(7.600),'#f4f2ea'],[O(4),'#2f7d46']],FAR:[[O(11),'#6fb1dc'],[O(7),'#f4f2ea'],[O(3.4),'#e5b93c']],FAV:[[O(11),'#6fb1dc'],[O(7),'#f4f2ea'],[O(3.4),'#6fb1dc']],FFL:ROUND.UK,FBR:ROUND.UK,SVA:ROUND.USSR,SST:[[O(11),'#c1271c'],[star(9.500,3.800),'#f1e3b4']],
   WGE:[[O(11),'#e9ebe6'],[cr,'#15181b']],WAU:[[O(11),'#b8271c'],['M1.800 8.300H22.200A11 11 0 0 1 22.200 15.700H1.800A11 11 0 0 1 1.800 8.300Z','#f4f2ea']],WOT:[[O(11),'#b8271c'],['M14.500 6A6.800 6.800 0 1 0 14.500 18A5.400 5.400 0 1 1 14.500 6Z','#f4f2ea'],[star2(16.300,12,.34),'#f4f2ea']],WFR:FR,CFR:FR,
   WRU:[[O(11),'#b8271c'],[O(8),'#2f5ea8'],[O(4.600),'#f4f2ea']],WIT:[[O(11),'#b8271c'],[O(7.600),'#f4f2ea'],[O(4),'#2f7d46']],CSU:ROUND.USSR,CPW:[[O(11),'#f4f2ea'],['M12 1A11 11 0 0 1 23 12H12ZM12 23A11 11 0 0 1 1 12H12Z','#c1271c']]})}
+for(const q of Object.values(PACCHI)){const x=q.insegne;Object.assign(ROUND,typeof x==='function'?x({O,star,ROUND}):x)}
 export const roundel=(n,cls='flag')=>`<svg class="${cls}" viewBox="0 0 24 24" aria-hidden="true"><path d="${O(12)}" fill="${NAT[n].c}"/>${ROUND[n].map(([d,f])=>`<path d="${d}" fill="${f}"/>`).join('')}</svg>`;
 // Rilievi: [tipo, lon, lat, lon, lat, quantità, dispersione]
 const mil=l=>1.25*Math.log(Math.tan(Math.PI/4+.4*l*Math.PI/180)),K=MAP.w/(2*Math.PI);

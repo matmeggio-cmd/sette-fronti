@@ -1,6 +1,6 @@
 // Lingue. Il gioco ragiona e salva in italiano; qui si traduce solo ciò che appare a schermo.
 // Così diario, messaggi e partite in locale restano comuni e ogni dispositivo può usare la propria lingua.
-import {R,NAT,U,na,rg,uq,uni,PARTI} from './data.js';import {VESTI} from './teatri.js';
+import {R,NAT,U,na,rg,uq,uni,PARTI,MAP,TH,onMap} from './data.js';import {PACCHI} from './pacchi.js';import {ERE} from './ere.js';import {VESTI} from './teatri.js';
 const IDS=Object.keys(R),ORDER=Object.keys(NAT).filter(n=>n!=='NEU');
 export const LANGS={it:'Italiano',en:'English',es:'Español'};
 const KEY='settefronti.lingua';
@@ -10,6 +10,13 @@ let Alt=()=>[],lang='it',X=null,mem=new Map(),raw=new WeakMap(),P=[],low={},ent=
 // nomi delle unità nel teatro mondiale, presi al caricamento
 const BU=Object.fromEntries(Object.keys(U).map(t=>[t,[uq(t,1).slice(2),uq(t,2).slice(2),U[t].n]]));
 export const cur=()=>lang;
+// Lessico d'epoca: dove non esistono petrolio e ferrovie il testo già tradotto cambia parola («petrolio» → «denaro»). Vale solo a schermo.
+let lex=null,lexk='';const LX=s=>lex?s.replace(lex.re,w=>{const l=w.toLowerCase(),t=lex.m[l];return t?w===l?t:w===w.toUpperCase()&&w.length>1?t.toUpperCase():t[0].toUpperCase()+t.slice(1):w}):s;
+let attesa=0;export function setLessico(k,D){if((k||'')===lexk)return;lexk=k||'';lexD=D||null;rilex();if(globalThis.document&&ob&&!attesa){attesa=1;setTimeout(()=>{attesa=0;walk(document.body);ob.takeRecords()})}}
+let lexD=null;const rilex=()=>{const m=lexD?.[lang];lex=m?{m,re:new RegExp('(?<![\\p{L}])('+Object.keys(m).sort((a,b)=>b.length-a.length).join('|')+')(?![\\p{L}])','giu')}:null;
+  // l'osservatore serve anche in italiano quando c'è un lessico
+  if(lex&&globalThis.document)watch()};
+const chiave=()=>lang+lexk;
 const PREP=['','di','a','da','in','su','con','per'],SI=PARTI;
 const Up=s=>s.replace(/\p{L}/u,c=>c.toUpperCase()),Lo=s=>/^\p{Lu}{2}|^\p{Lu}-/u.test(s)?s:s[0].toLowerCase()+s.slice(1),esc=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
 function build(D){X=D;mem=new Map();ent={};un={};low={};P=[];
@@ -40,14 +47,16 @@ function find(s,f){
   if(s.split(' e ').length>2)for(let i=s.indexOf(' e ');i>0;i=s.indexOf(' e ',i+1)){const a=tr(s.slice(0,i),''),b=a[1]?a:tr(s.slice(i+3),'');if(!a[1]&&!b[1])return[a[0]+X.and+b[0],0]}
   for(const d of[/(?<=[.!?…]) (?=[\p{Lu}«\d])/u,/( · )/,/(; )/,/(, )/,/( e )/]){const a=s.split(d);if(a.length<2)continue;const o=a.map(x=>/^( · |; |, )$/.test(x)?[x,0]:x===' e '?[X.and,0]:tr(x,'')),n=o.reduce((q,x)=>q+x[1],0),j=o.map(x=>x[0]).join(d.source[0]==='('&&d.source[1]!=='?'?'':' ');if(!n)return[j,0];if(!best||n<best[1])best=[j,n]}
   if(!best)globalThis.SFmiss?.(s);return best||[s,1]}
-export function T(s){if(lang==='it'||typeof s!=='string'||!letters.test(s))return s;const m=s.match(/^(\s*)(.*?)(\s*)$/su),nb=/(\d)\u00a0/.test(m[2]),r=[...tr(m[2].replace(/\u00a0/g,' '),'')];if(nb)r[0]=r[0].replace(/(\d) (?=\p{L})/gu,'$1\u00a0');if(r[1])globalThis.SFmiss?.(m[2],1);return m[1]+r[0]+m[3]}
+export function T(s){if(typeof s!=='string'||!letters.test(s))return s;return LX(T0(s))}
+function T0(s){if(lang==='it')return s;const m=s.match(/^(\s*)(.*?)(\s*)$/su),nb=/(\d)\u00a0/.test(m[2]),r=[...tr(m[2].replace(/\u00a0/g,' '),'')];if(nb)r[0]=r[0].replace(/(\d) (?=\p{L})/gu,'$1\u00a0');if(r[1])globalThis.SFmiss?.(m[2],1);return m[1]+r[0]+m[3]}
 // ---------- pagina ----------
 const ATT=['aria-label','placeholder','title'],keep=e=>!e||e.closest?.('[translate=no],script,style');
-function node(t){const v=t.nodeValue,o=raw.get(t);if(o&&o[1]===v&&o[2]===lang)return;const it=o&&o[1]===v?o[0]:v;if(!letters.test(it)||keep(t.parentElement))return;const w=T(it);raw.set(t,[it,w,lang]);if(w!==v)t.nodeValue=w}
-function attr(e,a){const v=e.getAttribute(a);if(!v)return;const m=raw.get(e)||{},o=m[a];if(o&&o[1]===v&&o[2]===lang)return;const it=o&&o[1]===v?o[0]:v;if(keep(e))return;const w=T(it);m[a]=[it,w,lang];raw.set(e,m);if(w!==v)e.setAttribute(a,w)}
+function node(t){const v=t.nodeValue,o=raw.get(t);if(o&&o[1]===v&&o[2]===chiave())return;const it=o&&o[1]===v?o[0]:v;if(!letters.test(it)||keep(t.parentElement))return;const w=T(it);raw.set(t,[it,w,chiave()]);if(w!==v)t.nodeValue=w}
+function attr(e,a){const v=e.getAttribute(a);if(!v)return;const m=raw.get(e)||{},o=m[a];if(o&&o[1]===v&&o[2]===chiave())return;const it=o&&o[1]===v?o[0]:v;if(keep(e))return;const w=T(it);m[a]=[it,w,chiave()];raw.set(e,m);if(w!==v)e.setAttribute(a,w)}
 function walk(e){if(e.nodeType===3)return node(e);if(e.nodeType!==1||keep(e))return;const w=document.createTreeWalker(e,NodeFilter.SHOW_TEXT);for(let t;t=w.nextNode();)node(t);for(const a of ATT){if(e.hasAttribute(a))attr(e,a);for(const x of e.querySelectorAll(`[${a}]`))attr(x,a)}}
 let ob=null;
-function watch(){if(ob)return;ob=new MutationObserver(L=>{if(lang==='it')return;for(const m of L){if(m.type==='childList')for(const n of m.addedNodes)n.isConnected&&walk(n);else if(m.type==='characterData')node(m.target);else attr(m.target,m.attributeName)}ob.takeRecords()});ob.observe(document.documentElement,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:ATT})}
+function watch(){if(ob)return;ob=new MutationObserver(L=>{if(lang==='it'&&!lex)return;for(const m of L){if(m.type==='childList')for(const n of m.addedNodes)n.isConnected&&walk(n);else if(m.type==='characterData')node(m.target);else attr(m.target,m.attributeName)}ob.takeRecords()});ob.observe(document.documentElement,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:ATT})}
 const subs=[];export const onLang=f=>subs.push(f);
-export async function setLang(l,save=true){if(!LANGS[l])return;const D=l==='it'?null:(await import(`./lang/${l}.js`)).default;if(D)build(D);lang=l;if(save)try{localStorage.setItem(KEY,l)}catch{}if(globalThis.document){document.documentElement.lang=l;watch();walk(document.body);ob.takeRecords()}for(const f of subs)f(l)}
+export async function setLang(l,save=true){if(!LANGS[l])return;const D=l==='it'?null:(await import(`./lang/${l}.js`)).default;if(D)build(D);lang=l;rilex();if(save)try{localStorage.setItem(KEY,l)}catch{}if(globalThis.document){document.documentElement.lang=l;watch();walk(document.body);ob.takeRecords()}for(const f of subs)f(l)}
 if(globalThis.addEventListener)addEventListener('storage',e=>{if(e.key===KEY&&LANGS[e.newValue]&&e.newValue!==lang)setLang(e.newValue,false)});
+onMap(()=>{const e=TH().era,q=PACCHI[MAP.th];setLessico(q?.lessico?MAP.th:e,q?.lessico||ERE[e]?.lessico)});

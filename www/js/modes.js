@@ -1,5 +1,5 @@
 // Scenari e moduli opzionali.
-import {R,IDS,NAT,SIDE,U,SETUP,ORDER,MAP,teatro,TH} from './data.js';import {DOTI,TEATRI} from './teatri.js';import guerre from './guerre.js';
+import {R,IDS,NAT,SIDE,U,SETUP,ORDER,MAP,teatro,TH} from './data.js';import {DOTI,TEATRI} from './teatri.js';import guerre from './guerre.js';import {PACCHI} from './pacchi.js';import {ERE} from './ere.js';
 const p=s=>Object.fromEntries(s.split(' ').map(x=>{const [,n,t]=x.match(/^(\d+)(\w+)$/);return [t,+n]}));
 const setup=o=>{const r={};for(const n in o){r[n]={};for(const i in o[n])r[n][i]=p(o[n][i])}return r};
 const own=(o)=>{const r={};for(const n in o)for(const i of o[n].split(' '))r[i]=n;return r};
@@ -78,7 +78,9 @@ const OBJ1={east:{GER:[['Baltico: Leningrado',g=>held(g,'AX','len')],OBJ.GER[1],
   '1939':{USA:[['Francia libera',g=>held(g,'AL','fra')],OBJ.USA[1]]}};
 const ADV1={pac:{USA:['Isola dopo isola: +2 dadi negli sbarchi.']},'1946':{USA:['Aiuti all’Europa: se l’Atlantico del Nord è libero da nemici, l’Inghilterra riceve 1 petrolio, 1 ferro e 1 provvista.']}};
 export const goals=(s,n)=>OBJ1[s]?.[n]||OBJ[n]||[], perks=(s,n)=>ADV1[s]?.[n]||ADV[n]||[];
-const G=guerre({p,setup,own,all,some,held,noShips});for(const k in G.SCEN)SCEN[k]=G.SCEN[k];Object.assign(OBJ,G.OBJ);for(const n in DOTI)ADV[n]=DOTI[n].map(x=>x.t);
+const G=guerre({p,setup,own,all,some,held,noShips});for(const k in G.SCEN)SCEN[k]=G.SCEN[k];Object.assign(OBJ,G.OBJ);
+for(const k in PACCHI){const q=PACCHI[k],x=q.scen({p,setup,own,all,some,held,noShips,quante:m=>['crt','cmd','ev','adv'].filter(k=>m[k]).length});SCEN[k]={th:k,...x.scen,du:x.scen.du??2};Object.assign(OBJ,x.obj)}
+for(const n in DOTI)ADV[n]=DOTI[n].map(x=>x.t);
 export const TECH={jet:['Caccia a reazione','+1 dado ai caccia',['ftr','cf']],sub:['Sommergibili elettrici','+1 dado ai sommergibili',['ss']],raz:['Artiglieria a razzo','+1 dado all’artiglieria',['art','tdk']],hvb:['Bombardieri pesanti','+1 dado ai bombardieri',['bmb','tac','b29']],pan:['Corazze inclinate','+1 dado ai corazzati',['arm','htk']],ind:['Produzione in serie','1 unità in più per ogni fabbrica',[]],syn:['Carburante sintetico','+2 petrolio a round',[]]};
 export const EVENTS={
   calmo:['Fronte tranquillo','Nessun effetto particolare.'],inverno:['Generale Inverno','Chi combatte contro i sovietici nei loro territori lancia 3 dadi in meno.'],tempesta:['Tempeste oceaniche','Nessuna incursione sui convogli in questo round.'],
@@ -95,6 +97,7 @@ export const ALC={lim:{GER:{sce:10,gen:3,shb:1,tdk:9,esc:9},USSR:{sce:6,gen:3,td
 export const SERA={round:4,vc:3,cap:5,h:{'1942':{d6:[16,{units:-7,adv:5,crt:-4,alc:-4,cmd:-5}],dcol:[7,{alc:-2,cmd:-2}]},'1939':{d6:[21,{units:2,alc:-2,cmd:-2}],dcol:[14]},'1943':{d6:[7,{units:-13,adv:8,crt:-4,ev:-3,nuc:2,cmd:2,pat:-2}],dcol:[8,{units:-12,adv:3,nuc:2}]},
   east:{d6:[3,{units:-6,adv:4}],dcol:[3,{units:2}]},pac:{d6:[7,{units:-1,crt:-3}],dcol:[6,{crt:-3}]},'1946':{d6:[38,{units:-3,ev:-2,nuc:-2,cmd:-8}],dcol:[30,{units:-4,tech:-2,alc:-3,nuc:-2}]},
   '1914':{d6:[5,{adv:-2,crt:13,obj:7,tech:-2}],dcol:[7]},viet:{d6:[3,{obj:3,crt:-1}],dcol:[8,{crt:-3,cmd:-2}]},corea:{d6:[-7,{crt:7,ev:2,tech:-2}],dcol:[2]},fredda:{d6:[1],dcol:[-2]},normandia:{d6:[-14,{obj:2}],dcol:[-14]},sicilia:{d6:[-31,{crt:2,obj:-2}],dcol:[-29,{obj:-4,cmd:-3}]},alamein:{d6:[15,{ev:-1}],dcol:[12]},falkland:{d6:[-14],dcol:[-9,{crt:2,ev:-3}]},caporetto:{d6:[48],dcol:[45,{cmd:2,obj:2}]},stalingrado:{d6:[-16,{obj:3}],dcol:[-15,{obj:3}]}}};
+for(const k in PACCHI)if(PACCHI[k].sera)SERA.h[k]=PACCHI[k].sera;
 export const seraH=(scen,combat,m={})=>{const [b=0,c={}]=SERA.h[scen]?.[combat]||[],k=Object.keys(c).reduce((a,x)=>a+(m[x]?c[x]:0),b);return[Math.max(0,-k),Math.max(0,k)]};
 // Programma atomico: +4 stress al bersaglio, intercettazione navale 1–4 su d12.
 export const NUC={stages:4,tries:4,cost:{lab:7,res:1,rea:6,hw:4,bomb:2},wait:{rea:2,hw:1},need:3,uran:['usc','cao','con','ger','kaz'],hw:['nor','ucr'],lab:['GER','USSR','USA'],
@@ -107,16 +110,19 @@ export function setScenario(id){if(!SCEN[id])id='1942';attuale=id;const s=SCEN[i
 export const alCambio=[];
 // durata indicativa tra persone, stimata con test/durata.mjs: mediana e partite lunghe
 const DU=['Di solito da 1 a 2 ore; una guerra combattuta può durarne 4.','Di solito da 1 a 2 ore; una guerra combattuta può durarne 3.','Di solito da 1 a 2 ore.','Di solito meno di un’ora, a volte fino a 2 ore.','Di solito meno di un’ora, a volte un’ora e mezza.','Di solito tra 20 minuti e un’ora.','Partita molto lunga: anche più di 3 ore.'];
-export const durata=(scen,v)=>DU[v==='sera'?5:v==='cap'&&!SCEN[scen].max?6:{'1942':0,'1943':1,'1914':3,east:4}[scen]??2];
+export const durata=(scen,v)=>DU[v==='sera'?5:v==='cap'&&!SCEN[scen].max?6:{'1942':0,'1943':1,'1914':3,east:4}[scen]??SCEN[scen].du??2];
 // regole aggiuntive valide per lo scenario: alcune non esistono in certi teatri, altre sono sempre attive
 export const mods4=(id,m={})=>{const t=TEATRI[SCEN[id]?.th||'ww'],o={...m};for(const k of t.via||[])delete o[k];for(const k of t.on||[])o[k]=1;return o};
 export const has=(g,m)=>!!g.cfg.mods?.[m];
 export const inPlay=(g,i)=>{if(g.reg&&!(i in g.reg))return false;const p=SCEN[g.cfg.scen]?.play;return !p||p.includes(i)};
 // le epoche del menu: ogni scenario sta in una sola, in ordine di data. v: due comandanti rivali, m: mappa di sfondo
-export const EPOCHE={
+const EP={
   gg:{n:'Grande Guerra',y:'1914–1918',d:'Trincee, gas e cavalleria.',c:'#7a5a3a',v:['WGE','WFR'],m:'1914',s:['1914','caporetto'],t:['gallipoli']},
   ww:{n:'Seconda guerra mondiale',y:'1939–1945',d:'Dalla Polonia alle isole del Pacifico.',c:'#9c3226',v:['GER','UK'],m:'1942',s:['1939','east','1942','pac','alamein','stalingrado','1943','sicilia','normandia'],t:['midway','ardenne','berlino']},
   gf:{n:'Guerra fredda',y:'1946–1982',d:'Corea, Cuba, Vietnam, Falkland. E l’allarme atomico.',c:'#2c6b8a',v:['CSU','CUS'],m:'fredda',s:['1946','corea','fredda','viet','falkland'],t:['kippur']}};
+// le guerre dei pacchi entrano nella loro epoca in ordine di data (campo data); le epoche nuove appaiono quando hanno almeno una guerra
+export const EPOCHE={};{const N=['antichita','medioevo','imperi','gg','ww','gf','futuro','fantasy'],Q=Object.values(PACCHI);for(const e of N){const l=Q.filter(q=>q.epoca===e).sort((a,b)=>a.data-b.data),b=EP[e]||Object.values(ERE).flatMap(x=>Object.entries(x.epoche||{})).find(([k])=>k===e)?.[1];if(!b||!EP[e]&&!l.length)continue;const D={1914:1914,caporetto:1917,1939:1939,east:1941.4,1942:1942,pac:1942.1,alamein:1942.6,stalingrado:1942.8,1943:1943,sicilia:1943.5,normandia:1944,1946:1946,corea:1950,fredda:1962,viet:1965,falkland:1982},w=k=>PACCHI[k]?.data??D[k];
+  EPOCHE[e]={...b,s:[...(b.s||[]),...l.map(q=>q.id)].sort((x,y)=>w(x)-w(y))};if(!EPOCHE[e].s.includes(b.m))EPOCHE[e].m=EPOCHE[e].s[0];if(!NAT[b.v?.[0]]||!NAT[b.v?.[1]]){const S=SCEN[EPOCHE[e].s[0]];EPOCHE[e].v=['AX','AL'].map(q=>S.nat.find(n=>S.sides[n]===q))}}}
 // battaglie tattiche: stesso menu e stessa carriera, regole a esagoni in js/tattica
 export const TATTICHE={kippur:{n:'Kippur 1973',d:'Due fronti lontani, una sola riserva da dividere.',t:'Battaglia tattica a esagoni',pag:'tattica.html#kippur',key:'settefronti.kippur.1',f:{R:'KAM',D:'HRD'}},
  midway:{n:'Midway 1942',d:'Due flotte si cercano nell’oceano. Chi trova l’altra, colpisce.',t:'Battaglia tattica a esagoni',pag:'tattica.html#midway',key:'settefronti.midway.1',f:{R:'JAP',D:'NIM'}},

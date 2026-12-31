@@ -1,4 +1,5 @@
 // Figure delle unità nei teatri nuovi: elicotteri, jet, dirigibili, cavalleria… Stesse convenzioni di units.js. Tutto disegnato per questo gioco.
+import {ERE} from './ere.js';
 const C=(x,y,r)=>`M${x-r} ${y}a${r} ${r} 0 1 0 ${2*r} 0a${r} ${r} 0 1 0 ${-2*r} 0Z`;
 // icone 24×24 per le pedine sulla mappa
 export const ICONE={
@@ -15,7 +16,7 @@ export const ICONE={
   sot:'M.8 14C3 11.300 6 11 9 11H10V6.500H14V11H18C21 11 22.700 12 23.500 14C21.500 17 17.500 17.500 12 17.500S3 17 .8 14ZM.3 9.500H2.300L4 12L2 13ZM11.300 3H12.700V6.500H11.300Z'};
 export const BASE={eli:'par',cobra:'tac',jet:'ftr',b52:'bmb',m113:'mec',carro:'arm',cav:'mec',bip:'ftr',zep:'bmb',mk4:'arm',sot:'ss'};
 export const RIQ={eli:[-66,-112,134,114],cobra:[-62,-30,116,56],jet:[-54,-26,106,46],b52:[-72,-38,140,70],m113:[-46,-60,92,62],carro:[-50,-50,122,52],cav:[-46,-92,92,94],bip:[-46,-32,92,60],zep:[-78,-32,154,66],mk4:[-56,-52,112,54],sot:[-64,-38,128,46]};
-export const figure=({bar,o,bx,rnd,run,kneel,helm,face,wheels,track})=>({
+const vecchie=({bar,o,bx,rnd,run,kneel,helm,face,wheels,track})=>({
   eli:p=>[...run(p).map(q=>[q[0],q[1],[.66,0,0,.66,20,0]]),['M-60-88L-52-88L-40-66L-14-62V-52L-46-60Z',p.D],['M-60-88L-52-88L-41-67L-14-62.500V-59L-46-63Z',p.L],[o(-56,-80,9),'#ffffff55'],[bar(-56,-88,-56,-72,1.600),p.K],
     ['M-18-70C-14-80-2-82 12-82C34-82 46-70 48-56C48-48 42-44 32-44H-10C-20-44-24-54-18-70Z',p.M],['M-18-70C-14-80-2-82 12-82C28-82 38-76 43-68L-20-62Z',p.L],['M-20-52H48C47-47 41-44 32-44H-10C-15-44-19-47-20-52Z',p.D],['M24-77C38-74 44-66 46-57H28Z','#2d4a55'],['M27-75C36-72 41-66 43-61L30-62Z','#c9dfe2'],[bx(-8,-73,24,22),p.X],...face(p,-1,-62),...helm(p,-1,-64),...face(p,10,-61),...helm(p,10,-63),
     [bar(-14,-37,40,-37,2.400),p.K],['M40-38.200C44-38.500 46-40 47-42L48.500-41C47.500-38 44-35.800 40-35.800Z',p.K],[bar(-4,-44,-6,-37,1.800),p.K],[bar(26,-44,28,-37,1.800),p.K],[bx(2,-90,7,9),p.X],[bar(-60,-92,66,-90.500,2.600),p.K],[bar(-60,-93,2,-92.200,1.200),p.H],...rnd(p.n,-30,-62.500,4)],
@@ -30,10 +31,14 @@ export const figure=({bar,o,bx,rnd,run,kneel,helm,face,wheels,track})=>({
   zep:p=>[['M-60-8L-74-24L-62-24L-46-12Z',p.D],['M-60 8L-74 24L-62 24L-46 12Z',p.X],['M-72 0C-56-16-24-22 12-22C46-22 66-12 74 0C66 12 46 20 12 20C-24 20-56 14-72 0Z',p.M],['M-72 0C-56-16-24-22 12-22C46-22 66-12 74 0C50-8-30-10-72 0Z',p.L],['M-72 0C-30 8 50 8 74 0C66 12 46 20 12 20C-24 20-56 14-72 0Z',p.D],[bar(-40,-14.500,-40,13.500,1),p.X],[bar(-14,-20,-14,18,1),p.X],[bar(14,-22,14,20,1),p.X],[bar(42,-18,42,16,1),p.X],[bx(20,20,18,7),p.X],[bx(22,21.500,14,2.600),'#c9dfe2'],[bx(-24,18,13,6),p.X],[bar(-28,17,-28,26,1.400),p.K],['M-58-3L-72-4V4L-58 3Z',p.X],...rnd(p.n,0,-1,9)],
   mk4:p=>[['M-50-22L-34-42H14L50-26L52-18L36 0H-38L-52-12Z',p.K],['M-46-21L-32-38H13L45-24L47-18L34-4H-36L-48-13Z',p.D],['M-46-21L-32-38H13L20-35H-28L-41-19L-44-12L-48-13Z',p.L],...[-30,-16,-2,12,26].map(x=>[o(x,-7,2.400),p.X]),['M-22-32H14L20-26V-13H-22Z',p.M],['M-22-32H14L17-29.500H-22Z',p.L],['M-6-29H10V-15H-6Z',p.X],[bar(4,-22,38,-23,4.400),p.G],[bar(4,-23.500,38,-24.500,1.500),p.H],['M-14-42L-12-49H8V-42Z',p.D],['M-14-42L-12-49H-3V-42Z',p.L],[bx(0,-47,6,1.800),p.K],...rnd(p.n,-15,-23,4.600)],
   sot:p=>[['M-58-16L-50-16L-44-4L-54-3Z',p.sD],['M-60-2C-50-9-34-11-14-11H34C48-11 58-7 62-1C58 3 50 4 40 4H-44Z',p.sX],['M-60-2C-50-9-34-11-14-11H34C48-11 58-7 62-1L58 .500H-54Z',p.sM],['M-46-7C-36-10-28-11-14-11H34C44-11 52-9 56-6L30-8H-14Z',p.sL],['M4-11L7-27H24L28-11Z',p.sD],['M4-11L7-27H14V-11Z',p.sL],['M2-21H12V-18.500H2Z',p.sX],[bar(12,-27,12,-36,1.500),p.K],[bar(17,-27,17,-33,1.400),p.K],...rnd(p.n,-22,-4.500,3)]});
+// le figure delle altre epoche stanno in js/ere
+for(const e of Object.values(ERE)){Object.assign(ICONE,e.icone);Object.assign(BASE,e.base);Object.assign(RIQ,e.riq)}
+export const figure=K=>Object.assign(vecchie(K),...Object.values(ERE).map(e=>e.figure?.(K)||{}));
 // elmi e copricapi dei soldati
 export const elmo=(p,x,y,k)=>{const q=(d,f)=>[d.replace(/(-?[\d.]+),(-?[\d.]+)/g,(_,a,b)=>`${(+a+x).toFixed(1)} ${(+b+y).toFixed(1)}`),f];return{
   sole:[q('M-10.5,2L-6,-1C-6,-10 7,-10 7,-1L12,2Z',p.D),q('M-10.5,2L-6,-1C-6,-6 -3,-8 1,-7.8C-2,-5 -2,-2 -2,2Z',p.L)],
   cono:[q('M-12,2.5L0.5,-9L13,2.5Z','#b3935a'),q('M-12,2.5L0.5,-9L1.5,2.5Z','#e2ca8e')],
   cap:[q('M-7,1C-10,-6 -4,-9 1,-9C7,-9 10,-6 8,-1L7,1.5Z',p.D),q('M-7,1C-10,-6 -4,-9 1,-8.8C-2,-6 -3,-2 -2.500,1.2Z',p.L),q('M4,0L12,2L6,3.5Z',p.K)],
   chiodo:[q('M-0.4,-8L0.6,-14L1.6,-8Z','#e5c25a'),q('M-7.5,2.5C-8,-10 8,-10 7.5,0L11,2H-2L-4,3Z','#23292b'),q('M-7.5,2.5C-8,-5 -4,-8 0,-7.8C-3,-4 -3,0 -3.500,2.500Z','#56626a')],
-  fez:[q('M-6,1L-5,-9.5H5.5L7,1Z','#8c1d15'),q('M-6,1L-5,-9.5H0L-0.5,1Z','#c9402f'),q('M2,-9.5L-8,-6L-8.5,-2L-6.5,-2L-6.5,-5Z',p.K)]}[k]};
+  fez:[q('M-6,1L-5,-9.5H5.5L7,1Z','#8c1d15'),q('M-6,1L-5,-9.5H0L-0.5,1Z','#c9402f'),q('M2,-9.5L-8,-6L-8.5,-2L-6.5,-2L-6.5,-5Z',p.K)]}[k]||ELMI[k]?.(p,q,x,y)};
+const ELMI=Object.assign({},...Object.values(ERE).map(e=>e.elmi||{}));

@@ -3,7 +3,7 @@ import fs from 'node:fs';import path from 'node:path';import {createHash} from '
 const W=new URL('../www/',import.meta.url).pathname;
 export function make(){const L=[];const walk=d=>{for(const e of fs.readdirSync(d,{withFileTypes:true})){const f=path.join(d,e.name);if(e.isDirectory())walk(f);else{const r=path.relative(W,f);if(r!=='sw.js'&&!r.endsWith('.txt')&&!e.name.startsWith('.'))L.push(r)}}};walk(W);L.sort();
   const h=createHash('sha256');for(const f of L)h.update(f+'\0').update(fs.readFileSync(W+f));const v=h.digest('hex').slice(0,12);
-  const dopo=f=>/^audio\/.*_(gg|vn|kr|gf)\.mp3$/.test(f);
+  const dopo=f=>/^audio\/.*_(gg|vn|kr|gf|antica|medio|imperi|fantasy|futuro|zombi)\.mp3$/.test(f);
   return`// Generato da tools/sw.mjs: non modificare a mano
 const V='sette-fronti-${v}',F=${JSON.stringify(['./',...L.filter(f=>f!=='index.html'&&!dopo(f))])};
 // 'reload' evita che la cache del browser mescoli file di versioni diverse

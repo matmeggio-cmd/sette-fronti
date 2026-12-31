@@ -1,4 +1,5 @@
 // Teatri: ogni guerra ha mappa, nazioni, comandanti, unità, eventi e regole proprie. Qui ci sono solo dati, senza dipendenze dal motore.
+import {PACCHI} from './pacchi.js';import {ERE} from './ere.js';
 // Nazioni: mil = milizia (solo fanteria e artiglieria, arruola nei centri di mobilitazione, niente navi); no = unità che non può costruire;
 // el = elmo nelle illustrazioni; ag = aggettivo per il giornale; mx = produzione preferita dall'IA.
 export const NAZ={
@@ -136,3 +137,6 @@ export const DOTI={
   OGE:[v('Siepi del bocage: +2 dadi quando difende Saint-Lô, Caumont, Vire o Villers-Bocage.','def',{r:['zslo','zcau','zvir','ztil'],d:2})],
   OUK:[v('Fuoco dal mare: +2 dadi negli sbarchi.','lan',{d:2})],
   OUS:[v('Colonne corazzate: +2 dadi quando attacca con almeno 3 corazzati.','atk',{u:'arm',m:3,d:2})]};
+// ---------- pacchi: ogni guerra nuova porta i suoi dati in js/pacchi/<id>; il suo id è anche quello del teatro e dello scenario ----------
+for(const k in PACCHI){const q=PACCHI[k],e=ERE[q.era]||{};Object.assign(NAZ,q.naz);Object.assign(DOTI,q.doti);for(const a in q.arti||{})ARTI[a]=(ARTI[a]?ARTI[a]+' ':'')+q.arti[a];if(q.nel)NEL.push(...q.nel.split(' '));
+  VESTI[k]={...(VESTI[q.vesteDi]||e.vesti||{}),...q.vesti};TEATRI[k]={via:['nuc','alc','pat'],on:['units'],no:[],inv:null,res:'AX',col:['#3a6468','#223f44'],terra:'#8b8a72',era:q.era,...q.teatro}}

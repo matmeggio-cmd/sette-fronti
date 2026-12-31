@@ -1,0 +1,71 @@
+# Guerre a pacchetto
+
+Una guerra nuova è una cartella `www/js/pacchi/<id>/` con solo dati e piccole funzioni. **Non importa niente dal motore**: riceve quello che le serve come argomento. `npm run -s sw` la trova da sola (`www/js/pacchi.js` è generato). L'`id` è insieme teatro, mappa e scenario.
+
+Le regole, i costi, i dadi e le guerre esistenti non cambiano mai. Un pacchetto aggiunge soltanto.
+
+## `index.js`: `export default {…}`
+
+| campo | che cos'è | esempio da guardare |
+|---|---|---|
+| `id, era, epoca, data` | `era`: antica, medio, imperi, fantasy, futuro, oppure assente per le guerre moderne (allora indicare `vesteDi:'gg'`, `'cp'`, `'gf'`… per i nomi delle unità). `epoca`: antichita, medioevo, imperi, gg, ww, gf, futuro, fantasy. `data`: anno per l'ordine nel menu (negativo a.C.) | |
+| `mappa` | `import mappa from '../../mappe/<id>.js'`, generata da `tools/teatri/<id>.mjs` | `tools/teatri/gg.mjs` (da province vere), `al.mjs` (zone proprie) |
+| `carta` | facoltativo: `import carta from '../../mappe/<id>-terra.js'`, per mappe con ombre dalle quote (`terreno.py`) e `img-<id>.webp` | `al` |
+| `naz` | `{SIG:{n,a,c,th,cap,el,ag,no,mx,max,mil,asciutta,fig:{inf:'oplita'}}}`; `fig` cambia la figura di un'unità per una sola nazione | `NAZ` in `teatri.js` |
+| `arti`, `nel` | articolo di ogni territorio di terra (`{la:'aaaaa bbbbb',…}`) e territori per cui si dice «nel/nella» invece di «in» | `ARTI`, `NEL` |
+| `schieramenti` | articolo dei nomi dei due schieramenti, `{Lega:'la'}`, se nuovi | `PARTI` in `data.js` |
+| `vesti` | cambi ai nomi delle unità dell'era, `[nome, singolare, plurale, suggerimento, figura]` | `VESTI` |
+| `teatro` | `{n,ord,no:[unità che non esistono],dal,inv,ev,tech,col,terra,senzaStrade}` | `TEATRI` |
+| `doti` | doti delle nazioni | `DOTI` |
+| `insegne` | insegna di ogni nazione, dati o `({O,star,ROUND})=>({…})`, ventiquattro unità con centro 0 | `ROUND` in `art.js` |
+| `scen(H)` | restituisce `{scen, obj}`: voce di `SCEN` (con `d,t,nat,sides,names,peace,vc,max,goal,tempo,bid,focus,zoom,own,cap,capT,inc,sp,set`, e `du` 0–4 per la durata) e obiettivi segreti per nazione | `guerre.js` |
+| `sera` | `{d6:[n,{mod:±}],dcol:[…]}` vantaggio della partita in una sera | `SERA` in `modes.js` |
+| `chi`, `carattere(kit)`, `ritratti(kit)` | comandante: nome, grado, nota; abilità, stile e battute; disegno 100×100. `kit` dei ritratti contiene `volto`, `baf`, `lati`, `occh`, `bust`, `rib`, `cap`… | `comandanti.js`, `volti.js` |
+| `carte(K)` | sei carte per nazione con `P('SIG',{chiave:{…}})`. Il tipo di carta va variato: non sei bonus di dadi | `carte2.js` |
+| `scene(K)` | un disegno 160×104 per ogni carta: `{chiave:n=>svg}` | `mazzo2.js` |
+| `regole(kit)` | i ganci qui sotto. `{}` se non servono | |
+| `quadro` | `[x,y,larghezza]` del riquadro nella miniatura del menu | `QU` in `casa.js` |
+| `musica`, `lessico` | facoltativi: codice della musica e parole a schermo, se diversi dall'era | `js/ere/*.js` |
+
+### Ganci di `regole` (tutti facoltativi)
+
+`inizio(g)` stato iniziale dentro `g.sp`; `ordini(g,n)` ordini in più o in meno; `round(g)` a inizio round; `bonus(g,b,give,h)` dadi in battaglia, `give(lato,dadi,motivo)`; `dopo(g,b)` fine battaglia; `preso(g,i,nuovo,vecchio)`; `fine(g)` → `{w,why}` o niente; `chiuso(g,i)` territorio isolato; `fuoriTiro(g,n,i)` dove non si può andare; `pista`, `volo`, `magra`, `oltremare`, `freddo`.
+IA: `pregio(g,i)` valore del territorio, `peso(g,n,i)` difesa in più, `presidio(n,i)`, `verso(g,n,i)` direzione, `foga(g,n,i)` prudenza (1 normale), `cauto(g,n,i)`, `rotta(g,n,mare)` flotta.
+Schermo: `note(g,i)` → `[[titolo,testo]]` nella scheda del territorio; `stato(g)` → idem in «Situazione».
+Ogni regola speciale si racconta in `sp`, si vede nella scheda del territorio, compare tra i motivi dei dadi ed è capita dall'IA. Due o tre regole forti, non di più. Lo stato sta in `g.sp`, è JSON e passa in rete.
+
+## Sigle
+
+Tutte uniche nel gioco intero (c'è una prova). Territori: cinque lettere minuscole con il prefisso della guerra. Nazioni: tre maiuscole. Carte: chiave minuscola con il prefisso.
+
+| guerra | id | territori e carte | nazioni | epoca, data |
+|---|---|---|---|---|
+| Roma contro Cartagine | roma | `rc` | `Q..` | antichita, -218 |
+| Alessandro Magno | alessandro | `ae` | `X..` | antichita, -334 |
+| Atene contro Sparta | grecia | `gc` | `Y..` | antichita, -431 |
+| Giappone dei samurai | samurai | `sj` | `J` + due, non JAP | medioevo, 1600 |
+| Vichinghi | vichinghi | `vk` | `B` + due | medioevo, 865 |
+| Guerra delle due rose | rose | `rs` | `E` + due | medioevo, 1455 |
+| Napoleone | napoleone | `np` | `Z..` | imperi, 1805 |
+| Guerra civile americana | secessione | `cw` | `T` + due | imperi, 1861 |
+| Guerra franco-prussiana | prussia | `fp` | `D` + due | imperi, 1870 |
+| Guerra civile russa | russia | `rv` | `L` + due | gg, 1919 |
+| Guerra d'inverno | inverno | `wf` | `A` + due | ww, 1939.9 |
+| Asia 1948 | asia48 | `as` | `M` + due | gf, 1948 |
+| Fantasy | fantasy | `fy` | `F` + due, non quelle delle Falkland | fantasy, 1 |
+| Guerra tra pianeti | pianeti | `pi` | `R` + due | futuro, 2300 |
+| Invasione di zombi | zombi | `zb` | `V` + due, non quelle del Vietnam | futuro, 2040 |
+
+## Lingue
+
+Nomi: `tools/lingue/pacchi/<id>.mjs`, `export default {en:{nat,reg,vc,side,veste},es:{…}}` con le stesse forme di `tools/lingue/en.js` ed `es.js`. Frasi: `tools/lingue/testi-<id>.txt`, righe `it ¦ en ¦ es`. Le parole dell'era: `tools/lingue/ere/<era>.mjs` con `{en:{veste:{unità:[…]}},es:{…}}`.
+Il codice usa sempre le parole del motore (petrolio, ferrovia, fabbrica): a schermo le cambia il `lessico`. Nei testi propri si scrive già la parola giusta.
+
+## Fatto quando
+
+1. `V=1 node tools/mappe.mjs <id>`: nessuna isolata, nessun centro fuori, adiacenze guardate una per una; poi `node tools/rails.mjs <id>`; la mappa è stata **vista** a schermo intero e da telefono.
+2. Dai 26 ai 45 territori di terra, 2–5 nazioni, almeno due modi diversi di vincere per ciascun lato, terreno e distanze che danno scelte vere.
+3. `SOLO=<id> node --test test/pacchi.test.mjs` passa; le prove di teatri, carte e lingue passano; `test/regole-<id>.test.mjs` prova ogni regola speciale.
+4. Equilibrio IA contro IA con `node test/sim.mjs 200 <dcol|d6> <vc|cap> <id> <regole>`: tra 42 e 58% per lato con zero, due, quattro e tutte le regole, dadi `d6` e `dcol`, vittoria `vc` e `cap`; `nessuno` sotto il 5%. Si corregge con schieramento, ordini, rendite e `bid`, mai con le regole generali.
+5. `SOLO=<id> node test/teatri.mjs <cartella>` senza errori in it-IT, en-GB ed es-ES, e le immagini **guardate**: niente testi tagliati, figure giuste, nomi leggibili.
+6. Testi originali e storicamente esatti, brevi e semplici. Nessun simbolo nazista. Nessun nome, mappa, testo o numero preso da altri giochi, nessun mondo di proprietà altrui.

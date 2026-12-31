@@ -65,8 +65,9 @@ Object.assign(U_,{
 // nave da trasporto: scafo mercantile, casse sul ponte e fanti alla murata
 U_.tra=p=>[...hull(p,72,12,9),...blk(p,-44,-12,26,10),...win(-41,-18.500,5),...blk(p,-41,-22,18,8),...mast(p,-26,-30,16),...fun(p,-37,-30,10,14),[bar(0,-12,0,-40,2),p.sX],[bar(0,-38,16,-22,1.4),p.sX],[bar(0,-38,-14,-22,1.4),p.sX],[bar(34,-12,34,-38,2),p.sX],[bar(34,-36,48,-21,1.4),p.sX],
   [bx(4,-21,13,9),p.W],[bx(4,-21,13,2.4),p.w],[bx(18,-19,10,7),p.w],[bx(18,-19,10,2),p.W],...[-10,-3,40,47].flatMap(x=>[...face(p,x,-19).map(q=>[q[0],q[1]]),...helm(p,x,-21)]),[`M-72-12L4-12.500L34-14L70-21L68-11L34-7H-70Z`,p.sM],[`M-72-12L4-12.500L34-14L72-21L71-18.500L34-11.800L4-10.400H-71Z`,p.sL],...flg(p,-69,-12)];
-Object.assign(U_,nuove({bar,o,bx,rnd,run,kneel,helm,face,wheels,track}));
-const EXT={};export const vst=(t,n)=>veste(t,teatroDi(n)),box=(t,n)=>BOX[vst(t,n)]||BOX.inf;
+Object.assign(U_,nuove({bar,o,bx,rnd,run,kneel,helm,face,wheels,track,hull,blk,fun,tur,mast,win,flg,rifle,U_}));
+export const FIGURE=U_;
+const EXT={};export const vst=(t,n)=>NAT[n]?.fig?.[t]||veste(t,teatroDi(n)),box=(t,n)=>BOX[vst(t,n)]||BOX.inf;
 const nuda=(t,n)=>EXT[t+n+vst(t,n)]=EXT[t+n+vst(t,n)]||(U_[vst(t,n)]||U_.inf)(pal(n));
 // tuta: la mimetica scelta da chi comanda quella nazione su questo schermo; entra anche nelle chiavi dei disegni già pronti
 export const tuta=n=>mimetica(n),shapes=(t,n,senza)=>{const m=senza?'':tuta(n);if(!m)return nuda(t,n);const k=m+t+n+vst(t,n)+NAT[n].c;return EXT[k]=EXT[k]||mimetizza(nuda(t,n),m,vst(t,n))};

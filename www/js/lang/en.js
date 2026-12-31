@@ -1,7 +1,7 @@
 // Generato da tools/lingue.mjs: non modificare a mano
 // English
 const F={bare:'',di:'of ',a:'to ',da:'from ',in:'in ',su:'on ',con:'with ',per:'for '};
-export default {and:' and ',form:(e,p)=>p==='bare'?e.replace(/^the /,''):(F[p]||'')+e,
+const D={and:' and ',form:(e,p)=>p==='bare'?e.replace(/^the /,''):(F[p]||'')+e,
 nat:{IGE:'Germany',IIT:'Italy',IUS:'the United States',IUK:'England',HGE:'Germany',HIT:'Italy',HUK:'England',HAN:'Australia–New Zealand',FAR:'Argentina',FAV:'the Argentine Air Force',FFL:'the British Fleet',FBR:'the Landing Force',PGE:'Germany',PAU:'Austria-Hungary',PIT:'Italy',PTE:'the Third Army',SGE:'Germany',SRO:'Romania',SVA:'the Don Front',SST:'the Stalingrad Front',OGE:'Germany',OUK:'England',OUS:'the United States',
 USSR:'the Soviet Union',GER:'Germany',UK:'England',ITA:'Italy',JAP:'Japan',CHN:'China',USA:'the United States',
 VNN:'North Vietnam',VNC:'the Viet Cong',VNA:'the United States',VNS:'South Vietnam',VNK:'South Korea',KRN:'North Korea',KRC:'China',KRS:'South Korea',KRA:'the United States',KRB:'England',WGE:'Germany',WAU:'Austria-Hungary',WOT:'the Ottoman Empire',WFR:'France',WUK:'England',WRU:'Russia',WIT:'Italy',CUS:'the United States',CUK:'England',CFR:'France',CSU:'the Soviet Union',CPW:'the Warsaw Pact',CCN:'China'},neutral:'Neutral',neutrals:'the neutrals',
@@ -3578,3 +3578,5 @@ s:{
  "Sostituisci": "Replace",
  "Non c’è abbastanza spazio: salvataggio non importato": "Not enough space: saved data not imported"
 }};
+const P={"nat":{},"reg":{},"vc":{},"side":{},"veste":{}};for(const x in P)Object.assign(D[x],P[x]);
+export default D;
