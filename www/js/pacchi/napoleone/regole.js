@@ -27,7 +27,7 @@ export default ({R,IDS,NAT,U,E,rg,Up,al})=>{
   note(g,i){const o=[];
    if(guardia(g,i)&&guida(g)>0)o.push(['L’imperatore','se la Guardia combatte qui la prima battaglia del round, la Francia lancia 3 dadi in più.']);
    if(PORTI.includes(i))o.push(['Blocco continentale',chiusoAlMare(g,i)?'porto chiuso: il Regno Unito non ci guadagna nulla.':'porto aperto: rende 1 risorsa a round al Regno Unito.']);
-   if(IBERIA.includes(i)&&fr(g,i))o.push(['Guerriglia',insorge(g,i)?'rivolta in corso: non rende nulla, e chi lo attacca lancia 2 dadi in più. Servono 3 unità di terra francesi.':g.round<DAL?'dal round 3 la Francia dovrà tenere qui almeno 3 unità di terra.':'la Francia presidia bene: con meno di 3 unità di terra il territorio insorge.']);
+   if(IBERIA.includes(i)&&fr(g,i))o.push(['Guerriglia',insorge(g,i)?'rivolta in corso: non rende nulla, non riceve truppe nuove, e chi lo attacca lancia 2 dadi in più. Servono 3 unità di terra francesi.':g.round<DAL?'dal round 3 la Francia dovrà tenere qui almeno 3 unità di terra.':'la Francia presidia bene: con meno di 3 unità di terra il territorio insorge.']);
    return o},
   stato(g){const k=aperti(g).length,r=IBERIA.filter(i=>insorge(g,i)).length;return[
    ['L’imperatore',guida(g)>0?guida(g)>1?'può ancora guidare 2 battaglie in questo round.':'può ancora guidare una battaglia in questo round.':'ha già combattuto in questo round.'],
