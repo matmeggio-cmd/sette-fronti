@@ -516,7 +516,7 @@ Guerra a pacchetto (`www/js/pacchi/rose/`, id `rose`, era `medio`, epoca `medioe
 - In campo, su 60 partite tra IA per tipo di dadi: il re è catturato 0,4 volte a partita (0,65 con i dadi colorati), i nobili che scelgono sono 1,9 e 0,8, Warwick sbarca 15 e 12 reparti.
 - Vittoria: 15 città chiave su 19 Lancaster, 12 York; oppure Londra e Ludlow (Lancaster), Coventry e York (York); oppure l'incoronazione; dopo 8 round vince chi ha guadagnato più valore strategico.
 - Equilibrio, vittorie di Lancaster su 200 partite per caso, con 0, 2 (eventi e comandanti), 2 (tecnologie e unità), 4 e tutte le regole: dadi con i numeri 47, 47, 50, 44, 52% (città) e 44, 46, 50, 43, 52% (capitali); dadi colorati 46, 47, 44, 47, 47% e 45, 46, 42, 46, 46%. Nessuna partita senza vincitore; durata media 5,7–7 round. È una guerra sensibile: un solo reparto in più a Londra o nel Northamptonshire sposta fino a 15 punti, quindi ogni ritocco va rimisurato.
-- Partita in una sera: 700 partite per tipo di dadi, base 3 e 13.
+- Partita in una sera: base 0 (dadi con i numeri) e 10 (colorati). La regressione su 700 partite per tipo dava 3 e 13, ma lì l’incoronazione non conta: in una partita su quattro (una su tre con i dadi colorati) York vince così, e la base la compensa. Ricontrollo su 300 partite per tipo: Lancaster vince il 52%.
 - Prove: `test/regole-rose.test.mjs`.
 
 ## Scelte di «Nuova partita»

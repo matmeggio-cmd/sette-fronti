@@ -24,4 +24,4 @@ export default {
    ELA:[['Ludlow al sacco: Shropshire',g=>held(g,'AX','rsshr')],['La strada per la capitale: Northamptonshire e Bedfordshire',g=>all(g,'AX',['rsnhp','rsbed'])]],
    ETU:[['Tutto il Galles: Glamorgan e Herefordshire',g=>all(g,'AX',['rsgla','rsher'])],['Una porta sul Kent: Sussex o Kent',g=>some(g,'AX',['rssus','rsken'])]],
    EPE:[['Conto aperto con i Neville: Richmondshire',g=>held(g,'AX','rsmid')],['Il confine sicuro: Cumberland e West Riding',g=>all(g,'AX',['rscum','rswri'])]]}}),
- sera:{d6:[3,{adv:2,obj:-3,tech:-2,cmd:3}],dcol:[13,{}]}};
+ sera:{d6:[0,{adv:2,obj:-3,tech:-2,cmd:3}],dcol:[10,{}]}};
