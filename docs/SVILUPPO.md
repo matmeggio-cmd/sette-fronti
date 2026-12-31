@@ -461,6 +461,21 @@ Guerra a pacchetto (`www/js/pacchi/napoleone/`, id `napoleone`, era ed epoca `im
 - Figure proprie: `giubba`, `bianco`, `pavlov`, `moschettiere`, in `imperi-figure.js`, a disposizione delle altre guerre dell'era.
 - Prove: `test/regole-napoleone.test.mjs`.
 
+## Guerra civile americana: 1861
+
+Guerra a pacchetto (`www/js/pacchi/secessione/`, id `secessione`, era ed epoca `imperi`): 41 territori, 10 mari (due sono tratti navigabili del Mississippi), 4 nazioni, 24 carte. Unione (Potomac, Ovest) contro Confederazione (Virginia, Tennessee). Le ferrovie ci sono: `strade:false` e un `lessico` che cambia solo il petrolio in denaro. In `tools/teatri/secessione.mjs` la lente `LENTE` ingrandisce la Virginia.
+
+- Tono: la descrizione, le note dei comandanti e le carte dicono che la Confederazione nacque per conservare la schiavitù. Insegne: niente bandiera di battaglia; per la Virginia la prima bandiera del 1861 semplificata.
+- Blocco navale: 7 porti (`PORTI`); ognuno confederato e aperto rende 1 denaro e 1 ferro (`oltremare`). Lo chiude una nave da guerra dell'Unione nel mare davanti, se non ci sono navi da guerra nemiche.
+- Mississippi: chi ha navi da guerra sul fiume, senza nemici, ha +2 dadi sulle rive; con Memphis, Vicksburg e New Orleans all'Unione i sei territori confederati a ovest sono `chiusi`.
+- Kentucky neutrale: chi ne invade una metà consegna l'altra al nemico con 3 fanterie in più; se nessuno lo tocca, al round 4 passa all'Unione. `g.sp.mossa`, dal seme della partita, decide se e quando l'IA lo invade.
+- Quanto scattano, in 180 partite dell'IA: Kentucky invaso in 102 (15 dall'Unione), unito all'Unione da solo in 73, mai deciso in 5; Confederazione divisa in due in 33; i porti aperti scendono da circa 5 a 2 o 3.
+- Vittoria: 21 città chiave l'Unione, 20 la Confederazione; oppure due città tra Richmond, Atlanta e Vicksburg contro Washington, o Pennsylvania centrale e Kentucky orientale. Dopo 10 round l'Unione vince con almeno 18 città, altrimenti vince la Confederazione.
+- Equilibrio IA contro IA, vittorie dell'Unione su 200 partite per caso, con 0, 2, 2b, 4 e tutte le regole: dadi con i numeri 47, 52, 56, 50, 50% (città) e 52, 43, 53, 53, 50% (capitali); dadi colorati 50, 48, 46, 49, 53% e 52, 50, 50, 49, 51%. Nessuna partita senza vincitore; durata media 8,0–9,3 round.
+- Partita in una sera: 700 partite per tipo di dadi, base 18 e 23.
+- Figure nuove dell'era, usabili da tutti: `batteria` (batteria a cavallo) e `cannone6` (cannone con i serventi in kepì), in `imperi-figure.js`.
+- Prove: `test/regole-secessione.test.mjs`.
+
 ## Scelte di «Nuova partita»
 
 `scelte.js`, chiave `settefronti.scelte`: si salva a ogni tocco, non solo quando la guerra comincia. Mappa, difficoltà, dadi, regole aggiuntive, passaggio del dispositivo e tempo per decidere valgono per tutte le mappe; nazioni e obiettivo si ricordano mappa per mappa. `ul` è l'ultima mappa aperta, anche tattica, e riempie «L'ultima scelta». Una partita ripresa usa le scelte con cui era nata. Una battaglia tattica parte dalla difficoltà del menu finché non se ne sceglie una lì. I valori sconosciuti si scartano (`pulite`), perché possono arrivare da un file importato.

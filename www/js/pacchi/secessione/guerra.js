@@ -20,4 +20,4 @@ export default {
    TOV:[['Il fiume libero: Memphis e Vicksburg',g=>all(g,'AX',['cwmem','cwvic'])],['Le ferrovie del Sud: Nashville e Tennessee orientale',g=>all(g,'AX',['cwnas','cwcht'])]],
    TVI:[['Oltre il Potomac: Pennsylvania centrale o Washington',g=>some(g,'AL',['cwget','cwwas'])],['Le montagne: Virginia occidentale',g=>held(g,'AL','cwwvi')]],
    TTE:[['Tutto il Kentucky: Kentucky orientale e Kentucky occidentale',g=>all(g,'AL',['cwlou','cwpad'])],['Il Missouri: Saint Louis',g=>held(g,'AL','cwstl')]]}}),
- sera:{d6:[0,{}],dcol:[0,{}]}};
+ sera:{d6:[18,{ev:3,tech:-3,cmd:-2}],dcol:[23,{obj:2,tech:-3}]}};
