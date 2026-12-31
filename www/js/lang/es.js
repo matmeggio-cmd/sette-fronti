@@ -879,7 +879,7 @@ s:{
  "Nato in Virginia nel 1807. Nel 1861 lasciò l’esercito degli Stati Uniti per la Confederazione, nata per difendere la schiavitù. Fu battuto a Gettysburg e si arrese nel 1865.": "Nacido en Virginia en 1807. En 1861 dejó el ejército de los Estados Unidos por la Confederación, nacida para defender la esclavitud. Fue derrotado en Gettysburg y se rindió en 1865.",
  "Terreno conosciuto": "Terreno conocido",
  "Rischia molto, perché ha meno di tutto.": "Arriesga mucho, porque tiene menos de todo.",
- "Sono meno di quanti dovrebbero essere.": "Son menos de los que deberían ser.",
+ "Siamo in pochi. Scegliamo bene il terreno.": "Somos pocos. Elijamos bien el terreno.",
  "È costato troppo per chiamarla vittoria.": "Costó demasiado para llamarlo victoria.",
  "Raccogliete i feriti. I loro e i nostri.": "Recoged a los heridos. Los suyos y los nuestros.",
  "È colpa mia. Soltanto mia.": "La culpa es mía. Solo mía.",

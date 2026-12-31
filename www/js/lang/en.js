@@ -879,7 +879,7 @@ s:{
  "Nato in Virginia nel 1807. Nel 1861 lasciò l’esercito degli Stati Uniti per la Confederazione, nata per difendere la schiavitù. Fu battuto a Gettysburg e si arrese nel 1865.": "Born in Virginia in 1807. In 1861 he left the United States Army for the Confederacy, founded to defend slavery. He was beaten at Gettysburg and surrendered in 1865.",
  "Terreno conosciuto": "Familiar ground",
  "Rischia molto, perché ha meno di tutto.": "Risks a lot, because he has less of everything.",
- "Sono meno di quanti dovrebbero essere.": "There are fewer of them than there should be.",
+ "Siamo in pochi. Scegliamo bene il terreno.": "We are few. Let us choose our ground well.",
  "È costato troppo per chiamarla vittoria.": "It cost too much to call it a victory.",
  "Raccogliete i feriti. I loro e i nostri.": "Gather the wounded. Theirs and ours.",
  "È colpa mia. Soltanto mia.": "The fault is mine. Mine alone.",
