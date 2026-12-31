@@ -1,0 +1,215 @@
+# Guerra delle due rose
+Guerra delle due rose ¦ Wars of the Roses ¦ Guerra de las Dos Rosas
+Inghilterra, 1455. Due rami della stessa famiglia vogliono la corona. Il re passa di mano in mano, e molti nobili stanno alla finestra. ¦ England, 1455. Two branches of the same family want the crown. The king passes from hand to hand, and many nobles wait and watch. ¦ Inglaterra, 1455. Dos ramas de la misma familia quieren la corona. El rey pasa de mano en mano, y muchos nobles esperan a ver qué pasa.
+Partita breve ¦ Short game ¦ Partida corta
+Casa di York: Coventry e York. Casa di Lancaster: Londra e Ludlow. ¦ House of York: Coventry and York. House of Lancaster: London and Ludlow. ¦ Casa de York: Coventry y York. Casa de Lancaster: Londres y Ludlow.
+# Unità
+Fanti col roncone ¦ Billmen ¦ Infantes con alabarda
+Arcieri lunghi ¦ Longbowmen ¦ Arqueros de arco largo
+Cavalleggeri ¦ Light horse ¦ Jinetes ligeros
+Uomini d’arme ¦ Men-at-arms ¦ Hombres de armas
+Cavalieri del re ¦ King’s knights ¦ Caballeros del rey
+Picchieri mercenari ¦ Mercenary pikemen ¦ Piqueros mercenarios
+ognuna porta 2 reparti di fanti, oppure 1 di fanti e 1 squadrone ¦ each carries 2 billmen companies, or 1 company and 1 squadron ¦ cada una lleva 2 compañías de alabarderos, o 1 compañía y 1 escuadrón
+# Regole speciali
+Il re prigioniero: re Enrico segue l’esercito più forte tra il suo territorio e quelli amici vicini. Chi conquista il territorio dove si trova lo cattura. Chi ha il re riceve 2 denaro e 2 provviste a round, e lancia 2 dadi in più dove si trova lui. Chi tiene insieme il re e Londra alla fine di 3 round di fila vince la guerra. ¦ The captive king: King Henry follows the strongest army among his own territory and the friendly ones next to it. Whoever conquers the territory he is in captures him. The side holding the king receives 2 money and 2 supplies per round, and rolls 2 extra dice where he is. Whoever holds both the king and London at the end of 3 rounds in a row wins the war. ¦ El rey prisionero: el rey Enrique sigue al ejército más fuerte entre su territorio y los amigos vecinos. Quien conquista el territorio donde está lo captura. Quien tiene al rey recibe 2 de dinero y 2 de provisiones por ronda, y lanza 2 dados más donde está él. Quien tiene a la vez al rey y Londres al final de 3 rondas seguidas gana la guerra.
+Warwick, il creatore di re: sta sempre con chi non ha il re. Dal round 2 manda ogni volta 2 reparti di fanti: nel Kent per York, nel Devon per Lancaster. Se il suo schieramento tiene Calais i reparti sono 3. Se il porto di arrivo è in mano nemica, non sbarca. ¦ Warwick the Kingmaker: he always sides with whoever does not have the king. From round 2 he sends 2 billmen companies each time: to Kent for York, to Devon for Lancaster. If his side holds Calais, the companies are 3. If the landing port is in enemy hands, he does not land. ¦ Warwick, el hacedor de reyes: siempre está con quien no tiene al rey. Desde la ronda 2 envía cada vez 2 compañías de alabarderos: a Kent para York, a Devon para Lancaster. Si su bando tiene Calais, las compañías son 3. Si el puerto de llegada está en manos enemigas, no desembarca.
+Nobili alla finestra: Stanley nel Cheshire, Grey nel Bedfordshire e Mowbray nel Norfolk aspettano di vedere chi vince. Se uno schieramento vince una battaglia contro almeno 4 unità di terra in un territorio confinante, il nobile si unisce a lui con le sue terre e le sue truppe. ¦ Nobles on the fence: Stanley in Cheshire, Grey in Bedfordshire and Mowbray in Norfolk wait to see who wins. If a side wins a battle against at least 4 land units in a neighboring territory, the noble joins it with his lands and his troops. ¦ Nobles a la espera: Stanley en Cheshire, Grey en Bedfordshire y Mowbray en Norfolk esperan a ver quién gana. Si un bando gana una batalla contra al menos 4 unidades de tierra en un territorio vecino, el noble se une a él con sus tierras y sus tropas.
+il re è con noi ¦ the king is with us ¦ el rey está con nosotros
+Re Enrico ¦ King Henry ¦ El rey Enrique
+è qui, con la {0}. Chi lo tiene lancia 2 dadi in più in questo territorio. Al prossimo round resta qui, se nulla cambia. ¦ he is here, with {0}. Whoever holds him rolls 2 extra dice in this territory. Next round he stays here, if nothing changes. ¦ está aquí, con {0}. Quien lo tiene lanza 2 dados más en este territorio. La próxima ronda se queda aquí, si nada cambia.
+è qui, con la {0}. Chi lo tiene lancia 2 dadi in più in questo territorio. Al prossimo round va {1@}, se nulla cambia. ¦ he is here, with {0}. Whoever holds him rolls 2 extra dice in this territory. Next round he goes {1:a}, if nothing changes. ¦ está aquí, con {0}. Quien lo tiene lanza 2 dados más en este territorio. La próxima ronda va {1:a}, si nada cambia.
+arriva qui al prossimo round, se questo resta l’esercito più forte. ¦ he comes here next round, if this is still the strongest army. ¦ llega aquí en la próxima ronda, si este sigue siendo el ejército más fuerte.
+chi tiene insieme il re e Londra alla fine di 3 round di fila vince la guerra. ¦ whoever holds both the king and London at the end of 3 rounds in a row wins the war. ¦ quien tiene a la vez al rey y Londres al final de 3 rondas seguidas gana la guerra.
+Porto di Warwick ¦ Warwick’s port ¦ Puerto de Warwick
+a ogni round sbarcano qui {0#} reparti di fanti, finché il territorio è della {1}. ¦ {0} billmen companies land here every round, as long as the territory belongs to {1}. ¦ en cada ronda desembarcan aquí {0} compañías de alabarderos, mientras el territorio sea {1:di}.
+Warwick sbarca qui quando sta con la {0}. ¦ Warwick lands here when he sides with {0}. ¦ Warwick desembarca aquí cuando está con {0}.
+La guarnigione di Warwick ¦ Warwick’s garrison ¦ La guarnición de Warwick
+lo schieramento di Warwick riceve 1 reparto di fanti in più a round, se tiene Calais. ¦ Warwick’s side receives 1 extra billmen company per round, if it holds Calais. ¦ el bando de Warwick recibe 1 compañía de alabarderos más por ronda, si tiene Calais.
+{0*}, nobile alla finestra ¦ {0}, noble on the fence ¦ {0}, noble a la espera
+si unisce al primo che vince una battaglia contro almeno 4 unità di terra in un territorio confinante. Se lo attacchi, passa al nemico. ¦ he joins the first side to win a battle against at least 4 land units in a neighboring territory. If you attack him, he joins the enemy. ¦ se une al primero que gane una batalla contra al menos 4 unidades de tierra en un territorio vecino. Si lo atacas, se pasa al enemigo.
+è {0@}, con la {1}. Gli manca Londra per vincere. ¦ he is {0:in}, with {1}. London is still missing for victory. ¦ está {0:in}, con {1}. Falta Londres para ganar.
+è {0@}, con la {1}. Anche Londra è sua: a fine round comincia il conto. ¦ he is {0:in}, with {1}, who also hold London: the count starts at the end of the round. ¦ está {0:in}, con {1}, que también tiene Londres: la cuenta empieza al final de la ronda.
+è {0@}, con la {1}. Ancora {2#} round con Londra e la guerra è vinta. ¦ he is {0:in}, with {1}. Rounds still needed with London to win the war: {2}. ¦ está {0:in}, con {1}. Rondas que faltan con Londres para ganar la guerra: {2}.
+nessuno sa dove sia. ¦ nobody knows where he is. ¦ nadie sabe dónde está.
+Warwick ¦ Warwick ¦ Warwick
+Westminster ¦ Westminster ¦ Westminster
+sta con la {0}. Al prossimo round sbarca {1@} con {2#} reparti di fanti. ¦ he sides with {0}. Next round he lands {1:in} with {2} billmen companies. ¦ está con {0}. La próxima ronda desembarca {1:in} con {2} compañías de alabarderos.
+sta con la {0}. Non può sbarcare {1@}, che è in mano nemica. ¦ he sides with {0}. He cannot land {1:in}, which is in enemy hands. ¦ está con {0}. No puede desembarcar {1:in}, que está en manos enemigas.
+Nobili alla finestra ¦ Nobles on the fence ¦ Nobles a la espera
+{0*}: aspettano di vedere chi vince. ¦ {0}: they are waiting to see who wins. ¦ {0}: esperan a ver quién gana.
+{0*}: aspetta di vedere chi vince. ¦ {0}: he is waiting to see who wins. ¦ {0}: espera a ver quién gana.
+hanno scelto tutti. ¦ they have all chosen. ¦ todos han elegido.
+Re Enrico raggiunge l’esercito {0@}. ¦ King Henry joins the army {0:in}. ¦ El rey Enrique se une al ejército {0:in}.
+Re Enrico è prigioniero! Ora è nelle mani della {0}. ¦ King Henry is a prisoner! He is now in the hands of {0}. ¦ ¡El rey Enrique está prisionero! Ahora está en manos {0:di}.
+Warwick cambia parte: ora sta con la {0}. ¦ Warwick changes sides: he now supports {0}. ¦ Warwick cambia de bando: ahora está con {0}.
+Warwick sbarca {0@}: {1#} reparti di fanti per la {2}. ¦ Warwick lands {0:in}: {1} billmen companies for {2}. ¦ Warwick desembarca {0:in}: {1} compañías de alabarderos para {2}.
+Warwick non può sbarcare {0@}: il porto non è sicuro. ¦ Warwick cannot land {0:in}: the port is not safe. ¦ Warwick no puede desembarcar {0:in}: el puerto no es seguro.
+{0*} ha visto chi vince: {1} passa alla {2} con {3#} unità. ¦ {0} has seen who is winning: {1} joins {2}. Units that change sides: {3}. ¦ {0} ha visto quién gana: {1} se pasa {2:a} con {3} unidades.
+La {0} ha il re e Londra: ancora {1#} round così e vince la guerra. ¦ {0} holds the king and London. Rounds left to win the war: {1}. ¦ {0} tiene al rey y Londres. Rondas que faltan para ganar la guerra: {1}.
+incoronazione a Westminster ¦ coronation at Westminster ¦ coronación en Westminster
+La regina perdona Warwick: per 2 round sta con la Casa di Lancaster. ¦ The queen forgives Warwick: for 2 rounds he sides with the House of Lancaster. ¦ La reina perdona a Warwick: durante 2 rondas está con la Casa de Lancaster.
+# Eventi e ricerche
+Strade asciutte ¦ Dry roads ¦ Caminos secos
+Vento contrario ¦ Headwind ¦ Viento en contra
+Fiera della lana ¦ Wool fair ¦ Feria de la lana
+Ogni casata riceve 2 denaro. ¦ Every house receives 2 money. ¦ Cada casa recibe 2 de dinero.
+Banditi nel bosco ¦ Outlaws in the woods ¦ Bandidos en el bosque
+Ballate nelle taverne ¦ Ballads in the taverns ¦ Baladas en las tabernas
+La casata più provata riceve 2 medaglie. ¦ The most strained house receives 2 medals. ¦ La casa más desgastada recibe 2 medallas.
+Pecore malate ¦ Sick sheep ¦ Ovejas enfermas
+Ogni casata perde 1 provvista. ¦ Every house loses 1 supply. ¦ Cada casa pierde 1 de provisiones.
+Punte d’acciaio ¦ Steel arrowheads ¦ Puntas de acero
++1 dado agli arcieri ¦ +1 die for longbowmen ¦ +1 dado para los arqueros
+Armature milanesi ¦ Milanese armor ¦ Armaduras de Milán
++1 dado a uomini d’arme e cavalieri del re ¦ +1 die for men-at-arms and king’s knights ¦ +1 dado para hombres de armas y caballeros del rey
+Armaioli di contea ¦ County armorers ¦ Armeros del condado
+Dazio sulla lana ¦ Wool duty ¦ Impuesto sobre la lana
+# Doti
+Frecce di Towton: +2 dadi quando attacca con almeno 3 reparti di arcieri. ¦ Arrows of Towton: +2 dice when it attacks with at least 3 longbow companies. ¦ Flechas de Towton: +2 dados cuando ataca con al menos 3 compañías de arqueros.
+Uomini delle valli: +2 dadi quando difende con almeno 4 reparti di fanti. ¦ Men of the dales: +2 dice when it defends with at least 4 billmen companies. ¦ Hombres de los valles: +2 dados cuando defiende con al menos 4 compañías de alabarderos.
+Rendite del ducato: 1 denaro e 1 provvista in più a ogni round. ¦ Duchy rents: 1 extra money and 1 extra supply every round. ¦ Rentas del ducado: 1 de dinero y 1 de provisiones más en cada ronda.
+Montagne del Galles: +2 dadi quando difendono Gwynedd, Powys o Pembroke. ¦ Mountains of Wales: +2 dice when they defend Gwynedd, Powys or Pembroke. ¦ Montañas de Gales: +2 dados cuando defienden Gwynedd, Powys o Pembroke.
+Cavalieri di frontiera: +2 dadi quando attaccano con almeno 2 squadroni di cavalleggeri. ¦ Border riders: +2 dice when they attack with at least 2 light horse squadrons. ¦ Jinetes de la frontera: +2 dados cuando atacan con al menos 2 escuadrones de jinetes ligeros.
+# Obiettivi segreti
+La marca del Galles: Gloucestershire e Powys ¦ The Welsh Marches: Gloucestershire and Powys ¦ La marca de Gales: Gloucestershire y Powys
+Il fratello dell’est: Norfolk o Bedfordshire ¦ A friend in the east: Norfolk or Bedfordshire ¦ Un amigo en el este: Norfolk o Bedfordshire
+Signore del Nord: Yorkshire e Durham ¦ Lord of the North: Yorkshire and Durham ¦ Señor del Norte: Yorkshire y Durham
+Il ducato che porta il suo nome: Gloucestershire ¦ The duchy that bears his name: Gloucestershire ¦ El ducado que lleva su nombre: Gloucestershire
+Ludlow al sacco: Shropshire ¦ The sack of Ludlow: Shropshire ¦ El saqueo de Ludlow: Shropshire
+La strada per la capitale: Northamptonshire e Bedfordshire ¦ The road to the capital: Northamptonshire and Bedfordshire ¦ El camino a la capital: Northamptonshire y Bedfordshire
+Tutto il Galles: Glamorgan e Herefordshire ¦ All of Wales: Glamorgan and Herefordshire ¦ Todo Gales: Glamorgan y Herefordshire
+Una porta sul Kent: Sussex o Kent ¦ A gateway to the south-east: Sussex or Kent ¦ Una puerta al sureste: Sussex o Kent
+Conto aperto con i Neville: Richmondshire ¦ A score to settle with the Nevilles: Richmondshire ¦ Cuentas pendientes con los Neville: Richmondshire
+Il confine sicuro: Cumberland e West Riding ¦ A safe border: Cumberland and West Riding ¦ Una frontera segura: Cumberland y West Riding
+# Carte: York
+Tre soli all’alba ¦ Three suns at dawn ¦ Tres soles al amanecer
++4 dadi quando combatti nell’Herefordshire, nello Shropshire o nel Powys. ¦ +4 dice when you fight in Herefordshire, Shropshire or Powys. ¦ +4 dados cuando combates en Herefordshire, en Shropshire o en Powys.
+Neve in faccia al nemico ¦ Snow in the enemy’s face ¦ Nieve en la cara del enemigo
+Londra apre le porte ¦ London opens its gates ¦ Londres abre las puertas
+Ricevi subito 4 denaro e 1 provvista. Serve Londra in mano alla Casa di York. ¦ Receive 4 money and 1 supply at once. Requires London in the hands of the House of York. ¦ Recibe enseguida 4 de dinero y 1 de provisiones. Hace falta Londres en manos de la Casa de York.
+Mercanti con la spada ¦ Merchants with swords ¦ Mercaderes con espada
+2 reparti di mercenari arrivano subito nel Kent, nel Suffolk o nello Yorkshire. ¦ 2 mercenary companies arrive at once in Kent, Suffolk or Yorkshire. ¦ 2 compañías de mercenarios llegan enseguida a Kent, a Suffolk o a Yorkshire.
+I corsari di Calais ¦ The privateers of Calais ¦ Los corsarios de Calais
+Affondi la nave nemica meno preziosa nella Manica, nella Foce del Tamigi o nella Manica occidentale. ¦ You sink the least valuable enemy ship in the English Channel, the Thames Estuary or the Western Channel. ¦ Hundes el barco enemigo menos valioso en el Canal de la Mancha, en el Estuario del Támesis o en el Canal Occidental.
+Il guado di Ferrybridge ¦ The crossing at Ferrybridge ¦ El vado de Ferrybridge
++3 dadi quando attacchi con almeno 2 reparti di arcieri. ¦ +3 dice when you attack with at least 2 longbow companies. ¦ +3 dados cuando atacas con al menos 2 compañías de arqueros.
+# Carte: Gloucester
+L’ultima carica ¦ The last charge ¦ La última carga
++4 dadi quando attacchi con almeno 2 squadroni di uomini d’arme. ¦ +4 dice when you attack with at least 2 men-at-arms squadrons. ¦ +4 dados cuando atacas con al menos 2 escuadrones de hombres de armas.
+Amici nella nebbia ¦ Friends in the fog ¦ Amigos en la niebla
+Il Consiglio del Nord ¦ The Council of the North ¦ El Consejo del Norte
+1 reparto di fanti nasce subito in ognuno dei tuoi 2 territori più esposti. ¦ 1 billmen company appears at once in each of your 2 most exposed territories. ¦ 1 compañía de alabarderos nace enseguida en cada uno de tus 2 territorios más expuestos.
+Le terre del ribelle ¦ The rebel’s lands ¦ Las tierras del rebelde
+Un nemico a tua scelta perde fino a 2 denaro e 2 ferro. ¦ An enemy of your choice loses up to 2 money and 2 iron. ¦ Un enemigo a tu elección pierde hasta 2 de dinero y 2 de hierro.
+Leggi scritte in inglese ¦ Laws written in English ¦ Leyes escritas en inglés
+Cannoni verso il confine ¦ Cannons to the border ¦ Cañones hacia la frontera
++4 dadi quando attacchi il Northumberland, Durham o il Lothian. ¦ +4 dice when you attack Northumberland, Durham or Lothian. ¦ +4 dados cuando atacas Northumberland, Durham o Lothian.
+# Carte: Lancaster
+La regina chiama a raccolta ¦ The queen calls to arms ¦ La reina llama a las armas
+3 reparti di fanti arrivano subito nel Lancashire, nel Lincolnshire o nel Nottinghamshire. ¦ 3 billmen companies arrive at once in Lancashire, Lincolnshire or Nottinghamshire. ¦ 3 compañías de alabarderos llegan enseguida a Lancashire, a Lincolnshire o a Nottinghamshire.
+Il cigno d’argento ¦ The silver swan ¦ El cisne de plata
++3 dadi quando difendi con almeno 3 reparti di fanti. ¦ +3 dice when you defend with at least 3 billmen companies. ¦ +3 dados cuando defiendes con al menos 3 compañías de alabarderos.
+In ginocchio ad Angers ¦ On his knees at Angers ¦ De rodillas en Angers
+Nei prossimi 2 round Warwick sta con la Casa di Lancaster, anche se hai tu il re. ¦ For the next 2 rounds Warwick sides with the House of Lancaster, even if you hold the king. ¦ En las próximas 2 rondas Warwick está con la Casa de Lancaster, aunque tengas tú al rey.
+Corona di carta ¦ Paper crown ¦ Corona de papel
++4 dadi quando attacchi il West Riding, il Richmondshire o il Cumberland. ¦ +4 dice when you attack the West Riding, Richmondshire or Cumberland. ¦ +4 dados cuando atacas West Riding, Richmondshire o Cumberland.
+Carri e pali appuntiti ¦ Wagons and sharpened stakes ¦ Carros y estacas afiladas
++3 dadi quando difendi un territorio con almeno 1 reparto di arcieri. ¦ +3 dice when you defend a territory with at least 1 longbow company. ¦ +3 dados cuando defiendes un territorio con al menos 1 compañía de arqueros.
+A sud del Trent ¦ South of the Trent ¦ Al sur del Trent
+I territori di Lancaster che il nemico conquista in questo round non gli rendono nulla per 2 round. ¦ The Lancaster territories the enemy conquers this round yield nothing for 2 rounds. ¦ Los territorios de Lancaster que el enemigo conquista en esta ronda no le rinden nada durante 2 rondas.
+A sud del Trent: per due round il nemico non incassa nulla {0@}. ¦ South of the Trent: for two rounds the enemy collects nothing {0:da}. ¦ Al sur del Trent: durante dos rondas el enemigo no cobra nada {0:da}.
+# Carte: Tudor
+Vele a Milford Haven ¦ Sails at Milford Haven ¦ Velas en Milford Haven
+2 reparti di mercenari arrivano subito a Pembroke, nel Devon o in Cornovaglia. ¦ 2 mercenary companies arrive at once in Pembroke, Devon or Cornwall. ¦ 2 compañías de mercenarios llegan enseguida a Pembroke, a Devon o a Cornualles.
+Il drago di Cadwaladr ¦ The dragon of Cadwaladr ¦ El dragón de Cadwaladr
+Uomini di Harlech ¦ Men of Harlech ¦ Hombres de Harlech
++3 dadi quando difendi con meno unità di terra del nemico. ¦ +3 dice when you defend with fewer land units than the enemy. ¦ +3 dados cuando defiendes con menos unidades de tierra que el enemigo.
+La galleria di Tenby ¦ The tunnel at Tenby ¦ El túnel de Tenby
+Quattordici anni in Bretagna ¦ Fourteen years in Brittany ¦ Catorce años en Bretaña
+Ricevi subito 3 denaro, 1 ferro e 1 provvista. ¦ Receive 3 money, 1 iron and 1 supply at once. ¦ Recibe enseguida 3 de dinero, 1 de hierro y 1 de provisiones.
+Stagno di Cornovaglia ¦ Cornish tin ¦ Estaño de Cornualles
+Ricevi subito 4 ferro. Serve la Cornovaglia in mano alla Casa di Lancaster. ¦ Receive 4 iron at once. Requires Cornwall in the hands of the House of Lancaster. ¦ Recibe enseguida 4 de hierro. Hace falta Cornualles en manos de la Casa de Lancaster.
+# Carte: Percy
+Speranza e conforto ¦ Hope and comfort ¦ Esperanza y consuelo
++3 dadi quando attacchi con almeno 4 reparti di fanti. ¦ +3 dice when you attack with at least 4 billmen companies. ¦ +3 dados cuando atacas con al menos 4 compañías de alabarderos.
+Lance da oltre il Tweed ¦ Lances from beyond the Tweed ¦ Lanzas del otro lado del Tweed
+2 squadroni di cavalleggeri arrivano subito nel Northumberland, a Durham o nel Cumberland. ¦ 2 light horse squadrons arrive at once in Northumberland, Durham or Cumberland. ¦ 2 escuadrones de jinetes ligeros llegan enseguida a Northumberland, a Durham o a Cumberland.
+Le mura di Bamburgh ¦ The walls of Bamburgh ¦ Las murallas de Bamburgh
++4 dadi quando difendi il Northumberland o Durham. ¦ +4 dice when you defend Northumberland or Durham. ¦ +4 dados cuando defiendes Northumberland o Durham.
+Razzia di confine ¦ Border raid ¦ Correría en la frontera
+Un territorio nemico confinante con il tuo perde 1 reparto di fanti. Deve averne almeno 2. ¦ An enemy territory next to yours loses 1 billmen company. It must have at least 2. ¦ Un territorio enemigo vecino al tuyo pierde 1 compañía de alabarderos. Debe tener al menos 2.
+Lana e carbone ¦ Wool and coal ¦ Lana y carbón
+Ricevi subito 1 denaro e 4 provviste. ¦ Receive 1 money and 4 supplies at once. ¦ Recibe enseguida 1 de dinero y 4 de provisiones.
+Fermi sulla collina ¦ Standing on the hill ¦ Firmes en la colina
+# Comandanti: York
+Edoardo di York ¦ Edward of York ¦ Eduardo de York
+Conte di March, poi re ¦ Earl of March, then king ¦ Conde de March, luego rey
+Aveva 13 anni quando scoppiò la guerra. A 18 vinse a Towton e diventò re Edoardo IV. Alto più di un metro e novanta, non perse mai una battaglia. ¦ He was 13 when the war broke out. At 18 he won at Towton and became King Edward IV. Over 1.90 meters tall, he never lost a battle. ¦ Tenía 13 años cuando estalló la guerra. Con 18 venció en Towton y se convirtió en el rey Eduardo IV. Medía más de un metro noventa y nunca perdió una batalla.
+Statura da re ¦ Royal stature ¦ Estatura de rey
+Cerca la grande battaglia e la vuole subito. ¦ He seeks the great battle and wants it now. ¦ Busca la gran batalla y la quiere ya.
+Sei già pronto? Io ho appena finito di pranzare. ¦ Ready already? I have only just finished lunch. ¦ ¿Ya estás listo? Yo acabo de comer.
+Suonate le campane di Londra! ¦ Ring the bells of London! ¦ ¡Que suenen las campanas de Londres!
+Il sole splende per tutti, ma più per noi. ¦ The sun shines for everyone, but more for us. ¦ El sol brilla para todos, pero más para nosotros.
+Domani piove su di loro. ¦ Tomorrow it will rain on them. ¦ Mañana lloverá sobre ellos.
+Un tavolo rovesciato si rimette in piedi. ¦ An overturned table can be set upright again. ¦ Una mesa volcada se vuelve a poner en pie.
+La rosa bianca sta bene su un trono. ¦ The white rose looks good on a throne. ¦ La rosa blanca queda bien en un trono.
+Ho festeggiato una sera di troppo. ¦ I feasted one night too many. ¦ He celebrado una noche de más.
+Hai baciato la mia mano, e intanto contavi gli anelli. ¦ You kissed my hand while counting the rings. ¦ Me besabas la mano mientras contabas los anillos.
+# Comandanti: Gloucester
+Riccardo di Gloucester ¦ Richard of Gloucester ¦ Ricardo de Gloucester
+Fratello minore di Edoardo. A 18 anni combatté a Barnet e a Tewkesbury. Re dal 1483, cadde a Bosworth nel 1485. Le sue ossa furono ritrovate nel 2012. ¦ Edward’s younger brother. At 18 he fought at Barnet and Tewkesbury. King from 1483, he fell at Bosworth in 1485. His bones were found in 2012. ¦ Hermano menor de Eduardo. Con 18 años combatió en Barnet y en Tewkesbury. Rey desde 1483, cayó en Bosworth en 1485. Sus huesos se encontraron en 2012.
+Lealtà ¦ Loyalty ¦ Lealtad
+Tiene il Nord e non lascia mai un posto scoperto. ¦ He holds the North and never leaves a gap. ¦ Defiende el Norte y nunca deja un lugar sin guardia.
+La lealtà mi lega. A te che cosa lega? ¦ Loyalty binds me. What binds you? ¦ La lealtad me ata. ¿Qué te ata a ti?
+Rimettete a posto i tetti e i tribunali. ¦ Mend the roofs and the courts. ¦ Reparad los tejados y los tribunales.
+Un altro castello, un’altra notte senza dormire. ¦ Another castle, another sleepless night. ¦ Otro castillo, otra noche sin dormir.
+Il mio cavallo sta bene. Io meno. ¦ My horse is fine. I am less so. ¦ Mi caballo está bien. Yo, menos.
+Torneremo per la strada più corta. ¦ We will come back by the shortest road. ¦ Volveremos por el camino más corto.
+Ora scrivano pure quello che vogliono. ¦ Now let them write what they like. ¦ Ahora, que escriban lo que quieran.
+Ero a pochi passi. Pochi. ¦ I was a few steps away. Just a few. ¦ Estaba a pocos pasos. Pocos.
+Dopo cinque secoli troveranno anche la tua firma. ¦ In five centuries they will find your signature too. ¦ Dentro de cinco siglos también encontrarán tu firma.
+# Comandanti: Lancaster
+Margherita d’Angiò ¦ Margaret of Anjou ¦ Margarita de Anjou
+Regina d’Inghilterra ¦ Queen of England ¦ Reina de Inglaterra
+Moglie di Enrico VI. Il re era spesso malato, così fu lei a guidare il partito di Lancaster. Sconfitta a Tewkesbury nel 1471, morì in Francia. ¦ Wife of Henry VI. The king was often ill, so she was the one who led the Lancastrian party. Defeated at Tewkesbury in 1471, she died in France. ¦ Esposa de Enrique VI. El rey estaba a menudo enfermo, así que fue ella quien dirigió el partido de Lancaster. Derrotada en Tewkesbury en 1471, murió en Francia.
+Madre e regina ¦ Mother and queen ¦ Madre y reina
++2 dadi quando attacca un territorio con almeno 3 reparti di fanti ¦ +2 dice when attacking a territory with at least 3 billmen companies ¦ +2 dados cuando ataca un territorio con al menos 3 compañías de alabarderos
+Non accetta la sconfitta: attacca di nuovo. ¦ She does not accept defeat: she attacks again. ¦ No acepta la derrota: ataca de nuevo.
+Mio marito prega. Io, invece, conto gli arcieri. ¦ My husband prays. I count the archers. ¦ Mi marido reza. Yo, en cambio, cuento a los arqueros.
+Mio figlio avrà quello che gli spetta. ¦ My son will have what is his. ¦ Mi hijo tendrá lo que le corresponde.
+Toglietevi il cappello, passa la regina. ¦ Hats off, the queen is passing. ¦ Quitaos el sombrero, pasa la reina.
+Ho attraversato mari peggiori. ¦ I have crossed worse seas. ¦ He cruzado mares peores.
+Mandate a chiamare chi mi deve un favore. ¦ Send for whoever owes me a favor. ¦ Mandad llamar a quien me debe un favor.
+La rosa rossa ha messo radici. ¦ The red rose has taken root. ¦ La rosa roja ha echado raíces.
+Ho perso una corona. Non la voce. ¦ I have lost a crown. Not my voice. ¦ He perdido una corona. No la voz.
+Ti perdono. In ginocchio, e per molto tempo. ¦ I forgive you. On your knees, and for a long time. ¦ Te perdono. De rodillas, y durante mucho tiempo.
+# Comandanti: Tudor
+Jasper Tudor ¦ Jasper Tudor ¦ Jasper Tudor
+Conte di Pembroke ¦ Earl of Pembroke ¦ Conde de Pembroke
+Fratellastro di Enrico VI. Combatté dal 1455 al 1487, quasi sempre in fuga. Crebbe il nipote Enrico e lo aiutò a diventare re. ¦ Half-brother of Henry VI. He fought from 1455 to 1487, nearly always on the run. He raised his nephew Henry and helped him become king. ¦ Hermanastro de Enrique VI. Combatió de 1455 a 1487, casi siempre huyendo. Crio a su sobrino Enrique y lo ayudó a ser rey.
+Sempre in fuga ¦ Always on the run ¦ Siempre huyendo
++2 dadi quando difende con non più di 4 unità ¦ +2 dice when defending with no more than 4 units ¦ +2 dados cuando defiende con no más de 4 unidades
+Colpisce, scappa in mare e poi ritorna. ¦ He strikes, flees by sea and then returns. ¦ Golpea, huye por mar y luego vuelve.
+Ho una barca pronta. Non si sa mai. ¦ I have a boat ready. You never know. ¦ Tengo una barca lista. Nunca se sabe.
+Entrate piano, stavolta restiamo. ¦ Go in quietly, this time we are staying. ¦ Entrad despacio, esta vez nos quedamos.
+Mio nipote ne sarà contento. ¦ My nephew will be pleased. ¦ Mi sobrino se alegrará.
+Conosco un sentiero. E poi una nave. ¦ I know a path. And then a ship. ¦ Conozco un sendero. Y luego un barco.
+Trent’anni così: ci si abitua. ¦ Thirty years of this: you get used to it. ¦ Treinta años así: uno se acostumbra.
+Zio di un re: suona bene, no? ¦ Uncle to a king: sounds good, doesn’t it? ¦ Tío de un rey: suena bien, ¿no?
+Preparate la barca. Di nuovo. ¦ Get the boat ready. Again. ¦ Preparad la barca. Otra vez.
+Fuggire è un mestiere, tradire no. ¦ Running away is a trade, betrayal is not. ¦ Huir es un oficio, traicionar no.
+# Comandanti: Percy
+Henry Percy ¦ Henry Percy ¦ Henry Percy
+Conte di Northumberland ¦ Earl of Northumberland ¦ Conde de Northumberland
+Suo padre morì a St Albans nel 1455, nella prima battaglia della guerra. Lui cadde a Towton nel 1461. I Percy e i Neville erano nemici da anni. ¦ His father died at St Albans in 1455, in the first battle of the war. He himself fell at Towton in 1461. The Percys and the Nevilles had been enemies for years. ¦ Su padre murió en St Albans en 1455, en la primera batalla de la guerra. Él cayó en Towton en 1461. Los Percy y los Neville eran enemigos desde hacía años.
+Guardiano del confine ¦ Guardian of the border ¦ Guardián de la frontera
+Difende il Nord e odia i Neville più di chiunque altro. ¦ He defends the North and hates the Nevilles more than anyone. ¦ Defiende el Norte y odia a los Neville más que a nadie.
+Al Nord si dice: un re a Londra, un Percy qui. ¦ In the North we say: a king in London, a Percy here. ¦ En el Norte se dice: un rey en Londres, un Percy aquí.
+Questa terra era già nostra. ¦ This land was already ours. ¦ Esta tierra ya era nuestra.
+Accendete i fuochi sulle torri. ¦ Light the beacons on the towers. ¦ Encended los fuegos en las torres.
+Il vento del nord cambia spesso. ¦ The north wind often changes. ¦ El viento del norte cambia a menudo.
+Mio padre avrebbe tenuto. Terremo anche noi. ¦ My father would have held. So will we. ¦ Mi padre habría resistido. También nosotros.
+La luna cresce, e non cala più. ¦ The moon is waxing, and will wane no more. ¦ La luna crece, y ya no mengua.
+La neve ci è venuta in faccia. ¦ The snow blew in our faces. ¦ La nieve nos dio en la cara.
+Ho visto la tua lancia dalla parte sbagliata della collina. ¦ I saw your lance on the wrong side of the hill. ¦ He visto tu lanza en el lado equivocado de la colina.

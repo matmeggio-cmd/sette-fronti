@@ -1,6 +1,6 @@
 // Tre regole della guerra delle due rose: il re prigioniero, Warwick creatore di re, i nobili alla finestra.
 export default ({R,IDS,NAT,U,ORDER,E,rg,Up})=>{
- const LONDRA='rslon',CALAIS='rscal',CAPO={AX:'EYO',AL:'ELA'},CASA={AX:'Casa di York',AL:'Casa di Lancaster'},SBARCO={AX:'rsken',AL:'rsdev'},STENDARDO=2,RENDITA=[2,0,2],CORONA=3,LIVREA=2,DUE=4,INIZIO='rsoxf';
+ const LONDRA='rslon',CALAIS='rscal',CAPO={AX:'EYO',AL:'ELA'},CASA={AX:'Casa di York',AL:'Casa di Lancaster'},SBARCO={AX:'rsken',AL:'rsdev'},STENDARDO=2,RENDITA=[2,0,2],CORONA=3,LIVREA=2,SCONTRO=4,INIZIO='rsoxf';
  const NOBILI={rsche:'Stanley',rsbed:'Grey',rsnor:'Mowbray'};
  const lato=(g,i)=>g.reg[i].own==='NEU'?null:NAT[g.reg[i].own].s,terra=(g,i,q)=>ORDER.reduce((s,n)=>s+(NAT[n].s===q?E.cnt(E.units(g,i,n),'L'):0),0);
  const re=g=>g.sp.re||INIZIO,tiene=g=>lato(g,re(g)),patto=g=>(g.sp.pat||0)>=g.round,warwick=g=>patto(g)?'AL':E.foe(tiene(g)||'AL'),rosso=(g,q)=>LIVREA+(lato(g,CALAIS)===q?1:0);
@@ -19,11 +19,11 @@ export default ({R,IDS,NAT,U,ORDER,E,rg,Up})=>{
    else E.log(g,`Warwick non può sbarcare ${rg(i,'in')}: il porto non è sicuro.`,i)},
   oltremare:(g,n)=>{const q=tiene(g);return q&&CAPO[q]===n?RENDITA:null},
   bonus(g,b,give){if(b.sea||b.reg!==re(g))return;const q=tiene(g);if(q&&b.B[q].length)give(q,STENDARDO,'il re è con noi')},
-  // chi resta padrone del campo contro almeno 2 unità convince i nobili vicini
-  dopo(g,b){if(b.type!=='land')return;const L=q=>b.B[q].filter(x=>U[x.t].k==='L'),v=q=>L(q).filter(x=>!x.dead&&!x.esc).length,a=v('AX'),l=v('AL');if(!a===!l)return;const w=a?'AX':'AL';if(L(E.foe(w)).length<DUE)return;
+  // chi resta padrone del campo contro almeno 4 unità convince i nobili vicini
+  dopo(g,b){if(b.type!=='land')return;const L=q=>b.B[q].filter(x=>U[x.t].k==='L'),v=q=>L(q).filter(x=>!x.dead&&!x.esc).length,a=v('AX'),l=v('AL');if(!a===!l)return;const w=a?'AX':'AL';if(L(E.foe(w)).length<SCONTRO)return;
    const n=L(w).find(x=>!x.dead)?.n;for(const i of vicini(b.reg))if(aspetta(g,i))sceglie(g,i,w,n)},
   preso(g,i,n,old){if(i!==re(g)||old==='NEU'||NAT[old].s===NAT[n].s)return;g.sp.cor=null;(g.sp.cat=g.sp.cat||[]).push([g.round,NAT[n].s]);E.log(g,`Re Enrico è prigioniero! Ora è nelle mani della ${CASA[NAT[n].s]}.`,i)},
-  fine(g){const q=incorona(g),c=g.sp.cor;if(!q){g.sp.cor=null;return null}g.sp.cor=[q,c?.[0]===q?c[1]+1:1];if(g.sp.cor[1]>=CORONA)return{w:q,why:'incoronazione a Westminster'};E.log(g,`La ${CASA[q]} ha il re e Londra: se li tiene ancora un round, vince la guerra.`,LONDRA);return null},
+  fine(g){const q=incorona(g),c=g.sp.cor;if(!q){g.sp.cor=null;return null}g.sp.cor=[q,c?.[0]===q?c[1]+1:1];if(g.sp.cor[1]>=CORONA)return{w:q,why:'incoronazione a Westminster'};E.log(g,`La ${CASA[q]} ha il re e Londra: ancora ${CORONA-g.sp.cor[1]} round così e vince la guerra.`,LONDRA);return null},
   // IA
   pregio:(g,i)=>(i===re(g)?14:0)+(i===LONDRA?6:i===SBARCO.AX||i===SBARCO.AL?3:i===CALAIS?2:0),
   peso:(g,n,i)=>i===re(g)&&tiene(g)!==NAT[n].s?2.500:0,
@@ -34,12 +34,12 @@ export default ({R,IDS,NAT,U,ORDER,E,rg,Up})=>{
   note(g,i){const o=[],q=tiene(g);
    if(i===re(g)&&q){const m=meta(g);o.push(['Re Enrico',`è qui, con la ${CASA[q]}. Chi lo tiene lancia 2 dadi in più in questo territorio. ${m===i?'Al prossimo round resta qui, se nulla cambia.':`Al prossimo round va ${rg(m,'in')}, se nulla cambia.`}`])}
    else if(meta(g)===i)o.push(['Re Enrico',`arriva qui al prossimo round, se questo resta l’esercito più forte.`]);
-   if(i===LONDRA)o.push(['Westminster','chi tiene insieme il re e Londra alla fine di 2 round di fila vince la guerra.']);
+   if(i===LONDRA)o.push(['Westminster',`chi tiene insieme il re e Londra alla fine di ${CORONA} round di fila vince la guerra.`]);
    for(const s of['AX','AL'])if(i===SBARCO[s])o.push(['Porto di Warwick',warwick(g)===s?`a ogni round sbarcano qui ${rosso(g,s)} reparti di fanti, finché il territorio è della ${CASA[s]}.`:`Warwick sbarca qui quando sta con la ${CASA[s]}.`]);
    if(i===CALAIS)o.push(['La guarnigione di Warwick','lo schieramento di Warwick riceve 1 reparto di fanti in più a round, se tiene Calais.']);
-   if(aspetta(g,i))o.push([`${NOBILI[i]}, nobile alla finestra`,'si unisce al primo che vince una battaglia contro almeno 2 unità in un territorio confinante. Se lo attacchi, passa al nemico.']);
+   if(aspetta(g,i))o.push([`${NOBILI[i]}, nobile alla finestra`,`si unisce al primo che vince una battaglia contro almeno ${SCONTRO} unità di terra in un territorio confinante. Se lo attacchi, passa al nemico.`]);
    return o},
   stato(g){const q=tiene(g),c=g.sp.cor,w=warwick(g),i=SBARCO[w],n=Object.keys(NOBILI).filter(i=>aspetta(g,i));return[
-   ['Re Enrico',q?`è ${rg(re(g),'in')}, con la ${CASA[q]}. ${c?'Un altro round con Londra e la guerra è vinta.':lato(g,LONDRA)===q?'Anche Londra è sua: a fine round comincia il conto.':'Gli manca Londra per vincere.'}`:'nessuno sa dove sia.'],
+   ['Re Enrico',q?`è ${rg(re(g),'in')}, con la ${CASA[q]}. ${c?`Ancora ${CORONA-c[1]} round con Londra e la guerra è vinta.`:lato(g,LONDRA)===q?'Anche Londra è sua: a fine round comincia il conto.':'Gli manca Londra per vincere.'}`:'nessuno sa dove sia.'],
    ['Warwick',`sta con la ${CASA[w]}. ${lato(g,i)===w?`Al prossimo round sbarca ${rg(i,'in')} con ${rosso(g,w)} reparti di fanti.`:`Non può sbarcare ${rg(i,'in')}, che è in mano nemica.`}`],
    ['Nobili alla finestra',n.length?`${n.map(i=>NOBILI[i]).join(', ')}: ${n.length===1?'aspetta':'aspettano'} di vedere chi vince.`:'hanno scelto tutti.']]}}};
