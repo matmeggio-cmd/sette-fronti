@@ -7,7 +7,7 @@ export default {
  monumenti:{vksel:'sala',vkvik:'sala',vkrog:'sala',vkjut:'sala',vkhed:'palizzata',vkdub:'palizzata',vkeas:'palizzata',vkmer:'sala',vksog:'monte',vkhor:'monte',vkopp:'monte',vkpit:'monte'},
  quadro:[600,760,860],
  scen:({setup,all,some,held,quante})=>({
-  scen:{n:'Vichinghi',d:'Anno 865. La Grande Armata sbarca in Inghilterra. Le navi lunghe risalgono i fiumi, e i re devono scegliere: combattere o pagare.',t:'Partita media',nat:[...AX,...AL],sides:Object.fromEntries([...AX.map(n=>[n,'AX']),...AL.map(n=>[n,'AL'])]),names:{AX:'Popoli del Nord',AL:'Regni d’Occidente'},vc:{AX:15,AL:20},max:10,du:2,bid:{d6:[['BDA','vkhed',{inf:1,art:1}],['BNO','vkdub',{inf:1}],['BDA','vkeas',{inf:1},m=>m.units]],dcol:[]},focus:'vkeas',zoom:.8,own:{},
+  scen:{n:'Vichinghi',d:'Anno 865. La Grande Armata sbarca in Inghilterra. Le navi lunghe risalgono i fiumi, e i re devono scegliere: combattere o pagare.',t:'Partita media',nat:[...AX,...AL],sides:Object.fromEntries([...AX.map(n=>[n,'AX']),...AL.map(n=>[n,'AL'])]),names:{AX:'Popoli del Nord',AL:'Regni d’Occidente'},vc:{AX:15,AL:20},max:10,du:2,bid:{d6:[['BDA','vkhed',{inf:1,art:1}],['BNO','vkdub',{inf:1}],['BDA','vkeas',{inf:1,art:1},m=>m.units],['BDA','vkeas',{arm:1},m=>!m.cmd&&(m.tech||m.vic!=='vc')],['BDA','vkeas',{inf:1},m=>!m.cmd&&(m.tech||m.vic==='vc')]],dcol:[['BAN','vklon',{inf:1},m=>!m.cmd&&!m.tech]]},focus:'vkeas',zoom:.8,own:{},
    cap:{AX:g=>all(g,'AX',['vkyor','vklon']),AL:g=>all(g,'AL',['vkeas','vkhed','vkjut'])},capT:'Popoli del Nord: York e Londra. Regni d’Occidente: Thetford, Hedeby e Jelling.',
    sp:['Navi lunghe: con almeno 1 nave lunga o nave drago alla foce, e nessuna nave nemica, fino a 4 unità vichinghe per ordine partono da una costa amica di quel mare e colpiscono lungo tutto il fiume. Una palizzata nemica ferma le navi: oltre non si passa.','Danegeld: un regno che a fine round ha almeno 6 denaro, e un fiume con la foce in mano ai Vichinghi, ne paga 3 alla loro flotta. Nel round dopo nessuna nave risale quel fiume.','Burh di Alfredo: dal round 4, in 8 territori del Wessex e degli Angli, chi difende lancia 1 dado in più per ogni burh vicino ancora presidiato, fino a 3.'],
    set:setup({
@@ -22,4 +22,4 @@ export default {
    BWE:[['Un solo regno: Londra e Anglia orientale',g=>all(g,'AL',['vklon','vkeas'])],['I re gallesi rendono omaggio: Galles',g=>held(g,'AL','vkgal')]],
    BAN:[['Pagani fuori da Thetford: Anglia orientale',g=>held(g,'AL','vkeas')],['Dal Humber al Clyde: Deira e Strathclyde',g=>all(g,'AL',['vkyor','vkstr'])]],
    BFR:[['Oltre l’Eider: Hedeby',g=>held(g,'AL','vkhed')],['La marca di Bretagna: Bretagna e Neustria',g=>all(g,'AL',['vkbre','vkneu'])]]}}),
- sera:{d6:[0,{}],dcol:[0,{}]}};
+ sera:{d6:[29,{crt:2}],dcol:[28,{}]}};
