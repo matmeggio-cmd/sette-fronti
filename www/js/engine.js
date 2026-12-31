@@ -75,6 +75,7 @@ export function dests(g,n,from,k,u=null){const o={},S=R[from].sea;
   for(const a of railReach(g,n,from))o[a]='ferrovia';
   for(const a of R[from].adj)if(allowed(g,n,a,'L'))o[a]=R[a].sea?'imbarco':'terra';
   if(Z.traghetto(g,n,from,'qvil')&&(u?cnt(u):1)<=Z.posti(g,n))o.qvil='traghetto';
+  if((u?cnt(u):1)<=Z.largaGalleria())for(const a of Z.gallerie(g,n,from))if(!o[a]&&allowed(g,n,a,'L'))o[a]='galleria';
   return o}
 // rotte di tre mari, per la flotta veloce: nessuna nave nemica nei due mari di passaggio
 function rotta3(g,n,from){const o={},S=side(n);for(const a of seaAdj(g,S,from))if(!foes(g,a,n,'N'))for(const b of seaAdj(g,S,a))if(b!==from&&!foes(g,b,n,'N'))for(const c of seaAdj(g,S,b))if(c!==from&&c!==a&&!o[c])o[c]=[from,a,b,c];return o}
@@ -182,7 +183,7 @@ export function execOrder(g,n,o){ // restituisce {ok,msg,path,moved}
   if(!(tS||allowed(g,n,o.to,o.k)))return fail('territorio vietato dai patti');const tr=betrays(g,n,o.to);
   if(o.k==='A'){shift(g,n,o.from,o.to,u);for(const t in u)sbarca(g,o.from,n,t,u[t]);if(o.nuke&&g.nuk?.[n]?.b>0&&!g.nuke[o.to]){g.nuk[n].b--;g.nuke[o.to]={n,m:o.nuke}}return done([o.from,o.to],u)}
   if(o.k==='L'&&!fS){
-    const via=Z.traghetto(g,n,o.from,o.to),adj=via||R[o.from].adj.includes(o.to);const sp=!adj&&special(g,n,o.from,u)?.[o.to];if(!adj&&!sp&&!railReach(g,n,o.from).has(o.to))return fail('percorso interrotto');
+    const via=Z.traghetto(g,n,o.from,o.to),adj=via||R[o.from].adj.includes(o.to);const sp=!adj&&special(g,n,o.from,u)?.[o.to];if(!adj&&!sp&&!railReach(g,n,o.from).has(o.to)&&!(cnt(u)<=Z.largaGalleria()&&Z.gallerie(g,n,o.from).includes(o.to)))return fail('percorso interrotto');
     const tot=cnt(u),need=Math.max(0,foes(g,o.from,n,'L')-(mates(g,o.from,n,'L')-tot));
     if(need>=tot)return fail('ordine bloccato dal nemico');if(need)[,u]=pickLeave(u,need);
     if(tS){const ok=V.carica(g,n,o.to,u),k=cnt(u)-cnt(ok);if(!cnt(ok))return fail('mancano i trasporti');if(k)log(g,`${NAT[n].n}: ${k===1?'1 unità resta':k+' unità restano'} a terra ${rg(o.from,'in')}, mancano i trasporti.`,o.from);u=ok}

@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
 """Terreno e zone delle battaglie singole. Uso: python3 tools/teatri/terreno.py st CARTELLA_QUOTE CARTELLA_NATURAL_EARTH
+Per i mondi inventati basta l'ID (chiave "finta" nel json, vedi libera.py): le coordinate sono i punti della mappa e le quote nascono dal seme.
 Da quote (Terrain Tiles, Mapzen) e fiumi (Natural Earth 10m) ricava: zone (tools/teatri/ID-zone.json), fiumi (www/js/mappe/ID-terra.js) e ombre (www/img-ID.webp).
 Le zone crescono dai centri: fiumi e burroni costano, quindi i confini li seguono. Il disegno puo' ingrandire una parte della mappa."""
 import sys,json,math,heapq,os
 import numpy as np
 from PIL import Image
 from scipy import ndimage as nd
-QUI=os.path.dirname(os.path.abspath(__file__));ID,DEM,GEO=sys.argv[1:4];C=json.load(open(f'{QUI}/{ID}-terreno.json'))
+QUI=os.path.dirname(os.path.abspath(__file__));ID,DEM,GEO=(sys.argv[1:]+['',''])[:3];C=json.load(open(f'{QUI}/{ID}-terreno.json'));FINTA='finta' in C
+if FINTA:C={'zoom':0,'lon':0,'lat':0,'kx':1,'ky':-1,**C}
 W,H,Z=C['w'],C['h'],C['zoom'];LO,LA,KX,KY=C['lon'],C['lat'],C['kx'],C['ky'];LENTI=[(*[(o-LO)*KX,(LA-l)*KY],r,m) for o,l,r,m in C.get('lenti',[])]
 g=lambda t,m:t*(1+(m-1)*(1-t)**2)
 def P(o,l):
@@ -25,17 +27,22 @@ def dens(l,st):
         k=max(1,int(math.hypot(b[0]-a[0],b[1]-a[1])/st));o+=[(a[0]+(b[0]-a[0])*q/k,a[1]+(b[1]-a[1])*q/k) for q in range(1,k+1)]
     return o
 # quote
-n=2**Z;yy,xx=np.mgrid[0:H,0:W].astype(np.float64);lon,lat=inv(xx,yy);px=(lon+180)/360*n;py=(1-np.arcsinh(np.tan(np.radians(lat)))/math.pi)/2*n
-X0,X1,Y0,Y1=int(px.min()),int(px.max()),int(py.min()),int(py.max());M=np.zeros(((Y1-Y0+1)*256,(X1-X0+1)*256),np.float32)
-for i in range(X0,X1+1):
-    for j in range(Y0,Y1+1):
-        a=np.asarray(Image.open(f'{DEM}/{i}_{j}.png').convert('RGB')).astype(np.float32);M[(j-Y0)*256:(j-Y0+1)*256,(i-X0)*256:(i-X0+1)*256]=a[...,0]*256+a[...,1]+a[...,2]/256-32768
-E=nd.map_coordinates(M,[(py-Y0)*256,(px-X0)*256],order=1,mode='nearest');print('quota',np.percentile(E,[0,5,50,95,100]).round())
+yy,xx=np.mgrid[0:H,0:W].astype(np.float64)
+if FINTA:
+    sys.path.insert(0,QUI);from libera import quote;E=quote(C)
+else:
+    n=2**Z;lon,lat=inv(xx,yy);px=(lon+180)/360*n;py=(1-np.arcsinh(np.tan(np.radians(lat)))/math.pi)/2*n
+    X0,X1,Y0,Y1=int(px.min()),int(px.max()),int(py.min()),int(py.max());M=np.zeros(((Y1-Y0+1)*256,(X1-X0+1)*256),np.float32)
+    for i in range(X0,X1+1):
+        for j in range(Y0,Y1+1):
+            a=np.asarray(Image.open(f'{DEM}/{i}_{j}.png').convert('RGB')).astype(np.float32);M[(j-Y0)*256:(j-Y0+1)*256,(i-X0)*256:(i-X0+1)*256]=a[...,0]*256+a[...,1]+a[...,2]/256-32768
+    E=nd.map_coordinates(M,[(py-Y0)*256,(px-X0)*256],order=1,mode='nearest')
+print('quota',np.percentile(E,[0,5,50,95,100]).round())
 # mare: tutto cio' che sta dentro il contorno dato; li' le zone di terra non arrivano
 def dentroPoli(L):
     from PIL import ImageDraw
     m=Image.new('1',(W,H));ImageDraw.Draw(m).polygon([P(*p) for p in L],fill=1);return np.asarray(m)
-MARE=dentroPoli(C['mare']) if 'mare' in C else np.zeros((H,W),bool)
+MARE=dentroPoli(C['mare']) if 'mare' in C else E<=0 if FINTA else np.zeros((H,W),bool)
 # isole: la costa viene dalle quote; "terre" aggiunge coste disegnate a mano, in punti della mappa, per le basi lontane fuori scala
 if C.get('costa'):
     MARE=nd.gaussian_filter((E>.5).astype(np.float32),C['costa'])<.46
@@ -71,7 +78,7 @@ if C.get('costa_ne'):
 E[MARE]=0
 # fiumi: da Natural Earth per nome, oppure a mano e portati sul fondovalle
 NE={}
-for f in('ne_10m_rivers_lake_centerlines','ne_10m_rivers_europe'):
+for f in(() if FINTA else('ne_10m_rivers_lake_centerlines','ne_10m_rivers_europe')):
     for q in json.load(open(f'{GEO}/{f}.json'))['features']:
         G=q['geometry']
         if G:NE.setdefault(q['properties'].get('name') or '?',[]).extend([G['coordinates']] if G['type']=='LineString' else G['coordinates'])
@@ -118,7 +125,7 @@ for f in C['fiumi']:
             if 0<=x<W and 0<=y<H:costo[max(0,y-r):y+r+1,max(0,x-r):x+r+1]=np.maximum(costo[max(0,y-r):y+r+1,max(0,x-r):x+r+1],f.get('c',12))
 # zone
 rn=np.random.default_rng(C.get('seme',7));nz=sum(nd.zoom(rn.random((H//k+3,W//k+3)),k,order=1)[:H,:W]*a for k,a in((90,1.1),(34,.9),(12,.7)))
-Es=nd.gaussian_filter(E,2);gy,gx=np.gradient(Es);cost=costo+nz*(costo<2)+np.minimum(2.2,np.hypot(gx,gy)*C.get('pendio',.9))
+Es=nd.gaussian_filter(E,2);gy,gx=np.gradient(Es);cost=costo+nz*C.get('mosso',1)*(costo<2)+np.minimum(2.2,np.hypot(gx,gy)*C.get('pendio',.9))
 nomi=list(C['zone']);lab=np.full((H,W),-1,np.int16);dist=np.full((H,W),1e18);Q=[]
 for i,k in enumerate(nomi):
     for q in C['zone'][k]:
@@ -142,6 +149,10 @@ while Q:
             e=d+k*cl[v][u]
             if e<dist[v,u]-1e-9:dist[v,u]=e;lab[v,u]=i;heapq.heappush(Q,(e,v,u,i))
 lab[lab<0]=-1
+# mondi inventati: confini mossi, tranne dove seguono un fiume
+if C.get('onda'):
+    o=[nd.gaussian_filter(rn.standard_normal((H,W)),11) for _ in(0,1)]+[nd.gaussian_filter(rn.standard_normal((H,W)),4) for _ in(0,1)];o=[a/a.std() for a in o];k=C['onda']*np.clip(nd.distance_transform_edt(costo<2)/22,0,1)
+    v=lab[np.clip(yy+(o[0]+o[2]*.35)*k,0,H-1).astype(int),np.clip(xx+(o[1]+o[3]*.35)*k,0,W-1).astype(int)];lab=np.where((lab>=0)&(v>=0),v,lab)
 if DEP is not None:lab[(lab<0)&~MARE]=DEP
 # niente isolotti: ogni zona e' il suo pezzo piu' grande, il resto va ai vicini
 for _ in range(2):
@@ -202,7 +213,11 @@ Es=nd.gaussian_filter(E,C.get('sfuma',5));gy,gx=np.gradient(Es);d=np.tanh((gx*.7
 R=f'{QUI}/../../www';Image.fromarray(np.clip(v*128,0,255).astype(np.uint8)).save(f'{R}/img-{ID}.webp',quality=80)
 def corto(l):
     r=rdp([tuple(p) for p in l],.45);return [round(v,1) for p in r for v in p]
-PAL=''.join('M'+'L'.join('%.0f %.0f'%P(*p) for p in l)+'Z' for l in C.get('palude',[])) or 'M0 0'
+def tondo(l): # nei mondi inventati i bordi della palude sono morbidi
+    if FINTA:
+        for _ in range(3):l=[q for a,b in zip(l,l[1:]+l[:1]) for q in((a[0]*.75+b[0]*.25,a[1]*.75+b[1]*.25),(a[0]*.25+b[0]*.75,a[1]*.25+b[1]*.75))]
+    return l
+PAL=''.join('M'+'L'.join('%.0f %.0f'%p for p in tondo([P(*q) for q in l]))+'Z' for l in C.get('palude',[])) or 'M0 0'
 # campi minati: file di mine ai due lati del confine fra zone avverse
 if 'mine' in C:
     A,B=[np.isin(lab,[nomi.index(k) for k in l]) for l in C['mine']];a=nd.gaussian_filter(A.astype(np.float32),6);gy,gx=np.gradient(a);F=[]
@@ -216,6 +231,9 @@ if 'mine' in C:
                 X,Y=x+(u*d-v*t if q==0 else -u*d-v*t),y+(v*d+u*t if q==0 else -v*d+u*t)
                 if 0<=int(Y)<H and 0<=int(X)<W and lab[int(Y),int(X)]>=0 and nomi[lab[int(Y),int(X)]] in a:o.append([round(float(X)),round(float(Y))])
     C['disegno']['mine']=o
+if FINTA:
+    from libera import cime,selve
+    ce=[C['zone'][k][0][:2] for k in nomi];D=C['disegno'];D['boschi']=D.get('boschi',[])+selve(C,lab,nomi,ce);D['simboli']=cime(C,E,ce+[s[1:3] for s in D.get('simboli',[])])+D.get('simboli',[])
 TE={'pal':PAL,'fiumi':[[a,b,corto(l)] for a,b,l in FI],'sbarco':[],'porti':[],**C['disegno']}
 open(f'{R}/js/mappe/{ID}-terra.js','w').write(f"// {C['nome']}: fiumi, boschi, ferrovie dell'epoca. Generato da tools/teatri/terreno.py: non modificare a mano\nexport default "+json.dumps(TE,ensure_ascii=False,separators=(',',':'))+';\n')
 ar=np.bincount(lab[lab>=0],minlength=len(nomi));print({k:int(a) for k,a in zip(nomi,ar)})
