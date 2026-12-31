@@ -29,7 +29,7 @@ P('XSA',{
  aerocche:{t:'Le due rocche',d:'+3 dadi quando difendi un territorio con non più di 4 tue unità di terra.',...dif(3,pochi)},
  aeriva:{t:'La riva del Granico',d:'+4 dadi quando difendi Dascilio, Sardi o Gordio con almeno 1 squadrone di cavalleria.',...dif(4,x=>['aedas','aesar','aegor'].includes(x.i)&&num(x.mio,'mec','arm')>0)}});
 P('XIN',{
- aeelefanti:{t:'Il recinto degli elefanti',d:'1 elefante arriva subito a Idaspe, a Patala o nei Catei.',...rin(['aeida','aepat','aecat'],'htk',1)},
+ aeelefanti:{t:'Il recinto degli elefanti',d:'1 elefante arriva subito sull’Idaspe, a Patala o tra i Catei.',...rin(['aeida','aepat','aecat'],'htk',1)},
  aemonsone:{t:'Settanta giorni di pioggia',d:'In questo round chi combatte contro di te in India o a Taxila lancia 2 dadi in meno.',fx:'inverno',dd:-2,f:x=>!x.sea&&['aeida','aecat','aemal','aepat','aetax'].includes(x.i)},
  aevedette:{t:'Vedette lungo il fiume',d:'Scegli un tuo territorio: se viene attaccato, prima della battaglia accorrono fino a 3 tue unità di terra dai territori vicini.',...cifra},
  aearchi:{t:'Archi alti come un uomo',d:'+3 dadi quando difendi con almeno 3 fanterie.',...dif(3,con(3,'inf'))},

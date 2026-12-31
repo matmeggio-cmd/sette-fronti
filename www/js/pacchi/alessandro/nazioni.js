@@ -10,8 +10,8 @@ export default {
   XPE:{n:'Persia',a:'la',c:'#7c4a9c',th:9,cap:'aeper',el:'cap',ag:'persiana',no:'cr bb',mx:{inf:6,art:.8,mec:2.4,arm:1.4,htk:.6,bun:.3,dd:.2,tra:.2},fig:{inf:'persiano',htk:'carrofal'}},
   XSA:{n:'Satrapi',a:'i',c:'#b5472f',th:8,cap:'aesar',el:'cap',ag:'dei satrapi',no:'htk',mx:{inf:5.5,art:1,mec:1.8,arm:.8,mar:.4,bun:.5,dd:1,cr:.5,tra:.6},fig:{inf:'persiano',mar:'oplita'}},
   XIN:{n:'India',a:'l’',c:'#4f8f63',th:8,cap:'aeida',el:'cap',ag:'indiana',no:'cr bb mar',mx:{inf:6,art:.5,mec:1.4,arm:.4,htk:1.6,bun:.2,dd:.1,tra:.1},fig:{inf:'persiano'}}},
- arti:{la:'aetra aetes aecap aecil aesir aepar aecar aeged aebat aesog','l’':'aearm aeatr aeirc aeari aeara',il:'aeprp aeida',i:'aemal aecat'},
- nel:'aeprp aemal aecat',
+ arti:{la:'aetra aetes aecap aecil aesir aepar aecar aeged aebat aesog','l’':'aearm aeatr aeirc aeari aeara aeida',il:'aeprp',i:'aemal aecat'},
+ nel:'aeprp aeida aemal aecat',
  schieramenti:{Macedonia:'la',Persia:'la'},
  doti:{
   XMA:[v('Miniere del Pangeo: 1 denaro in più a round.','res',{v:[1,0,0]})],
