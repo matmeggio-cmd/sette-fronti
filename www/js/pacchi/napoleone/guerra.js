@@ -6,7 +6,7 @@ export default {
   tech:{jet:null,sub:null,hvb:null,raz:W('Artiglieria a cavallo','+1 dado ai cannoni'),pan:W('Rimonta dei cavalli','+1 dado a cavalleria pesante e Guardia'),ind:W('Forniture di Stato','1 unità in più per ogni arsenale'),syn:W('Carta moneta','+2 denaro a round')}},
  quadro:[930,640,900],
  scen:({setup,all,some,held})=>({
-  scen:{n:'Napoleone',d:'Un uomo contro quattro imperi. Da Lisbona a Mosca, l’Europa cambia padrone a passo di marcia.',t:'Partita completa',nat:[...AX,...AL],sides:Object.fromEntries([...AX.map(n=>[n,'AX']),...AL.map(n=>[n,'AL'])]),names:{AX:'Francia',AL:'Coalizione'},vc:{AX:20,AL:29},max:10,goal:15,du:3,bid:{d6:[],dcol:[]},focus:'npbav',zoom:.85,own:{},
+  scen:{n:'Napoleone',d:'Un uomo contro quattro imperi. Da Lisbona a Mosca, l’Europa cambia padrone a passo di marcia.',t:'Partita completa',nat:[...AX,...AL],sides:Object.fromEntries([...AX.map(n=>[n,'AX']),...AL.map(n=>[n,'AL'])]),names:{AX:'Francia',AL:'Coalizione'},vc:{AX:19,AL:30},max:10,goal:13,du:3,bid:{d6:[],dcol:[['ZFR','npren',{inf:5,art:2}],['ZFR','npbav',{inf:1,art:1},m=>m.crt],['ZFR','npbav',{inf:1},m=>m.crt&&m.cmd],['ZFR','npren',{inf:3,art:2},m=>m.obj],['ZFR','npmil',{inf:2},m=>m.adv],['ZAU','npvie',{inf:4,art:1},m=>m.cmd],['ZRU','npkie',{inf:3,art:1,mec:1},m=>m.cmd]]},focus:'npbav',zoom:.85,own:{},
    peace:{ZPR:3},tri:{ZPR:['npdan','npmor']},
    cap:{AX:g=>all(g,'AX',['npvie','npber']),AL:g=>all(g,'AL',['npmil','npren'])},capT:'Francia: Vienna e Berlino. Coalizione: Alsazia-Renania e Lombardia-Piemonte.',
    sp:['L’imperatore: a ogni round, nella prima battaglia di terra in cui combatte la Guardia francese, la Francia lancia 3 dadi in più. Se la perde, riceve 2 punti di stress.','Blocco continentale: ogni porto aperto al commercio britannico rende 1 risorsa a round al Regno Unito. I porti sono 10, e quelli della Francia sono chiusi.','Guerriglia: dal round 3, un territorio spagnolo o portoghese occupato dalla Francia insorge se ci sono meno di 3 sue unità di terra. Non rende nulla, e chi lo attacca lancia 2 dadi in più.','La Prussia resta neutrale fino al round 3. Entra prima se la Francia prende la Danimarca o la Moravia, o se le dichiara guerra.'],
@@ -17,9 +17,9 @@ export default {
     ZRU:{npkie:'4inf 1art 1mec',npmin:'3inf 1art 1mec',nplit:'3inf 1art',nppie:'2inf 1art 1htk',npmos:'2inf 1art',npsmo:'1inf',npode:'2inf 1mec',npsbl:'1cr 1dd 1tra',npsne:'1dd'},
     ZPR:{npber:'4inf 2art 1arm',npsas:'4inf 1art 1mec',npsle:'2inf 1art',npvar:'2inf 1mec',npkon:'2inf'}})},
   obj:{
-   ZFR:[['La strada di Vienna: Tirolo-Salisburgo e Vienna',g=>all(g,'AX',['nptir','npvie'])],['Tutta l’Italia: Veneto e Regno di Napoli',g=>all(g,'AX',['npven','npnap'])],['Il ducato di Varsavia: Varsavia-Posnania o Slesia',g=>some(g,'AX',['npvar','npsle'])],['Blocco al nord: Hannover e Danimarca',g=>all(g,'AX',['nphan','npdan'])]],
+   ZFR:[['La strada di Vienna: Tirolo-Salisburgo o Vienna',g=>some(g,'AX',['nptir','npvie'])],['Tutta l’Italia: Veneto e Regno di Napoli',g=>all(g,'AX',['npven','npnap'])],['Il ducato di Varsavia: Varsavia-Posnania o Slesia',g=>some(g,'AX',['npvar','npsle'])],['Blocco al nord: Hannover e Danimarca',g=>all(g,'AX',['nphan','npdan'])]],
    ZUK:[['Una porta sul continente: Belgio o Olanda',g=>some(g,'AL',['npbel','npola'])],['La Spagna libera: Castiglia e Andalusia',g=>all(g,'AL',['npmad','npand'])]],
-   ZAU:[['Di nuovo a Milano: Lombardia-Piemonte',g=>held(g,'AL','npmil')],['Il cuore dell’impero: Vienna, Boemia e Moravia',g=>all(g,'AL',['npvie','npboe','npmor'])]],
-   ZRU:[['Lo zar sul Danubio: Valacchia-Moldavia e Rumelia',g=>all(g,'AL',['npval','npcos'])],['Mosca non si tocca: Mosca, Smolensk e Bielorussia',g=>all(g,'AL',['npmos','npsmo','npmin'])]],
-   ZPR:[['Il ponte sul Reno: Alsazia-Renania o Hannover',g=>some(g,'AL',['npren','nphan'])],['Berlino e Lipsia restano nostre',g=>all(g,'AL',['npber','npsas'])]]}}),
+   ZAU:[['Di nuovo a Milano: Lombardia-Piemonte',g=>held(g,'AL','npmil')],['Rivincita sul Danubio: Baviera-Svevia',g=>held(g,'AL','npbav')]],
+   ZRU:[['Lo zar sul Danubio: Valacchia-Moldavia e Rumelia',g=>all(g,'AL',['npval','npcos'])],['I cosacchi sul Reno: Alsazia-Renania o Olanda',g=>some(g,'AL',['npren','npola'])]],
+   ZPR:[['Il premio promesso: Hannover',g=>held(g,'AL','nphan')],['La battaglia delle nazioni: Sassonia e Boemia',g=>all(g,'AL',['npsas','npboe'])]]}}),
  sera:{d6:[0,{}],dcol:[0,{}]}};
