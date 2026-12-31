@@ -19,7 +19,7 @@ export function stile(k=MAP.th){const q=PACCHI[k]||{},t=TEATRI[k]||{},e=t.era,b=
   // un pacchetto con parole sue: ciò che non traduce resta moderno (una ferrovia vera resta un treno)
   if(L){o.risorsa=PAROLE.petrolio[L.petrolio||'petrolio']||b.risorsa;o.strada=PAROLE.ferrovia[L.ferrovia||'ferrovia']||b.strada;if(L.fabbrica||scena==='citta')o.fabbrica=PAROLE.fabbrica[L.fabbrica||'fabbrica']||b.fabbrica}
   else if(scena==='citta')Object.assign(o,{risorsa:'petrolio',strada:'treno',fabbrica:'fabbrica'});
-  if(t.strade!==undefined)o.strada=t.strade?'carro':o.strada==='carro'?'treno':o.strada;o.monumenti=q.monumenti||t.monumenti||{};return memo[ch]=Object.assign(o,q.icone||t.icone||{})}
+  if(t.strade!==undefined)o.strada=t.strade?'carro':o.strada==='carro'?'treno':o.strada;o.monumenti=q.monumenti||t.monumenti||{};o.suoli=q.suoli||t.suoli;return memo[ch]=Object.assign(o,q.icone||t.icone||{})}
 // strade e carri al posto di binari e treni
 export const strade=()=>stile()?.strada==='carro';
 // ---------- armi: come colpisce ogni figura ----------
