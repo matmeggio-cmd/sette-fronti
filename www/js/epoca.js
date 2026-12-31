@@ -30,7 +30,7 @@ export const ARMI={...L('lancia','oplita legionario falangita cavleg cavpes carr
   ...L('spada','gallo armigero ariete vichingo huscarl cavjap samurai guardiajp ussaro cavkepi corazziere umano nano orco scheletro'),
   ...L('freccia','persiano marinaio mura oneraria trireme arcolungo arciere castello palizzata cocca galea drakkar snekkja knarr kobaya elfo barcone'),...L('dardo','balista veliero'),
   ...L('pietra','catapulta quinquereme ammiraglia trabucco'),...L('archibugio','archibugiere castellojp sekibune'),...L('bombarda','bombarda cannonejp caravella atakebune cannonenano'),
-  ...L('moschetto','fuciliere giubba bianco pavlov moschettiere kepi prussiano guardia'),...L('mitraglia','mitragliera'),...L('cannone','cannone batteria ridotta brigantino fregata vascello treponti piroscafo monitor corazzata6 vaporetto'),
+  ...L('moschetto','fuciliere giubba bianco pavlov moschettiere kepi prussiano guardia'),...L('mitraglia','mitragliera'),...L('cannone','cannone cannone6 batteria ridotta brigantino fregata vascello treponti piroscafo monitor corazzata6 vaporetto'),
   ...L('mazza','troll golem bruto'),...L('zanne','lupo cinghiale grifone serpente infetto corridore mostro stormo'),...L('magia','torre galeone'),...L('fuoco','drago viverna'),
   ...L('raggio','spaziale alieno drone capsula scudo stellare navetta corvettas portacaccia'),...L('plasma','plasma antigrav mech stellarebis orbitale fantasma incrociatores corazzatas'),...L('acido','sputatore'),...L('','superstite barricata furgone')};
 // figura nuova o senza arma scritta: decide il tipo di unità
@@ -44,7 +44,7 @@ export function arma(t,n){const s=stile();if(!s||!U[t])return'';const f=figura(t
 // chi va addosso al nemico invece di tirare da lontano
 export const MISCHIA=new Set(['lancia','spada','mazza','zanne']);export const POLVERE=new Set(['moschetto','archibugio','mitraglia','cannone','bombarda']);
 // chi colpito resta sul campo come relitto; uomini e animali invece cadono
-const MACCHINE=new Set('catapulta mura carrofal trabucco bombarda ariete castello palizzata cannonejp castellojp cannone mitragliera ridotta balista cannonenano torre golem plasma drone antigrav mech capsula scudo barricata furgone'.split(' '));
+const MACCHINE=new Set('catapulta mura carrofal trabucco bombarda ariete castello palizzata cannonejp castellojp cannone cannone6 mitragliera ridotta balista cannonenano torre golem plasma drone antigrav mech capsula scudo barricata furgone'.split(' '));
 export const macchina=(t,n)=>{const s=stile();return!s||(MACCHINE.has(figura(t,n))||!(figura(t,n) in ARMI)&&/^(art|bun)$/.test(t))};
 export const animale=f=>/^(elefante|grifone|viverna|drago|stormo|serpente|lupo|cinghiale|troll|mostro)$/.test(f);
 export const cavallo=f=>/^(cav(?!jap)|carrofal|ulano|ussaro|corazziere|cervo)/.test(f);
