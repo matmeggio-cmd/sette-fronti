@@ -214,13 +214,13 @@ Cade {0} ¦ {0:bare} falls ¦ Cae {0:n}
 {0} in mano inglese ¦ {0} in British hands ¦ {0}, en manos inglesas
 {0} in mano americana ¦ {0} in American hands ¦ {0}, en manos estadounidenses
 {0} in mano cinese ¦ {0} in Chinese hands ¦ {0}, en manos chinas
-Bandiera tedesca {0} ¦ German flag over {0:n} ¦ Bandera alemana {0:in}
-Bandiera italiana {0} ¦ Italian flag over {0:n} ¦ Bandera italiana {0:in}
-Bandiera giapponese {0} ¦ Japanese flag over {0:n} ¦ Bandera japonesa {0:in}
-Bandiera sovietica {0} ¦ Soviet flag over {0:n} ¦ Bandera soviética {0:in}
-Bandiera inglese {0} ¦ British flag over {0:n} ¦ Bandera inglesa {0:in}
-Bandiera americana {0} ¦ American flag over {0:n} ¦ Bandera estadounidense {0:in}
-Bandiera cinese {0} ¦ Chinese flag over {0:n} ¦ Bandera china {0:in}
+Bandiera tedesca su {0} ¦ German flag over {0:n} ¦ Bandera alemana {0:in}
+Bandiera italiana su {0} ¦ Italian flag over {0:n} ¦ Bandera italiana {0:in}
+Bandiera giapponese su {0} ¦ Japanese flag over {0:n} ¦ Bandera japonesa {0:in}
+Bandiera sovietica su {0} ¦ Soviet flag over {0:n} ¦ Bandera soviética {0:in}
+Bandiera inglese su {0} ¦ British flag over {0:n} ¦ Bandera inglesa {0:in}
+Bandiera americana su {0} ¦ American flag over {0:n} ¦ Bandera estadounidense {0:in}
+Bandiera cinese su {0} ¦ Chinese flag over {0:n} ¦ Bandera china {0:in}
 su {0} ¦ {0:su} ¦ {0:su}
 Finora era {0}. ¦ Until now it was {0}. ¦ Hasta ahora estaba {0}.
 Finora era neutrale. ¦ Until now it was neutral. ¦ Hasta ahora era neutral.

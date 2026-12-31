@@ -7,4 +7,5 @@ import p4 from './pacchi/pianeti/index.js';
 import p5 from './pacchi/roma/index.js';
 import p6 from './pacchi/samurai/index.js';
 import p7 from './pacchi/secessione/index.js';
-export const PACCHI=Object.fromEntries([p0,p1,p2,p3,p4,p5,p6,p7].map(p=>[p.id,p]));
+import p8 from './pacchi/vichinghi/index.js';
+export const PACCHI=Object.fromEntries([p0,p1,p2,p3,p4,p5,p6,p7,p8].map(p=>[p.id,p]));

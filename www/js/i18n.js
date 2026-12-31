@@ -18,7 +18,7 @@ let lexD=null;const rilex=()=>{const m=lexD?.[lang];lex=m?{m,re:new RegExp('(?<!
   if(lex&&globalThis.document)watch()};
 const chiave=()=>lang+lexk;
 const PREP=['','di','a','da','in','su','con','per'],SI=PARTI;
-const Up=s=>s.replace(/\p{L}/u,c=>c.toUpperCase()),Lo=s=>/^\p{Lu}{2}|^\p{Lu}-/u.test(s)?s:s[0].toLowerCase()+s.slice(1),esc=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+const Up=s=>s.replace(/^[^\p{L}\d]*\p{L}/u,c=>c.toUpperCase()),Lo=s=>/^\p{Lu}{2}|^\p{Lu}-/u.test(s)?s:s[0].toLowerCase()+s.slice(1),esc=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
 function build(D){X=D;mem=new Map();ent={};un={};low={};P=[];
   // popoli al plurale dei pacchi («gli Elfi conquistano»): nelle traduzioni [captures|capture] sceglie la seconda forma quando il soggetto {0} è uno di loro
   PL=new Set(ORDER.filter(n=>Object.values(PACCHI).some(p=>p.naz[n])&&/^(i|gli|le)$/.test(NAT[n].a)&&/^(the (?!United )|los |las )/.test(D.nat[n])).map(n=>na(n).toLowerCase()));

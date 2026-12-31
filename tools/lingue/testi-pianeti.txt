@@ -182,3 +182,16 @@ Fornace ¦ Furnace ¦ Fragua
 Scoria ¦ Cinder ¦ Escoria
 Ocra ¦ Ochre ¦ Ocre
 nati tra le stelle ¦ born among the stars ¦ nacidos entre las estrellas
+# Notizie dal Fronte
+Bandiera dei Coloni su {0} ¦ Settler flag over {0:n} ¦ Bandera de los Colonos {0:in}
+{0} in mano ai Coloni ¦ {0} in Settler hands ¦ {0}, en manos de los Colonos
+in mano ai Coloni ¦ in Settler hands ¦ en manos de los Colonos
+Bandiera dei Murmuri su {0} ¦ Murmur flag over {0:n} ¦ Bandera de los Murmurios {0:in}
+{0} in mano ai Murmuri ¦ {0} in Murmur hands ¦ {0}, en manos de los Murmurios
+in mano ai Murmuri ¦ in Murmur hands ¦ en manos de los Murmurios
+Bandiera dei Nomadi su {0} ¦ Nomad flag over {0:n} ¦ Bandera de los Nómadas {0:in}
+{0} in mano ai Nomadi ¦ {0} in Nomad hands ¦ {0}, en manos de los Nómadas
+in mano ai Nomadi ¦ in Nomad hands ¦ en manos de los Nómadas
+Bandiera del Consorzio su {0} ¦ Consortium flag over {0:n} ¦ Bandera del Consorcio {0:in}
+{0} in mano al Consorzio ¦ {0} in Consortium hands ¦ {0}, en manos del Consorcio
+in mano al Consorzio ¦ in Consortium hands ¦ en manos del Consorcio

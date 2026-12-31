@@ -459,6 +459,21 @@ Pacchetto `www/js/pacchi/samurai/` (id `samurai`, era `medio`, epoca `medioevo`)
 - Equilibrio vittorie dell'Ovest su 200 partite per caso, con 0, 2 (eventi e comandanti), 2 (tecnologie e unità), 4 e tutte le regole: dadi con i numeri 52, 54, 50, 55, 50% (città) e 51, 53, 49, 55, 50% (capitali); dadi colorati 49, 54, 55, 47, 53% e 49, 54, 55, 46, 53%. Nessuna partita senza vincitore. Con le capitali quasi tutte le partite arrivano al round 10. Con i comandanti accesi l'Ovest gioca meglio: per questo in `bid` i rinforzi vanno all'Est.
 - Prove: `test/regole-samurai.test.mjs`.
 
+## Vichinghi: 865
+
+Pacchetto `www/js/pacchi/vichinghi/` (id `vichinghi`, era `medio`, epoca `medioevo`): 42 territori e 11 mari, 5 popoli, 30 carte. Popoli del Nord (Danesi, Norvegesi) contro Regni d'Occidente (Wessex, Angli, Franchi); 9 territori neutrali. La mappa nasce da `tools/teatri/vichinghi.mjs` con `FINI=1` e una lente sull'Inghilterra; i fiumi si disegnano con `FIUMI`. I confini sono semplificati: la Lotaringia comprende la Renania, la Mercia le Midlands.
+
+- Navi lunghe (`gallerie`): 7 fiumi, ognuno con un mare alla foce. Con almeno 1 nave lunga o nave drago alla foce e nessuna nave nemica, fino a 4 unità vichinghe per ordine partono da una costa amica di quel mare, o da un territorio amico del fiume, e colpiscono lungo il corso. Una palizzata nemica si può assalire, ma oltre non si passa.
+- Danegeld (`fine`): a fine round il primo regno lungo un fiume con la foce in mano ai Vichinghi paga 3 denaro alla flotta più forte, se ne ha almeno 6. Nel round dopo quel fiume è chiuso (`g.sp.tre`).
+- Burh di Alfredo (`bonus`): dal round 4, in 8 territori del Wessex e degli Angli, +1 dado a chi difende per ogni burh vicino presidiato e non in battaglia, fino a 3.
+- IA: `rotta` porta le flotte alle foci, `verso` e `presidio` coprono i territori sui fiumi, `peso` fa contare i burh, `pregio` e `foga` guidano verso le città degli obiettivi, `preda` assegna i neutrali.
+- Quante volte scattano, in 10 partite tra IA con i dadi con i numeri: 80 ordini verso territori di fiume non confinanti con la partenza (qualcuno può essere uno sbarco), 41 pagamenti del danegeld.
+- Vittoria: 15 città chiave il Nord, 20 i Regni, su 25; oppure York e Londra (Nord), Thetford, Hedeby e Jelling (Regni). Dopo 10 round vince chi ha guadagnato più valore strategico.
+- Equilibrio, vittorie del Nord su 200 partite per caso, con 0, 2 (eventi e comandanti), 2 (tecnologie e unità), 4 e tutte le regole: dadi con i numeri 57, 54, 57, 53, 53% (città) e 52, 50, 47, 47, 51% (capitali); dadi colorati 56, 56, 54, 50, 53% e 52, 55, 49, 52, 55%. Nessuna partita senza vincitore; durata media 7,6–9,6 round. Con gli stessi rinforzi i dadi con i numeri favoriscono i Regni: per questo `bid` aiuta soprattutto il Nord. L'esito è sensibile: 1 o 2 unità in Anglia orientale spostano parecchi punti.
+- Partita in una sera: 700 partite per tipo di dadi, base 29 e 28.
+- Insegne: corvo, nave, drago, due croci. Niente rune né elmi con le corna.
+- Prove: `test/regole-vichinghi.test.mjs`.
+
 ## Napoleone: l'Europa del 1805
 
 Guerra a pacchetto (`www/js/pacchi/napoleone/`, id `napoleone`, era ed epoca `imperi`): 42 territori, 13 mari, 5 nazioni, 30 carte. Francia contro Regno Unito, Austria, Russia e Prussia. La mappa usa le province precise (`FINI=1`); due toppe coprono i comuni troppo piccoli di Londra e della Slovenia.
