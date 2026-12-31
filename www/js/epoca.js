@@ -1,0 +1,62 @@
+// L'aspetto e il suono di ogni epoca, in un posto solo: scena di battaglia, arma di ogni figura, icone di risorse, strade e fabbriche.
+// Le guerre moderne non hanno epoca: qui restituiscono sempre vuoto e tutto resta com'era.
+import {U,TH,MAP,onMap,teatroDi,veste,NAT} from './data.js';import {TEATRI} from './teatri.js';import {PACCHI} from './pacchi.js';import {ERE} from './ere.js';
+// quello che un'epoca dà se il pacchetto non dice altro. mare: vela, remi, stelle; suoni: banchi di js/cues.js
+const EPOCA={antica:{scena:'mediterraneo',armi:'antica',mare:'remi',risorsa:'moneta',strada:'carro',fabbrica:'fucina'},
+  medio:{scena:'castelli',armi:'medio',mare:'remi',risorsa:'moneta',strada:'carro',fabbrica:'fucina'},
+  imperi:{scena:'campagna',armi:'imperi',mare:'vela',risorsa:'moneta',strada:'carro',fabbrica:'opificio'},
+  fantasy:{scena:'incanto',armi:'fantasy',mare:'vela',risorsa:'mana',strada:'carro',fabbrica:'fucina'},
+  futuro:{scena:'spazio',armi:'futuro',mare:'stelle',risorsa:'plasma',strada:'navetta',fabbrica:'cupola'}};
+// scene che si portano dietro altro
+const SCENA={citta:{armi:'zombi',mare:'motore'}};
+export const SCENE=['mediterraneo','oriente','castelli','nordico','giappone','campagna','incanto','spazio','citta'];
+// parola a schermo -> disegno: così l'icona dice sempre quello che dice il testo
+const PAROLE={petrolio:{denaro:'moneta',oro:'moneta',argento:'moneta',mana:'mana',plasma:'plasma',petrolio:'petrolio'},ferrovia:{strada:'carro',navetta:'navetta',ferrovia:'treno'},fabbrica:{fucina:'fucina',officina:'opificio',fabbrica:'fabbrica'}};
+const memo={};
+// tutto ciò che distingue la guerra k; null per le guerre moderne
+export function stile(k=MAP.th){const q=PACCHI[k]||{},t=TEATRI[k]||{},e=t.era,b=EPOCA[e];if(!b)return null;const sc=q.scena||t.scena,ch=k+'|'+e+'|'+sc;if(memo[ch])return memo[ch];
+  const scena=SCENE.includes(sc)?sc:b.scena,o={era:e,...b,scena,...SCENA[scena]},L=q.lessico?.it;
+  // un pacchetto con parole sue: ciò che non traduce resta moderno (una ferrovia vera resta un treno)
+  if(L){o.risorsa=PAROLE.petrolio[L.petrolio||'petrolio']||b.risorsa;o.strada=PAROLE.ferrovia[L.ferrovia||'ferrovia']||b.strada;if(L.fabbrica||scena==='citta')o.fabbrica=PAROLE.fabbrica[L.fabbrica||'fabbrica']||b.fabbrica}
+  else if(scena==='citta')Object.assign(o,{risorsa:'petrolio',strada:'treno',fabbrica:'fabbrica'});
+  return memo[ch]=Object.assign(o,q.icone||t.icone||{})}
+// ---------- armi: come colpisce ogni figura ----------
+// lancia, spada, mazza, zanne: si va addosso. freccia, dardo, pietra, acido: volano in parabola. moschetto, archibugio, mitraglia, cannone, bombarda: polvere da sparo.
+// magia, fuoco, raggio, plasma. '' : arma moderna, come nelle altre guerre
+const L=(a,s)=>Object.fromEntries(s.split(' ').map(k=>[k,a]));
+export const ARMI={...L('lancia','oplita legionario falangita cavleg cavpes carrofal elefante picchiere cavmed cavaliere cavcor sassone cavnor ashigaru ulano cavfan cervo'),
+  ...L('spada','armigero ariete vichingo huscarl cavjap samurai guardiajp ussaro cavkepi corazziere umano nano orco scheletro'),
+  ...L('freccia','persiano marinaio mura oneraria trireme arcolungo arciere castello palizzata cocca galea drakkar snekkja knarr kobaya elfo barcone'),...L('dardo','balista veliero'),
+  ...L('pietra','catapulta quinquereme ammiraglia trabucco'),...L('archibugio','archibugiere castellojp sekibune'),...L('bombarda','bombarda cannonejp caravella atakebune cannonenano'),
+  ...L('moschetto','fuciliere kepi prussiano guardia'),...L('mitraglia','mitragliera'),...L('cannone','cannone ridotta brigantino fregata vascello treponti piroscafo monitor corazzata6 vaporetto'),
+  ...L('mazza','troll golem bruto'),...L('zanne','lupo cinghiale grifone serpente infetto corridore mostro stormo'),...L('magia','torre galeone'),...L('fuoco','drago viverna'),
+  ...L('raggio','spaziale alieno drone capsula scudo stellare navetta corvettas portacaccia'),...L('plasma','plasma antigrav mech stellarebis orbitale fantasma incrociatores corazzatas'),...L('acido','sputatore'),...L('','superstite barricata furgone')};
+// figura nuova o senza arma scritta: decide il tipo di unità
+const TIPO={antica:{inf:'lancia',sce:'spada',par:'freccia',mar:'freccia',mec:'lancia',arm:'lancia',htk:'lancia',tdk:'lancia',gen:'spada',art:'pietra',bun:'freccia',N:'freccia',A:'freccia'},
+  medio:{inf:'lancia',sce:'spada',par:'freccia',mar:'spada',mec:'lancia',arm:'lancia',htk:'spada',tdk:'lancia',gen:'spada',art:'pietra',bun:'freccia',N:'freccia',A:'freccia'},
+  imperi:{inf:'moschetto',sce:'moschetto',par:'moschetto',mar:'moschetto',mec:'spada',arm:'spada',htk:'moschetto',tdk:'cannone',gen:'spada',art:'cannone',bun:'cannone',N:'cannone',A:'moschetto'},
+  fantasy:{inf:'spada',sce:'freccia',par:'freccia',mar:'spada',mec:'lancia',arm:'zanne',htk:'mazza',tdk:'dardo',gen:'magia',art:'dardo',bun:'magia',N:'dardo',ss:'zanne',cr:'magia',ftr:'zanne',tac:'fuoco',bmb:'fuoco',b29:'fuoco',A:'zanne'},
+  futuro:{inf:'raggio',art:'plasma',arm:'plasma',htk:'plasma',N:'raggio',cr:'plasma',bb:'plasma',ss:'plasma',A:'raggio',bmb:'plasma',b29:'plasma',tac:'plasma',L:'raggio'},zombi:{}};
+export const figura=(t,n)=>NAT[n]?.fig?.[t]||veste(t,n?teatroDi(n):MAP.th);
+export function arma(t,n){const s=stile();if(!s||!U[t])return'';const f=figura(t,n);if(f in ARMI)return ARMI[f];const q=TIPO[s.armi]||{};return q[t]??q[U[t].k]??''}
+// chi va addosso al nemico invece di tirare da lontano
+export const MISCHIA=new Set(['lancia','spada','mazza','zanne']);export const POLVERE=new Set(['moschetto','archibugio','mitraglia','cannone','bombarda']);
+// chi colpito resta sul campo come relitto; uomini e animali invece cadono
+const MACCHINE=new Set('catapulta mura carrofal trabucco bombarda ariete castello palizzata cannonejp castellojp cannone mitragliera ridotta balista cannonenano torre golem plasma drone antigrav mech capsula scudo barricata furgone'.split(' '));
+export const macchina=(t,n)=>{const s=stile();return!s||(MACCHINE.has(figura(t,n))||!(figura(t,n) in ARMI)&&/^(art|bun)$/.test(t))};
+export const animale=f=>/^(elefante|grifone|viverna|drago|stormo|serpente)$/.test(f);
+// ---------- icone 24×24 ----------
+export const RISORSA={petrolio:'M12 4C15 8.500 17 11 17 14A5 5 0 0 1 7 14C7 11 9 8.500 12 4Z',
+  moneta:'M12 4.500A7.500 7.500 0 1 0 12 19.500A7.500 7.500 0 1 0 12 4.500ZM12 6.600A5.400 5.400 0 1 1 12 17.400A5.400 5.400 0 1 1 12 6.600ZM12 8L13.200 10.600L16 10.900L13.900 12.800L14.500 15.600L12 14.200L9.500 15.600L10.100 12.800L8 10.900L10.800 10.600Z',
+  mana:'M12 3.500L17 9L12 20.500L7 9ZM12 6.200L9.400 9H14.600ZM9.700 10.400L11.500 15V10.400ZM12.500 10.400V15L14.300 10.400Z',
+  plasma:'M12 4A8 8 0 1 0 12 20A8 8 0 1 0 12 4ZM12 6A6 6 0 1 1 12 18A6 6 0 1 1 12 6ZM13.500 6.800L8.500 12.700H11.200L10.200 17.200L15.500 11H12.600Z'};
+export const VIA={treno:'M4 17V8H11V5H15V8H17V4H20V8H21V17H19.500A2.500 2.500 0 0 1 14.500 17H9.500A2.500 2.500 0 0 1 4.500 17Z',
+  carro:'M2.500 13.500V8.500C4 4.500 14 4.500 15.500 8.500V11.500H22.500V13.500H15.500V15H14.200A3.200 3.200 0 1 1 8.300 15H7.200A2.600 2.600 0 1 1 2.500 15ZM5 14.700A1.300 1.300 0 1 0 5 17.300A1.300 1.300 0 1 0 5 14.700ZM11.250 14.700A1.700 1.700 0 1 0 11.250 18.100A1.700 1.700 0 1 0 11.250 14.700Z',
+  navetta:'M1.500 13C3 9 7.500 7 13 7C17.500 7 21 9.500 22.500 13L18.500 15H5.500ZM12.500 8.500V11.500H18C17 9.700 15 8.600 12.500 8.500ZM4.500 17H9.500V18.800H4.500ZM13 17H18V18.800H13Z'};
+export const FABBRICA={fabbrica:'M2 21V11L8 14.500V11L14 14.500V3H19V21ZM5.500 17H7.500V19H5.500ZM10 17H12V19H10ZM14.500 17H16.500V19H14.500Z',
+  fucina:'M2 6.500H8V4.500H22V7.500C18.500 7.500 16.500 9 16 11.500V13.500H18.500V16H20.500V20.500H7V16H9V13.500H11.500V11.500C8 11.500 4 10.500 2 6.500Z',
+  opificio:'M2 21V11L10 6L15 9V2.500H19V21ZM4.500 13V15.500H7V13ZM9 13V15.500H11.500V13ZM8 17V21H12V17ZM15.500 13V15.500H17.500V13Z',
+  cupola:'M1.500 20C1.500 10 6 6 11 5.500V2.500H13V5.500C18 6 22.500 10 22.500 20ZM5 17.500H8V14.500H5.800ZM10 17.500H14V11.500H10ZM16 17.500H19L18.200 14.500H16Z'};
+export const icona=k=>{const s=stile();return k==='oil'?RISORSA[s?.risorsa]||RISORSA.petrolio:k==='via'?VIA[s?.strada]||VIA.treno:FABBRICA[s?.fabbrica]||FABBRICA.fabbrica};
+// legami vivi: chi li importa vede sempre il disegno della guerra in corso
+export let LOCO=VIA.treno,FACP=FABBRICA.fabbrica;onMap(()=>{LOCO=icona('via');FACP=icona('fabbrica')});

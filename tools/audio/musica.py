@@ -71,7 +71,10 @@ class O:
         """un settore alla volta; nei cicli si suona due volte e si tiene la seconda, con le code della prima"""
         B=60/bpm;L=(lung or s.L);S=2 if giro else 1;sec=L*B*S+coda;bus={}
         for i,N in s.n.items():
-            pg,st,g=I[i];ev=[];ch=9 if pg<=0 else 0
+            pg,st,g,*fx=I[i]
+            if callable(pg): # voce costruita da noi (voci.py): riceve le note in secondi
+                bus[st]=bus.get(st,0)+pg([((h*L+t)*B,d*B,m,v/127) for h in range(S) for t,d,m,v in N],sec)*db(g);continue
+            ev=[];ch=9 if pg<=0 else 0
             ev.append((0,bytes([0xC0|ch,abs(pg)])));ev.append((0,bytes([0xB0|ch,7,110])))
             if st in('archi','solo','ottoni','coro'):ev.append((0,bytes([0xB0|ch,11,100])))
             for h in range(S):
@@ -79,6 +82,7 @@ class O:
                     for k in range(9):ev.append((h*L+b+d*k/9,bytes([0xB0|ch,11,int(84+36*np.sin(np.pi*k/8.5))])))
                 for t,d,m,v in N:ev.append((h*L+t,bytes([0x90|ch,m,v])));ev.append((h*L+max(t+.05,t+d),bytes([0x80|ch,m,0])))
             x=synth(ev,bpm,sec)*db(g)
+            for q in fx:x=q(x)
             bus[st]=bus.get(st,0)+x
         out=0;ir=sala(**(sala_ or{}))
         for st,x in bus.items():
@@ -256,6 +260,7 @@ def _(o):
     o.colpi('kit',36,[(0,1),(1.5,.7),(2,.8),(3.5,.6)],.85);o.colpi('kit',38,[(1,.9),(3,1)],.72);o.colpi('kit',60,[(k*.5,.9 if k%3==0 else .5) for k in range(8)],.5);o.colpi('kit',42,[(k*.5,.6) for k in range(8)],.4);o.colpi('timp','r',[(0,.9)],.8)
     o.linea('corno','D4:3 C#4:1 | D4:4 | F4:3 E4:1 | C#4:4 | D4:3 F4:1 | A4:4 | Bb4:2 G4:2 | A4:4',16,.84);o.linea('tromba',TEMA,32,.62,12);o.linea('corno',TEMA,32,.8);o.tappeto(.44,16,64,'vln',None,12)
     for b in(0,16,32,48):o.nota('kit',b,4,49,.66)
+from musica_ere import componi;componi(brano,I,CH) # antica, medio, giappone, imperi, fantasy, futuro, zombi
 def fai(k):
     q=C[k];o=O(q['ch'],q['per'],q['seme']);q['fn'](o);x=o.rendi(q['bpm'],q['giro'],sala_=q['sala']);
     if not q['giro']:n=x.shape[1];x=x*np.minimum(1,(n-np.arange(n))/(2.5*SR))
