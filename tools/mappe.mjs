@@ -1,13 +1,13 @@
 // Genera www/js/mappe/<teatro>.js dalle definizioni in tools/teatri. Uso: node tools/mappe.mjs [vn kr gg gf]
 import fs from 'node:fs';import {gunzipSync} from 'node:zlib';import CL from 'clipper-lib';import {contours} from 'd3-contour';
-const PV=JSON.parse(gunzipSync(fs.readFileSync(new URL('./teatri/province.json.gz',import.meta.url))));
+const apri=f=>JSON.parse(gunzipSync(fs.readFileSync(new URL(f,import.meta.url))));let PV=apri('./teatri/province.json.gz');
 const area=r=>{let a=0;for(let i=0,j=r.length-1;i<r.length;j=i++)a+=(r[j][0]+r[i][0])*(r[j][1]-r[i][1]);return Math.abs(a/2)};
 const Z=20,toI=r=>r.map(([x,y])=>({X:Math.round(x*Z),Y:Math.round(y*Z)})),toF=r=>r.map(p=>[p.X/Z,p.Y/Z]);
 const clip=(op,subj,cl)=>{const c=new CL.Clipper();c.AddPaths(subj.map(toI),CL.PolyType.ptSubject,true);if(cl)c.AddPaths(cl.map(toI),CL.PolyType.ptClip,true);const t=new CL.PolyTree();c.Execute(op,t,CL.PolyFillType[cl?'pftEvenOdd':'pftNonZero'],CL.PolyFillType.pftNonZero);return CL.JS.PolyTreeToExPolygons(t).map(e=>[toF(e.outer),...e.holes.map(toF)])};
 const orient=p=>p.map((r,i)=>{const o=CL.Clipper.Orientation(toI(r));return o===(i===0)?r:[...r].reverse()});
 // allarga e restringe di un pixel: chiude le fessure tra province arrotondate
 const grow=(polys,d)=>{const o=new CL.ClipperOffset(2,.5);for(const p of polys)for(const r of p)o.AddPath(toI(r),CL.JoinType.jtMiter,CL.EndType.etClosedPolygon);const t=new CL.PolyTree();o.Execute(t,d*Z);return CL.JS.PolyTreeToExPolygons(t).map(e=>[toF(e.outer),...e.holes.map(toF)])};
-export async function build(id){const M=await import(`./teatri/${id}.mjs`),{T,S,W,H,DEAD}=M,P=c=>M.proj(c[0],c[1]).map(v=>+v.toFixed(1)),STR=M.STRAITS||[];if(M.PV)Object.assign(PV,M.PV);
+export async function build(id){const M=await import(`./teatri/${id}.mjs`),{T,S,W,H,DEAD}=M,P=c=>M.proj(c[0],c[1]).map(v=>+v.toFixed(1)),STR=M.STRAITS||[];if(M.FINI)PV=apri('./teatri/province-fini.json.gz');if(M.PV)Object.assign(PV,M.PV);
   const box=[[-40,-40],[W+40,-40],[W+40,H+40],[-40,H+40]],frame=M.CLIP||box;
   const dens=r=>{const o=[];for(let k=0;k+1<r.length;k+=2){const a=[r[k],r[k+1]],j=k+2<r.length?k+2:0,b=[r[j],r[j+1]];let dx=b[0]-a[0];if(Math.abs(dx)>180)dx=0;const n=Math.max(1,Math.ceil(Math.max(Math.abs(dx),Math.abs(b[1]-a[1]))/1.5));for(let q=0;q<n;q++)o.push(P([a[0]+dx*q/n,a[1]+(b[1]-a[1])*q/n]))}return o};
   const inb=p=>p[0].some(([x,y])=>x>-40&&x<W+40&&y>-40&&y<H+40);

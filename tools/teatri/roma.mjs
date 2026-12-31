@@ -1,6 +1,6 @@
 // Seconda guerra punica, 218 a.C. Proiezione conica conforme; popoli e colonie nascono raggruppando le province odierne.
 import fs from 'node:fs';import {gunzipSync} from 'node:zlib';
-export const id='roma',W=1800,H=1060,PREC=.03,MAXD=999;
+export const id='roma',W=1800,H=1060,FINI=1,MAXD=999;
 const rad=Math.PI/180,a=35*rad,b=45*rad,n=Math.log(Math.cos(a)/Math.cos(b))/Math.log(Math.tan(Math.PI/4+b/2)/Math.tan(Math.PI/4+a/2)),F=Math.cos(a)*Math.tan(Math.PI/4+a/2)**n/n,rho=l=>F/Math.tan(Math.PI/4+l*rad/2)**n,L0=6.5,K=4100,Y0=rho(46.9);
 export const proj=(o,l)=>{const r=rho(l),t=n*(o-L0)*rad;return[K*r*Math.sin(t)+900,K*(r*Math.cos(t)-Y0)]};
 // quali province formano ogni territorio
@@ -19,7 +19,7 @@ const Z={
  Greece:{rcmac:'Dytiki Makedonia,Ipeiros,Kentriki Makedonia,Thessalia,Dytiki Ellada,Stereá Elláda,Ionioi Nisoi'},Macedonia:{rcmac:'*'}};
 Z.Albania.rcmac='Korçë';
 const FUORI=['Slovenia','Croatia','Bosnia and Herzegovina','Kosovo','Republic of Serbia','Switzerland','Austria','Bulgaria','Germany','Hungary','Romania','Egypt','Liechtenstein','Andorra','San Marino'];
-const Q=JSON.parse(gunzipSync(fs.readFileSync(new URL('./province.json.gz',import.meta.url)))),zone={},grigio=[],visti=new Set();
+const Q=JSON.parse(gunzipSync(fs.readFileSync(new URL('./province-fini.json.gz',import.meta.url)))),zone={},grigio=[],visti=new Set();
 for(const c in Z)for(const p of Q[c]){const k=Object.keys(Z[c]).find(k=>Z[c][k]==='*'||Z[c][k].split(',').includes(p[0]));visti.add(c+p[0]);if(k)(zone[k]??=[]).push(p);else grigio.push(p)}
 for(const c in Z)for(const k in Z[c])if(Z[c][k]!=='*'&&k!=='xx')for(const x of Z[c][k].split(','))if(!visti.has(c+x))console.log('  provincia ignota:',c,x);
 // toppe: comuni e piccoli stati che mancano nei dati lasciano buchi nella terraferma
@@ -41,6 +41,6 @@ export const T=Object.fromEntries([
  G('apo','Apollonia','QRO',2,[19.9,41],{r:[1,1,0]}),G('mac','Macedonia','NEU',3,[21.35,40.2],{r:[1,1,1],g:{inf:6,arm:1,art:1}})]);
 export const S={rcerc:['Colonne d’Ercole',[[-3,36.2],[-7.4,36.4]]],rcbae:['Mare delle Baleari',[[1.4,39.4]]],rcnum:['Mare di Numidia',[[4.5,37.7]]],rcgal:['Golfo dei Galli',[[4.6,42.4]]],rcsrd:['Mare Sardo',[[7.2,40]]],rclgu:['Mar Ligure',[[9,43.6]]],
  rctir:['Mar Tirreno',[[12.2,39.8]]],rcafr:['Canale d’Africa',[[11.3,37.7]]],rcsrt:['Golfo delle Sirti',[[13.5,34.8]]],rcion:['Mar Ionio',[[18,37.7]]],rcadr:['Mare Adriatico',[[15.8,42.8]]]};
-export const STRAITS=[],DAMS=[[[-8.6,37.3],[-8.7,36]],[[-8.7,36],[-8.8,34.7]],[[-8.8,34.7],[-8.9,33.4]],[[-8.9,33.4],[-9,32]]],CONVOYS=[],NOLINK=[['rcmas','rctau'],['rcmes','rcsrt']],GRID=[[35,40,45],[-10,-5,0,5,10,15,20]];
+export const STRAITS=[],DAMS=[[[-8.6,37.3],[-8.7,36]],[[-8.7,36],[-8.8,34.7]],[[-8.8,34.7],[-8.9,33.4]],[[-8.9,33.4],[-9,32]]],CONVOYS=[],LINKS=[['rctau','rcpla']],NOLINK=[['rctir','rcion'],['rcmas','rctau'],['rcmes','rcsrt']],GRID=[[35,40,45],[-10,-5,0,5,10,15,20]];
 export const RELIEF=[['m',6.3,44.3,7.2,45.7,9,.25],['m',8,46.2,12.8,46.4,10,.25],['m',8.8,44.4,12.4,43.7,8,.12],['m',12.8,43,14,41.9,6,.15],['m',15,40.7,16,40.1,3,.15],['m',16.3,39.5,16.2,38.4,3,.1],['m',-1.2,42.8,2.4,42.4,9,.15],['m',-5,40.4,-3.6,41,5,.2],['m',-3.8,37.1,-2.8,37.1,4,.15],['m',-6,38,-4,38.4,4,.15],['m',13.6,37.9,14.9,37.8,3,.1],['m',9.1,42.4,9,41.8,2,.1],['m',9.3,40.2,9.2,39.9,2,.1],['m',-1,34.2,5.8,35.3,9,.25],['m',7,35.4,9,35.5,4,.2],['m',4,36.5,5.6,36.5,3,.1],['m',2.4,44.4,3.8,44.6,4,.25],['m',19.9,41.8,20.4,40.2,5,.15],['m',21.2,41.2,21.6,39,6,.25],
  ['f',9.6,44.6,10.6,44.35,3,.1],['f',4.8,45.9,5.4,46.2,3,.2],['f',16.4,39.3,16.6,38.9,2,.1],['f',-7,40.2,-8,39.5,4,.3],['f',11.6,42.9,11.4,42.6,2,.1],['d',8.4,33.6,10.6,32.4,7,.4],['d',2,33.8,6,34,6,.3]];
