@@ -1,0 +1,202 @@
+# Alessandro Magno
+Alessandro Magno ¦ Alexander the Great ¦ Alejandro Magno
+334 a.C.: un re di poco più di vent’anni passa in Asia con un piccolo esercito. Davanti ha l’impero più grande del mondo. ¦ 334 BC: a king barely past twenty crosses into Asia with a small army. Before him lies the largest empire in the world. ¦ 334 a. C.: un rey de poco más de veinte años pasa a Asia con un ejército pequeño. Ante él está el imperio más grande del mundo.
+Macedonia: una capitale tra Menfi, Babilonia, Susa e Persepoli. Persia: Pella, oppure Atene e Mitilene insieme. ¦ Macedon: one capital among Memphis, Babylon, Susa and Persepolis. Persia: Pella, or Athens and Mytilene together. ¦ Macedonia: una capital entre Menfis, Babilonia, Susa y Persépolis. Persia: Pela, o bien Atenas y Mitilene juntas.
+Il re in persona: Alessandro cavalca dove la cavalleria pesante macedone è più numerosa, con almeno 2 squadroni. Nella sua battaglia lancia 3 dadi in più. Se la perde è ferito: per tutto il round dopo non combatte, e la Macedonia riceve 2 punti di stress. ¦ The king in person: Alexander rides where the Macedonian heavy cavalry is most numerous, with at least 2 squadrons. In his battle he rolls 3 extra dice. If he loses it he is wounded: he does not fight for the whole of the next round, and Macedon gets 2 stress points. ¦ El rey en persona: Alejandro cabalga donde la caballería pesada macedonia es más numerosa, con al menos 2 escuadrones. En su batalla lanza 3 dados más. Si la pierde, queda herido: no combate en toda la ronda siguiente, y Macedonia recibe 2 puntos de estrés.
+Le capitali del Gran Re: chi strappa al nemico Pella, Sardi, Menfi, Babilonia, Susa, Persepoli o Battra apre il suo tesoro, 6 denaro una volta sola. E se la tiene, al round dopo si arrendono i territori nemici confinanti con meno di 2 unità. ¦ The Great King’s capitals: whoever takes Pella, Sardis, Memphis, Babylon, Susa, Persepolis or Bactra from the enemy opens its treasury, 6 silver, once only. And if they hold it, next round the bordering enemy territories with fewer than 2 units surrender. ¦ Las capitales del Gran Rey: quien arrebata al enemigo Pela, Sardes, Menfis, Babilonia, Susa, Persépolis o Bactra abre su tesoro, 6 de dinero una sola vez. Y si la conserva, en la ronda siguiente se rinden los territorios enemigos vecinos con menos de 2 unidades.
+Vincere il mare da terra: la flotta persiana vive dei porti di Alicarnasso, Cipro e Tiro. Per ogni porto perduto lancia 1 dado in meno nelle battaglie del Mediterraneo. Se li perde tutti e tre, a ogni round 2 sue navi tornano a casa. ¦ Beating the sea from the land: the Persian fleet lives off the ports of Halicarnassus, Cyprus and Tyre. For each port lost it rolls 1 die fewer in Mediterranean battles. If it loses all three, 2 of its ships go home every round. ¦ Vencer al mar desde tierra: la flota persa vive de los puertos de Halicarnaso, Chipre y Tiro. Por cada puerto perdido lanza 1 dado menos en las batallas del Mediterráneo. Si pierde los tres, en cada ronda 2 de sus naves vuelven a casa.
+Zecche del re ¦ Royal mints ¦ Cecas del rey
+Elefanti e carri ¦ Elephants and chariots ¦ Elefantes y carros
+lenti, ma quasi inarrestabili ¦ slow, but almost unstoppable ¦ lentos, pero casi imparables
+# Regole sul campo
+Alessandro in persona ¦ Alexander in person ¦ Alejandro en persona
+porti perduti ¦ lost ports ¦ puertos perdidos
+Resa dopo la caduta {0@}: {1} [entra|entrano] {2@} senza battaglia. ¦ Surrender after the fall of {0}: {2} opens its gates to {1} without a battle. ¦ Rendición tras la caída {0:de}: {2} se entrega sin batalla {1:a}.
+La flotta persiana non ha più porti: {0#} navi tornano a casa. ¦ The Persian fleet has no ports left: {0} ships go home. ¦ La flota persa ya no tiene puertos: {0} naves vuelven a casa.
+La flotta persiana non ha più porti: 1 nave torna a casa. ¦ The Persian fleet has no ports left: 1 ship goes home. ¦ La flota persa ya no tiene puertos: 1 nave vuelve a casa.
+Alessandro è ferito {0@}: per un round non combatte, +2 stress per {1}. ¦ Alexander is wounded {0:in}: he does not fight for a round, +2 stress for {1}. ¦ Alejandro cae herido {0:in}: no combate durante una ronda, +2 de estrés para {1}.
+{0} [apre|aprono] il tesoro {1@}: 6 denaro. ¦ The treasury of {1} is opened: 6 silver for {0}. ¦ Se abre el tesoro {1:de}: 6 de dinero para {0}.
+Alessandro è qui ¦ Alexander is here ¦ Alejandro está aquí
+guida la cavalleria pesante: nella sua battaglia lancia 3 dadi in più. Se perde, è ferito. ¦ he leads the heavy cavalry: in his battle he rolls 3 extra dice. If he loses, he is wounded. ¦ guía la caballería pesada: en su batalla lanza 3 dados más. Si pierde, queda herido.
+Pronti ad arrendersi ¦ Ready to surrender ¦ A punto de rendirse
+al prossimo round passa {0@}. Per tenerlo servono almeno 2 unità. ¦ next round it goes over to {0}. Holding it takes at least 2 units. ¦ en la próxima ronda se pasa {0:a}. Para conservarlo hacen falta al menos 2 unidades.
+Capitale del regno ¦ Royal capital ¦ Capital del reino
+il tesoro è già vuoto. Se cade, al round dopo si arrendono i territori vicini con meno di 2 unità. ¦ the treasury is already empty. If it falls, next round the neighbouring territories with fewer than 2 units surrender. ¦ el tesoro ya está vacío. Si cae, en la ronda siguiente se rinden los territorios vecinos con menos de 2 unidades.
+nel tesoro ci sono 6 denaro. Se cade, al round dopo si arrendono i territori vicini con meno di 2 unità. ¦ there are 6 silver in the treasury. If it falls, next round the neighbouring territories with fewer than 2 units surrender. ¦ en el tesoro hay 6 de dinero. Si cae, en la ronda siguiente se rinden los territorios vecinos con menos de 2 unidades.
+Porto della flotta persiana ¦ Port of the Persian fleet ¦ Puerto de la flota persa
+se cade, la flotta persiana lancia 1 dado in meno nel Mediterraneo. ¦ if it falls, the Persian fleet rolls 1 die fewer in the Mediterranean. ¦ si cae, la flota persa lanza 1 dado menos en el Mediterráneo.
+perduto: la flotta persiana lancia 1 dado in meno nel Mediterraneo. ¦ lost: the Persian fleet rolls 1 die fewer in the Mediterranean. ¦ perdido: la flota persa lanza 1 dado menos en el Mediterráneo.
+Alessandro ¦ Alexander ¦ Alejandro
+non combatte più. ¦ no longer fights. ¦ ya no combate.
+è ferito: torna a combattere dal round {0#}. ¦ is wounded: he fights again from round {0}. ¦ está herido: vuelve a combatir desde la ronda {0}.
+è {0@}, con la cavalleria pesante. ¦ is {0:in}, with the heavy cavalry. ¦ está {0:in}, con la caballería pesada.
+ha già combattuto in questo round. ¦ has already fought this round. ¦ ya ha combatido en esta ronda.
+non ha abbastanza cavalleria pesante con sé: ne servono almeno 2 squadroni. ¦ does not have enough heavy cavalry with him: he needs at least 2 squadrons. ¦ no tiene bastante caballería pesada consigo: hacen falta al menos 2 escuadrones.
+Porti della flotta persiana ¦ Ports of the Persian fleet ¦ Puertos de la flota persa
+tutti e tre in mano ai Persiani. ¦ all three in Persian hands. ¦ los tres en manos persas.
+ne restano 2 su 3: 1 dado in meno nelle battaglie navali. ¦ 2 out of 3 are left: 1 die fewer in naval battles. ¦ quedan 2 de 3: 1 dado menos en las batallas navales.
+ne restano 1 su 3: 2 dadi in meno nelle battaglie navali. ¦ 1 out of 3 is left: 2 dice fewer in naval battles. ¦ queda 1 de 3: 2 dados menos en las batallas navales.
+nessuno: a ogni round 2 navi tornano a casa. ¦ none: every round 2 ships go home. ¦ ninguno: en cada ronda 2 naves vuelven a casa.
+# Notizie dal Fronte
+Bandiera macedone su {0} ¦ Macedonian flag over {0:n} ¦ Bandera macedonia {0:in}
+{0} in mano macedone ¦ {0} in Macedonian hands ¦ {0}, en manos macedonias
+in mano macedone ¦ in Macedonian hands ¦ en manos macedonias
+Bandiera della Lega greca su {0} ¦ Greek League flag over {0:n} ¦ Bandera de la Liga griega {0:in}
+{0} in mano alla Lega greca ¦ {0} in Greek League hands ¦ {0}, en manos de la Liga griega
+in mano alla Lega greca ¦ in Greek League hands ¦ en manos de la Liga griega
+Bandiera persiana su {0} ¦ Persian flag over {0:n} ¦ Bandera persa {0:in}
+{0} in mano persiana ¦ {0} in Persian hands ¦ {0}, en manos persas
+in mano persiana ¦ in Persian hands ¦ en manos persas
+Bandiera dei satrapi su {0} ¦ Satrap flag over {0:n} ¦ Bandera de los sátrapas {0:in}
+{0} in mano ai Satrapi ¦ {0} in Satrap hands ¦ {0}, en manos de los sátrapas
+in mano ai Satrapi ¦ in Satrap hands ¦ en manos de los sátrapas
+Bandiera indiana su {0} ¦ Indian flag over {0:n} ¦ Bandera india {0:in}
+{0} in mano indiana ¦ {0} in Indian hands ¦ {0}, en manos indias
+in mano indiana ¦ in Indian hands ¦ en manos indias
+# Doti e obiettivi
+Miniere del Pangeo: 1 denaro in più a round. ¦ Pangaion mines: 1 extra silver per round. ¦ Minas del Pangeo: 1 de dinero más por ronda.
+Cavalieri tessali: +2 dadi quando attacca con almeno 2 squadroni di cavalleria leggera. ¦ Thessalian horsemen: +2 dice when attacking with at least 2 light cavalry squadrons. ¦ Jinetes tesalios: +2 dados cuando ataca con al menos 2 escuadrones de caballería ligera.
+Cavalleria delle satrapie: +2 dadi quando difende con almeno 2 squadroni di cavalleria leggera. ¦ Horsemen of the satrapies: +2 dice when defending with at least 2 light cavalry squadrons. ¦ Jinetes de las satrapías: +2 dados cuando defiende con al menos 2 escuadrones de caballería ligera.
+Rematori fenici: +2 dadi nelle battaglie navali. ¦ Phoenician rowers: +2 dice in naval battles. ¦ Remeros fenicios: +2 dados en las batallas navales.
+Muro di elefanti: +2 dadi quando difende con almeno 1 elefante. ¦ Wall of elephants: +2 dice when defending with at least 1 elephant. ¦ Muro de elefantes: +2 dados cuando defiende con al menos 1 elefante.
+Il figlio di Ammone: Menfi ¦ The son of Ammon: Memphis ¦ El hijo de Amón: Menfis
+Il trono del Gran Re: Susa o Persepoli ¦ The Great King’s throne: Susa or Persepolis ¦ El trono del Gran Rey: Susa o Persépolis
+Liberare i Greci d’Asia: Sardi e Alicarnasso ¦ Free the Greeks of Asia: Sardis and Halicarnassus ¦ Liberar a los griegos de Asia: Sardes y Halicarnaso
+Le basi della flotta: Tiro e Cipro ¦ The bases of the fleet: Tyre and Cyprus ¦ Las bases de la flota: Tiro y Chipre
+La Via Regia resta aperta: Gordio e Tapsaco ¦ The Royal Road stays open: Gordium and Thapsacus ¦ El Camino Real sigue abierto: Gordio y Tápsaco
+Il granaio dell’impero: Menfi e Gaza ¦ The granary of the empire: Memphis and Gaza ¦ El granero del imperio: Menfis y Gaza
+La guerra in Grecia: Mitilene o Atene ¦ War in Greece: Mytilene or Athens ¦ La guerra en Grecia: Mitilene o Atenas
+Ributtarli in mare: Abido ¦ Back into the sea: Abydos ¦ Echarlos al mar: Abido
+Oltre il fiume: Taxila ¦ Beyond the river: Taxila ¦ Más allá del río: Taxila
+Alleati del Gran Re: Battria e Paropamiso ¦ Allies of the Great King: Bactria and the Paropamisus ¦ Aliados del Gran Rey: Bactriana y el Paropamiso
+# Carte della Macedonia
+Selva di sarisse ¦ Forest of sarissas ¦ Bosque de sarisas
++3 dadi nelle battaglie di terra in cui hai almeno 4 fanterie. ¦ +3 dice in land battles where you have at least 4 infantry. ¦ +3 dados en las batallas de tierra en que tienes al menos 4 infanterías.
+Il molo nel mare ¦ The mole in the sea ¦ El muelle en el mar
++4 dadi quando attacchi Tiro, Gaza o Alicarnasso. ¦ +4 dice when you attack Tyre, Gaza or Halicarnassus. ¦ +4 dados cuando atacas Tiro, Gaza o Halicarnaso.
+Il nodo di Gordio ¦ The Gordian knot ¦ El nudo gordiano
+La coppa del medico ¦ The physician’s cup ¦ La copa del médico
+Alessandro guarisce subito dalla ferita e la Macedonia perde fino a 3 punti di stress. ¦ Alexander recovers at once from his wound and Macedon loses up to 3 stress points. ¦ Alejandro se cura enseguida de la herida y Macedonia pierde hasta 3 puntos de estrés.
+Alessandro beve la medicina di Filippo e torna in sella. ¦ Alexander drinks Philip’s medicine and is back in the saddle. ¦ Alejandro bebe la medicina de Filipo y vuelve a montar.
+Antipatro manda la leva ¦ Antipater sends the levy ¦ Antípatro envía la leva
+3 fanterie arrivano subito a Pella, a Sardi o a Menfi. ¦ 3 infantry arrive at once in Pella, Sardis or Memphis. ¦ 3 infanterías llegan enseguida a Pela, a Sardes o a Menfis.
+Il cuneo dei Compagni ¦ The wedge of the Companions ¦ La cuña de los Compañeros
+# Carte della Lega greca
+L’ala di Parmenione ¦ Parmenion’s wing ¦ El ala de Parmenión
++3 dadi quando difendi con almeno 2 squadroni di cavalleria. ¦ +3 dice when you defend with at least 2 cavalry squadrons. ¦ +3 dados cuando defiendes con al menos 2 escuadrones de caballería.
+Il tesoro di Damasco ¦ The treasure of Damascus ¦ El tesoro de Damasco
+Ricevi subito 4 denaro. Serve la Siria in mano al tuo schieramento; altrimenti ne ricevi 2. ¦ You get 4 silver at once. Your side must hold Syria; otherwise you get 2. ¦ Recibes enseguida 4 de dinero. Tu bando debe tener Siria; si no, recibes 2.
+Trecento armature ad Atena ¦ Three hundred suits of armour for Athena ¦ Trescientas armaduras para Atenea
+Le macchine di Diade ¦ The engines of Diades ¦ Las máquinas de Díades
+2 catapulte arrivano subito in un tuo territorio. ¦ 2 catapults arrive at once in one of your territories. ¦ 2 catapultas llegan enseguida a un territorio tuyo.
+Navi da Atene ¦ Ships from Athens ¦ Naves de Atenas
+2 triremi arrivano subito nel Mare Egeo o nel Mar Ionio, se non ci sono navi nemiche. ¦ 2 triremes arrive at once in the Aegean Sea or the Ionian Sea, if there are no enemy ships. ¦ 2 trirremes llegan enseguida al Mar Egeo o al Mar Jónico, si no hay naves enemigas.
+Il sentiero del pastore ¦ The shepherd’s path ¦ El sendero del pastor
+# Carte della Persia
+Il campo spianato ¦ The levelled field ¦ El campo allanado
++4 dadi nelle battaglie di terra in cui hai almeno 1 carro falcato. ¦ +4 dice in land battles where you have at least 1 scythed chariot. ¦ +4 dados en las batallas de tierra en que tienes al menos 1 carro falcado.
+Le lance dalle mele d’oro ¦ The spears with golden apples ¦ Las lanzas de las manzanas de oro
+3 fanterie arrivano subito a Babilonia, a Susa o a Persepoli. ¦ 3 infantry arrive at once in Babylon, Susa or Persepolis. ¦ 3 infanterías llegan enseguida a Babilonia, a Susa o a Persépolis.
+La Via Regia ¦ The Royal Road ¦ El Camino Real
+Fino a 3 fanterie passano subito da Susa a un altro territorio in mano al tuo schieramento. ¦ Up to 3 infantry move at once from Susa to another territory held by your side. ¦ Hasta 3 infanterías pasan enseguida de Susa a otro territorio en manos de tu bando.
+L’oro per re Agide ¦ Gold for King Agis ¦ El oro para el rey Agis
+Sparta, se è ancora neutrale, entra in guerra con il suo esercito accanto alla Persia. ¦ Sparta, if still neutral, enters the war with its army beside Persia. ¦ Esparta, si aún es neutral, entra en guerra con su ejército junto a Persia.
+Sparta entra in guerra accanto alla Persia. ¦ Sparta enters the war beside Persia. ¦ Esparta entra en guerra junto a Persia.
+Le Porte Persiane ¦ The Persian Gates ¦ Las Puertas Persas
++4 dadi quando difendi Persepoli, Susa o Ecbatana. ¦ +4 dice when you defend Persepolis, Susa or Ecbatana. ¦ +4 dados cuando defiendes Persépolis, Susa o Ecbatana.
+L’offerta di Dario ¦ Darius’s offer ¦ La oferta de Darío
+# Carte dei Satrapi
+Il consiglio di Memnone ¦ Memnon’s advice ¦ El consejo de Memnón
+I territori dei satrapi che il nemico conquista in questo round non gli rendono nulla per 2 round. ¦ Satrap territories the enemy conquers this round yield them nothing for 2 rounds. ¦ Los territorios de los sátrapas que el enemigo conquista en esta ronda no le rinden nada durante 2 rondas.
+Le navi dei Fenici ¦ The ships of the Phoenicians ¦ Las naves de los fenicios
+Mercenari greci ¦ Greek mercenaries ¦ Mercenarios griegos
+2 reparti di fanti di marina arrivano subito ad Alicarnasso, a Rodi o a Cipro. ¦ 2 marine units arrive at once in Halicarnassus, Rhodes or Cyprus. ¦ 2 unidades de infantería de marina llegan enseguida a Halicarnaso, a Rodas o a Chipre.
+Fuoco alle torri ¦ Fire to the towers ¦ Fuego a las torres
+Un nemico a tua scelta perde fino a 3 ferro e 1 provvista. ¦ An enemy of your choice loses up to 3 iron and 1 supply. ¦ Un enemigo a tu elección pierde hasta 3 de hierro y 1 suministro.
+Le due rocche ¦ The two strongholds ¦ Las dos fortalezas
+La riva del Granico ¦ The bank of the Granicus ¦ La orilla del Gránico
++4 dadi quando difendi Dascilio, Sardi o Gordio con almeno 1 squadrone di cavalleria. ¦ +4 dice when you defend Dascylium, Sardis or Gordium with at least 1 cavalry squadron. ¦ +4 dados cuando defiendes Dascilio, Sardes o Gordio con al menos 1 escuadrón de caballería.
+# Carte dell’India
+Il recinto degli elefanti ¦ The elephant pen ¦ El cercado de los elefantes
+1 elefante arriva subito sull’Idaspe, a Patala o tra i Catei. ¦ 1 elephant arrives at once on the Hydaspes, in Patala or among the Cathaeans. ¦ 1 elefante llega enseguida al Hidaspes, a Patala o a los Cateos.
+Settanta giorni di pioggia ¦ Seventy days of rain ¦ Setenta días de lluvia
+In questo round chi combatte contro di te in India o a Taxila lancia 2 dadi in meno. ¦ This round, whoever fights you in India or at Taxila rolls 2 dice fewer. ¦ En esta ronda, quien combate contra ti en la India o en Taxila lanza 2 dados menos.
+Vedette lungo il fiume ¦ Lookouts along the river ¦ Vigías a lo largo del río
+Archi alti come un uomo ¦ Bows as tall as a man ¦ Arcos altos como un hombre
++3 dadi quando difendi con almeno 3 fanterie. ¦ +3 dice when you defend with at least 3 infantry. ¦ +3 dados cuando defiendes con al menos 3 infanterías.
+La freccia dei Malli ¦ The arrow of the Malli ¦ La flecha de los Malios
+Alessandro è ferito: in questo round non combatte. ¦ Alexander is wounded: he does not fight this round. ¦ Alejandro está herido: en esta ronda no combate.
+Una freccia ferisce Alessandro: in questo round non combatte. ¦ An arrow wounds Alexander: he does not fight this round. ¦ Una flecha hiere a Alejandro: en esta ronda no combate.
+Riso, cotone e avorio ¦ Rice, cotton and ivory ¦ Arroz, algodón y marfil
+Ricevi subito 2 denaro, 1 ferro e 3 provviste. ¦ You get 2 silver, 1 iron and 3 supplies at once. ¦ Recibes enseguida 2 de dinero, 1 de hierro y 3 suministros.
+# Comandanti
+Alessandro III ¦ Alexander III ¦ Alejandro III
+Re di Macedonia ¦ King of Macedon ¦ Rey de Macedonia
+Salì al trono a vent’anni. Nel 334 a.C. passò in Asia, e otto anni dopo arrivò fino al fiume Ifasi, in India. ¦ He came to the throne at twenty. In 334 BC he crossed into Asia, and eight years later he reached the river Hyphasis, in India. ¦ Subió al trono a los veinte años. En 334 a. C. pasó a Asia, y ocho años después llegó hasta el río Hífasis, en la India.
+In testa alla carica ¦ At the head of the charge ¦ A la cabeza de la carga
++2 dadi quando attacca con almeno 2 squadroni di cavalleria pesante ¦ +2 dice when attacking with at least 2 heavy cavalry squadrons ¦ +2 dados cuando ataca con al menos 2 escuadrones de caballería pesada
+Cerca il punto debole e ci si butta per primo. ¦ Finds the weak spot and is first to charge it. ¦ Busca el punto débil y es el primero en lanzarse.
+Dietro quel monte c’è un altro mare. Andiamo a vederlo. ¦ Behind that mountain there is another sea. Let’s go and see it. ¦ Detrás de ese monte hay otro mar. Vamos a verlo.
+Avete visto dov’ero? Allora sapete dove guardare. ¦ Did you see where I was? Then you know where to look. ¦ ¿Habéis visto dónde estaba? Entonces ya sabéis dónde mirar.
+Bene. Quanto manca alla prossima? ¦ Good. How far to the next one? ¦ Bien. ¿Cuánto falta para la próxima?
+Datemi un altro cavallo. ¦ Bring me another horse. ¦ Dadme otro caballo.
+Oggi il fiume era più veloce di noi. ¦ Today the river was faster than us. ¦ Hoy el río fue más rápido que nosotros.
+Non resta più mondo da questa parte. ¦ There is no world left on this side. ¦ No queda más mundo por este lado.
+I soldati volevano tornare a casa. Avrei dovuto ascoltarli. ¦ The soldiers wanted to go home. I should have listened. ¦ Los soldados querían volver a casa. Debí escucharlos.
+Rubare la vittoria mi ripugna. A te, vedo, no. ¦ Stealing a victory disgusts me. You, I see, don’t mind. ¦ Robar la victoria me repugna. A ti, veo que no.
+Parmenione ¦ Parmenion ¦ Parmenión
+Generale ¦ General ¦ General
+Fu il miglior generale di Filippo II. A Isso e a Gaugamela comandò l’ala sinistra, con i Tessali e gli alleati greci. ¦ He was the best general of Philip II. At Issus and Gaugamela he commanded the left wing, with the Thessalians and the Greek allies. ¦ Fue el mejor general de Filipo II. En Iso y en Gaugamela mandó el ala izquierda, con los tesalios y los aliados griegos.
+L’ala che non cede ¦ The wing that holds ¦ El ala que no cede
++2 dadi quando difende con almeno 4 unità di terra ¦ +2 dice when defending with at least 4 land units ¦ +2 dados cuando defiende con al menos 4 unidades de tierra
+Prima mette al sicuro la strada del ritorno. ¦ Secures the road home first. ¦ Primero asegura el camino de vuelta.
+Lui corre. Io tengo aperta la strada dietro di lui. ¦ He runs. I keep the road open behind him. ¦ Él corre. Yo mantengo abierto el camino tras él.
+Contate i cavalli, poi festeggiate. ¦ Count the horses, then celebrate. ¦ Contad los caballos, luego festejad.
+Lasciate qui una guarnigione. Buona. ¦ Leave a garrison here. A good one. ¦ Dejad aquí una guarnición. Buena.
+La sinistra ha retto. Il resto si aggiusta. ¦ The left held. The rest can be mended. ¦ La izquierda aguantó. Lo demás se arregla.
+L’avevo detto: meglio aspettare l’alba. ¦ I said so: better to wait for dawn. ¦ Ya lo dije: mejor esperar al alba.
+Filippo ne sarebbe stato fiero. ¦ Philip would have been proud. ¦ Filipo habría estado orgulloso.
+Ho servito due re. A nessuno ho detto bugie. ¦ I have served two kings. I lied to neither. ¦ He servido a dos reyes. A ninguno le mentí.
+Alla mia età si riconosce un veleno dall’odore. ¦ At my age you know a poison by its smell. ¦ A mi edad se reconoce un veneno por el olor.
+Dario III ¦ Darius III ¦ Darío III
+Gran Re di Persia ¦ Great King of Persia ¦ Gran Rey de Persia
+Diventò re nel 336 a.C. Perse a Isso e a Gaugamela, e nel 330 a.C. fu ucciso dai suoi stessi satrapi. ¦ He became king in 336 BC. He lost at Issus and Gaugamela, and in 330 BC he was killed by his own satraps. ¦ Llegó a ser rey en 336 a. C. Perdió en Iso y en Gaugamela, y en 330 a. C. lo mataron sus propios sátrapas.
+L’esercito dei cento popoli ¦ The army of a hundred peoples ¦ El ejército de los cien pueblos
++2 dadi quando ha più unità di terra del nemico ¦ +2 dice when they have more land units than the enemy ¦ +2 dados cuando tiene más unidades de tierra que el enemigo
+Raccoglie truppe da tutto l’impero prima di muoversi. ¦ Gathers troops from the whole empire before moving. ¦ Reúne tropas de todo el imperio antes de moverse.
+Ho più province di quanti giorni ha il suo viaggio. ¦ I have more provinces than his journey has days. ¦ Tengo más provincias que días tiene su viaje.
+Scrivetelo sulla roccia, in tre lingue. ¦ Carve it in the rock, in three languages. ¦ Escribidlo en la roca, en tres lenguas.
+I messaggeri partano subito, su ogni strada. ¦ Send the messengers at once, on every road. ¦ Que salgan enseguida los mensajeros, por todos los caminos.
+Una provincia non è un impero. ¦ A province is not an empire. ¦ Una provincia no es un imperio.
+Richiamate la cavalleria della Battriana. ¦ Call back the Bactrian cavalry. ¦ Llamad a la caballería de Bactriana.
+Il ragazzo è tornato a casa sua. ¦ The boy has gone home. ¦ El muchacho ha vuelto a su casa.
+Avevo mille strade per vincere e una per fuggire. ¦ I had a thousand roads to victory and one to flee. ¦ Tenía mil caminos para vencer y uno para huir.
+Un satrapo che tradisce non vede due primavere. ¦ A satrap who betrays does not see two springs. ¦ Un sátrapa que traiciona no ve dos primaveras.
+Memnone di Rodi ¦ Memnon of Rhodes ¦ Memnón de Rodas
+Capo dei mercenari greci ¦ Captain of the Greek mercenaries ¦ Jefe de los mercenarios griegos
+Propose di bruciare i campi davanti ad Alessandro, ma i satrapi rifiutarono. Morì di malattia nel 333 a.C., mentre assediava Mitilene. ¦ He proposed burning the fields ahead of Alexander, but the satraps refused. He died of illness in 333 BC, while besieging Mytilene. ¦ Propuso quemar los campos ante Alejandro, pero los sátrapas se negaron. Murió de enfermedad en 333 a. C., mientras sitiaba Mitilene.
+Colpire alle spalle ¦ Strike from behind ¦ Golpear por la espalda
++2 dadi quando combatte in un territorio affacciato sul mare ¦ +2 dice when fighting in a territory by the sea ¦ +2 dados cuando combate en un territorio junto al mar
+Logora chi avanza e porta la guerra a casa sua. ¦ Wears down the invader and takes the war to their home. ¦ Desgasta a quien avanza y lleva la guerra a su casa.
+Lasciategli i campi, ma in cenere. ¦ Leave him the fields, but in ashes. ¦ Dejadle los campos, pero en cenizas.
+Adesso contate quanto pane gli resta. ¦ Now count how much bread he has left. ¦ Ahora contad cuánto pan le queda.
+La Grecia è a tre giorni di vela. ¦ Greece is three days’ sail away. ¦ Grecia está a tres días de vela.
+Bruciate i magazzini e alle navi. ¦ Burn the stores, and to the ships. ¦ Quemad los almacenes y a las naves.
+Se mi avessero ascoltato al Granico… ¦ If only they had listened to me at the Granicus… ¦ Si me hubieran escuchado en el Gránico…
+Ha vinto le battaglie. Io ho vinto la guerra. ¦ He won the battles. I won the war. ¦ Él ganó las batallas. Yo gané la guerra.
+I satrapi amavano i loro giardini più dell’impero. ¦ The satraps loved their gardens more than the empire. ¦ Los sátrapas amaban sus jardines más que el imperio.
+Sono un mercenario, ma il mio contratto lo rispetto. ¦ I am a mercenary, but I honour my contract. ¦ Soy un mercenario, pero mi contrato lo respeto.
+Poro ¦ Porus ¦ Poro
+Re oltre l’Idaspe ¦ King beyond the Hydaspes ¦ Rey más allá del Hidaspes
+Nel 326 a.C. combatté dal dorso di un elefante. Sconfitto, chiese di essere trattato da re, e Alessandro gli lasciò il regno. ¦ In 326 BC he fought from the back of an elephant. Defeated, he asked to be treated as a king, and Alexander left him his kingdom. ¦ En 326 a. C. combatió a lomos de un elefante. Vencido, pidió que lo trataran como a un rey, y Alejandro le dejó el reino.
+La torre che cammina ¦ The walking tower ¦ La torre que camina
++2 dadi quando combatte con almeno 1 elefante ¦ +2 dice when fighting with at least 1 elephant ¦ +2 dados cuando combate con al menos 1 elefante
+Aspetta il nemico sulla riva e poi lo schiaccia. ¦ Waits for the enemy on the bank, then crushes them. ¦ Espera al enemigo en la orilla y luego lo aplasta.
+Il fiume è alto. Gli elefanti sono calmi. Venite. ¦ The river is high. The elephants are calm. Come. ¦ El río está crecido. Los elefantes están tranquilos. Venid.
+Trattateli da soldati: hanno combattuto bene. ¦ Treat them as soldiers: they fought well. ¦ Tratadlos como soldados: han combatido bien.
+I cavalli temono ciò che non conoscono. ¦ Horses fear what they do not know. ¦ Los caballos temen lo que no conocen.
+Sono ferito, non vinto. ¦ I am wounded, not beaten. ¦ Estoy herido, no vencido.
+Le piogge torneranno. Anche noi. ¦ The rains will return. So shall we. ¦ Las lluvias volverán. Nosotros también.
+Da questa riva nessuno passa senza chiedere. ¦ No one crosses from this bank without asking. ¦ Por esta orilla nadie pasa sin preguntar.
+Trattami da re. Il resto è già in quella parola. ¦ Treat me as a king. The rest is already in that word. ¦ Trátame como a un rey. Lo demás ya está en esa palabra.
+Un re non ha bisogno di mentire. Tu di che cosa sei re? ¦ A king has no need to lie. What are you king of? ¦ Un rey no necesita mentir. ¿Tú de qué eres rey?

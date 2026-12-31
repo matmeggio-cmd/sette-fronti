@@ -194,3 +194,10 @@ Domani si ricomincia, un po’ più arrabbiati. ¦ Tomorrow we start again, a li
 E adesso, finalmente, la pipa. ¦ And now, at last, my pipe. ¦ Y ahora, por fin, la pipa.
 Prima o poi mi rialzo. Mi conoscete. ¦ Sooner or later I get up again. You know me. ¦ Tarde o temprano me levanto. Ya me conocéis.
 Una stretta di mano, e poi questo? ¦ A handshake, and then this? ¦ Un apretón de manos, ¿y luego esto?
+# Notizie dal Fronte
+Bandiera austriaca su {0} ¦ Austrian flag over {0:n} ¦ Bandera austriaca {0:in}
+{0} in mano austriaca ¦ {0} in Austrian hands ¦ {0}, en manos austriacas
+in mano austriaca ¦ in Austrian hands ¦ en manos austriacas
+Bandiera prussiana su {0} ¦ Prussian flag over {0:n} ¦ Bandera prusiana {0:in}
+{0} in mano prussiana ¦ {0} in Prussian hands ¦ {0}, en manos prusianas
+in mano prussiana ¦ in Prussian hands ¦ en manos prusianas

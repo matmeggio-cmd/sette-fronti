@@ -197,3 +197,19 @@ L’elmo è salvo. Il resto si ripara. ¦ The helmet is safe. The rest can be me
 E adesso, una nave per vedere il mondo. ¦ And now, a ship to see the world. ¦ Y ahora, un barco para ver el mundo.
 Sono nato vent’anni troppo tardi. ¦ I was born twenty years too late. ¦ Nací veinte años demasiado tarde.
 Ti credevo un amico: mi sarà sfuggito dall’occhio che manca. ¦ I took you for a friend: it must have slipped past my missing eye. ¦ Te creía un amigo: se me habrá escapado por el ojo que me falta.
+# Notizie dal Fronte
+Bandiera degli Shimazu su {0} ¦ Shimazu flag over {0:n} ¦ Bandera de los Shimazu {0:in}
+{0} in mano agli Shimazu ¦ {0} in Shimazu hands ¦ {0}, en manos de los Shimazu
+in mano agli Shimazu ¦ in Shimazu hands ¦ en manos de los Shimazu
+Bandiera dei Date su {0} ¦ Date flag over {0:n} ¦ Bandera de los Date {0:in}
+{0} in mano ai Date ¦ {0} in Date hands ¦ {0}, en manos de los Date
+in mano ai Date ¦ in Date hands ¦ en manos de los Date
+Bandiera dei Mori su {0} ¦ Mori flag over {0:n} ¦ Bandera de los Mori {0:in}
+{0} in mano ai Mori ¦ {0} in Mori hands ¦ {0}, en manos de los Mori
+in mano ai Mori ¦ in Mori hands ¦ en manos de los Mori
+Bandiera dei Tokugawa su {0} ¦ Tokugawa flag over {0:n} ¦ Bandera de los Tokugawa {0:in}
+{0} in mano ai Tokugawa ¦ {0} in Tokugawa hands ¦ {0}, en manos de los Tokugawa
+in mano ai Tokugawa ¦ in Tokugawa hands ¦ en manos de los Tokugawa
+Bandiera dei Toyotomi su {0} ¦ Toyotomi flag over {0:n} ¦ Bandera de los Toyotomi {0:in}
+{0} in mano ai Toyotomi ¦ {0} in Toyotomi hands ¦ {0}, en manos de los Toyotomi
+in mano ai Toyotomi ¦ in Toyotomi hands ¦ en manos de los Toyotomi
