@@ -68,6 +68,8 @@ Tutte uniche nel gioco intero (c'è una prova). Territori: cinque lettere minusc
 Nomi: `tools/lingue/pacchi/<id>.mjs`, `export default {en:{nat,reg,vc,side,veste},es:{…}}` con le stesse forme di `tools/lingue/en.js` ed `es.js`. Frasi: `tools/lingue/testi-<id>.txt`, righe `it ¦ en ¦ es`. Le parole dell'era: `tools/lingue/ere/<era>.mjs` con `{en:{veste:{unità:[…]}},es:{…}}`.
 Il codice usa sempre le parole del motore (petrolio, ferrovia, fabbrica): a schermo le cambia il `lessico`. Nei testi propri si scrive già la parola giusta.
 
+Un territorio di terraferma dove non passano strade (un valico) si segna con `isl:2` in `tools/teatri/<id>.mjs`: `1` resta per le isole.
+
 ## Fatto quando
 
 1. `V=1 node tools/mappe.mjs <id>`: nessuna isolata, nessun centro fuori, adiacenze guardate una per una; poi `node tools/rails.mjs <id>`; la mappa è stata **vista** a schermo intero e da telefono.

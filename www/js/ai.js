@@ -96,7 +96,7 @@ export function planWith(g,n,P){const N=g.nat[n],max=E.maxOrders(g,n),S=side(n),
   // 1. trasporti già in mare
   const sd=seaDist(g,n);
   for(const i of own.filter(i=>R[i].sea)){let u=fr(i,'L');if(!cnt(u))continue;const p=pw(u);const d=E.dests(g,n,i,'L');const blocked=foes(g,i,n,'N')>mates(g,i,n,'N');
-    const tg=Object.keys(d).filter(j=>!R[j].sea).map(j=>{if(enemyT(g,n,j))return blocked||cauto(g,n,j)?null:[j,worth(g,n,j)*Math.min(2,(p+matP(g,j,n))/(foeP(g,j,n)+2))-((p+matP(g,j,n))<foeP(g,j,n)*.9?99:0)];if(friendlyTerr(g,n,j)&&isFront(g,n,j)&&!R[j].isl)return[j,3+threat(g,n,j)/10];return null}).filter(x=>x&&x[1]>0).sort((a,b)=>b[1]-a[1]);
+    const tg=Object.keys(d).filter(j=>!R[j].sea).map(j=>{if(enemyT(g,n,j))return blocked||cauto(g,n,j)?null:[j,worth(g,n,j)*Math.min(2,(p+matP(g,j,n))/(foeP(g,j,n)+2))-((p+matP(g,j,n))<foeP(g,j,n)*.9?99:0)];if(friendlyTerr(g,n,j)&&isFront(g,n,j)&&R[j].isl!==1)return[j,3+threat(g,n,j)/10];return null}).filter(x=>x&&x[1]>0).sort((a,b)=>b[1]-a[1]);
     // sbarco su più spiagge insieme: a ognuna la forza che serve, l’eccesso alla prima
     if(tg[0]&&(MAP.th==='no'||MAP.th==='fa'||MAP.th==='si')){tg.sort((a,b)=>BATT.includes(a[0])-BATT.includes(b[0]));for(const [j] of tg.slice(0,4)){u=fr(i,'L');if(!cnt(u))break;const f=foeP(g,j,n);go(i,j,take(u,f?Math.ceil((f*1.5+4-matP(g,j,n))/2.6):3))}u=fr(i,'L');if(cnt(u))go(i,tg[0][0],take(u,8));continue}
     if(tg[0]){go(i,tg[0][0],take(u,8));continue}
@@ -116,7 +116,7 @@ export function planWith(g,n,P){const N=g.nat[n],max=E.maxOrders(g,n),S=side(n),
   const want=N.ask,wa=i=>want?.k==='att'&&want.r===i;if(want?.k==='def'&&friendlyTerr(g,n,want.r)){let no=0;for(const i of own.filter(i=>i!==want.r&&!R[i].sea).sort((a,b)=>pw(fr(b,'L'))-pw(fr(a,'L')))){if(no>=2||N.orders.length>=max-1)break;if(!E.dests(g,n,i,'L')[want.r])continue;const u=take(fr(i,'L'),5,1),pin=Math.max(0,foes(g,i,n,'L')-(mates(g,i,n,'L')-cnt(u)));if(cnt(u)>pin&&go(i,want.r,u))no++}}
   // 2. attacchi terrestri coordinati con l'aviazione
   const air=own.filter(i=>cnt(units(g,i,n),'A')).map(i=>({i,d:E.airReach(i,(g.ev==='nebbia'?1:2)+CA.volo(g,n,i)+serbatoi(n))}));
-  const tg=IDS.filter(i=>!R[i].sea&&(enemyT(g,n,i)||(friendlyTerr(g,n,i)&&foes(g,i,n,'L')&&E.allowed(g,n,i,'L')))).map(i=>{const src=R[i].adj.filter(j=>!R[j].sea&&g.reg[j].u[n]);let a=matP(g,i,n);const def=foeP(g,i,n)*(g.reg[i].own!==n?1:.9)+(R[i].isl?1:0)+peso(g,n,i);let l=0;for(const j of src)l+=pw(fr(j,'L'));let ar=0;for(const x of air)if(x.d[i]!=null)ar+=pw(fr(x.i,'A'));return{i,src,def,a,l,ar,r:wint(i)*(a+l*.85+Math.min(ar,l))/(def+1.5)}})
+  const tg=IDS.filter(i=>!R[i].sea&&(enemyT(g,n,i)||(friendlyTerr(g,n,i)&&foes(g,i,n,'L')&&E.allowed(g,n,i,'L')))).map(i=>{const src=R[i].adj.filter(j=>!R[j].sea&&g.reg[j].u[n]);let a=matP(g,i,n);const def=foeP(g,i,n)*(g.reg[i].own!==n?1:.9)+(R[i].isl===1?1:0)+peso(g,n,i);let l=0;for(const j of src)l+=pw(fr(j,'L'));let ar=0;for(const x of air)if(x.d[i]!=null)ar+=pw(fr(x.i,'A'));return{i,src,def,a,l,ar,r:wint(i)*(a+l*.85+Math.min(ar,l))/(def+1.5)}})
     .filter(t=>!hit[t.i]&&!cauto(g,n,t.i)&&!bound(g,n,t.i)&&t.l>0&&t.r>(E.embattled(g,t.i)?.56*P.atk:wa(t.i)?.7*P.atk:P.atk*foga(g,n,t.i))).sort((x,y)=>wa(y.i)-wa(x.i)||worth(g,n,y.i)*Math.min(y.r,2.5)-worth(g,n,x.i)*Math.min(x.r,2.5));
   for(const t of tg){if(N.orders.length>=max-1)break;let need=t.def*P.need+4-t.a,sent=0,no=0;
     for(const j of t.src.sort((a,b)=>pw(fr(b,'L'))-pw(fr(a,'L')))){if(sent>=need||no>=4)break;const th=threat(g,n,j)-foeP(g,t.i,n,'L')*.8;const keep=R[j].cap?Math.min(4,Math.ceil(th/5)):th>4&&matP(g,j,n,'L')<th+6?1:0;const u=take(fr(j,'L'),Math.ceil((need-sent)/2.6),keep);const pin=Math.max(0,foes(g,j,n,'L')-(mates(g,j,n,'L')-cnt(u)));if(cnt(u)>pin&&go(j,t.i,u)){sent+=pw(u);no++}}
@@ -135,7 +135,7 @@ export function planWith(g,n,P){const N=g.nat[n],max=E.maxOrders(g,n),S=side(n),
     const b=Object.keys(d).sort((x,y)=>cache(y)-cache(x))[0];function cache(j){return(val.m=val.m||{})[j]??(val.m[j]=val(j))}
     if(b&&cache(b)>cache(i)+2&&!(here&&here<p))go(i,b,take(u,8))}
   // 4. rinforzi al fronte (ferrovia) 5. imbarchi; se è annunciata la nebbia gli aerei si avvicinano prima di tutto
-  const front=IDS.filter(i=>friendlyTerr(g,n,i)&&!R[i].isl&&isFront(g,n,i)&&!MAP.reg[i].sea).map(i=>({i,w:(threat(g,n,i)-matP(g,i,n,'L')*.6)*(R[i].cap?2:1)+worth(g,n,i)*.3+verso(g,n,i)}));
+  const front=IDS.filter(i=>friendlyTerr(g,n,i)&&R[i].isl!==1&&isFront(g,n,i)&&!MAP.reg[i].sea).map(i=>({i,w:(threat(g,n,i)-matP(g,i,n,'L')*.6)*(R[i].cap?2:1)+worth(g,n,i)*.3+verso(g,n,i)}));
   const rear=own.filter(i=>!R[i].sea&&!isFront(g,n,i)).sort((a,b)=>pw(fr(b,'L'))-pw(fr(a,'L')));
   if(nx==='nebbia'&&now!=='nebbia')planes();
   function rear_(){for(const i of rear){if(N.orders.length>=max)break;const keep=R[i].cap||E.ind(g,i)?1:0,u=take(fr(i,'L'),8,keep);if(!cnt(u))continue;const d=E.dests(g,n,i,'L');
