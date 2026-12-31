@@ -2373,6 +2373,7 @@ s:{
  "{0#} in arrivo": "{0} en camino",
  "Ferrovia": "Ferrocarril",
  "isola senza ferrovia": "isla sin ferrocarril",
+ "qui non passano strade": "por aquí no pasan caminos",
  "binari sabotati dai partigiani, solo per questo round": "vías saboteadas por los partisanos, solo en esta ronda",
  "ferma finché non ripari i danni delle bombe": "parado hasta que repares los daños de las bombas",
  "ferma: morale in zona {0}": "parado: moral en zona {0}",

@@ -2373,6 +2373,7 @@ s:{
  "{0#} in arrivo": "{0} on the way",
  "Ferrovia": "Railway",
  "isola senza ferrovia": "island with no railway",
+ "qui non passano strade": "no roads pass through here",
  "binari sabotati dai partigiani, solo per questo round": "tracks sabotaged by partisans, this round only",
  "ferma finché non ripari i danni delle bombe": "stopped until you repair the bomb damage",
  "ferma: morale in zona {0}": "stopped: morale in the {0} zone",
