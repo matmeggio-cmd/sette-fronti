@@ -33,6 +33,8 @@ const vecchie=({bar,o,bx,rnd,run,kneel,helm,face,wheels,track})=>({
   sot:p=>[['M-58-16L-50-16L-44-4L-54-3Z',p.sD],['M-60-2C-50-9-34-11-14-11H34C48-11 58-7 62-1C58 3 50 4 40 4H-44Z',p.sX],['M-60-2C-50-9-34-11-14-11H34C48-11 58-7 62-1L58 .500H-54Z',p.sM],['M-46-7C-36-10-28-11-14-11H34C44-11 52-9 56-6L30-8H-14Z',p.sL],['M4-11L7-27H24L28-11Z',p.sD],['M4-11L7-27H14V-11Z',p.sL],['M2-21H12V-18.500H2Z',p.sX],[bar(12,-27,12,-36,1.500),p.K],[bar(17,-27,17,-33,1.400),p.K],...rnd(p.n,-22,-4.500,3)]});
 // le figure delle altre epoche stanno in js/ere
 for(const e of Object.values(ERE)){Object.assign(ICONE,e.icone);Object.assign(BASE,e.base);Object.assign(RIQ,e.riq)}
+// ere senza mimetica: tuniche, cavalli e vele restano come sono
+export const NUDE=new Set(Object.values(ERE).flatMap(e=>e.senzaMimetica?Object.keys(e.riq):[]));
 export const figure=K=>Object.assign(vecchie(K),...Object.values(ERE).map(e=>e.figure?.(K)||{}));
 // elmi e copricapi dei soldati
 export const elmo=(p,x,y,k)=>{const q=(d,f)=>[d.replace(/(-?[\d.]+),(-?[\d.]+)/g,(_,a,b)=>`${(+a+x).toFixed(1)} ${(+b+y).toFixed(1)}`),f];return{
