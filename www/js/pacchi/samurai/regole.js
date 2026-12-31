@@ -33,8 +33,8 @@ export default ({R,IDS,NAT,U,ORDER,E,rg})=>{
   // schermo
   note(g,i){const o=[];
    if(CASTELLI.includes(i)){const k=mura(g,i);o.push(['Grande castello',k===4?'chi difende lancia 4 dadi in più al primo assalto e 2 al secondo. Vale 1 punto d’onore.':k===2?'le mura hanno una breccia: chi difende lancia 2 dadi in più.':'le mura sono cadute: nessun dado in più per chi difende.'])}
-   if(CLAN[i]&&lato(g,i)){const q=lato(g,i),t=terra(g,i,q),r=meno(g)===q&&t<FEDELI&&prova(g);o.push([`Clan incerto: ${CLAN[i]}`,g.sp.tr?.[i]?'ha già cambiato campo una volta. Con meno di 4 unità di terra può farlo ancora.':t>=FEDELI?'resta fedele: qui ci sono almeno 4 unità di terra.':r?`può tradire al round ${r}. Con 4 unità di terra resta fedele.`:'con meno di 4 unità di terra può passare a chi ha più onore.'])}
+   if(CLAN[i]&&lato(g,i)){const q=lato(g,i),t=terra(g,i,q),r=meno(g)===q&&t<FEDELI&&prova(g);o.push([`${CLAN[i]}, clan incerto`,g.sp.tr?.[i]?'ha già cambiato campo una volta. Con meno di 4 unità di terra può farlo ancora.':t>=FEDELI?'resta fedele: qui ci sono almeno 4 unità di terra.':r?`può tradire al round ${r}. Con 4 unità di terra resta fedele.`:'con meno di 4 unità di terra può passare a chi ha più onore.'])}
    if(STRADA.includes(i))o.push(['Strada del Tokaido','fino a 4 unità di terra per ordine avanzano di 2 tappe, se quella in mezzo è amica.']);return o},
   stato(g){const a=onore(g,'AX'),b=onore(g,'AL'),q=meno(g),r=prova(g),i=q&&deboli(g,q)[0];return[
    ['Onore',`Ovest ${a}, Est ${b}.`],
-   ['Prova di fedeltà',!r?'non ce ne saranno altre.':!q?`round ${r}. A pari onore nessuno tradisce.`:i?`round ${r}. Il clan ${CLAN[i]} è pronto a passare al nemico.`:`round ${r}. Per ora nessun clan incerto è pronto a tradire.`]]}}};
+   ['Prova di fedeltà',!r?'Non ce ne saranno altre.':!q?`Round ${r}. A pari onore nessuno tradisce.`:i?`Round ${r}. Il clan ${CLAN[i]} è pronto a passare al nemico.`:`Round ${r}. Per ora nessun clan incerto è pronto a tradire.`]]}}};

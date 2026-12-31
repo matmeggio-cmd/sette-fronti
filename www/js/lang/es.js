@@ -444,7 +444,7 @@ s:{
  "chi difende lancia 4 dadi in più al primo assalto e 2 al secondo. Vale 1 punto d’onore.": "quien defiende lanza 4 dados más en el primer asalto y 2 en el segundo. Vale 1 punto de honor.",
  "le mura hanno una breccia: chi difende lancia 2 dadi in più.": "las murallas tienen una brecha: quien defiende lanza 2 dados más.",
  "le mura sono cadute: nessun dado in più per chi difende.": "las murallas han caído: ningún dado más para quien defiende.",
- "Clan incerto: {0*}": "Clan indeciso: {0}",
+ "{0*}, clan incerto": "{0}, clan indeciso",
  "resta fedele: qui ci sono almeno 4 unità di terra.": "sigue siendo leal: aquí hay al menos 4 unidades de tierra.",
  "può tradire al round {0#}. Con 4 unità di terra resta fedele.": "puede traicionar en la ronda {0}. Con 4 unidades de tierra sigue siendo leal.",
  "con meno di 4 unità di terra può passare a chi ha più onore.": "con menos de 4 unidades de tierra puede pasarse a quien tenga más honor.",

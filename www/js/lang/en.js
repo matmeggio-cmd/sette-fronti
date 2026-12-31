@@ -444,7 +444,7 @@ s:{
  "chi difende lancia 4 dadi in più al primo assalto e 2 al secondo. Vale 1 punto d’onore.": "the defender rolls 4 extra dice in the first assault and 2 in the second. Worth 1 honor point.",
  "le mura hanno una breccia: chi difende lancia 2 dadi in più.": "the walls have a breach: the defender rolls 2 extra dice.",
  "le mura sono cadute: nessun dado in più per chi difende.": "the walls have fallen: no extra dice for the defender.",
- "Clan incerto: {0*}": "Wavering clan: {0}",
+ "{0*}, clan incerto": "{0}, wavering clan",
  "resta fedele: qui ci sono almeno 4 unità di terra.": "it stays loyal: there are at least 4 land units here.",
  "può tradire al round {0#}. Con 4 unità di terra resta fedele.": "it may switch sides in round {0}. With 4 land units it stays loyal.",
  "con meno di 4 unità di terra può passare a chi ha più onore.": "with fewer than 4 land units it may join the side with more honor.",
