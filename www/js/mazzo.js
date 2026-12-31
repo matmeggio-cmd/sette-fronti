@@ -73,4 +73,4 @@ export const dorso=n=>`<div class="crt dorso${cielo()?' cielo':''}" style="--nc:
 // scoperta di una carta, uguale su telefoni e TV. x: effetto già applicato, scritto dal motore
 export const scoperta=(c,n,f)=>`<div class="svela">${carta(c.k)}<div><small>Carta scoperta</small><div class="chh">${f(n)}<span>${NAT[n].n}</span></div>${c.t!=null?`<p class="eff">Obiettivo: ${nomeMeta(c.t)}</p>`:''}${c.x?`<p class="eff">${c.x}</p>`:''}</div></div>`;
 // carte svelate in questo round, in breve
-export const inGioco=(g,b)=>{const L=(g.order||[]).filter(n=>g.car?.[n]);return L.length?`<div class="cir">${L.map(n=>{const c=g.car[n];return`<div>${roundel(n)}<span><b>${CARTE[c.k].t}${b?'':(c.t!=null?` (${nomeMeta(c.t)})`:'')+'.'}</b>${b?'':' '+CARTE[c.k].d}</span></div>`}).join('')}</div>`:''};
+export const inGioco=(g,b)=>{const L=(g.order||[]).filter(n=>g.car?.[n]);return L.length?`<div class="cir">${L.map(n=>{const c=g.car[n];return`<div>${roundel(n)}<span><b>${CARTE[c.k].t}${b?'':(c.t!=null?` (${nomeMeta(c.t)}).`:/[!?…]$/.test(CARTE[c.k].t)?'':'.')}</b>${b?'':' '+CARTE[c.k].d}</span></div>`}).join('')}</div>`:''};

@@ -1,12 +1,12 @@
 import {MAP,R,IDS,NAT,U,RES,RATE} from './data.js';
 import * as E from './engine.js';
-import {has,TECH,NUC} from './modes.js';import {freddo,gelo,cauto,BATT,pregio,presidio,peso,verso,foga,riva,missili,RETRO,serbatoi,traghetto,posti,sconto,salvi,QUOTA,rotta,gallerie,largaGalleria} from './regole.js';import {IND} from './indole.js';import {loyal,bound} from './patti.js';import * as CA from './carte.js';import * as V from './trasporti.js';
+import {has,TECH,NUC} from './modes.js';import {preda,freddo,gelo,cauto,BATT,pregio,presidio,peso,verso,foga,riva,missili,RETRO,serbatoi,traghetto,posti,sconto,salvi,QUOTA,rotta,gallerie,largaGalleria} from './regole.js';import {IND} from './indole.js';import {loyal,bound} from './patti.js';import * as CA from './carte.js';import * as V from './trasporti.js';
 const {side,cnt,units,foes,mates,friendlyTerr,rnd}=E;
 const PW={inf:2,art:3,arm:5.5,ftr:5,bmb:5,ss:3,cr:6,cv:9,bb:11,cf:5,mec:3,mar:2.6,par:2.6,htk:8,bun:4,tac:6,dd:4,b29:6,sce:4,tdk:4,gen:6,esc:2.5,shb:17,tra:.8};
 const pw=(u,k)=>{let s=0;for(const t in u)if(!k||U[t].k===k)s+=u[t]*PW[t];return s};
 const foeP=(g,i,n,k)=>{let s=0;for(const m in g.reg[i].u)if(m==='NEU'?1:E.hostile(g,n,m))s+=pw(g.reg[i].u[m],k);return s};
 const matP=(g,i,n,k)=>{let s=0;for(const m in g.reg[i].u)if(m!=='NEU'&&side(m)===side(n))s+=pw(g.reg[i].u[m],k);return s};
-const enemyT=(g,n,i)=>!R[i].sea&&g.reg[i].own!=='NEU'&&side(g.reg[i].own)!==side(n)&&E.allowed(g,n,i,'L');
+const enemyT=(g,n,i)=>!R[i].sea&&(g.reg[i].own==='NEU'?preda(g,n,i):side(g.reg[i].own)!==side(n))&&E.allowed(g,n,i,'L');
 const worth=(g,n,i)=>R[i].sv*2+R[i].r.reduce((a,b)=>a+b,0)+(R[i].cap?14:0)+(R[i].vc?5:0)+(R[i].w===n?4:0)+(E.ind(g,i)?3:0)+pregio(g,i);
 const threat=(g,n,i)=>{let s=foeP(g,i,n,'L');for(const j of R[i].adj)if(!R[j].sea||foes(g,j,n,'L'))s+=foeP(g,j,n,'L')*.8;return s};
 const isFront=(g,n,i)=>foes(g,i,n,'L')>0||R[i].adj.some(j=>enemyT(g,n,j)||(R[j].sea&&foes(g,j,n,'L')));
