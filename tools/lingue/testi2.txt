@@ -230,7 +230,7 @@ Nessun territorio ha cambiato bandiera. ¦ No territory has changed hands. ¦ Ni
 Dagli altri fronti ¦ From the other fronts ¦ De los otros frentes
 [E un|Un] altro territorio. ¦ And one more territory. ¦ Y otro territorio.
 [E altri|Altri] {0#} territori. ¦ And {0} more territories. ¦ Y otros {0} territorios.
-{0} [conquista|conquistano] {1}. ¦ {0} captures {1}. ¦ {0} conquista {1}.
+{0} [conquista|conquistano] {1}. ¦ {0} [captures|capture] {1}. ¦ {0} [conquista|conquistan] {1}.
 Unità perdute ¦ Units lost ¦ Unidades perdidas
 Previsto nel round {0#}: {1}. ¦ Forecast for round {0}: {1}. ¦ Previsto para la ronda {0}: {1}.
 {0} dichiara guerra {1}: +2 stress per chi attacca. ¦ {0} declares war on {1:n}: +2 stress for the attacker. ¦ {0} declara la guerra {1:a}: +2 de estrés para el atacante.
@@ -249,7 +249,7 @@ Ordini esauriti per questo round ¦ No orders left this round ¦ Órdenes agotad
 Massimo 8 unità per ordine ¦ At most 8 units per order ¦ Máximo 8 unidades por orden
 Unità non disponibili ¦ Units not available ¦ Unidades no disponibles
 Unità non disponibile ¦ Unit not available ¦ Unidad no disponible
-{0} [entra|entrano] in guerra. ¦ {0} enters the war. ¦ {0} entra en la guerra.
+{0} [entra|entrano] in guerra. ¦ {0} [enters|enter] the war. ¦ {0} [entra|entran] en la guerra.
 Evento: {0} ¦ Event: {0} ¦ Evento: {0}
 Insurrezione cinese {0}: nasce 1 fanteria. ¦ Chinese uprising {0:in}: 1 infantry appears. ¦ Insurrección china {0:in}: aparece 1 infantería.
 Affondato un carico di {0} partito {1@} e diretto {2@}. ¦ A shipment of {0} {1} bound for {2:n} was sunk. ¦ Hundido un cargamento de {0} {1} con destino {2:a}.
@@ -265,7 +265,7 @@ Ricerca non completata ¦ Research not complete ¦ Investigación no completada
 Servono 3 uranio e 3 acqua pesante ¦ 3 uranium and 3 heavy water are needed ¦ Hacen falta 3 de uranio y 3 de agua pesada
 Serve un reattore attivo e integro ¦ A running, intact reactor is needed ¦ Hace falta un reactor activo e intacto
 {0}: programma atomico, fase {1#} di {2#} completata. ¦ {0}: atomic programme, stage {1} of {2} complete. ¦ {0}: programa atómico, fase {1} de {2} completada.
-{0} [assembla|assemblano] una bomba atomica. ¦ {0} assembles an atomic bomb. ¦ {0} ensambla una bomba atómica.
+{0} [assembla|assemblano] una bomba atomica. ¦ {0} [assembles|assemble] an atomic bomb. ¦ {0} [ensambla|ensamblan] una bomba atómica.
 Nessun danno ¦ No damage ¦ Sin daños
 Una riparazione per round ¦ One repair per round ¦ Una reparación por ronda
 Servono 9 ferro ¦ 9 iron are needed ¦ Hacen falta 9 de hierro
@@ -293,7 +293,7 @@ Servono provviste ¦ Supplies are needed ¦ Hacen falta suministros
 Solo industrie originarie ¦ Original industries only ¦ Solo industrias originales
 Prima ripara i danni ¦ Repair the damage first ¦ Repara antes los daños
 Coscrizione dell’Armata Rossa: {0} a Mosca. ¦ Red Army conscription: {0} in Moscow. ¦ Reclutamiento del Ejército Rojo: {0} en Moscú.
-{0} [completa|completano] una ricerca: {1}. ¦ {0} completes a research project: {1}. ¦ {0} completa una investigación: {1}.
+{0} [completa|completano] una ricerca: {1}. ¦ {0} [completes|complete] a research project: {1}. ¦ {0} [completa|completan] una investigación: {1}.
 Inizia il round {0#}: le nazioni incassano le risorse. ¦ Round {0} begins: the nations collect their resources. ¦ Empieza la ronda {0}: las naciones cobran sus recursos.
 Ordine di turno: {0}. ¦ Turn order: {0}. ¦ Orden de turno: {0}.
 Ordine di turno ¦ Turn order ¦ Orden de turno
