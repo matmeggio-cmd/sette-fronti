@@ -420,6 +420,35 @@ La prima guerra a pacchetto (`www/js/pacchi/fantasy/`, id ed epoca `fantasy`): u
 - Equilibrio IA contro IA, vittorie della Corona su 200 partite per caso, con 0, 2, 4 e tutte le regole: dadi con i numeri 43, 55, 54, 56% (città) e 50, 55, 57, 52% (capitali); dadi colorati 54, 54, 52, 48% e 53, 52, 49, 49%.
 - Prove: `test/regole-fantasy.test.mjs`.
 
+## Roma contro Cartagine
+
+La seconda guerra punica dal 218 a.C. (`www/js/pacchi/roma/`, era `antica`): 42 territori e 11 mari, dalla Lusitania alla Macedonia, 5 nazioni, 30 carte. Cartagine, Barca e Galli contro Roma e Scipioni; Lusitania, Celtiberia, Siga e Macedonia sono neutrali. La mappa nasce dalle province di Natural Earth in `tools/teatri/roma.mjs`.
+
+- Alpi, dei Barca all'inizio: `isl:2`, cioè terraferma senza strade. Dal round 2 chi è lassù perde 1 unità ogni 3; chi attacca scendendo lancia +3 dadi. La carta «Fuoco e aceto sulla roccia» ferma la neve per un round.
+- Alleati incerti (`g.sp.fid`, da 0 a 3, parte da 2): in Italia e in Sicilia una sconfitta romana con almeno 2 unità toglie 1, una vittoria lo rende. A zero la città del sud meno presidiata passa ad Annibale con 2 fanterie, la guarnigione si ritira e la fiducia torna a 2. Con 4 unità una città non cambia campo.
+- Cavalleria numida: chi tiene Cirta ha +2 dadi se ha più cavalleria. Tra IA vale quasi sempre per Cartagine: i Romani prendono Cirta di rado.
+- IA: `pregio` e `presidio` per Cirta e le città del sud, `verso` e `peso` la fanno scendere dalle Alpi, `foga` la spinge sulle città italiane.
+- Quante volte scattano, 40 partite tra IA: neve 55, scontri con discesa dalle Alpi in quasi tutte, sconfitte romane 143 e vittorie 96, città che cambiano campo 19 (una partita su due).
+- Vittoria: 12 città chiave su 16, o 10 a Cartagine dopo 10 round; con «capitali» Cartagine vuole Roma oppure due tra Piacenza, Arezzo, Capua, Taranto e Siracusa, i Romani Cartagine oppure Nuova Cartagine, Sagunto e Cirta.
+- Equilibrio tra IA, vittorie di Cartagine su 200 partite per caso, con 0, 2, 4 e tutte le regole: dadi con i numeri 44, 49, 44, 49% (città) e 47, 49, 50, 47% (capitali); dadi colorati 51, 50, 47, 50% e 46, 52, 46, 47%. Nessuna partita senza vincitore.
+- Partita in una sera: `sera` ricavata da 1000 partite per tipo di dadi. A controllo, 100 partite per caso: Cartagine vince tra il 43 e il 64% (il massimo con i dadi colorati e tutte le regole).
+- Prove: `test/regole-roma.test.mjs`. Le parole dell'era in inglese e spagnolo stanno in `tools/lingue/ere/antica.mjs` e all'inizio di `testi-roma.txt`; valgono anche per le altre guerre antiche.
+
+## Napoleone: l'Europa del 1805
+
+Guerra a pacchetto (`www/js/pacchi/napoleone/`, id `napoleone`, era ed epoca `imperi`): 42 territori, 13 mari, 5 nazioni, 30 carte. Francia contro Regno Unito, Austria, Russia e Prussia. La mappa usa le province precise (`FINI=1`); due toppe coprono i comuni troppo piccoli di Londra e della Slovenia.
+
+- L'imperatore: a ogni round, nella prima battaglia di terra con la Guardia francese, +3 dadi alla Francia; se la perde, +2 stress. Con la carta «Le aquile al sole» le battaglie sono 2 (`g.sp.imp`).
+- Blocco continentale: 10 porti; ognuno non francese rende 1 risorsa a round al Regno Unito (`oltremare`).
+- Guerriglia: dal round 3 un territorio iberico francese con meno di 3 unità di terra è `chiuso` (niente rendite, niente truppe nuove) e chi lo attacca ha +2 dadi.
+- Prussia neutrale fino al round 3, prima se cadono Danimarca o Moravia. L'inverno russo è solo un evento e una carta.
+- IA: `preda` per i neutrali, `peso` contro la Guardia e verso le rivolte, `presidio` in Spagna. Nelle partite di prova l'imperatore perde 0,6–0,9 volte a partita; Londra, San Pietroburgo e Mosca cadono di rado.
+- Vittoria: 20 città chiave la Francia, 30 la Coalizione; oppure Vienna e Berlino contro Alsazia-Renania e Lombardia-Piemonte. Dopo 10 round la Francia vince con almeno 13 città.
+- Equilibrio IA contro IA, vittorie della Francia su 200 partite per caso, con 0, 2, 2b, 4 e tutte le regole: dadi con i numeri 55, 55, 55, 55, 53% (città) e 54, 51, 55, 53, 49% (capitali); dadi colorati 50, 50, 54, 54, 46% e 48, 50, 51, 53, 45%. Nessuna partita senza vincitore; durata media 7,7–9,7 round.
+- Partita in una sera: 700 partite per tipo di dadi, base 18 e 6.
+- Figure proprie: `giubba`, `bianco`, `pavlov`, `moschettiere`, in `imperi-figure.js`, a disposizione delle altre guerre dell'era.
+- Prove: `test/regole-napoleone.test.mjs`.
+
 ## Scelte di «Nuova partita»
 
 `scelte.js`, chiave `settefronti.scelte`: si salva a ogni tocco, non solo quando la guerra comincia. Mappa, difficoltà, dadi, regole aggiuntive, passaggio del dispositivo e tempo per decidere valgono per tutte le mappe; nazioni e obiettivo si ricordano mappa per mappa. `ul` è l'ultima mappa aperta, anche tattica, e riempie «L'ultima scelta». Una partita ripresa usa le scelte con cui era nata. Una battaglia tattica parte dalla difficoltà del menu finché non se ne sceglie una lì. I valori sconosciuti si scartano (`pulite`), perché possono arrivare da un file importato.

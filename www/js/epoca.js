@@ -27,10 +27,10 @@ export const strade=()=>stile()?.strada==='carro';
 // magia, fuoco, raggio, plasma. '' : arma moderna, come nelle altre guerre
 const L=(a,s)=>Object.fromEntries(s.split(' ').map(k=>[k,a]));
 export const ARMI={...L('lancia','oplita legionario falangita cavleg cavpes carrofal elefante picchiere cavmed cavaliere cavcor sassone cavnor ashigaru ulano cavfan cervo'),
-  ...L('spada','armigero ariete vichingo huscarl cavjap samurai guardiajp ussaro cavkepi corazziere umano nano orco scheletro'),
+  ...L('spada','gallo armigero ariete vichingo huscarl cavjap samurai guardiajp ussaro cavkepi corazziere umano nano orco scheletro'),
   ...L('freccia','persiano marinaio mura oneraria trireme arcolungo arciere castello palizzata cocca galea drakkar snekkja knarr kobaya elfo barcone'),...L('dardo','balista veliero'),
   ...L('pietra','catapulta quinquereme ammiraglia trabucco'),...L('archibugio','archibugiere castellojp sekibune'),...L('bombarda','bombarda cannonejp caravella atakebune cannonenano'),
-  ...L('moschetto','fuciliere kepi prussiano guardia'),...L('mitraglia','mitragliera'),...L('cannone','cannone ridotta brigantino fregata vascello treponti piroscafo monitor corazzata6 vaporetto'),
+  ...L('moschetto','fuciliere giubba bianco pavlov moschettiere kepi prussiano guardia'),...L('mitraglia','mitragliera'),...L('cannone','cannone ridotta brigantino fregata vascello treponti piroscafo monitor corazzata6 vaporetto'),
   ...L('mazza','troll golem bruto'),...L('zanne','lupo cinghiale grifone serpente infetto corridore mostro stormo'),...L('magia','torre galeone'),...L('fuoco','drago viverna'),
   ...L('raggio','spaziale alieno drone capsula scudo stellare navetta corvettas portacaccia'),...L('plasma','plasma antigrav mech stellarebis orbitale fantasma incrociatores corazzatas'),...L('acido','sputatore'),...L('','superstite barricata furgone')};
 // figura nuova o senza arma scritta: decide il tipo di unità

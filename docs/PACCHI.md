@@ -29,7 +29,7 @@ Le regole, i costi, i dadi e le guerre esistenti non cambiano mai. Un pacchetto 
 
 ### Ganci di `regole` (tutti facoltativi)
 
-`inizio(g)` stato iniziale dentro `g.sp`; `ordini(g,n)` ordini in più o in meno; `round(g)` a inizio round; `bonus(g,b,give,h)` dadi in battaglia, `give(lato,dadi,motivo)`; `dopo(g,b)` fine battaglia; `preso(g,i,nuovo,vecchio)`; `fine(g)` → `{w,why}` o niente; `chiuso(g,i)` territorio isolato; `fuoriTiro(g,n,i)` dove non si può andare; `pista`, `volo`, `magra`, `oltremare`, `freddo`; `gallerie(g,n,i)` → territori lontani dove le truppe di terra possono sbucare da `i` (anche nemici), `largaGalleria` unità al massimo per ordine (4). L'IA li usa da sola; `preda(g,n,i)` → vero se l'IA può invadere il territorio neutrale `i`. **Senza questo gancio l'IA non attacca mai un neutrale**.
+`inizio(g)` stato iniziale dentro `g.sp`; `ordini(g,n)` ordini in più o in meno; `round(g)` a inizio round; `bonus(g,b,give,h)` dadi in battaglia, `give(lato,dadi,motivo)`; `dopo(g,b)` fine battaglia; `preso(g,i,nuovo,vecchio)`; `fine(g)` → `{w,why}` o niente; `chiuso(g,i)` territorio isolato (se il pacco ha una nota per quel territorio, è la nota a spiegarlo); `fuoriTiro(g,n,i)` dove non si può andare; `pista`, `volo`, `magra`, `oltremare`, `freddo`; `gallerie(g,n,i)` → territori lontani dove le truppe di terra possono sbucare da `i` (anche nemici), `largaGalleria` unità al massimo per ordine (4). L'IA li usa da sola; `preda(g,n,i)` → vero se l'IA può invadere il territorio neutrale `i`. **Senza questo gancio l'IA non attacca mai un neutrale**.
 IA: `pregio(g,i)` valore del territorio, `peso(g,n,i)` difesa in più, `presidio(n,i)`, `verso(g,n,i)` direzione, `foga(g,n,i)` prudenza (1 normale), `cauto(g,n,i)`, `rotta(g,n,mare)` flotta.
 Schermo: `note(g,i)` → `[[titolo,testo]]` nella scheda del territorio; `stato(g)` → idem in «Situazione».
 Ogni regola speciale si racconta in `sp`, si vede nella scheda del territorio, compare tra i motivi dei dadi ed è capita dall'IA. Due o tre regole forti, non di più. Lo stato sta in `g.sp`, è JSON e passa in rete.
@@ -82,6 +82,8 @@ Tutte uniche nel gioco intero (c'è una prova). Territori: cinque lettere minusc
 Nomi: `tools/lingue/pacchi/<id>.mjs`, `export default {en:{nat,reg,vc,side,veste},es:{…}}` con le stesse forme di `tools/lingue/en.js` ed `es.js`. Frasi: `tools/lingue/testi-<id>.txt`, righe `it ¦ en ¦ es`. Con un popolo al plurale («gli Elfi conquistano») le frasi comuni scelgono da sole il verbo: nelle traduzioni `[captures|capture]`, prima il singolare. Il nome tradotto deve cominciare con `the`, `los` o `las`. Le parole dell'era: `tools/lingue/ere/<era>.mjs` con `{en:{veste:{unità:[…]}},es:{…}}`.
 Il codice usa sempre le parole del motore (petrolio, ferrovia, fabbrica): a schermo le cambia il `lessico`. Nei testi propri si scrive già la parola giusta.
 
+Un territorio di terraferma dove non passano strade (un valico) si segna con `isl:2` in `tools/teatri/<id>.mjs`: `1` resta per le isole.
+
 ## Fatto quando
 
 1. `V=1 node tools/mappe.mjs <id>`: nessuna isolata, nessun centro fuori, adiacenze guardate una per una; poi `node tools/rails.mjs <id>`; la mappa è stata **vista** a schermo intero e da telefono.
@@ -116,3 +118,5 @@ La prima guerra a pacchetto è `fantasy` («Terre di Aurenda»): copia la sua ca
 
 
 Misura dell'equilibrio: `node tools/equilibrio.mjs <id> 200 "" 2` stampa tutti i casi; con un filtro, per esempio `"dcol-vc|tutte"`, solo quelli.
+
+Mappe da province vere: nel file `tools/teatri/<id>.mjs` si scrive `FINI=1` tra le costanti esportate. Usa `province-fini.json.gz` (precisione 0,01°, tutti i paesi del mondo): senza, coste e confini escono a scalini.

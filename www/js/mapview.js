@@ -7,7 +7,7 @@ const IP={},vis=t=>IP[t]||(IP[t]=[new Path2D(ART[t]),new Path2D(NATO[t])]);
 // tutto ciò che dipende dalla mappa in uso: si prepara una volta per teatro
 let P,dead,LAND,grid,W,H,WR,SM,FRAME,GRAT,LINE;const TC={};
 onMap(()=>{const q=TC[MAP.th]=TC[MAP.th]||(()=>{const P={},LAND=new Path2D(),dead=new Path2D(MAP.dead);for(const i of IDS){P[i]=new Path2D(R[i].p);if(!R[i].sea)LAND.addPath(P[i])}LAND.addPath(dead);const grid=new Int16Array(MAP.hw*MAP.hh),n=new Int32Array(IDS.length);let p=0;for(let k=0;k<MAP.rle.length;k+=2){const v=MAP.rle[k],c=MAP.rle[k+1];grid.fill(v,p,p+c);if(v>=0)n[v]+=c;p+=c}
-  return{P,LAND,dead,grid,SM:IDS.filter((i,k)=>R[i].isl||!MAP.wrap&&!R[i].sea&&n[k]<130),FRAME:MAP.frame&&new Path2D(MAP.frame),GRAT:MAP.grid&&new Path2D(MAP.grid),LINE:MAP.line&&new Path2D(MAP.line)}})();({P,LAND,dead,grid,SM,FRAME,GRAT,LINE}=q);W=MAP.w;H=MAP.h;WR=!!MAP.wrap});
+  return{P,LAND,dead,grid,SM:IDS.filter((i,k)=>R[i].isl===1||!MAP.wrap&&!R[i].sea&&n[k]<130),FRAME:MAP.frame&&new Path2D(MAP.frame),GRAT:MAP.grid&&new Path2D(MAP.grid),LINE:MAP.line&&new Path2D(MAP.line)}})();({P,LAND,dead,grid,SM,FRAME,GRAT,LINE}=q);W=MAP.w;H=MAP.h;WR=!!MAP.wrap});
 const near=dx=>!WR?dx:dx>W/2?dx-W:dx<-W/2?dx+W:dx;
 const RP={};for(const n in ROUND)RP[n]=ROUND[n].map(([d,f])=>[new Path2D(d),f]);const DISC=new Path2D('M0 12a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z');
 // grana della carta
