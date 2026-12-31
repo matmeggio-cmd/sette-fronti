@@ -17,7 +17,7 @@ Le regole, i costi, i dadi e le guerre esistenti non cambiano mai. Un pacchetto 
 | `vesti` | cambi ai nomi delle unità dell'era, `[nome, singolare, plurale, suggerimento, figura]` | `VESTI` |
 | `teatro` | `{n,ord,no:[unità che non esistono],dal,inv,ev,tech,col,terra,senzaStrade}` | `TEATRI` |
 | `doti` | doti delle nazioni | `DOTI` |
-| `insegne` | insegna di ogni nazione, dati o `({O,star,ROUND})=>({…})`, ventiquattro unità con centro 0 | `ROUND` in `art.js` |
+| `insegne` | insegna di ogni nazione, dati o `({O,star,ROUND})=>({…})`, quadrato di 24 unità con centro in 12,12 (`O(r)` è già centrato) | `ROUND` in `art.js` |
 | `scen(H)` | restituisce `{scen, obj}`: voce di `SCEN` (con `d,t,nat,sides,names,peace,vc,max,goal,tempo,bid,focus,zoom,own,cap,capT,inc,sp,set`, e `du` 0–4 per la durata) e obiettivi segreti per nazione | `guerre.js` |
 | `sera` | `{d6:[n,{mod:±}],dcol:[…]}` vantaggio della partita in una sera | `SERA` in `modes.js` |
 | `chi`, `carattere(kit)`, `ritratti(kit)` | comandante: nome, grado, nota; abilità, stile e battute; disegno 100×100. `kit` dei ritratti contiene `volto`, `baf`, `lati`, `occh`, `bust`, `rib`, `cap`… | `comandanti.js`, `volti.js` |
@@ -29,7 +29,7 @@ Le regole, i costi, i dadi e le guerre esistenti non cambiano mai. Un pacchetto 
 
 ### Ganci di `regole` (tutti facoltativi)
 
-`inizio(g)` stato iniziale dentro `g.sp`; `ordini(g,n)` ordini in più o in meno; `round(g)` a inizio round; `bonus(g,b,give,h)` dadi in battaglia, `give(lato,dadi,motivo)`; `dopo(g,b)` fine battaglia; `preso(g,i,nuovo,vecchio)`; `fine(g)` → `{w,why}` o niente; `chiuso(g,i)` territorio isolato; `fuoriTiro(g,n,i)` dove non si può andare; `pista`, `volo`, `magra`, `oltremare`, `freddo`; `gallerie(g,n,i)` → territori lontani dove le truppe di terra possono sbucare da `i` (anche nemici), `largaGalleria` unità al massimo per ordine (4). L'IA li usa da sola.
+`inizio(g)` stato iniziale dentro `g.sp`; `ordini(g,n)` ordini in più o in meno; `round(g)` a inizio round; `bonus(g,b,give,h)` dadi in battaglia, `give(lato,dadi,motivo)`; `dopo(g,b)` fine battaglia; `preso(g,i,nuovo,vecchio)`; `fine(g)` → `{w,why}` o niente; `chiuso(g,i)` territorio isolato; `fuoriTiro(g,n,i)` dove non si può andare; `pista`, `volo`, `magra`, `oltremare`, `freddo`; `gallerie(g,n,i)` → territori lontani dove le truppe di terra possono sbucare da `i` (anche nemici), `largaGalleria` unità al massimo per ordine (4). L'IA li usa da sola; `preda(g,n,i)` → vero se l'IA può invadere il territorio neutrale `i`. **Senza questo gancio l'IA non attacca mai un neutrale**.
 IA: `pregio(g,i)` valore del territorio, `peso(g,n,i)` difesa in più, `presidio(n,i)`, `verso(g,n,i)` direzione, `foga(g,n,i)` prudenza (1 normale), `cauto(g,n,i)`, `rotta(g,n,mare)` flotta.
 Schermo: `note(g,i)` → `[[titolo,testo]]` nella scheda del territorio; `stato(g)` → idem in «Situazione».
 Ogni regola speciale si racconta in `sp`, si vede nella scheda del territorio, compare tra i motivi dei dadi ed è capita dall'IA. Due o tre regole forti, non di più. Lo stato sta in `g.sp`, è JSON e passa in rete.
