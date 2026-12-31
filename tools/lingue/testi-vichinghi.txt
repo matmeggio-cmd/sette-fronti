@@ -46,6 +46,22 @@ dal round 4. ¦ from round 4. ¦ desde la ronda 4.
 {0#} su 8 in mano ai Regni. ¦ {0} out of 8 held by the Kingdoms. ¦ {0} de 8 en manos de los Reinos.
 Danegeld: {0} [paga|pagano] 3 denaro {1}. Nel prossimo round nessuna nave risale {2}. ¦ Danegeld: {0} [pays|pay] 3 silver {1}. Next round no ship rows up {2}. ¦ Danegeld: {0} [paga|pagan] 3 de dinero {1}. En la próxima ronda ninguna nave remonta {2}.
 Alfredo fortifica i borghi: da questo round i burh vicini si aiutano a vicenda. ¦ Alfred fortifies the towns: from this round neighboring burhs help one another. ¦ Alfredo fortifica las villas: desde esta ronda los burhs vecinos se ayudan entre sí.
+# Notizie dal Fronte
+Bandiera dei Danesi su {0} ¦ Danish flag over {0:n} ¦ Bandera danesa {0:in}
+{0} in mano ai Danesi ¦ {0} in Danish hands ¦ {0}, en manos danesas
+in mano ai Danesi ¦ in Danish hands ¦ en manos danesas
+Bandiera dei Norvegesi su {0} ¦ Norwegian flag over {0:n} ¦ Bandera noruega {0:in}
+{0} in mano ai Norvegesi ¦ {0} in Norwegian hands ¦ {0}, en manos noruegas
+in mano ai Norvegesi ¦ in Norwegian hands ¦ en manos noruegas
+Bandiera del Wessex su {0} ¦ Wessex flag over {0:n} ¦ Bandera de Wessex {0:in}
+{0} in mano al Wessex ¦ {0} in Wessex hands ¦ {0}, en manos de Wessex
+in mano al Wessex ¦ in Wessex hands ¦ en manos de Wessex
+Bandiera degli Angli su {0} ¦ Anglian flag over {0:n} ¦ Bandera angla {0:in}
+{0} in mano agli Angli ¦ {0} in Anglian hands ¦ {0}, en manos anglas
+in mano agli Angli ¦ in Anglian hands ¦ en manos anglas
+Bandiera dei Franchi su {0} ¦ Frankish flag over {0:n} ¦ Bandera franca {0:in}
+{0} in mano ai Franchi ¦ {0} in Frankish hands ¦ {0}, en manos francas
+in mano ai Franchi ¦ in Frankish hands ¦ en manos francas
 # Eventi e tecnologie
 Mare calmo ¦ Calm sea ¦ Mar en calma
 Burrasca di primavera ¦ Spring storm ¦ Temporal de primavera

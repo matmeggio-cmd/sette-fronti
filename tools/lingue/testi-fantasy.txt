@@ -207,3 +207,19 @@ Per questo round scende la notte lunga: la Corona di Cenere attacca con 2 dadi i
 Eclissi: per questo round la Corona di Cenere attacca con 2 dadi in più. ¦ Eclipse: this round the Crown of Ash attacks with 2 extra dice. ¦ Eclipse: en esta ronda la Corona de Ceniza ataca con 2 dados más.
 +4 dadi quando difendi la Cripta dei Re, Nebbiascura o la Palude dei Sospiri. ¦ +4 dice when you defend the Crypt of Kings, Darkmist or the Marsh of Sighs. ¦ +4 dados cuando defiendes la Cripta de los Reyes, Nieblaoscura o el Pantano de los Suspiros.
 A chi? ¦ To whom? ¦ ¿A quién?
+# Notizie dal Fronte
+Bandiera degli uomini su {0} ¦ Human flag over {0:n} ¦ Bandera de los hombres {0:in}
+{0} in mano agli Uomini ¦ {0} in Human hands ¦ {0}, en manos de los hombres
+in mano agli Uomini ¦ in Human hands ¦ en manos de los hombres
+Bandiera delle Ombre su {0} ¦ Shadow flag over {0:n} ¦ Bandera de las Sombras {0:in}
+{0} in mano alle Ombre ¦ {0} in Shadow hands ¦ {0}, en manos de las Sombras
+in mano alle Ombre ¦ in Shadow hands ¦ en manos de las Sombras
+Bandiera elfica su {0} ¦ Elven flag over {0:n} ¦ Bandera élfica {0:in}
+{0} in mano elfica ¦ {0} in Elven hands ¦ {0}, en manos élficas
+in mano elfica ¦ in Elven hands ¦ en manos élficas
+Bandiera nanica su {0} ¦ Dwarven flag over {0:n} ¦ Bandera enana {0:in}
+{0} in mano nanica ¦ {0} in Dwarven hands ¦ {0}, en manos enanas
+in mano nanica ¦ in Dwarven hands ¦ en manos enanas
+Bandiera orchesca su {0} ¦ Orc flag over {0:n} ¦ Bandera orca {0:in}
+{0} in mano orchesca ¦ {0} in Orc hands ¦ {0}, en manos orcas
+in mano orchesca ¦ in Orc hands ¦ en manos orcas

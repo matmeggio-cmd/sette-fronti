@@ -206,3 +206,19 @@ Si riparte dal mare. ¦ We start again from the sea. ¦ Volvemos a empezar desde
 Ora anche l’Africa conosce il nostro nome. ¦ Now Africa knows our name too. ¦ Ahora también África conoce nuestro nombre.
 Ho mirato lontano, e ho perso ciò che era vicino. ¦ I aimed far, and lost what was near. ¦ Apunté lejos, y perdí lo que estaba cerca.
 Ho perdonato molti nemici. Un amico così, no. ¦ I have forgiven many enemies. A friend like this, no. ¦ He perdonado a muchos enemigos. A un amigo así, no.
+# Notizie dal Fronte
+Bandiera cartaginese su {0} ¦ Carthaginian flag over {0:n} ¦ Bandera cartaginesa {0:in}
+{0} in mano cartaginese ¦ {0} in Carthaginian hands ¦ {0}, en manos cartaginesas
+in mano cartaginese ¦ in Carthaginian hands ¦ en manos cartaginesas
+Bandiera degli Scipioni su {0} ¦ Scipio flag over {0:n} ¦ Bandera de los Escipiones {0:in}
+{0} in mano agli Scipioni ¦ {0} in Scipio hands ¦ {0}, en manos de los Escipiones
+in mano agli Scipioni ¦ in Scipio hands ¦ en manos de los Escipiones
+Bandiera dei Barca su {0} ¦ Barcid flag over {0:n} ¦ Bandera de los Barca {0:in}
+{0} in mano ai Barca ¦ {0} in Barcid hands ¦ {0}, en manos de los Barca
+in mano ai Barca ¦ in Barcid hands ¦ en manos de los Barca
+Bandiera gallica su {0} ¦ Gallic flag over {0:n} ¦ Bandera gala {0:in}
+{0} in mano gallica ¦ {0} in Gallic hands ¦ {0}, en manos galas
+in mano gallica ¦ in Gallic hands ¦ en manos galas
+Bandiera romana su {0} ¦ Roman flag over {0:n} ¦ Bandera romana {0:in}
+{0} in mano romana ¦ {0} in Roman hands ¦ {0}, en manos romanas
+in mano romana ¦ in Roman hands ¦ en manos romanas

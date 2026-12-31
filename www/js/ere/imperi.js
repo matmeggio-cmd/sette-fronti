@@ -12,7 +12,7 @@ export default {
   dd:V('Fregate','fregata','fregate','veloci da costruire, buone in ogni flotta','fregata'),
   cr:V('Vascelli','vascello','vascelli','','vascello'),
   bb:V('Navi a tre ponti','nave a tre ponti','navi a tre ponti','','treponti')},
- base:{fuciliere:'inf',giubba:'inf',bianco:'inf',pavlov:'inf',moschettiere:'inf',kepi:'inf',prussiano:'inf',cannone:'art',mitragliera:'art',ussaro:'mec',cavkepi:'mec',ulano:'mec',corazziere:'arm',guardia:'htk',ridotta:'bun',brigantino:'tra',fregata:'dd',vascello:'cr',treponti:'bb',piroscafo:'dd',monitor:'cr',corazzata6:'bb',vaporetto:'tra'},
+ base:{fuciliere:'inf',giubba:'inf',bianco:'inf',pavlov:'inf',moschettiere:'inf',kepi:'inf',prussiano:'inf',cannone:'art',cannone6:'art',mitragliera:'art',ussaro:'mec',cavkepi:'mec',ulano:'mec',corazziere:'arm',batteria:'arm',guardia:'htk',ridotta:'bun',brigantino:'tra',fregata:'dd',vascello:'cr',treponti:'bb',piroscafo:'dd',monitor:'cr',corazzata6:'bb',vaporetto:'tra'},
  // Napoleone non ha ferrovie; le altre due guerre sì, e nel pacco usano un lessico proprio
  lessico:{it:{petrolio:'denaro',ferrovia:'strada',ferrovie:'strade',treno:'convoglio',treni:'convogli',binari:'percorsi'},
   en:{oil:'gold',railway:'road',railways:'roads',railroad:'road',railroads:'roads',rail:'road',train:'column',trains:'columns'},

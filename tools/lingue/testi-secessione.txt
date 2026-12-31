@@ -1,0 +1,173 @@
+# Guerra civile americana
+Guerra civile americana ¦ American Civil War ¦ Guerra de Secesión
+1861: undici stati hanno lasciato l’Unione per conservare la schiavitù. Quattro anni di treni, fiumi e trincee decidono se quattro milioni di persone saranno libere. ¦ 1861: eleven states have left the Union to preserve slavery. Four years of trains, rivers and trenches decide whether four million people will be free. ¦ 1861: once estados han dejado la Unión para conservar la esclavitud. Cuatro años de trenes, ríos y trincheras deciden si cuatro millones de personas serán libres.
+Unione: 2 città tra Richmond, Atlanta e Vicksburg. Confederazione: Washington, oppure Pennsylvania centrale e Kentucky orientale. ¦ Union: 2 cities among Richmond, Atlanta and Vicksburg. Confederacy: Washington, or Central Pennsylvania and Eastern Kentucky. ¦ Unión: 2 ciudades entre Richmond, Atlanta y Vicksburg. Confederación: Washington, o bien Pensilvania central y el este de Kentucky.
+# Regole
+Il blocco navale: ogni porto confederato aperto rende 1 denaro e 1 ferro a round a chi lo tiene. I porti sono 7. Una nave da guerra dell’Unione al largo, se non c’è una nave da guerra nemica, chiude quel porto. ¦ The naval blockade: each open Confederate port gives its holder 1 gold and 1 iron per round. There are 7 ports. A Union warship offshore closes the port, if there is no enemy warship there. ¦ El bloqueo naval: cada puerto confederado abierto da 1 de dinero y 1 de hierro por ronda a quien lo tiene. Los puertos son 7. Un buque de guerra de la Unión frente a la costa cierra ese puerto, si no hay allí un buque de guerra enemigo.
+Il Mississippi: chi ha navi da guerra sul fiume, senza navi da guerra nemiche, lancia 2 dadi in più nelle battaglie sulle sue rive. Se l’Unione tiene Memphis, Vicksburg e New Orleans, i territori confederati a ovest del fiume non rendono nulla e non ricevono truppe nuove. ¦ The Mississippi: whoever has warships on the river, with no enemy warships there, rolls 2 extra dice in battles on its banks. If the Union holds Memphis, Vicksburg and New Orleans, Confederate territories west of the river yield nothing and get no new troops. ¦ El Misisipi: quien tiene buques de guerra en el río, sin buques de guerra enemigos, lanza 2 dados más en las batallas de sus orillas. Si la Unión tiene Memphis, Vicksburg y Nueva Orleans, los territorios confederados al oeste del río no rinden nada y no reciben tropas nuevas.
+Il Kentucky è neutrale. Se uno schieramento ne invade una metà, l’altra passa subito al nemico con le sue truppe e 3 fanterie in più. Se nessuno lo tocca, al round 4 si unisce all’Unione. ¦ Kentucky is neutral. If one side invades half of it, the other half joins the enemy at once with its troops and 3 extra infantry. If nobody touches it, it joins the Union in round 4. ¦ Kentucky es neutral. Si un bando invade una mitad, la otra se pasa enseguida al enemigo con sus tropas y 3 infanterías más. Si nadie lo toca, en la ronda 4 se une a la Unión.
+cannoniere sul fiume ¦ gunboats on the river ¦ cañoneros en el río
+Il blocco navale ¦ The naval blockade ¦ El bloqueo naval
+Il Mississippi ¦ The Mississippi ¦ El Misisipi
+Oltre il fiume ¦ Across the river ¦ Al otro lado del río
+Kentucky neutrale ¦ Neutral Kentucky ¦ Kentucky neutral
+Kentucky ¦ Kentucky ¦ Kentucky
+porto chiuso dalle navi dell’Unione. Non arriva nulla dal mare. ¦ port closed by Union ships. Nothing comes in from the sea. ¦ puerto cerrado por los barcos de la Unión. No llega nada por mar.
+porto aperto, rende 1 denaro e 1 ferro a round. Una nave da guerra dell’Unione al largo lo chiude. ¦ open port, gives 1 gold and 1 iron per round. A Union warship offshore closes it. ¦ puerto abierto, da 1 de dinero y 1 de hierro por ronda. Un buque de guerra de la Unión frente a la costa lo cierra.
+le navi dell’Unione controllano il fiume. Qui l’Unione lancia 2 dadi in più. ¦ Union ships control the river. The Union rolls 2 extra dice here. ¦ los barcos de la Unión controlan el río. Aquí la Unión lanza 2 dados más.
+le navi confederate controllano il fiume. Qui la Confederazione lancia 2 dadi in più. ¦ Confederate ships control the river. The Confederacy rolls 2 extra dice here. ¦ los barcos confederados controlan el río. Aquí la Confederación lanza 2 dados más.
+nessuno controlla il fiume. Chi ci riesce lancia qui 2 dadi in più. ¦ nobody controls the river. Whoever does rolls 2 extra dice here. ¦ nadie controla el río. Quien lo logre lanza aquí 2 dados más.
+tagliato fuori. Non rende nulla e non riceve truppe nuove. ¦ cut off. It yields nothing and gets no new troops. ¦ aislado. No rinde nada y no recibe tropas nuevas.
+resta collegato finché la Confederazione tiene Memphis, Vicksburg o New Orleans. ¦ stays connected as long as the Confederacy holds Memphis, Vicksburg or New Orleans. ¦ sigue conectado mientras la Confederación tenga Memphis, Vicksburg o Nueva Orleans.
+chi invade una metà spinge l’altra verso il nemico, con 3 fanterie in più. Se nessuno lo tocca, al round 4 si unisce all’Unione. ¦ invading one half pushes the other to the enemy, with 3 extra infantry. If nobody touches it, it joins the Union in round 4. ¦ quien invade una mitad empuja la otra hacia el enemigo, con 3 infanterías más. Si nadie lo toca, en la ronda 4 se une a la Unión.
+{0#} porti confederati aperti su 7. ¦ {0} of 7 Confederate ports open. ¦ {0} de 7 puertos confederados abiertos.
+1 porto confederato aperto su 7. ¦ 1 of 7 Confederate ports open. ¦ 1 de 7 puertos confederados abierto.
+nessun porto confederato aperto. ¦ no Confederate port is open. ¦ ningún puerto confederado abierto.
+è tutto dell’Unione. La Confederazione è divisa in due. ¦ all in Union hands. The Confederacy is split in two. ¦ es todo de la Unión. La Confederación está dividida en dos.
+l’Unione tiene {0#} delle 3 città del fiume. ¦ the Union holds {0} of the 3 river cities. ¦ la Unión tiene {0} de las 3 ciudades del río.
+è neutrale. Al round 4 sceglierà l’Unione. ¦ neutral. In round 4 it will choose the Union. ¦ es neutral. En la ronda 4 elegirá la Unión.
+si è schierato con l’Unione. ¦ has sided with the Union. ¦ se ha unido a la Unión.
+si è schierato con la Confederazione. ¦ has sided with the Confederacy. ¦ se ha unido a la Confederación.
+è un campo di battaglia. ¦ is a battlefield. ¦ es un campo de batalla.
+Il Kentucky ha scelto: si unisce all’Unione con le sue truppe. ¦ Kentucky has chosen: it joins the Union with its troops. ¦ Kentucky ha elegido: se une a la Unión con sus tropas.
+Il Kentucky è stato invaso: {0} si schiera con {1}, e accorrono 3 fanterie. ¦ Kentucky has been invaded: {0} sides with {1}, and 3 infantry rush in. ¦ Kentucky ha sido invadido: {0} se une a {1}, y acuden 3 infanterías.
+Il Mississippi è dell’Unione: la Confederazione è divisa in due. ¦ The Mississippi belongs to the Union: the Confederacy is split in two. ¦ El Misisipi es de la Unión: la Confederación queda dividida en dos.
+Il Mississippi non è più chiuso: la Confederazione è di nuovo unita. ¦ The Mississippi is no longer closed: the Confederacy is whole again. ¦ El Misisipi ya no está cerrado: la Confederación vuelve a estar unida.
+Forti di New Orleans ¦ New Orleans forts ¦ Fuertes de Nueva Orleans
+Batterie di Memphis ¦ Memphis batteries ¦ Baterías de Memphis
+# Eventi e ricerca
+Accampamenti tranquilli ¦ Quiet camps ¦ Campamentos tranquilos
+Uragano sulla costa ¦ Hurricane on the coast ¦ Huracán en la costa
+Binari divelti nella notte ¦ Tracks torn up at night ¦ Vías arrancadas de noche
+Le ferrovie di un territorio occupato sono ferme per questo round. ¦ The railways of one occupied territory are stopped for this round. ¦ Los ferrocarriles de un territorio ocupado están parados durante esta ronda.
+Lettere da casa ¦ Letters from home ¦ Cartas de casa
+Raccolto perduto ¦ Lost harvest ¦ Cosecha perdida
+Canne rigate ¦ Rifled barrels ¦ Cañones estriados
+Cartucce metalliche ¦ Metal cartridges ¦ Cartuchos metálicos
++1 dado a batterie a cavallo e Gatling ¦ +1 die for horse batteries and Gatling guns ¦ +1 dado a las baterías a caballo y las Gatling
+Turni di notte ¦ Night shifts ¦ Turnos de noche
+Banconote verdi ¦ Greenbacks ¦ Billetes verdes
+# Obiettivi
+Avanti fino a Richmond: Manassas e Norfolk ¦ On to Richmond: Manassas and Norfolk ¦ Adelante hasta Richmond: Manassas y Norfolk
+Dove tutto è cominciato: Carolina del Sud ¦ Where it all began: South Carolina ¦ Donde empezó todo: Carolina del Sur
+Il fiume libero: Memphis e Vicksburg ¦ The open river: Memphis and Vicksburg ¦ El río libre: Memphis y Vicksburg
+Le ferrovie del Sud: Nashville e Tennessee orientale ¦ The railways of the South: Nashville and East Tennessee ¦ Los ferrocarriles del Sur: Nashville y el este de Tennessee
+Oltre il Potomac: Pennsylvania centrale o Washington ¦ Across the Potomac: Central Pennsylvania or Washington ¦ Más allá del Potomac: Pensilvania central o Washington
+Le montagne: Virginia occidentale ¦ The mountains: West Virginia ¦ Las montañas: Virginia Occidental
+Tutto il Kentucky: Kentucky orientale e Kentucky occidentale ¦ All of Kentucky: Eastern Kentucky and Western Kentucky ¦ Todo Kentucky: el este y el oeste de Kentucky
+Il Missouri: Saint Louis ¦ Missouri: St. Louis ¦ Misuri: San Luis
+# Doti
+Officine del Nord: 1 denaro, 1 ferro e 1 provvista in più a ogni round. ¦ Northern workshops: 1 extra gold, iron and supply every round. ¦ Talleres del Norte: 1 de dinero, 1 de hierro y 1 suministro más en cada ronda.
+Linee interne: +2 dadi quando difende Manassas, la Valle dello Shenandoah o Richmond. ¦ Interior lines: +2 dice when defending Manassas, the Shenandoah Valley or Richmond. ¦ Líneas interiores: +2 dados cuando defiende Manassas, el Valle de Shenandoah o Richmond.
+Cannoni in prima fila: +2 dadi quando attacca con almeno 2 cannoni. ¦ Cannons up front: +2 dice when attacking with at least 2 cannons. ¦ Cañones en primera fila: +2 dados cuando ataca con al menos 2 cañones.
+Cavalcate lontane: +2 dadi quando attacca con almeno 2 cavallerie. ¦ Long rides: +2 dice when attacking with at least 2 cavalry. ¦ Cabalgadas lejanas: +2 dados cuando ataca con al menos 2 caballerías.
+# Comandanti
+George McClellan ¦ George McClellan ¦ George McClellan
+Robert E. Lee ¦ Robert E. Lee ¦ Robert E. Lee
+Ulysses S. Grant ¦ Ulysses S. Grant ¦ Ulysses S. Grant
+Joseph E. Johnston ¦ Joseph E. Johnston ¦ Joseph E. Johnston
+Generale dell’Unione ¦ Union general ¦ General de la Unión
+Generale confederato ¦ Confederate general ¦ General confederado
+Nato a Filadelfia nel 1826. Fece dell’Armata del Potomac un vero esercito. Nel 1862 fermò Lee ad Antietam, ma non lo inseguì, e Lincoln gli tolse il comando. ¦ Born in Philadelphia in 1826. He turned the Army of the Potomac into a real army. In 1862 he stopped Lee at Antietam but did not pursue him, and Lincoln removed him from command. ¦ Nacido en Filadelfia en 1826. Hizo del Ejército del Potomac un verdadero ejército. En 1862 detuvo a Lee en Antietam, pero no lo persiguió, y Lincoln le quitó el mando.
+Tutto in ordine ¦ Everything in order ¦ Todo en orden
++2 dadi quando attacca con almeno 2 cannoni e 4 fanterie ¦ +2 dice when attacking with at least 2 cannons and 4 infantry ¦ +2 dados cuando ataca con al menos 2 cañones y 4 infanterías
+Prepara ogni cosa, e poi la prepara ancora. ¦ Prepares everything, then prepares it again. ¦ Lo prepara todo, y luego lo vuelve a preparar.
+L’esercito è quasi pronto. Quasi. ¦ The army is almost ready. Almost. ¦ El ejército está casi listo. Casi.
+Ordine, ranghi, munizioni. Ecco perché. ¦ Order, ranks, ammunition. That is why. ¦ Orden, filas, munición. Por eso.
+Non corriamo. Prima contiamo i cannoni. ¦ Let us not rush. First we count the cannons. ¦ No corramos. Primero contemos los cañones.
+Erano il doppio di noi. Ne sono quasi sicuro. ¦ They were twice our number. I am almost sure of it. ¦ Eran el doble que nosotros. Estoy casi seguro.
+Mi serviva un’altra settimana. ¦ I needed one more week. ¦ Necesitaba otra semana.
+L’Unione è salva. Il lavoro vero comincia adesso. ¦ The Union is saved. The real work begins now. ¦ La Unión está a salvo. El trabajo de verdad empieza ahora.
+Avevo chiesto altri uomini. L’avevo scritto. ¦ I had asked for more men. I had put it in writing. ¦ Había pedido más hombres. Lo dejé por escrito.
+Le lettere del presidente erano più gentili delle vostre. ¦ The president’s letters were kinder than yours. ¦ Las cartas del presidente eran más amables que las vuestras.
+Nato in Virginia nel 1807. Nel 1861 lasciò l’esercito degli Stati Uniti per la Confederazione, nata per difendere la schiavitù. Fu battuto a Gettysburg e si arrese nel 1865. ¦ Born in Virginia in 1807. In 1861 he left the United States Army for the Confederacy, founded to defend slavery. He was beaten at Gettysburg and surrendered in 1865. ¦ Nacido en Virginia en 1807. En 1861 dejó el ejército de los Estados Unidos por la Confederación, nacida para defender la esclavitud. Fue derrotado en Gettysburg y se rindió en 1865.
+Terreno conosciuto ¦ Familiar ground ¦ Terreno conocido
+Rischia molto, perché ha meno di tutto. ¦ Risks a lot, because he has less of everything. ¦ Arriesga mucho, porque tiene menos de todo.
+Siamo in pochi. Scegliamo bene il terreno. ¦ We are few. Let us choose our ground well. ¦ Somos pocos. Elijamos bien el terreno.
+È costato troppo per chiamarla vittoria. ¦ It cost too much to call it a victory. ¦ Costó demasiado para llamarlo victoria.
+Raccogliete i feriti. I loro e i nostri. ¦ Gather the wounded. Theirs and ours. ¦ Recoged a los heridos. Los suyos y los nuestros.
+È colpa mia. Soltanto mia. ¦ The fault is mine. Mine alone. ¦ La culpa es mía. Solo mía.
+Tornate dietro il fiume, in ordine. ¦ Back across the river, in good order. ¦ Volved al otro lado del río, en orden.
+Abbiamo vinto le battaglie. Non la ragione. ¦ We won the battles. That did not make us right. ¦ Ganamos las batallas. Eso no nos da la razón.
+Non resta che andare a parlare con Grant. ¦ There is nothing left but to go and speak with Grant. ¦ No queda más que ir a hablar con Grant.
+Una promessa tra vicini valeva di più. ¦ A promise between neighbors used to be worth more. ¦ Una promesa entre vecinos valía más.
+Nato in Ohio nel 1822. Prese Fort Donelson e Vicksburg. Nel 1865 accettò la resa di Lee. Da presidente difese per legge il voto dei cittadini neri. ¦ Born in Ohio in 1822. He took Fort Donelson and Vicksburg. In 1865 he accepted Lee’s surrender. As president he protected Black citizens’ right to vote by law. ¦ Nacido en Ohio en 1822. Tomó Fort Donelson y Vicksburg. En 1865 aceptó la rendición de Lee. Como presidente defendió por ley el voto de los ciudadanos negros.
+Non torno indietro ¦ No turning back ¦ No doy marcha atrás
++2 dadi quando attacca con più di 5 unità ¦ +2 dice when attacking with more than 5 units ¦ +2 dados cuando ataca con más de 5 unidades
+Poche parole. Trova il nemico e non lo lascia. ¦ Few words. Finds the enemy and does not let go. ¦ Pocas palabras. Encuentra al enemigo y no lo suelta.
+Il fiume porta a sud. Anche noi. ¦ The river runs south. So do we. ¦ El río va al sur. Nosotros también.
+Bene. Domani di nuovo, più a sud. ¦ Good. Again tomorrow, farther south. ¦ Bien. Mañana otra vez, más al sur.
+Scrivete i nomi dei caduti, prima dei rapporti. ¦ Write down the names of the fallen, before the reports. ¦ Escribid los nombres de los caídos, antes que los informes.
+È stata una brutta giornata. Domani li battiamo. ¦ It was a bad day. We will beat them tomorrow. ¦ Ha sido un mal día. Mañana los vencemos.
+Abbiamo perso terreno, non la strada. ¦ We lost ground, not our way. ¦ Perdimos terreno, no el camino.
+La guerra è finita. Sono di nuovo nostri concittadini. ¦ The war is over. They are our fellow citizens again. ¦ La guerra ha terminado. Vuelven a ser nuestros conciudadanos.
+Il prezzo era alto. Non è bastato. ¦ The price was high. It was not enough. ¦ El precio era alto. No bastó.
+Firmate pure. Io preferisco i fatti. ¦ Go ahead and sign. I prefer deeds. ¦ Firmad si queréis. Yo prefiero los hechos.
+Nato in Virginia nel 1807. Nel 1864 si ritirò passo dopo passo davanti a Sherman, fino ad Atlanta. A lui si arrese nell’aprile del 1865. ¦ Born in Virginia in 1807. In 1864 he fell back step by step before Sherman, all the way to Atlanta. He surrendered to him in April 1865. ¦ Nacido en Virginia en 1807. En 1864 se retiró paso a paso ante Sherman, hasta Atlanta. Ante él se rindió en abril de 1865.
+Indietro, ma interi ¦ Back, but in one piece ¦ Atrás, pero enteros
++2 dadi quando difende un territorio con almeno 1 cannone ¦ +2 dice when defending a territory with at least 1 cannon ¦ +2 dados cuando defiende un territorio con al menos 1 cañón
+Cede chilometri per non perdere l’esercito. ¦ Gives up miles to keep his army. ¦ Cede kilómetros para no perder el ejército.
+Un esercito perduto non si ricostruisce. Una città sì. ¦ A lost army cannot be rebuilt. A city can. ¦ Un ejército perdido no se reconstruye. Una ciudad sí.
+Fermi qui. Non inseguiamo nessuno. ¦ Halt here. We are not chasing anyone. ¦ Alto aquí. No perseguimos a nadie.
+Un giorno guadagnato. Uno solo. ¦ One day gained. Only one. ¦ Un día ganado. Solo uno.
+Alla prossima cresta. Con calma. ¦ To the next ridge. Calmly. ¦ A la próxima cresta. Con calma.
+Mi chiederanno di nuovo perché mi ritiro. ¦ They will ask me again why I am retreating. ¦ Me preguntarán otra vez por qué me retiro.
+Siamo ancora in piedi. Non chiedetemi altro. ¦ We are still standing. Ask nothing more of me. ¦ Seguimos en pie. No me pidáis más.
+Continuare sarebbe un delitto. Si firma. ¦ To go on would be a crime. We sign. ¦ Continuar sería un crimen. Se firma.
+Me lo aspettavo da Richmond, non da voi. ¦ I expected it from Richmond, not from you. ¦ Lo esperaba de Richmond, no de vosotros.
+# Carte
+Tutti i vagoni disponibili ¦ Every car available ¦ Todos los vagones disponibles
+Fino a 3 fanterie passano subito da Washington a un altro tuo territorio. ¦ Up to 3 infantry move at once from Washington to another territory of yours. ¦ Hasta 3 infanterías pasan enseguida de Washington a otro territorio tuyo.
+Il proclama di emancipazione ¦ The Emancipation Proclamation ¦ La Proclamación de Emancipación
+Gli schiavi del Sud ribelle sono liberi: ogni nazione confederata riceve 1 punto di stress, e tu ne perdi fino a 3. Si gioca dal round 3. ¦ The enslaved people of the rebel South are free: each Confederate nation gets 1 stress point, and you lose up to 3. Playable from round 3. ¦ Los esclavos del Sur rebelde son libres: cada nación confederada recibe 1 punto de estrés, y tú pierdes hasta 3. Se juega desde la ronda 3.
+Emancipazione: +1 stress a ogni nazione confederata. ¦ Emancipation: +1 stress to each Confederate nation. ¦ Emancipación: +1 de estrés a cada nación confederada.
+Una torretta che gira ¦ A turret that turns ¦ Una torreta que gira
++4 dadi nelle battaglie navali in cui hai almeno 1 monitore. ¦ +4 dice in naval battles where you have at least 1 monitor. ¦ +4 dados en las batallas navales en las que tienes al menos 1 monitor.
+Tre giorni sulla cresta ¦ Three days on the ridge ¦ Tres días en la cresta
++4 dadi quando difendi la Pennsylvania centrale, Washington o Filadelfia. ¦ +4 dice when you defend Central Pennsylvania, Washington or Philadelphia. ¦ +4 dados cuando defiendes Pensilvania central, Washington o Filadelfia.
+Arruolati per tre anni ¦ Enlisted for three years ¦ Alistados por tres años
+4 fanterie arrivano subito a New York, a Filadelfia o nella Nuova Inghilterra. ¦ 4 infantry arrive at once in New York, Philadelphia or New England. ¦ 4 infanterías llegan enseguida a Nueva York, a Filadelfia o a Nueva Inglaterra.
+Un pallone sopra le linee ¦ A balloon above the lines ¦ Un globo sobre las líneas
++3 dadi quando attacchi con almeno 2 cannoni. ¦ +3 dice when you attack with at least 2 cannons. ¦ +3 dados cuando atacas con al menos 2 cañones.
+Il muretto in fondo al prato ¦ The wall at the end of the meadow ¦ El muro al final del prado
+Un sentiero nel bosco ¦ A path through the woods ¦ Un sendero en el bosque
+Rinforzi in treno ¦ Reinforcements by rail ¦ Refuerzos en tren
+Rinforzi in treno: accorre 1 unità {0@}. ¦ Reinforcements by rail: 1 unit rushes {0:a}. ¦ Refuerzos en tren: 1 unidad acude {0:a}.
+Rinforzi in treno: accorrono {1#} unità {0@}. ¦ Reinforcements by rail: {1} units rush {0:a}. ¦ Refuerzos en tren: {1} unidades acuden {0:a}.
+Piastre di ferro a Norfolk ¦ Iron plates in Norfolk ¦ Planchas de hierro en Norfolk
+1 monitore scende in mare nella Baia di Chesapeake, se controlli Norfolk. ¦ 1 monitor is launched in the Chesapeake Bay, if you control Norfolk. ¦ 1 monitor sale al mar en la Bahía de Chesapeake, si controlas Norfolk.
+Otto uomini sott’acqua ¦ Eight men underwater ¦ Ocho hombres bajo el agua
+Scegli un mare tra Chesapeake, Hatteras e Charleston: affonda 1 nave nemica. ¦ Choose a sea among Chesapeake, Hatteras and Charleston: 1 enemy ship sinks. ¦ Elige un mar entre Chesapeake, Hatteras y Charleston: se hunde 1 barco enemigo.
+Cotone in cambio di fucili ¦ Cotton for rifles ¦ Algodón a cambio de fusiles
+Ricevi subito 1 denaro e 2 ferro, e altri 2 ferro se hai almeno un porto aperto. ¦ You get 1 gold and 2 iron at once, plus 2 more iron if you have at least one open port. ¦ Recibes enseguida 1 de dinero y 2 de hierro, y otros 2 de hierro si tienes al menos un puerto abierto.
+Sbarco sotto le batterie ¦ Landing under the batteries ¦ Desembarco bajo las baterías
++4 dadi quando attacchi con uno sbarco dal mare o dal fiume. ¦ +4 dice when you attack with a landing from the sea or the river. ¦ +4 dados cuando atacas con un desembarco desde el mar o el río.
+Liberi e in uniforme ¦ Free and in uniform ¦ Libres y de uniforme
+3 fanterie di soldati neri si arruolano in un territorio della Confederazione che controlli. ¦ 3 infantry of Black soldiers enlist in a Confederate territory you control. ¦ 3 infanterías de soldados negros se alistan en un territorio de la Confederación que controlas.
+Rotaie attorno agli alberi ¦ Rails around the trees ¦ Raíles alrededor de los árboles
+Quarantasette giorni di assedio ¦ Forty-seven days of siege ¦ Cuarenta y siete días de asedio
+Marcia verso il mare ¦ March to the sea ¦ Marcha hacia el mar
+Dopo la tua prima conquista del round, le batterie a cavallo e le Gatling superstiti occupano anche un territorio vicino rimasto senza difensori. ¦ After your first conquest of the round, the surviving horse batteries and Gatling guns also occupy a nearby territory left without defenders. ¦ Tras tu primera conquista de la ronda, las baterías a caballo y las Gatling supervivientes ocupan también un territorio cercano sin defensores.
+Granai dell’Illinois ¦ Granaries of Illinois ¦ Graneros de Illinois
+Ricevi subito 1 denaro, 1 ferro e 4 provviste. ¦ You get 1 gold, 1 iron and 4 supplies at once. ¦ Recibes enseguida 1 de dinero, 1 de hierro y 4 suministros.
+Il ponte che non c’è più ¦ The bridge that is gone ¦ El puente que ya no está
+Scegli un territorio nemico confinante con uno amico: le ferrovie si fermano e chi lo difende lancia 2 dadi in meno, per questo round. ¦ Choose an enemy territory next to a friendly one: its railways stop and its defenders roll 2 fewer dice this round. ¦ Elige un territorio enemigo junto a uno amigo: los ferrocarriles se paran y quien lo defiende lanza 2 dados menos, durante esta ronda.
+La nebbia sul torrente ¦ Fog over the creek ¦ La niebla sobre el arroyo
++4 dadi nelle battaglie nel Tennessee orientale o ad Atlanta. ¦ +4 dice in battles in East Tennessee or Atlanta. ¦ +4 dados en las batallas en el este de Tennessee o en Atlanta.
+Cannoni sulla scogliera ¦ Guns on the bluff ¦ Cañones en el acantilado
+1 ridotta sorge subito a Vicksburg, a Memphis o a New Orleans. ¦ 1 redoubt rises at once in Vicksburg, Memphis or New Orleans. ¦ 1 reducto se levanta de inmediato en Vicksburg, en Memphis o en Nueva Orleans.
+Un passo indietro alla volta ¦ One step back at a time ¦ Un paso atrás cada vez
+I territori dell’Armata del Tennessee che il nemico conquista in questo round non gli rendono nulla per 2 round. ¦ Territories of the Army of Tennessee that the enemy conquers this round yield it nothing for 2 rounds. ¦ Los territorios del Ejército de Tennessee que el enemigo conquista en esta ronda no le rinden nada durante 2 rondas.
+Un passo indietro alla volta: per due round il nemico non incassa nulla {0@}. ¦ One step back at a time: for two rounds the enemy collects nothing {0}. ¦ Un paso atrás cada vez: durante dos rondas el enemigo no ingresa nada {0}.
+Cavalieri dal Texas ¦ Riders from Texas ¦ Jinetes de Texas
+2 squadroni a cavallo arrivano subito in Arkansas, in Texas orientale o in Louisiana occidentale. ¦ 2 cavalry squadrons arrive at once in Arkansas, East Texas or Western Louisiana. ¦ 2 escuadrones de jinetes llegan enseguida a Arkansas, al este de Texas o al oeste de Luisiana.
+Barili di polvere nella baia ¦ Powder kegs in the bay ¦ Barriles de pólvora en la bahía
+# Notizie dal Fronte
+Bandiera confederata su {0} ¦ Confederate flag over {0:n} ¦ Bandera confederada {0:in}
+{0} in mano confederata ¦ {0} in Confederate hands ¦ {0}, en manos confederadas
+in mano confederata ¦ in Confederate hands ¦ en manos confederadas
+Bandiera dell’Unione su {0} ¦ Union flag over {0:n} ¦ Bandera de la Unión {0:in}
+{0} in mano alle Armate dell’Ovest ¦ {0} in the Western Armies’ hands ¦ {0}, en manos de los Ejércitos del Oeste
+in mano alle Armate dell’Ovest ¦ in the Western Armies’ hands ¦ en manos de los Ejércitos del Oeste
+{0} in mano all’Armata del Potomac ¦ {0} in the Army of the Potomac’s hands ¦ {0}, en manos del Ejército del Potomac
+in mano all’Armata del Potomac ¦ in the Army of the Potomac’s hands ¦ en manos del Ejército del Potomac
