@@ -12,7 +12,7 @@ Le regole, i costi, i dadi e le guerre esistenti non cambiano mai. Un pacchetto 
 | `mappa` | `import mappa from '../../mappe/<id>.js'`, generata da `tools/teatri/<id>.mjs` | `tools/teatri/gg.mjs` (da province vere), `al.mjs` (zone proprie) |
 | `carta` | facoltativo: `import carta from '../../mappe/<id>-terra.js'`, per mappe con ombre dalle quote (`terreno.py`) e `img-<id>.webp` | `al` |
 | `naz` | `{SIG:{n,a,c,th,cap,el,ag,no,mx,max,mil,asciutta,fig:{inf:'oplita'}}}`; `fig` cambia la figura di un'unità per una sola nazione | `NAZ` in `teatri.js` |
-| `arti`, `nel` | articolo di ogni territorio di terra (`{la:'aaaaa bbbbb',…}`) e territori per cui si dice «nel/nella» invece di «in» | `ARTI`, `NEL` |
+| `arti`, `nel` | articolo di ogni territorio di terra (`{la:'aaaaa bbbbb',…}`) e territori per cui si dice «nel/nella» invece di «in». `arti:{in:'…'}`: regioni senza articolo per cui si dice «in» e non «a» (in Satsuma) | `ARTI`, `NEL` |
 | `schieramenti` | articolo dei nomi dei due schieramenti, `{Lega:'la'}`, se nuovi | `PARTI` in `data.js` |
 | `vesti` | cambi ai nomi delle unità dell'era, `[nome, singolare, plurale, suggerimento, figura]` | `VESTI` |
 | `teatro` | `{n,ord,no:[unità che non esistono],dal,inv,ev,tech,col,terra,senzaStrade}` | `TEATRI` |

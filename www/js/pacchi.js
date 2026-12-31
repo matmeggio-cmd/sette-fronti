@@ -2,5 +2,6 @@
 import p0 from './pacchi/fantasy/index.js';
 import p1 from './pacchi/napoleone/index.js';
 import p2 from './pacchi/roma/index.js';
-import p3 from './pacchi/secessione/index.js';
-export const PACCHI=Object.fromEntries([p0,p1,p2,p3].map(p=>[p.id,p]));
+import p3 from './pacchi/samurai/index.js';
+import p4 from './pacchi/secessione/index.js';
+export const PACCHI=Object.fromEntries([p0,p1,p2,p3,p4].map(p=>[p.id,p]));
