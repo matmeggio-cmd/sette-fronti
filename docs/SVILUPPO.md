@@ -200,6 +200,9 @@ La sagoma accanto alle pedine segna le industrie (`factory` in `mapview.js`), co
 
 Prove: `node test/tutorial.mjs [cartella] [lingua]`, `node test/patti.mjs [cartella] [lingua]`, `test/novita.test.mjs`. Le altre prove nel browser saltano il benvenuto con `test/avvio.mjs`.
 
+### Animazioni sulle mappe standard
+`effetti.js` disegna scontri, conquiste, scie e crateri: solo grafica, legge ciò che tutti vedono. `azione()` in `ui.js` prepara i dati (armi, verso, perdite) e `fx()` li manda anche agli altri dispositivi e alla TV; `pulito()` controlla ciò che arriva da fuori. `zuffa()` in `sound.js` suona le stesse armi agli stessi tempi: il colpo cade al 30% della durata, sia nel disegno sia nel suono. Il territorio conquistato tiene il vecchio colore fino all'onda (`tiene()` in `mapview.js`). A velocità massima non si disegna lo scontro. Prova: `node test/effetti.mjs`.
+
 ### Film d'apertura e passaggi
 `intro.js` disegna il film sulla tela della copertina: fronti in fiamme (0 s), sette luci dalle capitali (da 2,8 s, una ogni 0,35 s), lampo a 5,6 s, poi la copertina. I tempi sono quelli del brano `apertura` in `tools/audio/musica.py` (un battito 0,7 s): se cambia uno, cambia l'altro. L'audio parte solo dopo un tocco, quindi al primo avvio c'è una soglia; senza tocco il film parte da solo, muto. `prenotaFilm`, `partiFilm` e `chiudiFilm` in `sound.js` tengono ferma la musica del menu finché serve.
 `passaggio.js` fa scivolare le pagine del menu: la vecchia resta 280 ms in un elemento `.via`, senza azioni né identificatori. Le prove che misurano le pagine devono aspettare che `.via` sparisca. Con «Riduci movimento» o «Mappa animata» spenta non si muove nulla. Prove: `node test/intro.mjs`, `test/passaggio.test.mjs`.
