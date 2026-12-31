@@ -434,6 +434,18 @@ La seconda guerra punica dal 218 a.C. (`www/js/pacchi/roma/`, era `antica`): 42 
 - Partita in una sera: `sera` ricavata da 1000 partite per tipo di dadi. A controllo, 100 partite per caso: Cartagine vince tra il 43 e il 64% (il massimo con i dadi colorati e tutte le regole).
 - Prove: `test/regole-roma.test.mjs`. Le parole dell'era in inglese e spagnolo stanno in `tools/lingue/ere/antica.mjs` e all'inizio di `testi-roma.txt`; valgono anche per le altre guerre antiche.
 
+## Giappone dei samurai: 1600
+
+Pacchetto `www/js/pacchi/samurai/` (id `samurai`, era `medio`, epoca `medioevo`): 40 province e 11 mari, 5 clan, 30 carte. Esercito dell'Ovest (Toyotomi, Mori, Shimazu) contro Esercito dell'Est (Tokugawa, Date). La mappa nasce da `tools/teatri/samurai.mjs` con `FINI=1`: la proiezione segue l'arco del Giappone e lo raddrizza, e una lente allarga la zona fra Omi e Owari. Le province sono semplificate: Ueda è staccata da Shinano, Kaga comprende Noto ed Etchu, Mino comprende Hida.
+
+- Onore e tradimenti: un grande castello preso, o un assalto respinto da un grande castello, vale 1 punto (`g.sp.on`). All'inizio dei round 3, 5, 7 e 9 lo schieramento con meno onore perde il clan incerto con meno truppe, se ha meno di 4 unità di terra e non è in battaglia. Clan incerti: Kobayakawa (Chikuzen), Kikkawa (Izumo), Wakisaka (Awa), Maeda (Kaga), Satake (Hitachi), Kuki (Ise).
+- Grandi castelli: in 10 province chi difende ha +4 dadi al primo assalto, +2 al secondo, poi nulla. Un round senza assalti ripara le mura (`g.sp.mura`).
+- Strada del Tokaido: da Musashi a Yamashiro fino a 4 unità per ordine avanzano di 2 tappe, se quella in mezzo è amica e libera (`gallerie`).
+- IA: `peso` le fa contare le mura, `pregio` la manda sui castelli, `presidio` e `verso` tengono truppe nelle province incerte.
+- Vittoria: 11 città chiave su 16, oppure Kiyosu ed Edo (Ovest), Sawayama e Osaka (Est); dopo 10 round vince chi ha guadagnato più valore strategico.
+- Equilibrio vittorie dell'Ovest su 200 partite per caso, con 0, 2 (eventi e comandanti), 2 (tecnologie e unità), 4 e tutte le regole: dadi con i numeri 52, 54, 50, 55, 50% (città) e 51, 53, 49, 55, 50% (capitali); dadi colorati 49, 54, 55, 47, 53% e 49, 54, 55, 46, 53%. Nessuna partita senza vincitore. Con le capitali quasi tutte le partite arrivano al round 10. Con i comandanti accesi l'Ovest gioca meglio: per questo in `bid` i rinforzi vanno all'Est.
+- Prove: `test/regole-samurai.test.mjs`.
+
 ## Napoleone: l'Europa del 1805
 
 Guerra a pacchetto (`www/js/pacchi/napoleone/`, id `napoleone`, era ed epoca `imperi`): 42 territori, 13 mari, 5 nazioni, 30 carte. Francia contro Regno Unito, Austria, Russia e Prussia. La mappa usa le province precise (`FINI=1`); due toppe coprono i comuni troppo piccoli di Londra e della Slovenia.

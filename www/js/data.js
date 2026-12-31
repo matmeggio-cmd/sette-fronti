@@ -58,9 +58,10 @@ for(const n in NAZ)AN[n]=NAZ[n].a;const LA={};for(const A of[ART,ARTI])for(const
 const mare=n=>/^(Mar|Mare|Largo|Golfo|Capo|Canale|Mediterraneo|Pacifico|Tirreno|Vuoto|Settore)\b/.test(n)?'il':/^Stretto/.test(n)?'lo':/^(Atlantico|Oceano|Abisso|Orbita|Anello)/.test(n)?'l’':/^Approcci/.test(n)?'gli':/^(Acque|Bocche)/.test(n)?'le':'la';
 const RAD={di:'de',a:'a',da:'da',in:'ne',su:'su'},COD={la:'lla ','l’':'ll’',il:'l ',i:'i ',gli:'gli ',le:'lle ',lo:'llo '};
 export const uni=(a,p,n)=>!a?(p?(p==='in'?'a':p)+' ':'')+n:!p?a+(a==='l’'?'':' ')+n:RAD[p]?RAD[p]+COD[a]+n:`${p} ${a}${a==='l’'?'':' '}${n}`;
+// arti:{in:'…'} vale per le regioni senza articolo in cui si sta «in» e non «a» («in Satsuma»)
 // na('GER','di') → «della Germania»; rg('mos','in') → «a Mosca»; rg('fra','in') → «in Francia»
 export const na=(n,p='')=>n==='NEU'?uni('i',p,'neutrali'):uni(AN[n],p,NAT[n].n);
-export const rg=(i,p='')=>{const x=R[i],a=x.sea?mare(x.n):LA[i]||'';return p==='in'&&!x.sea&&!NEL.includes(i)&&['la','l’','il'].includes(a)?'in '+x.n:uni(a,p,x.n)};
+export const rg=(i,p='')=>{const x=R[i],a=x.sea?mare(x.n):LA[i]||'';if(a==='in')return p==='in'?'in '+x.n:uni('',p,x.n);return p==='in'&&!x.sea&&!NEL.includes(i)&&['la','l’','il'].includes(a)?'in '+x.n:uni(a,p,x.n)};
 export const PARTI={Asse:'l’',Occidente:'l’',Alleati:'gli','Blocco orientale':'il',Nord:'il',Sud:'il','Nazioni Unite':'le','Imperi centrali':'gli',Intesa:'l’','Unione Sovietica':'l’',Italia:'l’',Argentina:'l’','Regno Unito':'il',...Object.assign({},...Object.values(PACCHI).map(q=>q.schieramenti))};
 export const sn=(q,p='')=>{const n=SIDE[q];return uni(PARTI[n]??'il',p,n)};
 // elenco con la «e» prima dell'ultimo
