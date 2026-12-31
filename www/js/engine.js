@@ -91,7 +91,6 @@ export const nukeModes=(g,i)=>{const q=g.reg[i];return[...(Object.keys(q.u).some
 export function addOrder(g,n,from,to,u,nuke=false){if(nuke===true)nuke='T';const ts=Object.keys(u).filter(t=>u[t]>0);if(!ts.length)return 'Nessuna unità scelta';const k=U[ts[0]].k;
   if(ts.some(t=>U[t].k!==k))return 'Un ordine può muovere una sola categoria: terra, aria, navi da guerra o trasporti';
   if(u.bun)return 'I bunker non si muovono';const N=g.nat[n];if(N.orders.length>=maxOrders(g,n))return 'Ordini esauriti per questo round';
-  if(ts.reduce((a,t)=>a+u[t],0)>8)return 'Massimo 8 unità per ordine';
   const f=free(g,n,from);if(ts.some(t=>(f[t]||0)<u[t]))return 'Unità non disponibili';
   if(!dests(g,n,from,k,u)[to])return 'Destinazione non raggiungibile';
   if(nuke){const e=nukeErr(g,n,to,u);if(e)return e}
