@@ -1,7 +1,7 @@
 // Giappone, 1600. Le province storiche nascono dalle prefetture odierne, unite o tagliate lungo i vecchi confini.
 // L'arcipelago è un arco lungo e stretto: la proiezione segue l'asse delle isole, lo raddrizza in parte e allarga il centro, come nelle carte dipinte sui paraventi di allora.
 import fs from 'node:fs';import {gunzipSync} from 'node:zlib';import CL from 'clipper-lib';
-export const id='samurai',W=1800,H=1100,PREC=.005,MIN=24;
+export const id='samurai',W=1800,H=1100,FINI=1,PREC=.005,MIN=24;
 const KX=111*Math.cos(36*Math.PI/180),km=([o,l])=>[(o-130)*KX,(l-31)*111];
 // asse vero (lon, lat), asse disegnato (punti della mappa) e quanto si allarga la terra intorno
 const ASSE=[[[129.95,30.6],[118,1012],1.22],[[131.1,32.95],[330,806],1.34],[[132.6,34.3],[535,680],1.45],[[134.4,34.75],[745,622],1.58],[[136.1,35.2],[968,568],1.66],[[137.75,35.75],[1186,503],1.6],[[139.3,36.55],[1380,418],1.45],[[140.25,38],[1524,290],1.26],[[140.8,39.6],[1640,162],1.14],[[141.05,41.3],[1742,34],1.1]];

@@ -6,14 +6,11 @@ Esercito dell’Ovest: Kiyosu e Edo. Esercito dell’Est: Sawayama e Osaka. ¦ W
 Medioevo e samurai ¦ Middle Ages and samurai ¦ Edad Media y samuráis
 Navi lunghe, castelli e cavalieri. ¦ Longships, castles and knights. ¦ Barcos largos, castillos y caballeros.
 Trabucchi ¦ Trebuchets ¦ Trabuquetes
-Cavalleria leggera ¦ Light cavalry ¦ Caballería ligera
 Cavalieri corazzati ¦ Armored knights ¦ Caballeros acorazados
 Truppe da sbarco ¦ Landing troops ¦ Tropas de desembarco
 Cocche ¦ Cogs ¦ Cocas
 Galee ¦ Galleys ¦ Galeras
 Caravelle armate ¦ Armed caravels ¦ Carabelas armadas
-ognuna porta 2 fanterie, oppure 1 fanteria e 1 mezzo pesante ¦ each carries 2 infantry, or 1 infantry and 1 heavy unit ¦ cada una lleva 2 infanterías, o 1 infantería y 1 unidad pesada
-veloci da costruire, buone in ogni flotta ¦ quick to build, good in any fleet ¦ rápidas de construir, buenas en cualquier flota
 # Unità
 Armi da fuoco ¦ Firearms ¦ Armas de fuego
 Guardia del clan ¦ Clan guard ¦ Guardia del clan
@@ -66,7 +63,6 @@ Corazze a prova di palla ¦ Bulletproof armor ¦ Corazas a prueba de bala
 +1 dado ai samurai e alla guardia ¦ +1 die for samurai and the guard ¦ +1 dado a los samuráis y a la guardia
 Fonderie di quartiere ¦ Neighborhood foundries ¦ Fundiciones de barrio
 Nuove miniere d’argento ¦ New silver mines ¦ Nuevas minas de plata
-+2 denaro a round ¦ +2 silver per round ¦ +2 de dinero por ronda
 # Doti dei clan
 Il tesoro di Osaka: 1 denaro e 1 provvista in più a ogni round. ¦ The treasure of Osaka: 1 extra silver and 1 extra supply every round. ¦ El tesoro de Osaka: 1 de dinero y 1 suministro más en cada ronda.
 Signori del Mare Interno: +2 dadi nelle battaglie navali. ¦ Lords of the Inland Sea: +2 dice in naval battles. ¦ Señores del Mar Interior: +2 dados en las batallas navales.

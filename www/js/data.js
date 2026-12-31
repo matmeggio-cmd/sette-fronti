@@ -63,7 +63,7 @@ export const uni=(a,p,n)=>!a?(p?(p==='in'?'a':p)+' ':'')+n:!p?a+(a==='l’'?'':'
 export const na=(n,p='')=>n==='NEU'?uni('i',p,'neutrali'):uni(AN[n],p,NAT[n].n);
 export const rg=(i,p='')=>{const x=R[i],a=x.sea?mare(x.n):LA[i]||'';if(a==='in')return p==='in'?'in '+x.n:uni('',p,x.n);return p==='in'&&!x.sea&&!NEL.includes(i)&&['la','l’','il'].includes(a)?'in '+x.n:uni(a,p,x.n)};
 export const PARTI={Asse:'l’',Occidente:'l’',Alleati:'gli','Blocco orientale':'il',Nord:'il',Sud:'il','Nazioni Unite':'le','Imperi centrali':'gli',Intesa:'l’','Unione Sovietica':'l’',Italia:'l’',Argentina:'l’','Regno Unito':'il',...Object.assign({},...Object.values(PACCHI).map(q=>q.schieramenti))};
-export const sn=(q,p='')=>{const n=SIDE[q];return uni(PARTI[n]||'il',p,n)};
+export const sn=(q,p='')=>{const n=SIDE[q];return uni(PARTI[n]??'il',p,n)};
 // elenco con la «e» prima dell'ultimo
 export const lst=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' e '+a.at(-1);
 export const Up=s=>s[0].toUpperCase()+s.slice(1);
