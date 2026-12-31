@@ -71,7 +71,7 @@ const click=(el,h)=>new Promise(res=>{el.onclick=e=>{const b=e.target.closest('[
 const natIn=()=>ORDER.filter(n=>SCEN[g.cfg.scen].nat.includes(n));
 // nazioni giocate da questo dispositivo, anche se sono cadute; mai quelle degli invitati
 const mie=n=>!!g.nat[n]&&!g.nat[n].ai&&(mine?mine.includes(n):!hub.seat[n]);
-const human=n=>!g.nat[n].ai&&g.nat[n].alive,here=n=>human(n)&&(mine?mine.includes(n):!hub.seat[n]),far=n=>human(n)&&!mine&&!!hub.seat[n],humans=()=>g.order.filter(here);
+const human=n=>!!g.nat[n]&&!g.nat[n].ai&&g.nat[n].alive,here=n=>human(n)&&(mine?mine.includes(n):!hub.seat[n]),far=n=>human(n)&&!mine&&!!hub.seat[n],humans=()=>g.order.filter(here);
 // tempo passato davvero al tavolo: le pause più lunghe di 15 minuti non contano
 let orol=0;const save=()=>{const t=Date.now();if(orol&&g)g.dur=(g.dur||0)+Math.min(900,Math.round((t-orol)/1000));if(orol)orol=t;return store.set(KEY,{g,cfg,seat:hub.seat,chat:desk.l})};
 // ciò che accade sulla mappa, mostrato qui e su tutti gli schermi collegati
