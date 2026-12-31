@@ -39,7 +39,21 @@ Ogni regola speciale si racconta in `sp`, si vede nella scheda del territorio, c
 `tools/teatri/terreno.py <id>` da solo (senza quote vere) disegna una mappa libera quando `<id>-terreno.json` ha la chiave `finta`: contorni a grandi linee, golfi, catene di monti, coni e conche in punti della mappa; `libera.py` ci mette coste frastagliate, creste e colline a partire dal `seme`. Spiegazione dei campi in cima a `libera.py`, esempio in `fantasy-terreno.json`. Altri campi: `mosso` e `onda` (confini meno dritti), `fiumi` con `c` alto (30) per farli diventare confine, `finta.cime` (quota da cui si disegna una vetta), `finta.selva` (zone coperte di bosco).
 In `disegno`: `macchie` `[x,y,raggio,colore,forza]` per cenere, neve o sabbia, e `simboli` `[tipo,x,y,scala]`: tipi in `www/js/simboli.js` (monte, miniera, drago, faro, rovina, tomba, teschio, tenda, cristallo, pietre, veliero, mostro); se ne possono aggiungere.
 
-Come si disegnano strade, carri, fabbriche, icone delle risorse, fondale e armi lo decide `js/epoca.js` dall'epoca della guerra: un pacchetto cambia solo `teatro.scena` o `teatro.icone`, se serve.
+### Aspetto e suoni dell’epoca
+
+Tutto parte da `teatro.era`: `www/js/epoca.js` decide sfondo, armi, suoni, musica e icone. Senza `era` la guerra resta moderna e non cambia niente. Il pacco può correggere, sempre in `teatro` o accanto a `era`:
+
+| Campo | Valori | Se manca |
+|---|---|---|
+| `scena` | `mediterraneo`, `oriente` (deserto e palme), `castelli`, `nordico` (abeti, monti e palizzate), `giappone`, `campagna` (Ottocento), `incanto`, `spazio`, `citta` (città abbandonata) | antica → mediterraneo, medio → castelli, imperi → campagna, fantasy → incanto, futuro → spazio |
+| `musica` | `antica medio giappone imperi fantasy futuro zombi`, oltre a `ww gg vn kr gf` | quella dell’era; `scena:'giappone'` porta `giappone`, `scena:'citta'` porta `zombi` con i suoni degli infetti |
+| `icone` | `{risorsa, strada, fabbrica}`: `moneta mana plasma petrolio`, `carro navetta treno`, `fucina opificio cupola fabbrica` | moneta, carro e fucina (antica, medio); moneta, carro e opificio (imperi); mana, carro e fucina (fantasy); plasma, navetta e cupola (futuro); petrolio, treno e fabbrica (scena `citta`) |
+| `strade` | `true` strade e carri, `false` binari e treni (per le guerre imperi con la ferrovia) | come `icone.strada` |
+| `monumenti` | `{territorio: disegno}` dietro la battaglia | uno generico della scena |
+
+Disegni per `monumenti`: vedi `MONUMENTI` in `js/fondali.js` (tempio, acropoli, mura, faro, colonne, ziggurat, piramide, castello, cattedrale, mulino, sala, palizzata, pagoda, castellojp, monte, torii, palazzo, campanile, arco, elfi, orchi, nani, albero, cupola, antenna, razzo, alieni, rovina, ospedale…). Nella scena `spazio` le zone di mare sono spazio aperto: niente onde, astronavi con i motori accesi.
+L’arma di ogni figura sta in `ARMI` (`js/epoca.js`): una figura nuova va aggiunta lì, altrimenti spara come il suo tipo di unità nell’era. I disegni delle armi sono in `js/armi.js`.
+Musica: `tools/audio/musica_ere.py` (tre brani per codice, `python3 musica.py <brano>`). Suoni: `tools/audio/effetti_ere.py` (`npm run suoni:ere`), banche `suoni_ferro polvere fantasy futuro zombi`, scaricate solo quando servono.
 
 ## Sigle
 
@@ -67,6 +81,8 @@ Tutte uniche nel gioco intero (c'è una prova). Territori: cinque lettere minusc
 
 Nomi: `tools/lingue/pacchi/<id>.mjs`, `export default {en:{nat,reg,vc,side,veste},es:{…}}` con le stesse forme di `tools/lingue/en.js` ed `es.js`. Frasi: `tools/lingue/testi-<id>.txt`, righe `it ¦ en ¦ es`. Con un popolo al plurale («gli Elfi conquistano») le frasi comuni scelgono da sole il verbo: nelle traduzioni `[captures|capture]`, prima il singolare. Il nome tradotto deve cominciare con `the`, `los` o `las`. Le parole dell'era: `tools/lingue/ere/<era>.mjs` con `{en:{veste:{unità:[…]}},es:{…}}`.
 Il codice usa sempre le parole del motore (petrolio, ferrovia, fabbrica): a schermo le cambia il `lessico`. Nei testi propri si scrive già la parola giusta.
+
+Un territorio di terraferma dove non passano strade (un valico) si segna con `isl:2` in `tools/teatri/<id>.mjs`: `1` resta per le isole.
 
 ## Fatto quando
 
@@ -102,3 +118,5 @@ La prima guerra a pacchetto è `fantasy` («Terre di Aurenda»): copia la sua ca
 
 
 Misura dell'equilibrio: `node tools/equilibrio.mjs <id> 200 "" 2` stampa tutti i casi; con un filtro, per esempio `"dcol-vc|tutte"`, solo quelli.
+
+Mappe da province vere: nel file `tools/teatri/<id>.mjs` si scrive `FINI=1` tra le costanti esportate. Usa `province-fini.json.gz` (precisione 0,01°, tutti i paesi del mondo): senza, coste e confini escono a scalini.

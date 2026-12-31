@@ -1,13 +1,13 @@
 // Genera www/js/mappe/<teatro>.js dalle definizioni in tools/teatri. Uso: node tools/mappe.mjs [vn kr gg gf]
 import fs from 'node:fs';import {gunzipSync} from 'node:zlib';import CL from 'clipper-lib';import {contours} from 'd3-contour';
-const PV=JSON.parse(gunzipSync(fs.readFileSync(new URL('./teatri/province.json.gz',import.meta.url))));
+const apri=f=>JSON.parse(gunzipSync(fs.readFileSync(new URL(f,import.meta.url))));let PV=apri('./teatri/province.json.gz');
 const area=r=>{let a=0;for(let i=0,j=r.length-1;i<r.length;j=i++)a+=(r[j][0]+r[i][0])*(r[j][1]-r[i][1]);return Math.abs(a/2)};
 const Z=20,toI=r=>r.map(([x,y])=>({X:Math.round(x*Z),Y:Math.round(y*Z)})),toF=r=>r.map(p=>[p.X/Z,p.Y/Z]);
 const clip=(op,subj,cl)=>{const c=new CL.Clipper();c.AddPaths(subj.map(toI),CL.PolyType.ptSubject,true);if(cl)c.AddPaths(cl.map(toI),CL.PolyType.ptClip,true);const t=new CL.PolyTree();c.Execute(op,t,CL.PolyFillType[cl?'pftEvenOdd':'pftNonZero'],CL.PolyFillType.pftNonZero);return CL.JS.PolyTreeToExPolygons(t).map(e=>[toF(e.outer),...e.holes.map(toF)])};
 const orient=p=>p.map((r,i)=>{const o=CL.Clipper.Orientation(toI(r));return o===(i===0)?r:[...r].reverse()});
 // allarga e restringe di un pixel: chiude le fessure tra province arrotondate
 const grow=(polys,d)=>{const o=new CL.ClipperOffset(2,.5);for(const p of polys)for(const r of p)o.AddPath(toI(r),CL.JoinType.jtMiter,CL.EndType.etClosedPolygon);const t=new CL.PolyTree();o.Execute(t,d*Z);return CL.JS.PolyTreeToExPolygons(t).map(e=>[toF(e.outer),...e.holes.map(toF)])};
-export async function build(id){const M=await import(`./teatri/${id}.mjs`),{T,S,W,H,DEAD}=M,P=c=>M.proj(c[0],c[1]).map(v=>+v.toFixed(1)),STR=M.STRAITS||[];if(M.PV)Object.assign(PV,M.PV);
+export async function build(id){const M=await import(`./teatri/${id}.mjs`),{T,S,W,H,DEAD}=M,P=c=>M.proj(c[0],c[1]).map(v=>+v.toFixed(1)),STR=M.STRAITS||[];if(M.FINI)PV=apri('./teatri/province-fini.json.gz');if(M.PV)Object.assign(PV,M.PV);
   const box=[[-40,-40],[W+40,-40],[W+40,H+40],[-40,H+40]],frame=M.CLIP||box;
   const dens=r=>{const o=[];for(let k=0;k+1<r.length;k+=2){const a=[r[k],r[k+1]],j=k+2<r.length?k+2:0,b=[r[j],r[j+1]];let dx=b[0]-a[0];if(Math.abs(dx)>180)dx=0;const n=Math.max(1,Math.ceil(Math.max(Math.abs(dx),Math.abs(b[1]-a[1]))/1.5));for(let q=0;q<n;q++)o.push(P([a[0]+dx*q/n,a[1]+(b[1]-a[1])*q/n]))}return o};
   const inb=p=>p[0].some(([x,y])=>x>-40&&x<W+40&&y>-40&&y<H+40);
@@ -37,7 +37,7 @@ export async function build(id){const M=await import(`./teatri/${id}.mjs`),{T,S,
   for(const k of tk)if(T[k].at){const [x,y]=P(T[k].at).map(Math.round);if(G[y*W+x]!==tk.indexOf(k))console.log('  centro fuori:',k,'->',ids[G[y*W+x]]||G[y*W+x]);else cn[k]=[x,y,0]}
   const path=(polys,f=1)=>polys.map(p=>p.map(r=>{let o='',l=null;for(const c of r){const q=[Math.round(c[0]*2)/2,Math.round(c[1]*2)/2];if(l&&Math.hypot(q[0]-l[0],q[1]-l[1])<f)continue;o+=(l?'L':'M')+q[0]+' '+q[1];l=q}return o+'Z'}).join('')).join('');
   const q=3,cw=Math.ceil(W/q),ch=Math.ceil(H/q),sea={};sk.forEach((k,i)=>{const v=new Float32Array(cw*ch);for(let y=0;y<ch;y++)for(let x=0;x<cw;x++)v[y*cw+x]=G[Math.min(H-1,y*q+1)*W+Math.min(W-1,x*q+1)]===tk.length+i?1:0;const c=contours().size([cw,ch]).thresholds([.5])(v)[0];sea[k]=path(c.coordinates.map(p=>p.map(r=>r.map(([x,y])=>[x*q,y*q]))),4)});
-  const terr={};for(const k of tk){const t=T[k];terr[k]={n:t.n,o:t.o,w:t.w||t.o,sv:t.sv,r:t.r,ind:t.ind||0,cap:t.cap||0,vc:t.vc,mob:t.mob||0,tr:t.tr,g:t.g,cl:t.cl,lm:t.lm,isl:0,p:path(geo[k],1.4),x:cn[k][0],y:cn[k][1],adj:adj[k]}}
+  const terr={};for(const k of tk){const t=T[k];terr[k]={n:t.n,o:t.o,w:t.w||t.o,sv:t.sv,r:t.r,ind:t.ind||0,cap:t.cap||0,vc:t.vc,mob:t.mob||0,tr:t.tr,g:t.g,cl:t.cl,lm:t.lm,isl:t.isl||0,p:path(geo[k],1.4),x:cn[k][0],y:cn[k][1],adj:adj[k]}}
   for(const k of sk){if(!cn[k])throw Error('mare vuoto '+k);terr[k]={sea:1,n:S[k][0],p:sea[k],x:cn[k][0],y:cn[k][1],adj:adj[k]}}
   const hw=Math.floor(W/4),hh=Math.floor(H/4),rle=[];let pv=null,n=0;for(let y=0;y<hh;y++)for(let x=0;x<hw;x++){const v=G[(y*4+2)*W+x*4+2];if(v===pv)n++;else{if(n)rle.push(pv,n);pv=v;n=1}}rle.push(pv,n);
   let sd=7;const rn=()=>{sd=(sd*16807)%2147483647;return sd/2147483647-.5};
