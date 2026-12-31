@@ -8,7 +8,7 @@ const KIND=['msg','att','def','plan','ask'];
 // ricontrolla un messaggio: si parla solo a nome di una propria nazione e solo con alleati. ns: nazioni di chi scrive
 export function clean(g,m,ns){if(!m||!ns.includes(m.f)||!g.nat[m.f]||!KIND.includes(m.k))return null;const o={f:m.f,to:null,k:m.k,t:plain(m.t),q:g.round};if(m.to!=null){if(!g.nat[m.to]||m.to===m.f||S(m.to)!==S(m.f))return null;o.to=m.to}
   if(m.r!=null){if(!Object.hasOwn(g.reg,m.r))return null;o.r=m.r}if((m.k==='att'||m.k==='def')&&!o.r)return null;
-  if(m.k==='plan'){o.o=(Array.isArray(m.o)?m.o:[]).filter(x=>x&&Object.hasOwn(g.reg,x.a)&&Object.hasOwn(g.reg,x.b)).slice(0,9).map(x=>({a:x.a,b:x.b,n:Math.max(1,Math.min(8,x.n|0))}));if(!o.o.length)return null}
+  if(m.k==='plan'){o.o=(Array.isArray(m.o)?m.o:[]).filter(x=>x&&Object.hasOwn(g.reg,x.a)&&Object.hasOwn(g.reg,x.b)).slice(0,9).map(x=>({a:x.a,b:x.b,n:Math.max(1,Math.min(99,x.n|0))}));if(!o.o.length)return null}
   if(m.k==='msg'&&!o.t)return null;return o}
 const N=o=>E.cnt(o.u),big=L=>L.slice().sort((a,b)=>N(b)-N(a));
 const units=k=>k===1?'1 unità':k+' unità';

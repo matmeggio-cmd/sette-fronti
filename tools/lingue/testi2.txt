@@ -246,7 +246,6 @@ Nessuna unità scelta ¦ No units chosen ¦ Ninguna unidad elegida
 Un ordine può muovere una sola categoria: terra, aria o mare ¦ An order can move only one category: land, air or sea ¦ Una orden solo puede mover una categoría: tierra, aire o mar
 I bunker non si muovono ¦ Bunkers cannot move ¦ Los búnkeres no se mueven
 Ordini esauriti per questo round ¦ No orders left this round ¦ Órdenes agotadas en esta ronda
-Massimo 8 unità per ordine ¦ At most 8 units per order ¦ Máximo 8 unidades por orden
 Unità non disponibili ¦ Units not available ¦ Unidades no disponibles
 Unità non disponibile ¦ Unit not available ¦ Unidad no disponible
 {0} [entra|entrano] in guerra. ¦ {0} [enters|enter] the war. ¦ {0} [entra|entran] en la guerra.

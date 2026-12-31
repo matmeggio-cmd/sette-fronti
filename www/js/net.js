@@ -1,7 +1,7 @@
 // Collegamenti in locale, senza server. Un dispositivo ospita la partita; gli altri ricevono solo la vista che spetta loro.
 import {pack,unpack} from './codici.js';export {pack,unpack};
 import {viewFor} from './view.js';
-const PRO=1;
+const PRO=2;
 // Niente markup dalle altre macchine: i testi ricevuti finiscono nell'interfaccia
 const txt=s=>s.replace(/[<>"&]/g,c=>({'<':'‹','>':'›','"':'”','&':'+'}[c]));
 export const enc=m=>JSON.stringify(m);
