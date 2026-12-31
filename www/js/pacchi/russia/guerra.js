@@ -2,7 +2,7 @@
 const W=(n,d)=>[n,d],AX=['LMO','LPI'],AL=['LDE','LKO','LPO'];
 export default {
  teatro:{n:'Guerra civile russa',ord:['LMO','LKO','LPI','LDE','LPO'],no:['tac','bmb','par','cv','bb'],inv:null,col:['#3a626e','#213e4b'],terra:'#8d8b74',
-  ev:{calmo:W('Neve sui binari','Nessun effetto particolare.'),inverno:null,tempesta:W('Ghiaccio nei porti','Nessuna incursione sui convogli in questo round.'),nebbia:W('Tifo tra le truppe','La malattia corre con i treni: in questo round gli aerei non volano.'),oro:W('Requisizioni','Tutte le nazioni ricevono 2 petrolio.'),partigiani:W('Binari divelti','Le ferrovie di un territorio occupato sono ferme per questo round.'),fervore:W('Una lettera da casa','La nazione più provata riceve 2 medaglie.'),sciopero:W('Fame nelle città','Ogni nazione perde 1 provvista.')},
+  ev:{calmo:W('Neve sui binari','Nessun effetto particolare.'),inverno:null,tempesta:W('Ghiaccio nei porti','Nessuna incursione sui convogli in questo round.'),nebbia:W('Tifo tra le truppe','Anche i piloti sono malati: in questo round gli aerei non volano.'),oro:W('Requisizioni','Tutte le nazioni ricevono 2 petrolio.'),partigiani:W('Binari divelti','Le ferrovie di un territorio occupato sono ferme per questo round.'),fervore:W('Una lettera da casa','La nazione più provata riceve 2 medaglie.'),sciopero:W('Fame nelle città','Ogni nazione perde 1 provvista.')},
   tech:{jet:null,sub:null,hvb:null,raz:W('Osservatori sul pallone','+1 dado all’artiglieria'),pan:W('Corazze di traversine','+1 dado a tačanke e treni blindati'),ind:W('Turni di notte','1 unità in più per ogni fabbrica'),syn:W('Pozzi riaperti','2 petrolio in più a round')}},
  quadro:[930,640,1000],
  scen:({setup,all,some,held})=>({

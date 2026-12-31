@@ -1,0 +1,205 @@
+# Guerra civile russa
+Guerra civile russa ¦ Russian Civil War ¦ Guerra civil rusa
+1919: l’impero degli zar non c’è più. Rossi, Bianchi e popoli che vogliono uno Stato si combattono lungo le ferrovie. Fame, tifo e terrore, di una parte e dell’altra, uccidono milioni di civili. ¦ 1919: the empire of the tsars is gone. Reds, Whites and peoples who want a state of their own fight along the railways. Hunger, typhus and terror, on both sides, kill millions of civilians. ¦ 1919: el imperio de los zares ya no existe. Rojos, Blancos y pueblos que quieren un Estado propio combaten a lo largo de los ferrocarriles. El hambre, el tifus y el terror, de una parte y de la otra, matan a millones de civiles.
+Rossi: 2 città tra Omsk, Ekaterinodar e Varsavia. Bianchi: Mosca, oppure Pietrogrado e Caricyn. ¦ Reds: 2 cities among Omsk, Yekaterinodar and Warsaw. Whites: Moscow, or Petrograd and Tsaritsyn. ¦ Rojos: 2 ciudades entre Omsk, Yekaterinodar y Varsovia. Blancos: Moscú, o bien Petrogrado y Tsaritsyn.
+# Regole
+Treni blindati: quattro grandi linee attraversano la mappa. In una battaglia su una linea, ogni treno blindato amico fermo in una stazione vicina della stessa linea dà 1 dado in più, fino a 3. Vale per chi attacca e per chi difende. ¦ Armoured trains: four great lines cross the map. In a battle on a line, each friendly armoured train standing in a neighbouring station of the same line gives 1 extra die, up to 3. This holds for attackers and defenders. ¦ Trenes blindados: cuatro grandes líneas cruzan el mapa. En una batalla sobre una línea, cada tren blindado amigo parado en una estación vecina de la misma línea da 1 dado más, hasta 3. Vale para quien ataca y para quien defiende.
+Rivolte contadine: dal round 2, a ogni round, in ogni schieramento può insorgere una campagna rimasta senza truppe. Il territorio diventa neutrale, con 2 fanterie di contadini. Basta 1 unità per evitarlo. ¦ Peasant revolts: from round 2, each round, one restless countryside left without troops may rise up on each side. The territory becomes neutral, with 2 peasant infantry. A single unit is enough to prevent it. ¦ Revueltas campesinas: desde la ronda 2, en cada ronda, en cada bando puede sublevarse una comarca que se haya quedado sin tropas. El territorio pasa a ser neutral, con 2 infanterías de campesinos. Basta 1 unidad para evitarlo.
+Cambiare bandiera: in una battaglia di terra tra Rossi e Bianchi russi, chi vince arruola 1 fanteria ogni 3 fanterie perse dal nemico, fino a 2. La Polonia combatte per i propri confini: non arruola e non perde uomini così. ¦ Changing sides: in a land battle between Russian Reds and Whites, the winner enlists 1 infantry for every 3 infantry the enemy lost, up to 2. Poland fights for its own borders: it neither enlists nor loses men this way. ¦ Cambiar de bandera: en una batalla terrestre entre Rojos y Blancos rusos, quien gana alista 1 infantería por cada 3 infanterías perdidas por el enemigo, hasta 2. Polonia combate por sus propias fronteras: no alista ni pierde hombres así.
+Treni blindati ¦ Armoured trains ¦ Trenes blindados
+Rivolte contadine ¦ Peasant revolts ¦ Revueltas campesinas
+Cambiare bandiera ¦ Changing sides ¦ Cambiar de bandera
+treni blindati sulla linea ¦ armoured trains on the line ¦ trenes blindados en la línea
+Transiberiana ¦ Trans-Siberian ¦ Transiberiano
+Linea del Nord ¦ Northern Line ¦ Línea del Norte
+Linea del Sud ¦ Southern Line ¦ Línea del Sur
+Linea dell’Ovest ¦ Western Line ¦ Línea del Oeste
+Transiberiana, Linea del Nord ¦ Trans-Siberian, Northern Line ¦ Transiberiano, Línea del Norte
+Transiberiana, Linea del Sud, Linea dell’Ovest ¦ Trans-Siberian, Southern Line, Western Line ¦ Transiberiano, Línea del Sur, Línea del Oeste
+un treno blindato in una stazione vicina della linea darebbe qui 1 dado in più. ¦ an armoured train in a neighbouring station of the line would give 1 extra die here. ¦ un tren blindado en una estación vecina de la línea daría aquí 1 dado más.
+i treni blindati vicini danno ai Rossi 1 dado in più. ¦ nearby armoured trains give the Reds 1 extra die. ¦ los trenes blindados cercanos dan a los Rojos 1 dado más.
+i treni blindati vicini danno ai Rossi {0#} dadi in più. ¦ nearby armoured trains give the Reds {0} extra dice. ¦ los trenes blindados cercanos dan a los Rojos {0} dados más.
+ai Bianchi i treni blindati vicini danno 1 dado in più. ¦ nearby armoured trains give the Whites 1 extra die. ¦ los trenes blindados cercanos dan a los Blancos 1 dado más.
+ai Bianchi i treni blindati vicini danno {0#} dadi in più. ¦ nearby armoured trains give the Whites {0} extra dice. ¦ los trenes blindados cercanos dan a los Blancos {0} dados más.
+Campagna inquieta ¦ Restless countryside ¦ Comarca inquieta
+non ci sono truppe: all’inizio del prossimo round i contadini possono insorgere. ¦ there are no troops: at the start of next round the peasants may rise up. ¦ no hay tropas: al empezar la próxima ronda los campesinos pueden sublevarse.
+finché c’è almeno 1 unità, i contadini non insorgono. ¦ as long as there is at least 1 unit, the peasants do not rise up. ¦ mientras haya al menos 1 unidad, los campesinos no se sublevan.
+Contadini in rivolta ¦ Peasants in revolt ¦ Campesinos sublevados
+non obbediscono né ai Rossi né ai Bianchi. Chi entra con le armi riceve 1 punto di stress. ¦ they obey neither the Reds nor the Whites. Whoever enters by force takes 1 stress point. ¦ no obedecen ni a los Rojos ni a los Blancos. Quien entra por las armas recibe 1 punto de estrés.
+L’esercito di Machno ¦ Makhno’s army ¦ El ejército de Majnó
+contadini anarchici armati: non stanno con i Rossi né con i Bianchi. ¦ armed anarchist peasants: they side with neither the Reds nor the Whites. ¦ campesinos anarquistas armados: no están ni con los Rojos ni con los Blancos.
+sulle grandi linee ce ne sono {0#} dei Rossi e {1#} dei Bianchi. ¦ on the great lines there are {0} Red and {1} White. ¦ en las grandes líneas hay {0} de los Rojos y {1} de los Blancos.
+1 territorio in rivolta. Campagne senza truppe: {0#} dei Rossi, {1#} dei Bianchi. ¦ 1 territory in revolt. Countryside without troops: {0} Red, {1} White. ¦ 1 territorio sublevado. Comarcas sin tropas: {0} de los Rojos, {1} de los Blancos.
+{0#} territori in rivolta. Campagne senza truppe: {1#} dei Rossi, {2#} dei Bianchi. ¦ {0} territories in revolt. Countryside without troops: {1} Red, {2} White. ¦ {0} territorios sublevados. Comarcas sin tropas: {1} de los Rojos, {2} de los Blancos.
+finora 1 fanteria ha cambiato parte. ¦ so far 1 infantry has changed sides. ¦ hasta ahora 1 infantería ha cambiado de bando.
+finora {0#} fanterie hanno cambiato parte. ¦ so far {0} infantry have changed sides. ¦ hasta ahora {0} infanterías han cambiado de bando.
+Cambiano bandiera {0@}: 1 fanteria passa {1@}. ¦ Changing sides {0:in}: 1 infantry goes over {1:a}. ¦ Cambian de bandera {0:in}: 1 infantería se pasa {1:a}.
+Cambiano bandiera {0@}: {1#} fanterie passano {2@}. ¦ Changing sides {0:in}: {1} infantry go over {2:a}. ¦ Cambian de bandera {0:in}: {1} infanterías se pasan {2:a}.
+Rivolta contadina {0@}: il territorio, rimasto senza truppe, non obbedisce più a nessuno. ¦ Peasant revolt {0:in}: left without troops, the territory no longer obeys anyone. ¦ Revuelta campesina {0:in}: el territorio, sin tropas, ya no obedece a nadie.
+# Unità
+mitragliatrici su carri a cavalli, veloci in attacco e in difesa ¦ machine guns on horse carts, fast in attack and defence ¦ ametralladoras sobre carros de caballos, rápidas en ataque y en defensa
+rari e quasi inarrestabili, aiutano anche dalla stazione vicina ¦ rare and nearly unstoppable, they also help from the next station ¦ raros y casi imparables, ayudan también desde la estación vecina
+# Eventi e ricerca
+Neve sui binari ¦ Snow on the tracks ¦ Nieve en las vías
+Ghiaccio nei porti ¦ Ice in the ports ¦ Hielo en los puertos
+Tifo tra le truppe ¦ Typhus among the troops ¦ Tifus entre las tropas
+Anche i piloti sono malati: in questo round gli aerei non volano. ¦ The pilots are ill too: aircraft do not fly this round. ¦ También los pilotos están enfermos: en esta ronda los aviones no vuelan.
+Requisizioni ¦ Requisitions ¦ Requisas
+Tutte le nazioni ricevono 2 petrolio. ¦ All nations receive 2 oil. ¦ Todas las naciones reciben 2 de petróleo.
+Binari divelti ¦ Tracks torn up ¦ Vías arrancadas
+Una lettera da casa ¦ A letter from home ¦ Una carta de casa
+Fame nelle città ¦ Hunger in the cities ¦ Hambre en las ciudades
+Osservatori sul pallone ¦ Balloon observers ¦ Observadores en globo
+Corazze di traversine ¦ Armour of railway sleepers ¦ Corazas de traviesas
++1 dado a tačanke e treni blindati ¦ +1 die for tachankas and armoured trains ¦ +1 dado a las tachankas y los trenes blindados
+Pozzi riaperti ¦ Wells reopened ¦ Pozos reabiertos
+2 petrolio in più a round ¦ 2 extra oil per round ¦ 2 de petróleo más por ronda
+# Obiettivi
+La via della Siberia: Ufa e Čeljabinsk ¦ The road to Siberia: Ufa and Chelyabinsk ¦ El camino de Siberia: Ufá y Cheliábinsk
+Pane e carbone: Rostov o Bacino del Donec ¦ Bread and coal: Rostov or the Donets Basin ¦ Pan y carbón: Rostov o la Cuenca del Donets
+Fino al Volga: Kazan’ o Samara ¦ To the Volga: Kazan or Samara ¦ Hasta el Volga: Kazán o Samara
+La strada del nord: Vjatka e Vologda ¦ The northern road: Vyatka and Vologda ¦ El camino del norte: Viatka y Vólogda
+I porti del Nord: Arcangelo o Murmansk ¦ The northern ports: Arkhangelsk or Murmansk ¦ Los puertos del Norte: Arcángel o Múrmansk
+Verso ovest: Brest-Litovsk e Leopoli-Volinia ¦ Westward: Brest-Litovsk and Lwów-Volhynia ¦ Hacia el oeste: Brest-Litovsk y Leópolis-Volinia
+La strada di Mosca: Char’kov e Orël-Kursk ¦ The road to Moscow: Kharkov and Oryol-Kursk ¦ El camino de Moscú: Járkov y Oriol-Kursk
+Il gomito del Volga: Caricyn ¦ The bend of the Volga: Tsaritsyn ¦ El recodo del Volga: Tsaritsyn
+Confini a est: Minsk e Kiev ¦ Borders in the east: Minsk and Kiev ¦ Fronteras al este: Minsk y Kiev
+Porta di Smolensk: Smolensk ¦ The Smolensk gate: Smolensk ¦ La puerta de Smolensk: Smolensk
+# Doti
+Linee interne: nei round pari, 1 fanteria gratuita a Mosca. ¦ Interior lines: in even rounds, 1 free infantry in Moscow. ¦ Líneas interiores: en las rondas pares, 1 infantería gratuita en Moscú.
+Culla della rivoluzione: +2 dadi quando difende Pietrogrado o Novgorod-Tver’. ¦ Cradle of the revolution: +2 dice when defending Petrograd or Novgorod-Tver. ¦ Cuna de la revolución: +2 dados cuando defiende Petrogrado o Nóvgorod-Tver.
+Cavalleria del Don: +2 dadi quando attacca con almeno 2 cavallerie. ¦ Don cavalry: +2 dice when attacking with at least 2 cavalry. ¦ Caballería del Don: +2 dados cuando ataca con al menos 2 caballerías.
+Oro dello zar: 1 petrolio, 1 ferro e 1 provvista in più a ogni round. ¦ The tsar’s gold: 1 extra oil, 1 iron and 1 supply every round. ¦ Oro del zar: 1 de petróleo, 1 de hierro y 1 suministro más en cada ronda.
+Una patria ritrovata: +2 dadi quando difende i propri territori originari. ¦ A homeland regained: +2 dice when defending its original territories. ¦ Una patria recuperada: +2 dados cuando defiende sus territorios originales.
+# Comandanti
+Lev Trockij ¦ Leon Trotsky ¦ León Trotski
+Commissario del popolo per la guerra ¦ People’s Commissar for War ¦ Comisario del pueblo para la guerra
+Nato nel 1879 in Ucraina. Creò l’Armata Rossa e la guidò da un treno, con disciplina spietata: ostaggi e fucilazioni. Esiliato da Stalin, fu ucciso in Messico nel 1940. ¦ Born in Ukraine in 1879. He built the Red Army and led it from a train, with ruthless discipline: hostages and firing squads. Exiled by Stalin, he was murdered in Mexico in 1940. ¦ Nacido en Ucrania en 1879. Creó el Ejército Rojo y lo dirigió desde un tren, con una disciplina despiadada: rehenes y fusilamientos. Desterrado por Stalin, fue asesinado en México en 1940.
+Ordine del giorno ¦ Order of the day ¦ Orden del día
+Parla alle truppe, poi firma le condanne. ¦ Speaks to the troops, then signs the sentences. ¦ Habla a las tropas y luego firma las condenas.
+Il treno parte tra dieci minuti. Con o senza di voi. ¦ The train leaves in ten minutes. With or without you. ¦ El tren sale en diez minutos. Con ustedes o sin ustedes.
+Telegrafate a Mosca. E poi al fronte vicino. ¦ Telegraph Moscow. Then the next front. ¦ Telegrafíen a Moscú. Y luego al frente vecino.
+Abbiamo vinto. Il conto lo hanno pagato in tanti. ¦ We won. Many people paid the bill. ¦ Hemos ganado. La cuenta la han pagado muchos.
+Trovatemi il responsabile. Subito. ¦ Find me the man responsible. Now. ¦ Encuéntrenme al responsable. Ahora mismo.
+Una ritirata senza ordini non si ripete. ¦ A retreat without orders will not happen twice. ¦ Una retirada sin órdenes no se repite.
+La guerra è vinta. Il paese ha fame. ¦ The war is won. The country is hungry. ¦ La guerra está ganada. El país pasa hambre.
+Il treno non ha più binari davanti. ¦ The train has run out of track. ¦ Al tren ya no le quedan vías por delante.
+I patti si scrivono. Poi si leggono le firme. ¦ Pacts get written. Then you read the signatures. ¦ Los pactos se escriben. Luego se leen las firmas.
+Aleksandr Kolčak ¦ Alexander Kolchak ¦ Aleksandr Kolchak
+Nato nel 1874, esploratore dell’Artico. Dal novembre 1918 governò la Siberia come dittatore, con dure repressioni. Fu fucilato a Irkutsk nel febbraio 1920. ¦ Born in 1874, an Arctic explorer. From November 1918 he ruled Siberia as a dictator, with harsh repression. He was shot in Irkutsk in February 1920. ¦ Nacido en 1874, explorador del Ártico. Desde noviembre de 1918 gobernó Siberia como dictador, con duras represiones. Fue fusilado en Irkutsk en febrero de 1920.
+La lunga ferrovia ¦ The long railway ¦ El largo ferrocarril
++2 dadi quando difende un territorio con almeno 1 artiglieria e 2 fanterie ¦ +2 dice when defending a territory with at least 1 artillery and 2 infantry ¦ +2 dados cuando defiende un territorio con al menos 1 artillería y 2 infanterías
+Un marinaio lontano dal mare. Severo e solo. ¦ A sailor far from the sea. Stern and alone. ¦ Un marino lejos del mar. Severo y solo.
+Il fronte è lungo come una nazione. ¦ The front is as long as a nation. ¦ El frente es tan largo como una nación.
+Bene. Il prossimo treno porti farina, non bandiere. ¦ Good. Let the next train bring flour, not flags. ¦ Bien. Que el próximo tren traiga harina, no banderas.
+Il fiume è nostro, finché dura il ghiaccio. ¦ The river is ours, as long as the ice lasts. ¦ El río es nuestro mientras dure el hielo.
+Indietro fino al prossimo ponte. ¦ Back to the next bridge. ¦ Atrás hasta el próximo puente.
+Un treno alla volta. Prima i feriti. ¦ One train at a time. The wounded first. ¦ Un tren cada vez. Primero los heridos.
+È finita. Riportatemi al mare. ¦ It is over. Take me back to the sea. ¦ Se acabó. Llévenme de vuelta al mar.
+Chi comanda risponde. Non chiedo altro. ¦ He who commands must answer for it. I ask nothing more. ¦ Quien manda responde. No pido nada más.
+Anche il ghiaccio avverte, prima di rompersi. ¦ Even ice gives a warning before it breaks. ¦ Hasta el hielo avisa antes de romperse.
+Michail Tuchačevskij ¦ Mikhail Tukhachevsky ¦ Mijaíl Tujachevski
+Comandante d’armata ¦ Army commander ¦ Comandante de ejército
+Nato nel 1893. A 27 anni arrivò alle porte di Varsavia e fu respinto. Nel 1921 usò i gas contro i contadini di Tambov. Stalin lo fece fucilare nel 1937. ¦ Born in 1893. At 27 he reached the gates of Warsaw and was driven back. In 1921 he used gas against the peasants of Tambov. Stalin had him shot in 1937. ¦ Nacido en 1893. A los 27 años llegó a las puertas de Varsovia y fue rechazado. En 1921 usó gases contra los campesinos de Tambov. Stalin lo hizo fusilar en 1937.
+Colpo su colpo ¦ Blow after blow ¦ Golpe tras golpe
++2 dadi quando attacca con cavalleria e artiglieria insieme ¦ +2 dice when attacking with cavalry and artillery together ¦ +2 dados cuando ataca con caballería y artillería juntas
+Giovane e veloce. Guarda avanti, mai dietro. ¦ Young and fast. Looks ahead, never behind. ¦ Joven y rápido. Mira hacia delante, nunca atrás.
+Se ci fermiamo, abbiamo già perso. ¦ If we stop, we have already lost. ¦ Si nos paramos, ya hemos perdido.
+Avanti. I rifornimenti ci raggiungeranno. ¦ Forward. The supplies will catch up. ¦ Adelante. Los suministros ya nos alcanzarán.
+Domani un’altra città. ¦ Tomorrow, another city. ¦ Mañana, otra ciudad.
+Siamo andati troppo lontano, troppo in fretta. ¦ We went too far, too fast. ¦ Fuimos demasiado lejos, demasiado deprisa.
+Le scorte erano rimaste indietro. È colpa mia. ¦ The supplies had fallen behind. It is my fault. ¦ Las provisiones se habían quedado atrás. Es culpa mía.
+Abbiamo corso più della guerra. ¦ We outran the war. ¦ Hemos corrido más que la guerra.
+La carta diceva una cosa, la fame un’altra. ¦ The map said one thing, hunger another. ¦ El mapa decía una cosa; el hambre, otra.
+Non perdo tempo con chi cambia idea. ¦ I waste no time on people who change their minds. ¦ No pierdo el tiempo con quien cambia de idea.
+Anton Denikin ¦ Anton Denikin ¦ Antón Denikin
+Generale dei Bianchi ¦ White general ¦ General de los Blancos
+Nato nel 1872 vicino a Włocławek, figlio di un ex servo della gleba. Nel 1919 arrivò a Orël. Non fermò i pogrom delle sue truppe contro gli ebrei. Morì in esilio nel 1947. ¦ Born near Włocławek in 1872, the son of a former serf. In 1919 he got as far as Oryol. He did not stop his troops’ pogroms against the Jews. He died in exile in 1947. ¦ Nacido cerca de Włocławek en 1872, hijo de un antiguo siervo. En 1919 llegó hasta Oriol. No detuvo los pogromos de sus tropas contra los judíos. Murió en el exilio en 1947.
+Reggimenti di ufficiali ¦ Officers’ regiments ¦ Regimientos de oficiales
+Un soldato all’antica, in una guerra nuova. ¦ An old-fashioned soldier in a new kind of war. ¦ Un soldado a la antigua en una guerra nueva.
+Non prometto nulla. Chiedo solo disciplina. ¦ I promise nothing. I ask only for discipline. ¦ No prometo nada. Solo pido disciplina.
+Una città presa non è ancora una città amica. ¦ A city taken is not yet a friendly city. ¦ Una ciudad tomada no es todavía una ciudad amiga.
+Suonate piano le campane. Ci sono dei morti. ¦ Ring the bells softly. There are dead. ¦ Toquen bajo las campanas. Hay muertos.
+Le retrovie bruciano. E non sono stati i Rossi. ¦ The rear is burning. And it was not the Reds. ¦ La retaguardia arde. Y no han sido los Rojos.
+Troppo fronte, troppo pochi uomini. ¦ Too much front, too few men. ¦ Demasiado frente, demasiado pocos hombres.
+Abbiamo vinto. Ora la Russia dica che cosa vuole. ¦ We have won. Now let Russia say what it wants. ¦ Hemos ganado. Ahora que Rusia diga qué quiere.
+Consegno il comando. Non ho altro da dare. ¦ I hand over command. I have nothing else to give. ¦ Entrego el mando. No tengo nada más que dar.
+La vostra parola valeva poco. Lo sapevo. ¦ Your word was worth little. I knew it. ¦ Su palabra valía poco. Lo sabía.
+Józef Piłsudski ¦ Józef Piłsudski ¦ Józef Piłsudski
+Maresciallo e capo dello Stato ¦ Marshal and Chief of State ¦ Mariscal y jefe del Estado
+Nato nel 1867 vicino a Vilnius. Guidò la Polonia tornata indipendente e nel 1920 fermò l’Armata Rossa davanti a Varsavia. Morì nel 1935. ¦ Born near Vilnius in 1867. He led the newly independent Poland and in 1920 stopped the Red Army before Warsaw. He died in 1935. ¦ Nacido cerca de Vilna en 1867. Dirigió la Polonia que recuperó la independencia y en 1920 detuvo al Ejército Rojo ante Varsovia. Murió en 1935.
+Aspettare, poi colpire ¦ Wait, then strike ¦ Esperar y luego golpear
+Pensa ai confini, non alle bandiere degli altri. ¦ Thinks of borders, not of other people’s flags. ¦ Piensa en las fronteras, no en las banderas de los demás.
+Questa guerra non è la nostra. I confini sì. ¦ This war is not ours. The borders are. ¦ Esta guerra no es la nuestra. Las fronteras sí.
+Fermi qui. Oltre comincia la guerra degli altri. ¦ Halt here. Beyond lies other people’s war. ¦ Alto aquí. Más allá empieza la guerra de los demás.
+Dormite. Domani si scava. ¦ Get some sleep. Tomorrow we dig. ¦ Duerman. Mañana se cava.
+Più vicini a casa. E a casa non si cede. ¦ Closer to home. And at home we do not give way. ¦ Más cerca de casa. Y en casa no se cede.
+Ho visto momenti peggiori. Non molti. ¦ I have seen worse moments. Not many. ¦ He visto momentos peores. No muchos.
+Abbiamo una patria. Adesso va costruita. ¦ We have a homeland. Now it must be built. ¦ Tenemos una patria. Ahora hay que construirla.
+Centoventitré anni di attesa. Sapremo aspettare ancora. ¦ A hundred and twenty-three years of waiting. We can wait longer. ¦ Ciento veintitrés años de espera. Sabremos esperar más.
+Un vicino che mente resta comunque un vicino. ¦ A neighbour who lies is still a neighbour. ¦ Un vecino que miente sigue siendo un vecino.
+# Carte
+Il treno del commissario ¦ The commissar’s train ¦ El tren del comisario
+Fino a 3 fanterie passano subito da Mosca a un altro tuo territorio. ¦ Up to 3 infantry move at once from Moscow to another territory of yours. ¦ Hasta 3 infanterías pasan enseguida de Moscú a otro territorio tuyo.
+Tutti al fronte ¦ Everyone to the front ¦ Todos al frente
+3 fanterie arrivano subito a Mosca, a Nižnij Novgorod o a Jaroslavl’. ¦ 3 infantry arrive at once in Moscow, Nizhny Novgorod or Yaroslavl. ¦ 3 infanterías llegan enseguida a Moscú, a Nizhni Nóvgorod o a Yaroslavl.
+Operai a cavallo ¦ Workers on horseback ¦ Obreros a caballo
+2 squadroni a cavallo arrivano subito a Orël-Kursk, a Voronež o a Tambov. ¦ 2 cavalry squadrons arrive at once in Oryol-Kursk, Voronezh or Tambov. ¦ 2 escuadrones a caballo llegan enseguida a Oriol-Kursk, a Vorónezh o a Tambov.
+Officine senza riscaldamento ¦ Unheated workshops ¦ Talleres sin calefacción
+Il decreto sulla terra ¦ The decree on land ¦ El decreto sobre la tierra
+1 fanteria nasce in ogni tua campagna inquieta, fino a 4 territori. Prima quelle senza truppe. ¦ 1 infantry appears in each restless countryside of yours, up to 4 territories. Those without troops come first. ¦ 1 infantería nace en cada comarca inquieta tuya, hasta 4 territorios. Primero las que no tienen tropas.
+Corazze sui binari ¦ Armour on the rails ¦ Corazas sobre raíles
++3 dadi quando attacchi con almeno 1 treno blindato. ¦ +3 dice when you attack with at least 1 armoured train. ¦ +3 dados cuando atacas con al menos 1 tren blindado.
+La Legione cecoslovacca ¦ The Czechoslovak Legion ¦ La Legión Checoslovaca
+4 fanterie arrivano subito a Čeljabinsk, a Omsk o in Siberia centrale. ¦ 4 infantry arrive at once in Chelyabinsk, Omsk or Central Siberia. ¦ 4 infanterías llegan enseguida a Cheliábinsk, a Omsk o a Siberia central.
+Ventotto vagoni d’oro ¦ Twenty-eight wagons of gold ¦ Veintiocho vagones de oro
+Ricevi subito 3 petrolio, 2 ferro e 1 provvista. ¦ You get 3 oil, 2 iron and 1 supply at once. ¦ Recibes enseguida 3 de petróleo, 2 de hierro y 1 suministro.
+Neve alta sulla Kama ¦ Deep snow on the Kama ¦ Nieve alta en el Kama
++4 dadi nelle battaglie a Perm’, a Vjatka, a Ufa o a Kazan’. ¦ +4 dice in battles in Perm, Vyatka, Ufa or Kazan. ¦ +4 dados en las batallas en Perm, en Viatka, en Ufá o en Kazán.
+Ponti saltati negli Urali ¦ Bridges blown in the Urals ¦ Puentes volados en los Urales
+I territori dell’Armata di Siberia che il nemico conquista in questo round non gli rendono nulla per 2 round. ¦ Territories of the Siberian Army that the enemy conquers this round yield it nothing for 2 rounds. ¦ Los territorios del Ejército de Siberia que el enemigo conquista en esta ronda no le rinden nada durante 2 rondas.
+Ponti saltati negli Urali: per due round il nemico non incassa nulla {0@}. ¦ Bridges blown in the Urals: for two rounds the enemy collects nothing {0}. ¦ Puentes volados en los Urales: durante dos rondas el enemigo no ingresa nada {0}.
+Missioni alleate ¦ Allied missions ¦ Misiones aliadas
+Scegli un alleato: riceve subito 1 petrolio, 3 ferro e 1 provvista. ¦ Choose an ally: it receives 1 oil, 3 iron and 1 supply at once. ¦ Elige un aliado: recibe enseguida 1 de petróleo, 3 de hierro y 1 suministro.
+Croci di San Giorgio ¦ Crosses of Saint George ¦ Cruces de San Jorge
+I marinai di Kronštadt ¦ The sailors of Kronstadt ¦ Los marineros de Kronstadt
+2 battaglioni di marinai arrivano subito a Pietrogrado o a Novgorod-Tver’. ¦ 2 sailor battalions arrive at once in Petrograd or Novgorod-Tver. ¦ 2 batallones de marineros llegan enseguida a Petrogrado o a Nóvgorod-Tver.
+Barricate sulla Neva ¦ Barricades on the Neva ¦ Barricadas en el Nevá
++4 dadi quando difendi Pietrogrado, Novgorod-Tver’ o Vologda. ¦ +4 dice when you defend Petrograd, Novgorod-Tver or Vologda. ¦ +4 dados cuando defiendes Petrogrado, Nóvgorod-Tver o Vólogda.
+Sempre più a ovest ¦ Ever further west ¦ Cada vez más al oeste
+Dopo la tua prima conquista del round, le tačanke e i treni blindati superstiti occupano anche un territorio vicino rimasto senza difensori. ¦ After your first conquest of the round, the surviving tachankas and armoured trains also occupy a nearby territory left without defenders. ¦ Tras tu primera conquista de la ronda, las tachankas y los trenes blindados supervivientes ocupan también un territorio cercano sin defensores.
+Volantini in trincea ¦ Leaflets in the trenches ¦ Octavillas en la trinchera
+Mine sotto il ghiaccio ¦ Mines under the ice ¦ Minas bajo el hielo
+Scegli un mare tra Golfo di Finlandia e Mar Baltico: affonda 1 nave nemica. ¦ Choose the Gulf of Finland or the Baltic Sea: 1 enemy ship sinks. ¦ Elige un mar entre el Golfo de Finlandia y el Mar Báltico: se hunde 1 barco enemigo.
+I torni della Putilov ¦ The lathes of the Putilov works ¦ Los tornos de la Putílov
+Ricevi subito 4 ferro e 1 provvista. ¦ You get 4 iron and 1 supply at once. ¦ Recibes enseguida 4 de hierro y 1 suministro.
+Dietro le linee rosse ¦ Behind the Red lines ¦ Tras las líneas rojas
+La marcia sul ghiaccio ¦ The Ice March ¦ La Marcha del Hielo
+Casse dal Mar Nero ¦ Crates from the Black Sea ¦ Cajas del Mar Negro
+Ricevi subito 1 petrolio, 3 ferro e 3 provviste. Dal round 6 gli Alleati sono stanchi: ricevi solo 1 ferro e 1 provvista. ¦ You get 1 oil, 3 iron and 3 supplies at once. From round 6 the Allies are weary: you get only 1 iron and 1 supply. ¦ Recibes enseguida 1 de petróleo, 3 de hierro y 3 suministros. Desde la ronda 6 los Aliados están cansados: recibes solo 1 de hierro y 1 suministro.
+Sciabole al sole ¦ Sabres in the sun ¦ Sables al sol
++4 dadi quando attacchi con almeno 3 cavallerie. ¦ +4 dice when you attack with at least 3 cavalry. ¦ +4 dados cuando atacas con al menos 3 caballerías.
+La squadra di Sebastopoli ¦ The Sevastopol squadron ¦ La escuadra de Sebastopol
+Il muro sull’istmo ¦ The wall across the isthmus ¦ El muro del istmo
+1 fortino sorge subito in Crimea, a Rostov o a Ekaterinodar. ¦ 1 bunker rises at once in Crimea, Rostov or Yekaterinodar. ¦ 1 búnker se levanta de inmediato en Crimea, en Rostov o en Yekaterinodar.
+Radio sotto ascolto ¦ Listening to their radio ¦ Radio bajo escucha
+Radio sotto ascolto: accorre 1 unità {0@}. ¦ Listening to their radio: 1 unit rushes {0:a}. ¦ Radio bajo escucha: 1 unidad acude {0:a}.
+Radio sotto ascolto: accorrono {1#} unità {0@}. ¦ Listening to their radio: {1} units rush {0:a}. ¦ Radio bajo escucha: {1} unidades acuden {0:a}.
+Agosto sulla Vistola ¦ August on the Vistula ¦ Agosto en el Vístula
++5 dadi quando difendi Varsavia. ¦ +5 dice when you defend Warsaw. ¦ +5 dados cuando defiendes Varsovia.
+L’Armata azzurra ¦ The Blue Army ¦ El Ejército Azul
+2 artiglierie arrivano subito a Varsavia o a Cracovia-Lublino. ¦ 2 artillery arrive at once in Warsaw or Krakow-Lublin. ¦ 2 artillerías llegan enseguida a Varsovia o a Cracovia-Lublin.
+Un varco nel fronte ¦ A gap in the front ¦ Una brecha en el frente
+Dopo centoventitré anni ¦ After a hundred and twenty-three years ¦ Después de ciento veintitrés años
+Perdi fino a 4 punti di stress. ¦ You lose up to 4 stress points. ¦ Pierdes hasta 4 puntos de estrés.
+Vagoni presi al nemico ¦ Wagons taken from the enemy ¦ Vagones tomados al enemigo
+# Notizie dal Fronte
+Bandiera rossa su {0} ¦ Red flag over {0:n} ¦ Bandera roja {0:in}
+{0} in mano rossa ¦ {0} in Red hands ¦ {0}, en manos rojas
+in mano rossa ¦ in Red hands ¦ en manos rojas
+Bandiera antibolscevica su {0} ¦ Anti-Bolshevik flag over {0:n} ¦ Bandera antibolchevique {0:in}
+{0} in mano antibolscevica ¦ {0} in anti-Bolshevik hands ¦ {0}, en manos antibolcheviques
+in mano antibolscevica ¦ in anti-Bolshevik hands ¦ en manos antibolcheviques
+Bandiera polacca su {0} ¦ Polish flag over {0:n} ¦ Bandera polaca {0:in}
+{0} in mano polacca ¦ {0} in Polish hands ¦ {0}, en manos polacas
+in mano polacca ¦ in Polish hands ¦ en manos polacas
