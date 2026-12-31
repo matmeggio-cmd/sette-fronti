@@ -82,7 +82,6 @@ Silenzio, finalmente: Lanterna e Officina Alba ¦ Silence at last: the Lantern a
 # Carte
 Tutti in piazza ¦ Everyone to the square ¦ Todos a la plaza
 Doppio raccolto ¦ Double harvest ¦ Doble cosecha
-Ricevi subito 1 ferro e 4 provviste. ¦ Get 1 iron and 4 supplies at once. ¦ Recibes enseguida 1 de hierro y 4 suministros.
 Radici profonde ¦ Deep roots ¦ Raíces profundas
 +4 dadi quando difendi le Radici Alte, i Campi di Lino o Muschiara. ¦ +4 dice when you defend the High Roots, the Flax Fields or Mossfield. ¦ +4 dados cuando defiendes las Raíces Altas, los Campos de Lino o Musgosa.
 L’officina in cantina ¦ The workshop in the cellar ¦ El taller del sótano
