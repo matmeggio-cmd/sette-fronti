@@ -14,6 +14,11 @@ const arma=(p,z,c,far)=>z==='A'?{d:[...arto([[5,-48],[14,-41],[20,-44]],[7.500,6
   :{d:[],n:[...moschetto(7,-37,-1.480,42),...braccio(p,[-6,-49],[-13,-39],[5,-36],[c[2],c[0]])]};
 const soldato=(p,z,a,k)=>{const c=k.c||TE(p),g=arma(p,a,c,[mix(c[1],INK,.2),mix(c[2],INK,.25)]);return[...g.d,...gambe(p,z,{c:k.cal,sch:k.sch,sc:[NE[0],NE[2]],w:[11.500,8.500,5.500]}),...(k.giu||[]),...(k.z||[]),...giac(p,c,k),...(k.su||[]),...cinta(k.cin||BI[1],-35.500),...testa(p,3,-59),...(k.baf?[['M2-57L8-57.500L9-55.500L5-56L1-54.500Z',k.baf]]:[]),...elmo(k.e,p,3,-59),...g.n,...(k.sp||[])]};
 const fuciliere=(p,z='A')=>soldato(p,z==='A'?'A':'C',z,{cal:BI,sch:NE,e:'shako',petto:BI,z:zaino(),sp:spall(p.L)});
+// gli altri eserciti del 1805: giubba rossa, moschettiere austriaco, granatiere russo, moschettiere prussiano
+const giubba=(p,z='A')=>soldato(p,z==='A'?'A':'C',z,{cal:GR,e:'cilindro',collo:p.X,z:zaino(['#5a5048','#3f3832','#2a2521'],GR),sp:spall(BI[0])});
+const bianco=(p,z='A')=>soldato(p,z==='A'?'A':'C',z,{cal:BI,sch:NE,e:'bruco',z:zaino(['#d8c9a4','#b09a70','#7d6a48'],BI),baf:'#4a3020',sp:spall(RO)});
+const pavlov=(p,z='A')=>soldato(p,z==='A'?'A':'C',z,{cal:BI,sch:NE,e:'mitra',z:zaino(NE,GR),baf:'#3a2618',sp:spall(RO)});
+const moschettiere=(p,z='A')=>soldato(p,z==='A'?'A':'C',z,{c:scuro(p),cal:BI,sch:NE,e:'bicorno',petto:[RO,'#96211a'],z:zaino()});
 const kepi=(p,z='A')=>soldato(p,z==='A'?'A':'C',z,{cal:GR,e:'kepi',croce:0,collo:p.X,cin:NE[1],giu:gonna(TE(p),-23),z:[],su:[[bar(-9,-49,8,-34,4.400),'#8f8a78'],[bar(-9,-50,8,-35,1.600),'#c4bfab'],[o(-9,-34,4),CU[1]],[o(-9.600,-34.600,2.400),CU[0]]],baf:'#5a3a20'});
 const prussiano=(p,z='A')=>soldato(p,z==='A'?'A':'C',z,{c:scuro(p),cal:NE,sch:SC,e:'chiodo',croce:0,collo:RO,cin:NE[1],giu:gonna(scuro(p),-22),z:zaino(['#d8c9a4','#b09a70','#7d6a48'],GR),su:[[bar(-9,-37,7,-51,4.600),GR[2]],[bar(-9,-38,7,-52,1.800),GR[0]],[bx(-3,-35,5,4.500),CU[2]]],baf:'#8a5a2a',sp:[[bar(-10,-50,-3,-52,2.200),RO]]});
 const guardia=p=>soldato(p,'C','C',{cal:BI,sch:BI,schl:0,e:'colbacco',petto:BI,z:zaino(CU,BI),baf:'#3a2618',sp:spall(RO)});
@@ -76,5 +81,5 @@ const vaporetto=p=>[...fumaiolo(p,34,-26,6,36,{s:.8}),...fumaiolo(p,24,-26,6,36,
   ...[-34,-23,-12,-28.500,-17.500].map((x,i)=>[[bx(x,i>2?-20:-14.500,10,5.500),'#cdbb8a'],[bx(x,i>2?-20:-14.500,10,2),'#f2e6c0'],[bar(x+5,i>2?-20:-14.500,x+5,i>2?-14.500:-9,.9),CU[2]]]).flat(),...[4,13,30,39].flatMap((x,i)=>metti([...busto(i%2?GR:TE(p)),...testa(p,3,-59),...elmo('kepi',p,3,-59)],x,8,0,.4)),
   [el(-60,-10,13.500,12.500),'#c94a35'],[el(-60,-10,10.800,9.800),'#3a1d18'],...[0,1,2,3].map(i=>{const a=i*Math.PI/4+.3;return[bar(-60-Math.cos(a)*13,-10-Math.sin(a)*12,-60+Math.cos(a)*13,-10+Math.sin(a)*12,1.900),'#c94a35']}),[o(-60,-10,2.600),NE[1]],['M-62-12.500L-40-10V-6L-61-8Z',LI[1]],
   ['M-52-9H64L58 3H-46Z',CU[2]],['M-52-9H64L61.500-4H-50Z',CU[1]],['M-52-9.500H64V-7H-52Z',p.M],['M-52-9.500H20V-8.300H-52Z',p.L],[bar(56,-9,56,-30,1.200),CU[2]],...band(p,-46,-38,18,15,-1,3.600),[bar(50,-9,66,-22,1.500),CU[1]]];
-return{fuciliere,fuciliere2:p=>fuciliere(p,'B'),kepi,kepi2:p=>kepi(p,'B'),prussiano,prussiano2:p=>prussiano(p,'B'),cannone,mitragliera,ussaro,cavkepi,ulano,corazziere,guardia,ridotta,brigantino,fregata,vascello,treponti,piroscafo,monitor,corazzata6,vaporetto}};
+return{fuciliere,fuciliere2:p=>fuciliere(p,'B'),giubba,giubba2:p=>giubba(p,'B'),bianco,bianco2:p=>bianco(p,'B'),pavlov,pavlov2:p=>pavlov(p,'B'),moschettiere,moschettiere2:p=>moschettiere(p,'B'),kepi,kepi2:p=>kepi(p,'B'),prussiano,prussiano2:p=>prussiano(p,'B'),cannone,mitragliera,ussaro,cavkepi,ulano,corazziere,guardia,ridotta,brigantino,fregata,vascello,treponti,piroscafo,monitor,corazzata6,vaporetto}};
 export default {icone,riq,elmi:{},senzaMimetica:1,figure};

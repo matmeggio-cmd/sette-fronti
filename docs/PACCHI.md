@@ -12,7 +12,7 @@ Le regole, i costi, i dadi e le guerre esistenti non cambiano mai. Un pacchetto 
 | `mappa` | `import mappa from '../../mappe/<id>.js'`, generata da `tools/teatri/<id>.mjs` | `tools/teatri/gg.mjs` (da province vere), `al.mjs` (zone proprie) |
 | `carta` | facoltativo: `import carta from '../../mappe/<id>-terra.js'`, per mappe con ombre dalle quote (`terreno.py`) e `img-<id>.webp` | `al` |
 | `naz` | `{SIG:{n,a,c,th,cap,el,ag,no,mx,max,mil,asciutta,fig:{inf:'oplita'}}}`; `fig` cambia la figura di un'unità per una sola nazione | `NAZ` in `teatri.js` |
-| `arti`, `nel` | articolo di ogni territorio di terra (`{la:'aaaaa bbbbb',…}`) e territori per cui si dice «nel/nella» invece di «in» | `ARTI`, `NEL` |
+| `arti`, `nel` | articolo di ogni territorio di terra (`{la:'aaaaa bbbbb',…}`) e territori per cui si dice «nel/nella» invece di «in». `arti:{in:'…'}`: regioni senza articolo per cui si dice «in» e non «a» (in Satsuma) | `ARTI`, `NEL` |
 | `schieramenti` | articolo dei nomi dei due schieramenti, `{Lega:'la'}`, se nuovi | `PARTI` in `data.js` |
 | `vesti` | cambi ai nomi delle unità dell'era, `[nome, singolare, plurale, suggerimento, figura]` | `VESTI` |
 | `teatro` | `{n,ord,no:[unità che non esistono],dal,inv,ev,tech,col,terra,senzaStrade}` | `TEATRI` |
@@ -29,7 +29,7 @@ Le regole, i costi, i dadi e le guerre esistenti non cambiano mai. Un pacchetto 
 
 ### Ganci di `regole` (tutti facoltativi)
 
-`inizio(g)` stato iniziale dentro `g.sp`; `ordini(g,n)` ordini in più o in meno; `round(g)` a inizio round; `bonus(g,b,give,h)` dadi in battaglia, `give(lato,dadi,motivo)`; `dopo(g,b)` fine battaglia; `preso(g,i,nuovo,vecchio)`; `fine(g)` → `{w,why}` o niente; `chiuso(g,i)` territorio isolato; `fuoriTiro(g,n,i)` dove non si può andare; `pista`, `volo`, `magra`, `oltremare`, `freddo`; `gallerie(g,n,i)` → territori lontani dove le truppe di terra possono sbucare da `i` (anche nemici), `largaGalleria` unità al massimo per ordine (4). L'IA li usa da sola; `preda(g,n,i)` → vero se l'IA può invadere il territorio neutrale `i`. **Senza questo gancio l'IA non attacca mai un neutrale**.
+`inizio(g)` stato iniziale dentro `g.sp`; `ordini(g,n)` ordini in più o in meno; `round(g)` a inizio round; `bonus(g,b,give,h)` dadi in battaglia, `give(lato,dadi,motivo)`; `dopo(g,b)` fine battaglia; `preso(g,i,nuovo,vecchio)`; `fine(g)` → `{w,why}` o niente; `chiuso(g,i)` territorio isolato (se il pacco ha una nota per quel territorio, è la nota a spiegarlo); `fuoriTiro(g,n,i)` dove non si può andare; `pista`, `volo`, `magra`, `oltremare`, `freddo`; `gallerie(g,n,i)` → territori lontani dove le truppe di terra possono sbucare da `i` (anche nemici), `largaGalleria` unità al massimo per ordine (4). L'IA li usa da sola; `preda(g,n,i)` → vero se l'IA può invadere il territorio neutrale `i`. **Senza questo gancio l'IA non attacca mai un neutrale**.
 IA: `pregio(g,i)` valore del territorio, `peso(g,n,i)` difesa in più, `presidio(n,i)`, `verso(g,n,i)` direzione, `foga(g,n,i)` prudenza (1 normale), `cauto(g,n,i)`, `rotta(g,n,mare)` flotta.
 Schermo: `note(g,i)` → `[[titolo,testo]]` nella scheda del territorio; `stato(g)` → idem in «Situazione».
 Ogni regola speciale si racconta in `sp`, si vede nella scheda del territorio, compare tra i motivi dei dadi ed è capita dall'IA. Due o tre regole forti, non di più. Lo stato sta in `g.sp`, è JSON e passa in rete.
