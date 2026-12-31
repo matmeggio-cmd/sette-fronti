@@ -222,6 +222,7 @@ s:{
  "Per questo round scende la notte lunga: la Corona di Cenere attacca con 2 dadi in più. Non si somma alla notte dei round 3, 6 e 9.": "En esta ronda cae la noche larga: la Corona de Ceniza ataca con 2 dados más. No se suma a la noche de las rondas 3, 6 y 9.",
  "Eclissi: per questo round la Corona di Cenere attacca con 2 dadi in più.": "Eclipse: en esta ronda la Corona de Ceniza ataca con 2 dados más.",
  "+4 dadi quando difendi la Cripta dei Re, Nebbiascura o la Palude dei Sospiri.": "+4 dados cuando defiendes la Cripta de los Reyes, Nieblaoscura o el Pantano de los Suspiros.",
+ "A chi?": "¿A quién?",
  "Sette Fronti": "Siete Frentes",
  "Lingua": "Idioma",
  "Lingua non disponibile": "Idioma no disponible",

@@ -100,3 +100,5 @@ La prima guerra a pacchetto è `fantasy` («Terre di Aurenda»): copia la sua ca
 - `g.landed` e `g.done` nascono in `turnOrder` e `launchCarriers`: nelle prove delle regole chiamali prima di `runBattle`.
 - Nei conflitti di unione `www/sw.js`, `www/js/pacchi.js` e `www/js/lang/` non si risolvono a mano: `npm run -s sw` li rifà.
 
+
+Misura dell'equilibrio: `node tools/equilibrio.mjs <id> 200 "" 2` stampa tutti i casi; con un filtro, per esempio `"dcol-vc|tutte"`, solo quelli.
