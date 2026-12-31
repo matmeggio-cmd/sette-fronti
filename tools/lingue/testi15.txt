@@ -129,7 +129,7 @@ Vinci a El Alamein ¦ Win at El Alamein ¦ Gana en El Alamein
 australiana ¦ ANZAC ¦ australiana
 in mano australiana ¦ in ANZAC hands ¦ en manos australianas
 {0} in mano australiana ¦ {0} in ANZAC hands ¦ {0}, en manos australianas
-Bandiera australiana {0} ¦ ANZAC flag over {0:n} ¦ Bandera australiana {0:in}
+Bandiera australiana su {0} ¦ ANZAC flag over {0:n} ¦ Bandera australiana {0:in}
 # Valori delle unità quando si compra
 Attacco e antiaerea: dadi che lancia, al massimo. ¦ Attack and anti-air: the most dice it rolls. ¦ Ataque y antiaérea: los dados que lanza como máximo.
 Difesa: colpi che servono per eliminarla. ¦ Defence: hits needed to destroy it. ¦ Defensa: impactos necesarios para eliminarla.

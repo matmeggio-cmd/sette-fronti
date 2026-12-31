@@ -165,9 +165,9 @@ Scegli un territorio nemico entro 3 regioni da un tuo bombardiere: chi lo difend
 argentina ¦ Argentine ¦ argentina
 in mano argentina ¦ in Argentine hands ¦ en manos argentinas
 {0} in mano argentina ¦ {0} in Argentine hands ¦ {0}, en manos argentinas
-Bandiera argentina {0} ¦ Argentine flag over {0:n} ¦ Bandera argentina {0:in}
+Bandiera argentina su {0} ¦ Argentine flag over {0:n} ¦ Bandera argentina {0:in}
 britannica ¦ British ¦ británica
 in mano britannica ¦ in British hands ¦ en manos británicas
 {0} in mano britannica ¦ {0} in British hands ¦ {0}, en manos británicas
-Bandiera britannica {0} ¦ British flag over {0:n} ¦ Bandera británica {0:in}
+Bandiera britannica su {0} ¦ British flag over {0:n} ¦ Bandera británica {0:in}
 Corea, Cuba, Vietnam, Falkland. E l’allarme atomico. ¦ Korea, Cuba, Vietnam, the Falklands. And the nuclear alert. ¦ Corea, Cuba, Vietnam, Malvinas. Y la alarma nuclear.

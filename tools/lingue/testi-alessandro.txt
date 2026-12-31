@@ -38,19 +38,19 @@ ne restano 2 su 3: 1 dado in meno nelle battaglie navali. ¦ 2 out of 3 are left
 ne restano 1 su 3: 2 dadi in meno nelle battaglie navali. ¦ 1 out of 3 is left: 2 dice fewer in naval battles. ¦ queda 1 de 3: 2 dados menos en las batallas navales.
 nessuno: a ogni round 2 navi tornano a casa. ¦ none: every round 2 ships go home. ¦ ninguno: en cada ronda 2 naves vuelven a casa.
 # Notizie dal Fronte
-Bandiera macedone {0} ¦ Macedonian flag over {0:n} ¦ Bandera macedonia {0:in}
+Bandiera macedone su {0} ¦ Macedonian flag over {0:n} ¦ Bandera macedonia {0:in}
 {0} in mano macedone ¦ {0} in Macedonian hands ¦ {0}, en manos macedonias
 in mano macedone ¦ in Macedonian hands ¦ en manos macedonias
-Bandiera della Lega greca {0} ¦ Greek League flag over {0:n} ¦ Bandera de la Liga griega {0:in}
+Bandiera della Lega greca su {0} ¦ Greek League flag over {0:n} ¦ Bandera de la Liga griega {0:in}
 {0} in mano alla Lega greca ¦ {0} in Greek League hands ¦ {0}, en manos de la Liga griega
 in mano alla Lega greca ¦ in Greek League hands ¦ en manos de la Liga griega
-Bandiera persiana {0} ¦ Persian flag over {0:n} ¦ Bandera persa {0:in}
+Bandiera persiana su {0} ¦ Persian flag over {0:n} ¦ Bandera persa {0:in}
 {0} in mano persiana ¦ {0} in Persian hands ¦ {0}, en manos persas
 in mano persiana ¦ in Persian hands ¦ en manos persas
-Bandiera dei satrapi {0} ¦ Satrap flag over {0:n} ¦ Bandera de los sátrapas {0:in}
+Bandiera dei satrapi su {0} ¦ Satrap flag over {0:n} ¦ Bandera de los sátrapas {0:in}
 {0} in mano ai Satrapi ¦ {0} in Satrap hands ¦ {0}, en manos de los sátrapas
 in mano ai Satrapi ¦ in Satrap hands ¦ en manos de los sátrapas
-Bandiera indiana {0} ¦ Indian flag over {0:n} ¦ Bandera india {0:in}
+Bandiera indiana su {0} ¦ Indian flag over {0:n} ¦ Bandera india {0:in}
 {0} in mano indiana ¦ {0} in Indian hands ¦ {0}, en manos indias
 in mano indiana ¦ in Indian hands ¦ en manos indias
 # Doti e obiettivi

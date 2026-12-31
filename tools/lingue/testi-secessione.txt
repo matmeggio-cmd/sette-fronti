@@ -162,3 +162,12 @@ Un passo indietro alla volta: per due round il nemico non incassa nulla {0@}. ¦
 Cavalieri dal Texas ¦ Riders from Texas ¦ Jinetes de Texas
 2 squadroni a cavallo arrivano subito in Arkansas, in Texas orientale o in Louisiana occidentale. ¦ 2 cavalry squadrons arrive at once in Arkansas, East Texas or Western Louisiana. ¦ 2 escuadrones de jinetes llegan enseguida a Arkansas, al este de Texas o al oeste de Luisiana.
 Barili di polvere nella baia ¦ Powder kegs in the bay ¦ Barriles de pólvora en la bahía
+# Notizie dal Fronte
+Bandiera confederata su {0} ¦ Confederate flag over {0:n} ¦ Bandera confederada {0:in}
+{0} in mano confederata ¦ {0} in Confederate hands ¦ {0}, en manos confederadas
+in mano confederata ¦ in Confederate hands ¦ en manos confederadas
+Bandiera dell’Unione su {0} ¦ Union flag over {0:n} ¦ Bandera de la Unión {0:in}
+{0} in mano alle Armate dell’Ovest ¦ {0} in the Western Armies’ hands ¦ {0}, en manos de los Ejércitos del Oeste
+in mano alle Armate dell’Ovest ¦ in the Western Armies’ hands ¦ en manos de los Ejércitos del Oeste
+{0} in mano all’Armata del Potomac ¦ {0} in the Army of the Potomac’s hands ¦ {0}, en manos del Ejército del Potomac
+in mano all’Armata del Potomac ¦ in the Army of the Potomac’s hands ¦ en manos del Ejército del Potomac

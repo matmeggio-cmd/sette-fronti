@@ -21,14 +21,14 @@ in mano francese ¦ in French hands ¦ en manos francesas
 in mano russa ¦ in Russian hands ¦ en manos rusas
 in mano ai Viet Cong ¦ in Viet Cong hands ¦ en manos del Viet Cong
 in mano al Patto di Varsavia ¦ in Warsaw Pact hands ¦ en manos del Pacto de Varsovia
-Bandiera nordvietnamita {0} ¦ North Vietnamese flag over {0:n} ¦ Bandera norvietnamita {0:in}
-Bandiera sudvietnamita {0} ¦ South Vietnamese flag over {0:n} ¦ Bandera survietnamita {0:in}
-Bandiera sudcoreana {0} ¦ South Korean flag over {0:n} ¦ Bandera surcoreana {0:in}
-Bandiera nordcoreana {0} ¦ North Korean flag over {0:n} ¦ Bandera norcoreana {0:in}
-Bandiera austro-ungarica {0} ¦ Austro-Hungarian flag over {0:n} ¦ Bandera austrohúngara {0:in}
-Bandiera ottomana {0} ¦ Ottoman flag over {0:n} ¦ Bandera otomana {0:in}
-Bandiera francese {0} ¦ French flag over {0:n} ¦ Bandera francesa {0:in}
-Bandiera russa {0} ¦ Russian flag over {0:n} ¦ Bandera rusa {0:in}
+Bandiera nordvietnamita su {0} ¦ North Vietnamese flag over {0:n} ¦ Bandera norvietnamita {0:in}
+Bandiera sudvietnamita su {0} ¦ South Vietnamese flag over {0:n} ¦ Bandera survietnamita {0:in}
+Bandiera sudcoreana su {0} ¦ South Korean flag over {0:n} ¦ Bandera surcoreana {0:in}
+Bandiera nordcoreana su {0} ¦ North Korean flag over {0:n} ¦ Bandera norcoreana {0:in}
+Bandiera austro-ungarica su {0} ¦ Austro-Hungarian flag over {0:n} ¦ Bandera austrohúngara {0:in}
+Bandiera ottomana su {0} ¦ Ottoman flag over {0:n} ¦ Bandera otomana {0:in}
+Bandiera francese su {0} ¦ French flag over {0:n} ¦ Bandera francesa {0:in}
+Bandiera russa su {0} ¦ Russian flag over {0:n} ¦ Bandera rusa {0:in}
 {0} in mano nordvietnamita ¦ {0} in North Vietnamese hands ¦ {0}, en manos norvietnamitas
 {0} in mano sudvietnamita ¦ {0} in South Vietnamese hands ¦ {0}, en manos survietnamitas
 {0} in mano sudcoreana ¦ {0} in South Korean hands ¦ {0}, en manos surcoreanas
@@ -39,8 +39,8 @@ Bandiera russa {0} ¦ Russian flag over {0:n} ¦ Bandera rusa {0:in}
 {0} in mano russa ¦ {0} in Russian hands ¦ {0}, en manos rusas
 {0} in mano ai Viet Cong ¦ {0} in Viet Cong hands ¦ {0}, en manos del Viet Cong
 {0} in mano al Patto di Varsavia ¦ {0} in Warsaw Pact hands ¦ {0}, en manos del Pacto de Varsovia
-Bandiera dei Viet Cong {0} ¦ Viet Cong flag over {0:n} ¦ Bandera del Viet Cong {0:in}
-Bandiera del Patto di Varsavia {0} ¦ Warsaw Pact flag over {0:n} ¦ Bandera del Pacto de Varsovia {0:in}
+Bandiera dei Viet Cong su {0} ¦ Viet Cong flag over {0:n} ¦ Bandera del Viet Cong {0:in}
+Bandiera del Patto di Varsavia su {0} ¦ Warsaw Pact flag over {0:n} ¦ Bandera del Pacto de Varsovia {0:in}
 # eventi
 Tifone ¦ Typhoon ¦ Tifón
 Monsone ¦ Monsoon ¦ Monzón

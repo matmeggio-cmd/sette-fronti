@@ -143,4 +143,4 @@ Colonna di soccorso: 2 corazzati e 1 fanteria {0}. ¦ Relief column: 2 tanks and
 romena ¦ Romanian ¦ rumana
 in mano romena ¦ in Romanian hands ¦ en manos rumanas
 {0} in mano romena ¦ {0} in Romanian hands ¦ {0}, en manos rumanas
-Bandiera romena {0} ¦ Romanian flag over {0:n} ¦ Bandera rumana {0:in}
+Bandiera romena su {0} ¦ Romanian flag over {0:n} ¦ Bandera rumana {0:in}
