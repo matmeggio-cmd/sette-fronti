@@ -5,9 +5,9 @@ import * as K from './carta.js';import * as F_ from './effetti.js';import {corni
 export {svg};
 const IP={},vis=t=>IP[t]||(IP[t]=[new Path2D(ART[t]),new Path2D(NATO[t])]);
 // tutto ciò che dipende dalla mappa in uso: si prepara una volta per teatro
-let P,dead,LAND,grid,W,H,WR,SM,FRAME,GRAT,LINE;const TC={};
+let P,dead,LAND,grid,W,H,WR,SM,FRAME,GRAT,LINE,FIUMI;const TC={};
 onMap(()=>{const q=TC[MAP.th]=TC[MAP.th]||(()=>{const P={},LAND=new Path2D(),dead=new Path2D(MAP.dead);for(const i of IDS){P[i]=new Path2D(R[i].p);if(!R[i].sea)LAND.addPath(P[i])}LAND.addPath(dead);const grid=new Int16Array(MAP.hw*MAP.hh),n=new Int32Array(IDS.length);let p=0;for(let k=0;k<MAP.rle.length;k+=2){const v=MAP.rle[k],c=MAP.rle[k+1];grid.fill(v,p,p+c);if(v>=0)n[v]+=c;p+=c}
-  return{P,LAND,dead,grid,SM:IDS.filter((i,k)=>R[i].isl===1||!MAP.wrap&&!R[i].sea&&n[k]<130),FRAME:MAP.frame&&new Path2D(MAP.frame),GRAT:MAP.grid&&new Path2D(MAP.grid),LINE:MAP.line&&new Path2D(MAP.line)}})();({P,LAND,dead,grid,SM,FRAME,GRAT,LINE}=q);W=MAP.w;H=MAP.h;WR=!!MAP.wrap});
+  return{P,LAND,dead,grid,SM:IDS.filter((i,k)=>R[i].isl===1||!MAP.wrap&&!R[i].sea&&n[k]<130),FRAME:MAP.frame&&new Path2D(MAP.frame),GRAT:MAP.grid&&new Path2D(MAP.grid),LINE:MAP.line&&new Path2D(MAP.line),FIUMI:(MAP.fiumi||[]).map(([w,d])=>[w,new Path2D(d)])}})();({P,LAND,dead,grid,SM,FRAME,GRAT,LINE,FIUMI}=q);W=MAP.w;H=MAP.h;WR=!!MAP.wrap});
 const near=dx=>!WR?dx:dx>W/2?dx-W:dx<-W/2?dx+W:dx;
 const RP={};for(const n in ROUND)RP[n]=ROUND[n].map(([d,f])=>[new Path2D(d),f]);const DISC=new Path2D('M0 12a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z');
 // grana della carta
@@ -49,6 +49,7 @@ export class MapView{
     c.fillStyle=TH().terra||'#55676a';c.fill(dead,'evenodd');for(const i of IDS)if(!R[i].sea){c.fillStyle=this.color(i);c.fill(P[i],'evenodd')}
     if(agio.cb){c.fillStyle=trama(c);for(const i of IDS)if(!R[i].sea){const o=this.g?this.g.reg[i].own:R[i].o;if(o!=='NEU'&&NAT[o].s==='AX'&&(!this.g||inPlay(this.g,i)))c.fill(P[i],'evenodd')}}
     {const L=MAP.relief||relief;c.drawImage(rilievo(MAP,L,LAND),0,0,W,H);for(const q of L)segno(c,q)||glyph(c,q);}
+    if(FIUMI.length){c.save();c.clip(LAND);c.lineCap='round';for(const [k,s] of[[1.8,'#1f444c'],[0,'#7fb9c0']])for(const [w,p] of FIUMI){c.strokeStyle=s;c.lineWidth=w+k;c.stroke(p)}c.restore()}
     for(const i of IDS){if(R[i].sea)continue;c.save();c.clip(P[i],'evenodd');c.strokeStyle='#ffffff38';c.lineWidth=7;c.stroke(P[i]);c.restore();c.strokeStyle='#16282a';c.lineWidth=z>2?.8:1.3;c.stroke(P[i])}
     c.save();c.clip(LAND,'evenodd');c.fillStyle=c.createPattern(GR,'repeat');c.fillRect(0,0,W,H);c.restore();
     if(LINE){c.lineCap='round';for(const [s,w] of[['#13211f90',5],['#f6e7b8',2.4]]){c.strokeStyle=s;c.lineWidth=w;c.setLineDash([9,8]);c.stroke(LINE)}c.setLineDash([])}if(FRAME){c.strokeStyle='#8fb3c4';c.lineWidth=3;c.stroke(FRAME)}}
