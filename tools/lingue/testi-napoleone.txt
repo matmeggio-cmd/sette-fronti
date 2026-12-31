@@ -38,7 +38,7 @@ Inverno russo ¦ Russian winter ¦ Invierno ruso
 Chi combatte contro la Russia nelle sue terre del nord lancia 3 dadi in meno. ¦ Anyone fighting Russia in its northern lands rolls 3 fewer dice. ¦ Quien combate contra Rusia en sus tierras del norte lanza 3 dados menos.
 Burrasche sull’Atlantico ¦ Atlantic gales ¦ Temporales en el Atlántico
 Prestito dei banchieri ¦ Bankers’ loan ¦ Préstamo de los banqueros
-Ogni nazione riceve 2 denaro. ¦ Each nation gets 2 gold. ¦ Cada nación recibe 2 de dinero.
+Tutte le nazioni ricevono 2 denaro. ¦ All nations get 2 gold. ¦ Todas las naciones reciben 2 de dinero.
 Ponti bruciati ¦ Burnt bridges ¦ Puentes quemados
 Inno al bivacco ¦ Campfire anthem ¦ Himno en el vivac
 Raccolto magro ¦ Poor harvest ¦ Mala cosecha
@@ -49,7 +49,7 @@ Rimonta dei cavalli ¦ Cavalry remounts ¦ Remonta de caballos
 Forniture di Stato ¦ State supplies ¦ Suministros del Estado
 1 unità in più per ogni arsenale ¦ 1 extra unit for each arsenal ¦ 1 unidad más por cada arsenal
 Carta moneta ¦ Paper money ¦ Papel moneda
-+2 denaro a round ¦ +2 gold per round ¦ +2 de dinero por ronda
+2 denaro in più a round ¦ 2 extra gold per round ¦ 2 más de dinero por ronda
 # Obiettivi
 La strada di Vienna: Tirolo-Salisburgo o Vienna ¦ The road to Vienna: Tyrol-Salzburg or Vienna ¦ El camino de Viena: Tirol-Salzburgo o Viena
 Tutta l’Italia: Veneto e Regno di Napoli ¦ All of Italy: Veneto and the Kingdom of Naples ¦ Toda Italia: Véneto y Reino de Nápoles

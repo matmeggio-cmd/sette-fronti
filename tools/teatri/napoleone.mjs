@@ -1,13 +1,12 @@
 // Europa, 1805. Proiezione conica conforme; i confini del 1805 nascono raggruppando le province odierne (Natural Earth).
 import fs from 'node:fs';import {gunzipSync} from 'node:zlib';
-export const id='napoleone',W=1800,H=1300,PREC=.03;
+export const id='napoleone',W=1800,H=1300,PREC=.03,FINI=1;
 const rad=Math.PI/180,a=40*rad,b=56*rad,n=Math.log(Math.cos(a)/Math.cos(b))/Math.log(Math.tan(Math.PI/4+b/2)/Math.tan(Math.PI/4+a/2)),F=Math.cos(a)*Math.tan(Math.PI/4+a/2)**n/n,rho=l=>F/Math.tan(Math.PI/4+l*rad/2)**n,L0=14,K=2700,Y0=rho(60.4);
 export const proj=(o,l)=>{const r=rho(l),t=n*(o-L0)*rad;return[K*r*Math.sin(t)+945,K*(r*Math.cos(t)-Y0)+88]};
 export const DEAD=['Morocco','Algeria','Tunisia','Libya','Andorra','Switzerland','Liechtenstein','Norway','Sweden','Finland','Aland','Georgia','Isle of Man','Anatolia'];
-// Turchia: solo la parte europea si gioca. Le toppe chiudono i buchi delle province che mancano nell'archivio
-const TU=JSON.parse(gunzipSync(fs.readFileSync(new URL('./province.json.gz',import.meta.url)))).Turkey,EU=['Edirne','Kirklareli','Tekirdag','Istanbul'];
-export const PV={Turkey:TU.filter(p=>EU.includes(p[0])),Anatolia:TU.filter(p=>!EU.includes(p[0])),
-  Toppe:[['ill',[[[13.75,46.35,14.6,46.36,15.2,46.62,15.7,46.7,16.05,46.82,16.5,46.5,16.2,46.28,15.75,46.2,15.5,45.85,15.1,45.55,14.6,45.6,13.8,45.65,13.8,46]]]],['lon',[[[-.45,51.35,.2,51.35,.2,51.75,-.45,51.75]]]],['lan',[[[-3,53.3,-2,53.3,-2,54,-2.9,54]]]],['mac',[[[20.9,41.3,22.6,41.3,22.6,42.1,20.9,42.1]]]]]};
+// Turchia: solo la parte europea si gioca
+const TU=JSON.parse(gunzipSync(fs.readFileSync(new URL('./province-fini.json.gz',import.meta.url)))).Turkey,EU=['Edirne','Kirklareli','Tekirdag','Istanbul'];
+export const PV={Turkey:TU.filter(p=>EU.includes(p[0])),Anatolia:TU.filter(p=>!EU.includes(p[0]))};
 const AT='Austria',DE='Germany',PL='Poland',CZ='Czech Republic',SK='Slovakia',HU='Hungary',RO='Romania',UA='Ukraine',IT='Italy',FR='France',RU='Russia',TR='Turkey',GB='United Kingdom',ES='Spain',HR='Croatia',SI='Slovenia',BE='Belgium',NL='Netherlands';
 const D=(...l)=>({[DE]:l});
 export const T={
@@ -20,12 +19,12 @@ export const T={
   nphan:{n:'Hannover',o:'ZFR',sv:2,r:[1,1,1],vc:'Amburgo',c:[DE],s:[],pv:D('Niedersachsen','Hamburg','Bremen'),at:[9.6,52.8]},
   npbav:{n:'Baviera-Svevia',o:'ZFR',sv:2,r:[0,2,3],vc:'Ulma',c:[DE],s:[],pv:D('Bayern','Baden-Württemberg'),at:[10.6,48.6]},
   npmil:{n:'Lombardia-Piemonte',o:'ZFR',sv:3,r:[1,2,3],ind:1,vc:'Milano',c:[IT],s:[[9.2,45.4],[7.8,44.8],[10.4,44.6],[8.9,44.3]],at:[8.7,45]},
-  nptos:{n:'Toscana-Lazio',o:'ZFR',sv:2,r:[0,1,2],vc:'Roma',c:[IT,'San Marino','Vatican'],s:[[11.2,43.5],[12.6,42.2],[12.9,43.4],[11.7,44.4]],at:[12.1,42.9]},
+  nptos:{n:'Toscana-Lazio',o:'ZFR',sv:2,r:[0,1,2],vc:'Roma',c:[IT,'San Marino','Vatican'],s:[[11.2,43.5],[12.6,42.2],[13,41.5],[12.9,43.4],[11.7,44.4]],at:[12.1,42.9]},
   npmad:{n:'Castiglia',o:'ZFR',sv:2,r:[1,1,1],vc:'Madrid',c:[ES],s:[[-3.7,40.3],[-5.5,41.5],[-6.8,43],[-4,42.6],[-6,39.6],[-2.6,40]],at:[-4.4,41.2]},
   npcat:{n:'Catalogna-Aragona',o:'ZFR',sv:1,r:[0,1,1],vc:'Saragozza',c:[ES],s:[[1.3,41.7],[-.7,41.3],[-.5,39.6],[-1.6,42.7]],at:[-.3,41.4]},
   npand:{n:'Andalusia',o:'ZFR',sv:2,r:[1,0,2],vc:'Cadice',c:[ES],s:[[-4.8,37.4],[-1.8,38],[-3,37.4]],at:[-4,37.7]},
-  nplon:{n:'Londra',o:'ZUK',sv:5,r:[2,1,2],ind:1,cap:1,vc:'Londra',c:[GB],pv:{Toppe:['lon']},s:[[-.3,51.7],[-3,51],[-1.3,52.4],[-3.8,52.2],[1,52.5]],at:[-1.2,51.9]},
-  npsco:{n:'Scozia-Irlanda',o:'ZUK',sv:3,r:[1,2,1],ind:1,c:[GB,'Ireland'],s:[[-2,54.3],[-3.8,56.5],[-1.2,53.8],[-7,54]],pv:{Toppe:['lan']},at:[-3.5,55.6]},
+  nplon:{n:'Londra',o:'ZUK',sv:5,r:[2,1,2],ind:1,cap:1,vc:'Londra',c:[GB],s:[[-.3,51.7],[-3,51],[-1.3,52.4],[-3.8,52.2],[1,52.5]],at:[-1.2,51.9]},
+  npsco:{n:'Scozia-Irlanda',o:'ZUK',sv:3,r:[1,2,1],ind:1,c:[GB,'Ireland'],s:[[-2,54.3],[-3.8,56.5],[-1.2,53.8],[-7,54]],at:[-3.5,55.6]},
   nppor:{n:'Portogallo',o:'ZUK',sv:2,r:[1,0,1],vc:'Lisbona',c:['Portugal'],s:[[-8,39.5]],at:[-8,39.8]},
   npnap:{n:'Regno di Napoli',o:'ZUK',sv:2,r:[0,0,1],vc:'Napoli',c:[IT],s:[[14.8,40.9],[16.5,41],[16.3,39.2],[14.2,41.9]],at:[15.4,40.9]},
   npsic:{n:'Sicilia-Sardegna',o:'ZUK',sv:1,r:[0,1,0],c:[IT,'Malta'],s:[[14.2,37.5],[9,40]],at:[14.1,37.55]},
@@ -34,7 +33,7 @@ export const T={
   npmor:{n:'Moravia',o:'ZAU',sv:1,r:[0,0,1],vc:'Austerlitz',c:[CZ],s:[[17.2,49.3],[17.8,49.8]],at:[17.1,49.35]},
   nptir:{n:'Tirolo-Salisburgo',o:'ZAU',sv:1,r:[0,1,0],c:[AT,IT],s:[[11.3,46.8],[13.2,47.3],[13.8,46.7],[11.2,46.4],[10,47.2]],at:[12.2,46.95]},
   npven:{n:'Veneto',o:'ZAU',sv:2,r:[1,0,1],vc:'Venezia',c:[IT],s:[[12.2,45.6],[13.2,46],[11,45.4]],at:[12,45.6]},
-  npill:{n:'Illiria',o:'ZAU',sv:1,r:[0,0,1],c:[SI,HR],s:[[15,45.5]],pv:{[IT]:['Trieste','Gorizia'],Toppe:['ill']},at:[15.6,45.6]},
+  npill:{n:'Illiria',o:'ZAU',sv:1,r:[0,0,1],c:[SI,HR],s:[[15,45.5]],pv:{[IT]:['Trieste','Gorizia']},at:[15.6,45.6]},
   npung:{n:'Ungheria',o:'ZAU',sv:3,r:[1,1,2],ind:1,vc:'Buda',c:[HU,SK,RO],s:[[19.5,47.5],[23.6,46.9],[22,46],[24.5,46.2]],pv:{'Republic of Serbia':['Severno-Backi','Zapadno-Backi','Južno-Backi','Srednje-Banatski','Severno-Banatski','Južno-Banatski']},at:[20,47.2]},
   npgal:{n:'Galizia',o:'ZAU',sv:2,r:[0,0,1],vc:'Cracovia',c:[PL,UA],s:[[20.6,49.9],[22.3,50],[24.2,49.4],[25.3,49.3],[24.6,48.6],[25.9,48.2]],pv:{},at:[23,49.7]},
   npber:{n:'Berlino',o:'ZPR',sv:4,r:[1,2,2],ind:1,cap:1,vc:'Berlino',c:[DE,PL],s:[[15.3,52.3],[15.4,53.6]],pv:D('Berlin','Brandenburg','Mecklenburg-Vorpommern','Sachsen-Anhalt'),at:[13.4,52.7]},
@@ -50,7 +49,7 @@ export const T={
   npkie:{n:'Ucraina',o:'ZRU',sv:3,r:[0,1,3],ind:1,vc:'Kiev',c:[UA],s:[[30.5,50.3],[27.5,49.6],[34,50],[25.5,51],[32,49.2],[36.4,49.6]],at:[30.4,49.8]},
   npode:{n:'Nuova Russia',o:'ZRU',sv:2,r:[1,0,1],vc:'Odessa',c:[UA,RU],s:[[31.4,47.2],[35,47],[35,48.2],[38,48.2],[34.3,45.3],[40.5,47.5],[32.3,48.2]],pv:{},at:[33.8,47.2]},
   npdan:{n:'Danimarca',o:'NEU',sv:2,r:[1,0,1],g:{inf:5,art:1},vc:'Copenaghen',tr:'mat',c:['Denmark',DE],s:[[9.5,56]],pv:D('Schleswig-Holstein'),at:[9.2,55.6]},
-  npser:{n:'Serbia-Grecia',o:'NEU',sv:1,r:[0,2,1],g:{inf:5},tr:'iron',vc:'Atene',c:['Republic of Serbia','Bosnia and Herzegovina','Montenegro','Kosovo','Macedonia','Albania','Greece'],s:[[21,43]],pv:{Toppe:['mac']},at:[20.9,43.6]},
+  npser:{n:'Serbia-Grecia',o:'NEU',sv:1,r:[0,2,1],g:{inf:5},tr:'iron',vc:'Atene',c:['Republic of Serbia','Bosnia and Herzegovina','Montenegro','Kosovo','Macedonia','Albania','Greece'],s:[[21,43]],at:[20.9,43.6]},
   npval:{n:'Valacchia-Moldavia',o:'NEU',sv:1,r:[1,0,2],g:{inf:4},vc:'Bucarest',c:[RO,'Moldova'],s:[[26.4,44.8],[27.4,46.6],[24,44.4],[26.4,47.6]],at:[26.2,45]},
   npcos:{n:'Rumelia',o:'NEU',sv:3,r:[1,1,2],g:{inf:7,art:2},vc:'Costantinopoli',c:['Bulgaria',TR],s:[[26,42.5]],at:[25.2,42.6]},
 };
