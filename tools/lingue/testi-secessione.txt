@@ -46,7 +46,7 @@ Cartucce metalliche ¦ Metal cartridges ¦ Cartuchos metálicos
 Turni di notte ¦ Night shifts ¦ Turnos de noche
 Banconote verdi ¦ Greenbacks ¦ Billetes verdes
 # Obiettivi
-Avanti fino a Richmond: Virginia settentrionale e Norfolk ¦ On to Richmond: Northern Virginia and Norfolk ¦ Adelante hasta Richmond: norte de Virginia y Norfolk
+Avanti fino a Richmond: Manassas e Norfolk ¦ On to Richmond: Manassas and Norfolk ¦ Adelante hasta Richmond: Manassas y Norfolk
 Dove tutto è cominciato: Carolina del Sud ¦ Where it all began: South Carolina ¦ Donde empezó todo: Carolina del Sur
 Il fiume libero: Memphis e Vicksburg ¦ The open river: Memphis and Vicksburg ¦ El río libre: Memphis y Vicksburg
 Le ferrovie del Sud: Nashville e Tennessee orientale ¦ The railways of the South: Nashville and East Tennessee ¦ Los ferrocarriles del Sur: Nashville y el este de Tennessee
@@ -56,7 +56,7 @@ Tutto il Kentucky: Kentucky orientale e Kentucky occidentale ¦ All of Kentucky:
 Il Missouri: Saint Louis ¦ Missouri: St. Louis ¦ Misuri: San Luis
 # Doti
 Officine del Nord: 1 denaro, 1 ferro e 1 provvista in più a ogni round. ¦ Northern workshops: 1 extra gold, iron and supply every round. ¦ Talleres del Norte: 1 de dinero, 1 de hierro y 1 suministro más en cada ronda.
-Linee interne: +2 dadi quando difende la Virginia settentrionale, la Valle dello Shenandoah o Richmond. ¦ Interior lines: +2 dice when defending Northern Virginia, the Shenandoah Valley or Richmond. ¦ Líneas interiores: +2 dados cuando defiende el norte de Virginia, el Valle de Shenandoah o Richmond.
+Linee interne: +2 dadi quando difende Manassas, la Valle dello Shenandoah o Richmond. ¦ Interior lines: +2 dice when defending Manassas, the Shenandoah Valley or Richmond. ¦ Líneas interiores: +2 dados cuando defiende Manassas, el Valle de Shenandoah o Richmond.
 Cannoni in prima fila: +2 dadi quando attacca con almeno 2 cannoni. ¦ Cannons up front: +2 dice when attacking with at least 2 cannons. ¦ Cañones en primera fila: +2 dados cuando ataca con al menos 2 cañones.
 Cavalcate lontane: +2 dadi quando attacca con almeno 2 cavallerie. ¦ Long rides: +2 dice when attacking with at least 2 cavalry. ¦ Cabalgadas lejanas: +2 dados cuando ataca con al menos 2 caballerías.
 # Comandanti

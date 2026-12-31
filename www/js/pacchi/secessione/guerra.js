@@ -16,7 +16,7 @@ export default {
     TVI:{cwric:'3inf 1art 1arm',cwman:'6inf 3art 1mec',cwshe:'3inf 1art 1mec',cwnor:'3inf 1art',cwral:'2inf',cwwil:'2inf',cwcha:'2inf 1art 1bun',cwsav:'2inf',cwflo:'1inf'},
     TTE:{cwatl:'2inf 1art',cwnas:'4inf 2art 1arm',cwmem:'4inf 2art 1mec',cwcht:'2inf',cwcor:'2inf',cwvic:'2inf 1art',cwsel:'2inf',cwmob:'1inf 1bun',cwnol:'2inf 1art 1bun',cwark:'2inf 1mec',cwmow:'2inf 1mec',cwshr:'1inf',cwgal:'1inf 1mec',cwtex:'1inf',cwokl:'1inf',cwfba:'2dd'}})},
   obj:{
-   TPO:[['Avanti fino a Richmond: Virginia settentrionale e Norfolk',g=>all(g,'AX',['cwman','cwnor'])],['Dove tutto è cominciato: Carolina del Sud',g=>held(g,'AX','cwcha')]],
+   TPO:[['Avanti fino a Richmond: Manassas e Norfolk',g=>all(g,'AX',['cwman','cwnor'])],['Dove tutto è cominciato: Carolina del Sud',g=>held(g,'AX','cwcha')]],
    TOV:[['Il fiume libero: Memphis e Vicksburg',g=>all(g,'AX',['cwmem','cwvic'])],['Le ferrovie del Sud: Nashville e Tennessee orientale',g=>all(g,'AX',['cwnas','cwcht'])]],
    TVI:[['Oltre il Potomac: Pennsylvania centrale o Washington',g=>some(g,'AL',['cwget','cwwas'])],['Le montagne: Virginia occidentale',g=>held(g,'AL','cwwvi')]],
    TTE:[['Tutto il Kentucky: Kentucky orientale e Kentucky occidentale',g=>all(g,'AL',['cwlou','cwpad'])],['Il Missouri: Saint Louis',g=>held(g,'AL','cwstl')]]}}),
