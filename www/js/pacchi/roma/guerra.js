@@ -21,4 +21,4 @@ export default {
    QGA:[['Il Po è nostro: Piacenza e Taurasia',g=>all(g,'AX',['rcpla','rctau'])],['Come ai tempi di Brenno: Etruria o Roma',g=>some(g,'AX',['rcetr','rcrom'])]],
    QRO:[['Nessun Gallo a sud del Po: Piacenza e Felsina',g=>all(g,'AL',['rcpla','rcboi'])],['Le città fedeli: Capua, Taranto e Siracusa',g=>all(g,'AL',['rccap','rctar','rcsir'])]],
    QSC:[['La base dei Barca: Nuova Cartagine o Sagunto',g=>some(g,'AL',['rcnov','rcsag'])],['Sbarco in Africa: Utica o Adrumeto',g=>some(g,'AL',['rcuti','rchad'])]]}}),
- sera:{d6:[0,{}],dcol:[0,{}]}};
+ sera:{d6:[10,{crt:3,tech:2}],dcol:[15,{crt:2,cmd:-2}]}};
