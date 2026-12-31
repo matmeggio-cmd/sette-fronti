@@ -17,7 +17,7 @@ P('ZUK',{
 P('ZAU',{
  npussari:{t:'Ussari dalla pianura',d:'2 cavallerie leggere arrivano subito a Vienna, in Ungheria o in Boemia.',...rin(['npvie','npung','npboe'],'mec',2)},
  npvalzer:{t:'Un valzer per dimenticare',d:'Perdi subito fino a 4 punti di stress.',...calma(4)},
- npdanubio:{t:'Barche sul Danubio',d:'Scegli un tuo territorio: se viene attaccato, prima della battaglia accorrono fino a 3 tue unità di terra dai territori vicini.',...cifra},
+ npdanubio:{t:'Zattere sul Danubio',d:'Scegli un tuo territorio: se viene attaccato, prima della battaglia accorrono fino a 3 tue unità di terra dai territori vicini.',...cifra},
  npcarrozza:{t:'Una carrozza per Parigi',d:'Un matrimonio a corte calma i vicini: la Francia perde 2 medaglie, e tu ricevi 2 denaro.',ia:'dono',do:(g,n)=>{const F=g.nat.ZFR,k=Math.min(2,F.medals);F.medals-=k;g.nat[n].oil+=2;return k?`La Francia perde ${k===1?'1 medaglia':k+' medaglie'}, e l’Austria riceve 2 denaro.`:'L’Austria riceve 2 denaro.'}},
  npmasso:{t:'Massi giù dal passo',d:'+4 dadi quando difendi il Tirolo-Salisburgo, il Veneto o l’Illiria.',...dif(4,qui(['nptir','npven','npill']))},
  npcolonne:{t:'Due imperatori a cavallo',d:'+2 dadi quando attacchi un territorio insieme a un alleato.',...att(2,ally)}});
