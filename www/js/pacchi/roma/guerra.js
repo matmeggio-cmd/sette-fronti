@@ -1,7 +1,7 @@
 // Teatro, schieramento, obiettivi e vantaggio della partita in una sera.
 const W=(n,d)=>[n,d],AX=['QCA','QBA','QGA'],AL=['QRO','QSC'];
 export default {
- teatro:{n:'Roma contro Cartagine',ord:['QBA','QGA','QRO','QCA','QSC'],no:['par','cv','ss','ftr','tac','bmb'],inv:null,col:['#2f6f7c','#1a3d49'],
+ teatro:{n:'Roma contro Cartagine',ord:['QBA','QGA','QRO','QCA','QSC'],no:['par','cv','ss','ftr','tac','bmb'],inv:null,monumenti:{rcrom:'tempio',rccar:'mura',rcuti:'faro',rcsir:'acropoli',rctar:'colonne',rccap:'colonne',rclil:'mura',rcsag:'mura',rcnov:'faro',rcgad:'tempio',rcemp:'colonne',rcmas:'acropoli',rcins:'palizzata',rcpla:'palizzata',rcetr:'tempio',rccir:'mura'},col:['#2f6f7c','#1a3d49'],
   ev:{inverno:null,calmo:W('Auspici favorevoli','Nessun evento in questo round.'),tempesta:null,nebbia:null,oro:W('Bottino di guerra','Ogni nazione riceve 2 denaro.'),partigiani:W('Briganti sulla strada','Le strade di un territorio occupato sono chiuse per questo round.'),fervore:W('Giochi in onore degli dei','La nazione più provata riceve 2 medaglie.'),sciopero:W('Raccolto scarso','Ogni nazione perde 1 provvista.')},
   tech:{jet:null,sub:null,raz:W('Corde di tendine','+1 dado alle catapulte'),hvb:null,pan:W('Morsi e selle nuove','+1 dado alla cavalleria pesante'),ind:W('Forni più grandi','1 unità in più per ogni fucina'),syn:W('Miniere d’argento','+2 denaro a round')}},
  quadro:[1010,330,860],

@@ -222,6 +222,7 @@ s:{
  "Per questo round scende la notte lunga: la Corona di Cenere attacca con 2 dadi in più. Non si somma alla notte dei round 3, 6 e 9.": "The long night falls this round: the Crown of Ash attacks with 2 extra dice. It does not add to the night of rounds 3, 6 and 9.",
  "Eclissi: per questo round la Corona di Cenere attacca con 2 dadi in più.": "Eclipse: this round the Crown of Ash attacks with 2 extra dice.",
  "+4 dadi quando difendi la Cripta dei Re, Nebbiascura o la Palude dei Sospiri.": "+4 dice when you defend the Crypt of Kings, Darkmist or the Marsh of Sighs.",
+ "A chi?": "To whom?",
  "Antichità": "Antiquity",
  "431–146 a.C.": "431–146 BC",
  "Falangi, legioni ed elefanti.": "Phalanxes, legions and elephants.",
