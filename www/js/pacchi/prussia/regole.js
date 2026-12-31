@@ -1,6 +1,6 @@
 // Le tre regole: le fortezze affamate dall’assedio, i nodi ferroviari, la Repubblica dopo l’Impero.
 export default ({R,NAT,ORDER,E,rg,uq,lontano})=>{
- const FORTI=['fppar','fpmet','fpbel'],MURA=4,ANELLO=3,FAME=2,NODI=['fpstr','fpnan','fpcha','fporl','fpdig','fpfra'],CITTA=['fpstr','fpmet','fpsed','fppar'],PERSE=2,LEVA=['fptou','fplio','fplil'],TRUPPE=3,SOLLIEVO=6,RITARDO=2,META={AX:['fppar','fporl'],AL:['fpfra','fpcol']};
+ const FORTI=['fppar','fpmet','fpbel'],MURA=4,ANELLO=3,FAME=2,NODI=['fpstr','fpnan','fpcha','fporl','fpdig','fpfra'],CITTA=['fpstr','fpmet','fpsed','fppar'],PERSE=2,LEVA=['fptou','fplio','fplil'],TRUPPE=3,SOLLIEVO=6,RITARDO=2,META={AX:['fppar','fporl','fpmet','fpstr'],AL:['fpfra','fpcol']};
  const lato=(g,i)=>g.reg[i].own==='NEU'?null:NAT[g.reg[i].own].s,vicini=i=>R[i].adj.filter(j=>!R[j].sea),stretta=(g,i)=>vicini(i).filter(j=>lato(g,j)!==lato(g,i)).length,assedio=(g,i)=>FORTI.includes(i)&&stretta(g,i)>=ANELLO;
  const truppe=(g,i,s)=>ORDER.reduce((k,n)=>k+(NAT[n].s===s?E.cnt(E.units(g,i,n),'L'):0),0);
  // per fame si arrendono prima i reparti più numerosi; le ridotte per ultime
@@ -20,10 +20,11 @@ export default ({R,NAT,ORDER,E,rg,uq,lontano})=>{
   bonus(g,b,give){if(b.sea||!FORTI.includes(b.reg)||!b.att)return;give(E.foe(b.att),MURA,'fortezza')},
   chiuso:assedio,assedio,resa,
   // IA
-  pregio:(g,i)=>(NODI.includes(i)?4:0)+(FORTI.some(f=>lato(g,f)!==lato(g,i)&&R[f].adj.includes(i))||FORTI.some(f=>R[f].adj.includes(i)&&stretta(g,f)>=ANELLO-1)?3:0)+(g.cfg.victory==='cap'&&META[E.foe(lato(g,i)||'AX')].includes(i)?10:0),
+  pregio:(g,i)=>(NODI.includes(i)?4:0)+(FORTI.some(f=>lato(g,f)!==lato(g,i)&&R[f].adj.includes(i))||FORTI.some(f=>R[f].adj.includes(i)&&stretta(g,f)>=ANELLO-1)?3:0)+(g.cfg.victory==='cap'&&META[E.foe(lato(g,i)||'AX')].includes(i)?10:lato(g,i)==='AL'&&(R[i].adj.includes('fppar')||R[i].adj.includes('fporl'))?5:0),
   peso:(g,n,i)=>FORTI.includes(i)&&lato(g,i)!==NAT[n].s?7:0,
   presidio:(n,i)=>META[E.foe(NAT[n].s)].includes(i)?.5:0,
-  verso:(g,n,i)=>Math.max(0,5-lontano(META[NAT[n].s],i)),
+  verso(g,n,i){const s=NAT[n].s,m=META[s].filter(j=>lato(g,j)!==s);return m.length?Math.max(0,6-lontano(m,i))*(g.cfg.victory==='cap'?2:1):0},
+  foga:(g,n,i)=>FORTI.includes(i)&&assedio(g,i)&&lato(g,i)!==NAT[n].s&&g.round>5?.8:1,
   // schermo
   note(g,i){const o=[];
    if(FORTI.includes(i)){const k=stretta(g,i);o.push(['Fortezza',assedio(g,i)?'assediata. Chi la difende lancia 4 dadi in più, ma non rende nulla, non riceve truppe nuove e perde 2 unità a ogni round.':`chi la difende lancia 4 dadi in più. ${k===1?'1 territorio vicino è nemico':k+' territori vicini sono nemici'}: con 3 comincia l’assedio.`])}
