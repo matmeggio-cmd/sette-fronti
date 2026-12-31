@@ -3,7 +3,7 @@ export default ({R,IDS,NAT,U,ORDER,E,na,rg,Up})=>{
  const PORTALI=['piarv','piarn','piarr','piarb'],COPPIE=[[['piarv','piarb'],['piarn','piarr']],[['piarv','piarn'],['piarr','piarb']],[['piarv','piarr'],['piarn','piarb']]];
  // le sei zone in senso orario: il raggio ne illumina due opposte e a ogni round avanza di una
  const ZONE=['piorb','pighi','piamb','pirot','piqui','pivuo'],DADI={raggio:3,scudo:4};
- const SCUDI=[['picup','AL',['pisol','piarv','piser','pimus','pirad','pilin'],'Smeralda'],['pigen','AX',['picas','piarr','pidun','pivet','picvi','piven'],'Ocra']];
+ const SCUDI=[['picup','AL',['pisol','piarv','piser','pimus','pirad','pilin'],'Smeralda',0],['pigen','AX',['picas','piarr','pidun','pivet','picvi','piven'],'Ocra',8]];
  const lato=(g,i)=>g.reg[i].own==='NEU'?null:NAT[g.reg[i].own].s;
  const meta=(i,r)=>{for(const [a,b] of COPPIE[r%3]){if(a===i)return b;if(b===i)return a}return null};
  const luce=(g,r=g.round)=>g.sp?.buio===r?[]:[ZONE[(r-1)%3],ZONE[(r-1)%3+3]];
@@ -21,7 +21,7 @@ export default ({R,IDS,NAT,U,ORDER,E,na,rg,Up})=>{
   largaGalleria:8,
   gallerie:(g,n,i)=>{const j=meta(i,g.round);return j?[j]:[]},
   // IA
-  pregio:(g,i)=>i==='pilan'?6:PORTALI.includes(i)?4:SCUDI.some(s=>s[0]===i)?5:0,
+  pregio:(g,i)=>i==='pilan'?6:PORTALI.includes(i)?4:SCUDI.some(s=>s[0]===i)?9:0,
   peso:(g,n,i)=>{const s=scudo(g,i);if(!s||s[1]===NAT[n].s)return 0;return R[i].adj.some(j=>!R[j].sea&&lato(g,j)===NAT[n].s)||PORTALI.includes(i)&&lato(g,meta(i,g.round))===NAT[n].s?0:4},
   preda:(g,n,i)=>i==='pilan',
   presidio:(n,i)=>PORTALI.includes(i)?.45:SCUDI.some(s=>s[0]===i&&s[1]===NAT[n].s)?.4:0,
@@ -40,4 +40,4 @@ export default ({R,IDS,NAT,U,ORDER,E,na,rg,Up})=>{
    ['Raggio del Faro',a?`illumina ${rg(a)} e ${rg(b)}. Poi passa ${rg(d[0],'a')} e ${rg(d[1],'a')}.`:'spento per questo round.'],
    ['Scudi planetari',SCUDI.map(s=>`${s[3]}: ${lato(g,s[0])===s[1]?'acceso':'spento'}`).join('. ')+'.']]},
   // per il disegno della mappa
-  cielo:g=>({luce:g?luce(g):[],portali:COPPIE[(g?.round||1)%3]})}};
+  cielo:g=>({luce:g?luce(g):[],portali:COPPIE[(g?.round||1)%3],scudi:g?SCUDI.filter(s=>lato(g,s[0])===s[1]).map(s=>s[4]):[0,8]})}};

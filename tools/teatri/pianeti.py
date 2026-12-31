@@ -99,9 +99,8 @@ def dipingi():
         cx,cy=m['c'];r=m['r'];x,y=(xx-cx)/r,(yy-cy)/r;q=np.hypot(x,y);L=np.array([FARO[0]-cx,FARO[1]-cy],np.float32);D=float(np.hypot(*L)) or 1;L=L/D
         lato=np.clip((x*L[0]+y*L[1])/np.maximum(q,1e-3)*.5+.5,0,1) if D>1 else np.ones_like(x);v=np.exp(-np.maximum(q-1,0)*r/20)*(q>=.985);v2=np.exp(-np.maximum(q-1,0)*r/64)
         if nome!='faro':I+=((v*.75+v2*.20)*(.22+.78*lato))[...,None]*hx(m['a'])*.8
-        # dodici punti oltre il bordo: il colore continua sotto la linea di costa
-        s=q<1.03
-        if m.get('buco'):s&=q>m['buco']/r-.03
+        s=q<1+.6/r
+        if m.get('buco'):s&=q>(m['buco']-.6)/r
         X,Y=x[s],y[s];Q=np.minimum(q[s],.998);k=Q/np.maximum(q[s],1e-6);X,Y=X*k,Y*k;Z=np.sqrt(1-Q**2)
         c,h=superficie(m['t'],[X,Y,Z],X,Y,m['s']);E=np.zeros((H,W),np.float32);E[s]=h;gy,gx=np.gradient(nd.gaussian_filter(E,.8));li=(L if D>1 else np.array([-.6,-.8]));o=np.tanh(-(gx*li[0]+gy*li[1])[s]*2.6)
         # niente rilievo finto dove il disco finisce
