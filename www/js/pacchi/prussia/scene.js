@@ -1,0 +1,1 @@
+export default K=>{const {fondo}=K;return Object.fromEntries('fpkrupp fporario fpulani fpdivisi fpdispaccio fpfame fpcase fpbirra fppontoni fpcorona fplandwehr fpcavalleggeri fpmitra fpcarica fpsortita fppallone fpriserva fpcartucce fpfranchi fpcoulmiers fpministro fpcamicie fpneve fpflotta'.split(' ').map(k=>[k,()=>fondo('giorno',26,18)]))};
