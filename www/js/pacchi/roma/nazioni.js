@@ -13,7 +13,7 @@ export default {
  // chi manca non vuole l’articolo: Roma, Capua, Siracusa…
  arti:{la:'rccel rclus rcrod rclig rcluc rcsar rcmac',il:'rcpic rcsam rcbru',le:'rcbal rcalp','l’':'rcins rcetr rcapu'},
  nel:'rcrod rcpic rcsam rcbru rcbal rcalp',
- schieramenti:{},
+ schieramenti:{Cartagine:'',Roma:''},
  doti:{
   QCA:[v('Carica degli elefanti: +2 dadi quando attacca con almeno 1 elefante.','atk',{u:'htk',m:1,d:2})],
   QBA:[v('Argento di Castulo: 1 denaro in più a round.','res',{v:[1,0,0]})],

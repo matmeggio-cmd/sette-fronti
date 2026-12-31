@@ -1,0 +1,208 @@
+# Antichità: parole comuni alle guerre dell'era
+Antichità ¦ Antiquity ¦ Antigüedad
+431–146 a.C. ¦ 431–146 BC ¦ 431–146 a. C.
+Falangi, legioni ed elefanti. ¦ Phalanxes, legions and elephants. ¦ Falanges, legiones y elefantes.
+Fanteria pesante ¦ Heavy infantry ¦ Infantería pesada
+Catapulte ¦ Catapults ¦ Catapultas
+Cavalleria leggera ¦ Light cavalry ¦ Caballería ligera
+Cavalleria pesante ¦ Heavy cavalry ¦ Caballería pesada
+Elefanti da guerra ¦ War elephants ¦ Elefantes de guerra
+Fanti di marina ¦ Marines ¦ Infantería de marina
+Mura ¦ Walls ¦ Murallas
+Navi da carico ¦ Cargo ships ¦ Naves de carga
+Triremi ¦ Triremes ¦ Trirremes
+Quinqueremi ¦ Quinqueremes ¦ Quinquerremes
+Navi ammiraglie ¦ Flagships ¦ Naves capitanas
+ognuna porta 2 fanterie, oppure 1 fanteria e 1 mezzo pesante ¦ each carries 2 infantry, or 1 infantry and 1 heavy unit ¦ cada una lleva 2 infanterías, o 1 infantería y 1 unidad pesada
+veloci da costruire, buone in ogni flotta ¦ quick to build, useful in any fleet ¦ rápidas de construir, útiles en cualquier flota
+# Roma contro Cartagine
+Roma contro Cartagine ¦ Rome against Carthage ¦ Roma contra Cartago
+218 a.C.: Annibale è sulle Alpi con gli elefanti. Due famiglie, due città e un solo mare. ¦ 218 BC: Hannibal is in the Alps with his elephants. Two families, two cities and a single sea. ¦ 218 a. C.: Aníbal está en los Alpes con los elefantes. Dos familias, dos ciudades y un solo mar.
+Cartagine: Roma, oppure due città tra Piacenza, Arezzo, Capua, Taranto e Siracusa. Roma: Cartagine, oppure Nuova Cartagine, Sagunto e Cirta insieme. ¦ Carthage: Rome, or two cities among Placentia, Arretium, Capua, Tarentum and Syracuse. Rome: Carthage, or New Carthage, Saguntum and Cirta together. ¦ Cartago: Roma, o dos ciudades entre Placentia, Arrecio, Capua, Tarento y Siracusa. Roma: Cartago, o Cartago Nova, Sagunto y Cirta a la vez.
+Le Alpi: non ci passano strade. A ogni nuovo round chi si trova lassù perde nella neve 1 unità ogni 3. Ma chi attacca scendendo dalle Alpi lancia 3 dadi in più. ¦ The Alps: no roads cross them. Each new round, whoever is up there loses 1 unit in every 3 to the snow. But those who attack down from the Alps roll 3 extra dice. ¦ Los Alpes: no los cruza ningún camino. En cada nueva ronda, quien está allí arriba pierde en la nieve 1 unidad de cada 3. Pero quien ataca bajando de los Alpes lanza 3 dados más.
+Alleati incerti: la fiducia degli Italici in Roma parte da 2 e può arrivare a 3. In Italia e in Sicilia ogni battaglia persa da Roma con almeno 2 unità la abbassa di 1, ogni battaglia vinta la rialza. A zero una città del sud passa ad Annibale. Chi ha almeno 4 unità di guarnigione resta fedele. ¦ Uncertain allies: the Italians’ trust in Rome starts at 2 and can rise to 3. In Italy and Sicily, each battle Rome loses with at least 2 units lowers it by 1, and each battle won raises it. At zero, a southern city goes over to Hannibal. A garrison of at least 4 units keeps a city loyal. ¦ Aliados inciertos: la confianza de los itálicos en Roma empieza en 2 y puede llegar a 3. En Italia y en Sicilia, cada batalla que Roma pierde con al menos 2 unidades la baja en 1, y cada batalla ganada la sube. A cero, una ciudad del sur se pasa a Aníbal. Con una guarnición de al menos 4 unidades, la ciudad sigue fiel.
+Cavalleria numida: chi controlla Cirta lancia 2 dadi in più nelle battaglie di terra in cui ha più cavalleria del nemico. ¦ Numidian cavalry: whoever holds Cirta rolls 2 extra dice in land battles where they have more cavalry than the enemy. ¦ Caballería númida: quien controla Cirta lanza 2 dados más en las batallas de tierra en las que tiene más caballería que el enemigo.
+Neve ¦ Snow ¦ Nieve
+a ogni nuovo round chi è qui perde 1 unità ogni 3. Chi attacca scendendo da qui lancia 3 dadi in più. ¦ each new round, whoever is here loses 1 unit in every 3. Those who attack down from here roll 3 extra dice. ¦ en cada nueva ronda, quien está aquí pierde 1 unidad de cada 3. Quien ataca bajando desde aquí lanza 3 dados más.
+Alleato italico ¦ Italian ally ¦ Aliado itálico
+se la fiducia arriva a zero, questo è il primo a passare ad Annibale. Servono almeno 4 unità per tenerlo. ¦ if trust falls to zero, this is the first to go over to Hannibal. It takes at least 4 units to hold it. ¦ si la confianza llega a cero, este es el primero en pasarse a Aníbal. Hacen falta al menos 4 unidades para conservarlo.
+può passare ad Annibale se la fiducia arriva a zero. Con almeno 4 unità resta fedele. ¦ it may go over to Hannibal if trust falls to zero. With at least 4 units it stays loyal. ¦ puede pasarse a Aníbal si la confianza llega a cero. Con al menos 4 unidades sigue fiel.
+la guarnigione è forte: la città resta con Roma. ¦ the garrison is strong: the city stays with Rome. ¦ la guarnición es fuerte: la ciudad sigue con Roma.
+Cavalleria numida ¦ Numidian cavalry ¦ Caballería númida
+chi controlla Cirta lancia 2 dadi in più quando ha più cavalleria del nemico. ¦ whoever holds Cirta rolls 2 extra dice when they have more cavalry than the enemy. ¦ quien controla Cirta lanza 2 dados más cuando tiene más caballería que el enemigo.
+combatte per Cartagine. ¦ fights for Carthage. ¦ lucha por Cartago.
+combatte per Roma. ¦ fights for Rome. ¦ lucha por Roma.
+non combatte per nessuno. ¦ fights for no one. ¦ no lucha por nadie.
+Fiducia degli Italici ¦ Trust of the Italians ¦ Confianza de los itálicos
+{0#} su {1#}. Se arriva a zero cambia campo {2}. ¦ {0} out of {1}. If it falls to zero, {2} changes sides. ¦ {0} de {1}. Si llega a cero, {2} cambia de bando.
+{0#} su {1#}. Tutte le città sono ben presidiate. ¦ {0} out of {1}. Every city is well garrisoned. ¦ {0} de {1}. Todas las ciudades están bien guarnecidas.
+Sconfitta romana {0@}: la fiducia degli Italici scende a {1#}. ¦ Roman defeat {0:in}: the Italians’ trust falls to {1}. ¦ Derrota romana {0:in}: la confianza de los itálicos baja a {1}.
+Vittoria romana {0@}: la fiducia degli Italici sale a {1#}. ¦ Roman victory {0:in}: the Italians’ trust rises to {1}. ¦ Victoria romana {0:in}: la confianza de los itálicos sube a {1}.
+Neve sulle Alpi: {0} [perde|perdono] 1 unità. ¦ Snow in the Alps: {0} lost 1 unit. ¦ Nieve en los Alpes: 1 unidad perdida por {0}.
+Neve sulle Alpi: {0} [perde|perdono] {1#} unità. ¦ Snow in the Alps: {0} lost {1} units. ¦ Nieve en los Alpes: {1} unidades perdidas por {0}.
+Gli Italici cambiano campo: {0} passa ad Annibale con 2 fanterie. ¦ The Italians change sides: {0} goes over to Hannibal with 2 infantry. ¦ Los itálicos cambian de bando: {0} se pasa a Aníbal con 2 infanterías.
+I Romani si ritirano {0@}. ¦ The Romans withdraw {0:a}. ¦ Los romanos se retiran {0:a}.
+discesa dalle Alpi ¦ down from the Alps ¦ bajada de los Alpes
+cavalleria numida ¦ Numidian cavalry ¦ caballería númida
+La fiducia degli Italici torna al massimo. ¦ The Italians’ trust is back to its highest. ¦ La confianza de los itálicos vuelve al máximo.
+La Macedonia entra in guerra accanto a Cartagine. ¦ Macedonia enters the war beside Carthage. ¦ Macedonia entra en guerra junto a Cartago.
+{0}: gli alberi cadono sulla strada, 1 fanteria in meno. ¦ {0}: trees fall across the road, 1 infantry lost. ¦ {0}: los árboles caen sobre el camino, 1 infantería menos.
+I Barca aprono la via tra le rocce: 3 provviste, e niente neve al prossimo round. ¦ The Barcids open a way through the rocks: 3 supplies, and no snow next round. ¦ Los Barca abren paso entre las rocas: 3 suministros, y sin nieve en la próxima ronda.
+Temporeggiare: per due round il nemico non incassa nulla {0@}. ¦ Playing for time: for two rounds the enemy collects nothing {0}. ¦ Ganar tiempo: durante dos rondas el enemigo no ingresa nada {0}.
+# Eventi e ricerche
+Auspici favorevoli ¦ Good omens ¦ Buenos auspicios
+Bottino di guerra ¦ Spoils of war ¦ Botín de guerra
+Ogni nazione riceve 2 denaro. ¦ Each nation gets 2 silver. ¦ Cada nación recibe 2 de dinero.
+Briganti sulla strada ¦ Bandits on the road ¦ Bandidos en el camino
+Giochi in onore degli dei ¦ Games for the gods ¦ Juegos en honor de los dioses
+Raccolto scarso ¦ Poor harvest ¦ Mala cosecha
+Corde di tendine ¦ Sinew cords ¦ Cuerdas de tendón
++1 dado alle catapulte ¦ +1 die for catapults ¦ +1 dado a las catapultas
+Morsi e selle nuove ¦ New bits and saddles ¦ Bocados y sillas nuevos
++1 dado alla cavalleria pesante ¦ +1 die for heavy cavalry ¦ +1 dado a la caballería pesada
+Forni più grandi ¦ Larger furnaces ¦ Hornos más grandes
+Miniere d’argento ¦ Silver mines ¦ Minas de plata
++2 denaro a round ¦ +2 silver per round ¦ +2 de dinero por ronda
+# Doti e obiettivi
+Carica degli elefanti: +2 dadi quando attacca con almeno 1 elefante. ¦ Elephant charge: +2 dice when attacking with at least 1 elephant. ¦ Carga de los elefantes: +2 dados cuando ataca con al menos 1 elefante.
+Argento di Castulo: 1 denaro in più a round. ¦ Castulo silver: 1 extra silver per round. ¦ Plata de Cástulo: 1 de dinero más por ronda.
+Furia gallica: +2 dadi quando attacca con almeno 4 fanterie. ¦ Gallic fury: +2 dice when attacking with at least 4 infantry. ¦ Furia gala: +2 dados cuando ataca con al menos 4 infanterías.
+Il corvo: +2 dadi nelle battaglie navali. ¦ The corvus: +2 dice in naval battles. ¦ El corvus: +2 dados en las batallas navales.
+Leva in Etruria: nei round pari, 1 fanteria gratuita in Etruria. ¦ Etruscan levy: in even rounds, 1 free infantry in Etruria. ¦ Leva en Etruria: en las rondas pares, 1 infantería gratis en Etruria.
+Le isole perdute: Sardegna o Lilibeo ¦ The lost islands: Sardinia or Lilybaeum ¦ Las islas perdidas: Cerdeña o Lilibeo
+La città di Archimede: Siracusa ¦ The city of Archimedes: Syracuse ¦ La ciudad de Arquímedes: Siracusa
+Tutta l’Iberia sul mare: Emporion e Sagunto ¦ All of coastal Iberia: Emporion and Saguntum ¦ Toda la Iberia costera: Emporion y Sagunto
+Oltre il Rubicone: Capua o Apulia ¦ Beyond the Rubicon: Capua or Apulia ¦ Más allá del Rubicón: Capua o Apulia
+Il Po è nostro: Piacenza e Taurasia ¦ The Po is ours: Placentia and Taurasia ¦ El Po es nuestro: Placentia y Taurasia
+Come ai tempi di Brenno: Etruria o Roma ¦ As in the days of Brennus: Etruria or Rome ¦ Como en tiempos de Breno: Etruria o Roma
+Nessun Gallo a sud del Po: Piacenza e Felsina ¦ No Gauls south of the Po: Placentia and Felsina ¦ Ningún galo al sur del Po: Placentia y Felsina
+Le città fedeli: Capua, Taranto e Siracusa ¦ The loyal cities: Capua, Tarentum and Syracuse ¦ Las ciudades fieles: Capua, Tarento y Siracusa
+La base dei Barca: Nuova Cartagine o Sagunto ¦ The Barcid base: New Carthage or Saguntum ¦ La base de los Barca: Cartago Nova o Sagunto
+Sbarco in Africa: Utica o Adrumeto ¦ Landing in Africa: Utica or Hadrumetum ¦ Desembarco en África: Útica o Hadrumeto
+# Carte di Cartagine
+Elefanti dall’Atlante ¦ Elephants from the Atlas ¦ Elefantes del Atlas
+1 elefante da guerra arriva subito a Cartagine, a Utica o a Cirta. ¦ 1 war elephant arrives at once in Carthage, Utica or Cirta. ¦ 1 elefante de guerra llega enseguida a Cartago, a Útica o a Cirta.
+Il porto rotondo ¦ The round harbour ¦ El puerto redondo
+2 triremi arrivano subito nel Canale d’Africa o nel Mare di Numidia, se non ci sono navi nemiche. ¦ 2 triremes arrive at once in the African Channel or the Numidian Sea, if there are no enemy ships. ¦ 2 trirremes llegan enseguida al Canal de África o al Mar de Numidia, si no hay naves enemigas.
+Il tributo delle città ¦ Tribute of the cities ¦ El tributo de las ciudades
+Ricevi subito 4 denaro e 2 provviste. ¦ You get 4 silver and 2 supplies at once. ¦ Recibes enseguida 4 de dinero y 2 suministros.
+Patto con Filippo V ¦ Pact with Philip V ¦ Pacto con Filipo V
+La Macedonia, se è ancora neutrale, entra in guerra con il suo esercito accanto a Cartagine. ¦ Macedonia, if still neutral, enters the war with its army beside Carthage. ¦ Macedonia, si aún es neutral, entra en guerra con su ejército junto a Cartago.
+Le macchine di Archimede ¦ The machines of Archimedes ¦ Las máquinas de Arquímedes
++4 dadi quando difendi Siracusa, Cartagine o Utica. ¦ +4 dice when you defend Syracuse, Carthage or Utica. ¦ +4 dados cuando defiendes Siracusa, Cartago o Útica.
+Bomilcare sbarca a Locri ¦ Bomilcar lands at Locri ¦ Bomílcar desembarca en Locri
+Fino a 3 fanterie passano subito da Cartagine in Bruzio, in Lucania, a Taranto o a Siracusa, se sono in mano al tuo schieramento. ¦ Up to 3 infantry move at once from Carthage to Bruttium, Lucania, Tarentum or Syracuse, if your side holds them. ¦ Hasta 3 infanterías pasan enseguida de Cartago al Brucio, a Lucania, a Tarento o a Siracusa, si están en manos de tu bando.
+# Carte dei Barca
+La trappola di Canne ¦ The trap at Cannae ¦ La trampa de Cannas
++3 dadi nelle battaglie di terra in cui hai almeno 2 squadroni di cavalleria. ¦ +3 dice in land battles where you have at least 2 cavalry squadrons. ¦ +3 dados en las batallas de tierra en las que tienes al menos 2 escuadrones de caballería.
+Nebbia sul Trasimeno ¦ Fog over Lake Trasimene ¦ Niebla en el Trasimeno
+Fuoco e aceto sulla roccia ¦ Fire and vinegar on the rock ¦ Fuego y vinagre en la roca
+Ricevi subito 3 provviste, e al prossimo round la neve delle Alpi non fa perdere truppe. ¦ You get 3 supplies at once, and next round the snow in the Alps costs no troops. ¦ Recibes enseguida 3 suministros, y en la próxima ronda la nieve de los Alpes no causa pérdidas.
+Buoi con le corna accese ¦ Oxen with burning horns ¦ Bueyes con los cuernos en llamas
++3 dadi quando difendi un territorio con non più di 4 tue unità di terra. ¦ +3 dice when you defend a territory with no more than 4 of your land units. ¦ +3 dados cuando defiendes un territorio con un máximo de 4 unidades de tierra tuyas.
+Anelli d’oro sul pavimento ¦ Gold rings on the floor ¦ Anillos de oro en el suelo
+Guerrieri iberici ¦ Iberian warriors ¦ Guerreros íberos
+3 fanterie arrivano subito a Nuova Cartagine, a Sagunto o a Castulo. ¦ 3 infantry arrive at once in New Carthage, Saguntum or Castulo. ¦ 3 infanterías llegan enseguida a Cartago Nova, a Sagunto o a Cástulo.
+# Carte dei Galli
+Il grido dei carnix ¦ The cry of the carnyx ¦ El grito de los carnyx
+Agguato nella Selva Litana ¦ Ambush in the Litana Forest ¦ Emboscada en la Selva Litana
+Scegli un territorio nemico confinante con il tuo: chi lo difende perde 1 fanteria e lancia 2 dadi in meno, per questo round. ¦ Choose an enemy territory bordering yours: its defenders lose 1 infantry and roll 2 fewer dice this round. ¦ Elige un territorio enemigo que limite con el tuyo: quien lo defiende pierde 1 infantería y lanza 2 dados menos en esta ronda.
+Arrivano i Gesati ¦ Here come the Gaesatae ¦ Llegan los gesatas
+3 fanterie arrivano subito in Insubria, a Felsina o nella Valle del Rodano. ¦ 3 infantry arrive at once in Insubria, Felsina or the Rhône Valley. ¦ 3 infanterías llegan enseguida a Insubria, a Felsina o al Valle del Ródano.
+Collane d’oro ¦ Golden torcs ¦ Torques de oro
+Ricevi subito 2 denaro, 1 ferro e 2 provviste. ¦ You get 2 silver, 1 iron and 2 supplies at once. ¦ Recibes enseguida 2 de dinero, 1 de hierro y 2 suministros.
+Scorreria oltre il fiume ¦ Raid across the river ¦ Correría al otro lado del río
+Dopo la tua prima conquista del round, la cavalleria pesante superstite occupa anche un territorio vicino rimasto senza difensori. ¦ After your first conquest of the round, your surviving heavy cavalry also occupies an undefended territory nearby. ¦ Tras tu primera conquista de la ronda, la caballería pesada superviviente ocupa también un territorio vecino sin defensores.
+Guide per Annibale ¦ Guides for Hannibal ¦ Guías para Aníbal
+# Carte di Roma
+Temporeggiare ¦ Playing for time ¦ Ganar tiempo
+Schiavi volontari ¦ Volunteer slaves ¦ Esclavos voluntarios
+Corridoi fra i manipoli ¦ Lanes between the maniples ¦ Pasillos entre los manípulos
++4 dadi nelle battaglie di terra contro almeno 1 elefante. ¦ +4 dice in land battles against at least 1 elephant. ¦ +4 dados en las batallas de tierra contra al menos 1 elefante.
+La fedeltà dei Latini ¦ The loyalty of the Latins ¦ La lealtad de los latinos
+La fiducia degli Italici torna al massimo e ricevi 2 provviste. ¦ The Italians’ trust returns to its highest and you get 2 supplies. ¦ La confianza de los itálicos vuelve al máximo y recibes 2 suministros.
+La spada di Roma ¦ The sword of Rome ¦ La espada de Roma
++4 dadi quando attacchi Capua, Taranto, Siracusa o l’Apulia. ¦ +4 dice when you attack Capua, Tarentum, Syracuse or Apulia. ¦ +4 dados cuando atacas Capua, Tarento, Siracusa o Apulia.
+I cittadini prestano l’argento ¦ The citizens lend their silver ¦ Los ciudadanos prestan su plata
+Ricevi subito 2 denaro, 2 ferro e 1 provvista. ¦ You get 2 silver, 2 iron and 1 supply at once. ¦ Recibes enseguida 2 de dinero, 2 de hierro y 1 suministro.
+I territori romani che il nemico conquista in questo round non gli rendono nulla per 2 round. ¦ Roman territories the enemy conquers this round yield them nothing for 2 rounds. ¦ Los territorios romanos que el enemigo conquista en esta ronda no le dan nada durante 2 rondas.
+# Carte degli Scipioni
+Bassa marea nella laguna ¦ Low tide in the lagoon ¦ Marea baja en la laguna
++4 dadi quando attacchi Nuova Cartagine, Sagunto o Gades. ¦ +4 dice when you attack New Carthage, Saguntum or Gades. ¦ +4 dados cuando atacas Cartago Nova, Sagunto o Gades.
+Massinissa sceglie Roma ¦ Masinissa chooses Rome ¦ Masinisa elige a Roma
+2 squadroni di cavalleria leggera arrivano subito in un tuo territorio. ¦ 2 light cavalry squadrons arrive at once in one of your territories. ¦ 2 escuadrones de caballería ligera llegan enseguida a un territorio tuyo.
+Quattrocento navi da carico ¦ Four hundred cargo ships ¦ Cuatrocientas naves de carga
+2 navi da carico arrivano subito nel Mar Ligure, nel Mar Tirreno o nel Canale d’Africa, se non ci sono navi nemiche. ¦ 2 cargo ships arrive at once in the Ligurian Sea, the Tyrrhenian Sea or the African Channel, if there are no enemy ships. ¦ 2 naves de carga llegan enseguida al Mar de Liguria, al Mar Tirreno o al Canal de África, si no hay naves enemigas.
+Incendio negli accampamenti ¦ Fire in the camps ¦ Incendio en los campamentos
+Un nemico a tua scelta perde fino a 1 ferro e 3 provviste. ¦ An enemy of your choice loses up to 1 iron and 3 supplies. ¦ Un enemigo a tu elección pierde hasta 1 de hierro y 3 suministros.
+I reduci di Canne ¦ The survivors of Cannae ¦ Los supervivientes de Cannas
++3 dadi quando attacchi con almeno 3 fanterie. ¦ +3 dice when you attack with at least 3 infantry. ¦ +3 dados cuando atacas con al menos 3 infanterías.
+I piloti di Marsiglia ¦ The pilots of Massalia ¦ Los pilotos de Massalia
+# Comandanti
+Asdrubale di Giscone ¦ Hasdrubal Gisco ¦ Asdrúbal Giscón
+Combatté in Spagna accanto ai Barca, poi difese l’Africa. Sua figlia Sofonisba sposò Siface e portò i Masesili dalla parte di Cartagine. ¦ He fought in Spain beside the Barcids, then defended Africa. His daughter Sophonisba married Syphax and brought the Masaesyli to Carthage’s side. ¦ Luchó en Hispania junto a los Barca y luego defendió África. Su hija Sofonisba se casó con Sífax y llevó a los masesilos al bando de Cartago.
+Due accampamenti ¦ Two camps ¦ Dos campamentos
+Cerca alleati prima di cercare battaglia. ¦ Looks for allies before looking for battle. ¦ Busca aliados antes de buscar batalla.
+Cartagine paga bene. E ricorda chi è stato pagato. ¦ Carthage pays well. And remembers who was paid. ¦ Cartago paga bien. Y recuerda a quién ha pagado.
+Il Senato sarà contento. Per un giorno. ¦ The Senate will be pleased. For a day. ¦ El Senado estará contento. Por un día.
+Un altro porto per le nostre navi. ¦ Another port for our ships. ¦ Otro puerto para nuestras naves.
+Le navi sono ancora nostre. Si torna. ¦ The ships are still ours. We go back. ¦ Las naves aún son nuestras. Volvemos.
+Chiamate Siface. E chiamate mia figlia. ¦ Send for Syphax. And send for my daughter. ¦ Llamad a Sífax. Y llamad a mi hija.
+Il mare torna a parlare punico. ¦ The sea speaks Punic again. ¦ El mar vuelve a hablar púnico.
+Ho perso gli alleati, poi la guerra. ¦ I lost my allies, then the war. ¦ Perdí a los aliados, y después la guerra.
+A Cartagine questo costa la croce. ¦ In Carthage, this costs you the cross. ¦ En Cartago, esto se paga con la cruz.
+Annibale Barca ¦ Hannibal Barca ¦ Aníbal Barca
+Comandante ¦ Commander ¦ Comandante
+Nel 218 a.C. passò le Alpi con gli elefanti. Vinse alla Trebbia, al Trasimeno e a Canne, e restò in Italia per quindici anni. ¦ In 218 BC he crossed the Alps with his elephants. He won at the Trebia, Lake Trasimene and Cannae, and stayed in Italy for fifteen years. ¦ En 218 a. C. cruzó los Alpes con los elefantes. Venció en Trebia, en Trasimeno y en Cannas, y permaneció quince años en Italia.
+Doppio accerchiamento ¦ Double envelopment ¦ Doble envolvimiento
++2 dadi quando attacca con almeno 3 squadroni di cavalleria ¦ +2 dice when attacking with at least 3 cavalry squadrons ¦ +2 dados cuando ataca con al menos 3 escuadrones de caballería
+Attira il nemico al centro e lo chiude sui lati. ¦ Draws the enemy into the centre and closes in from the sides. ¦ Atrae al enemigo al centro y lo encierra por los lados.
+Troveremo una strada. Oppure ne faremo una. ¦ We will find a way. Or we will make one. ¦ Encontraremos un camino. O haremos uno.
+Il centro cede, i lati si chiudono. ¦ The centre gives way, the sides close in. ¦ El centro cede, los lados se cierran.
+Lasciate libera una via: ci passeranno i messaggeri. ¦ Leave one road open: the messengers will need it. ¦ Dejad libre un camino: pasarán los mensajeros.
+Accendete i fuochi e partite di notte. ¦ Light the fires and leave by night. ¦ Encended las hogueras y partid de noche.
+Ho perso un campo, non l’esercito. ¦ I lost a field, not the army. ¦ He perdido un campo, no el ejército.
+Ho mantenuto la promessa fatta a mio padre. ¦ I kept the promise I made to my father. ¦ He cumplido la promesa que hice a mi padre.
+Sapevo vincere. Non mi hanno mandato chi sapesse aspettare. ¦ I knew how to win. They never sent me anyone who knew how to wait. ¦ Yo sabía vencer. No me enviaron a nadie que supiera esperar.
+Da ragazzo ho giurato una cosa sola. Tu, a quanto pare, nessuna. ¦ As a boy I swore one single oath. You, it seems, swore none. ¦ De niño juré una sola cosa. Tú, por lo visto, ninguna.
+Ducario ¦ Ducarius ¦ Ducario
+Cavaliere insubre ¦ Insubrian horseman ¦ Jinete insubrio
+Tito Livio racconta che al Trasimeno riconobbe il console Flaminio, spronò il cavallo e lo uccise con la lancia. ¦ Livy tells how at Lake Trasimene he recognised the consul Flaminius, spurred his horse and killed him with his lance. ¦ Tito Livio cuenta que en Trasimeno reconoció al cónsul Flaminio, espoleó el caballo y lo mató con la lanza.
+Prima carica ¦ First charge ¦ Primera carga
+Si getta avanti e non conta i nemici. ¦ Rushes forward and never counts the enemy. ¦ Se lanza adelante y no cuenta a los enemigos.
+I Romani contano i passi. Noi no. ¦ The Romans count their steps. We don’t. ¦ Los romanos cuentan los pasos. Nosotros no.
+Le loro insegne stanno bene nella mia sala. ¦ Their standards look good in my hall. ¦ Sus estandartes quedan bien en mi sala.
+Bevete, poi contiamo gli scudi. ¦ Drink, then we’ll count the shields. ¦ Bebed, luego contaremos los escudos.
+La pianura è larga. Torneremo. ¦ The plain is wide. We’ll be back. ¦ La llanura es ancha. Volveremos.
+Raccogliete le spade: domani servono. ¦ Pick up the swords: we need them tomorrow. ¦ Recoged las espadas: mañana harán falta.
+Il Po scorre di nuovo libero. ¦ The Po flows free again. ¦ El Po vuelve a correr libre.
+Abbiamo gridato forte. Non è bastato. ¦ We shouted loud. It wasn’t enough. ¦ Gritamos fuerte. No bastó.
+Fra noi, chi rompe un patto mangia da solo. ¦ Among us, whoever breaks a pact eats alone. ¦ Entre nosotros, quien rompe un pacto come solo.
+Quinto Fabio Massimo ¦ Quintus Fabius Maximus ¦ Quinto Fabio Máximo
+Dittatore ¦ Dictator ¦ Dictador
+Prese il comando dopo il Trasimeno. Seguì Annibale da un colle all’altro senza accettare battaglia: lo chiamarono il Temporeggiatore. ¦ He took command after Lake Trasimene. He followed Hannibal from hill to hill without accepting battle: they called him the Delayer. ¦ Tomó el mando después de Trasimeno. Siguió a Aníbal de colina en colina sin aceptar batalla: lo llamaron el Contemporizador.
+Da un colle all’altro ¦ From hill to hill ¦ De colina en colina
++2 dadi quando difende con almeno 3 unità ¦ +2 dice when defending with at least 3 units ¦ +2 dados cuando defiende con al menos 3 unidades
+Rinvia la battaglia finché il nemico ha fame. ¦ Puts off battle until the enemy is hungry. ¦ Aplaza la batalla hasta que el enemigo pasa hambre.
+Non ho fretta. Lui sì. ¦ I’m in no hurry. He is. ¦ Yo no tengo prisa. Él sí.
+Un passo solo. Ma è nostro. ¦ Just one step. But it’s ours. ¦ Un solo paso. Pero es nuestro.
+Bene. Ora fermi, e niente grida. ¦ Good. Now stand still, and no shouting. ¦ Bien. Ahora quietos, y sin gritos.
+Una sconfitta piccola ne evita una grande. ¦ A small defeat prevents a great one. ¦ Una derrota pequeña evita una grande.
+Tornate sui colli. Aspetteremo lì. ¦ Back to the hills. We’ll wait there. ¦ Volved a las colinas. Esperaremos allí.
+Aspettando, abbiamo rimesso in piedi Roma. ¦ By waiting, we put Rome back on its feet. ¦ Esperando, hemos puesto a Roma de nuevo en pie.
+Mi chiedevano di correre. Dovevo dire di no. ¦ They asked me to run. I should have said no. ¦ Me pedían que corriera. Debí decir que no.
+Porto in una piega della toga la pace o la guerra. Hai scelto la seconda. ¦ In a fold of my toga I carry peace or war. You chose the second. ¦ Llevo en un pliegue de la toga la paz o la guerra. Has elegido la segunda.
+Publio Cornelio Scipione ¦ Publius Cornelius Scipio ¦ Publio Cornelio Escipión
+Proconsole ¦ Proconsul ¦ Procónsul
+Ebbe il comando in Spagna a circa venticinque anni e prese Nuova Cartagine. Nel 202 a.C. vinse Annibale a Zama e fu detto l’Africano. ¦ He was given command in Spain at about twenty-five and took New Carthage. In 202 BC he defeated Hannibal at Zama and was named Africanus. ¦ Recibió el mando en Hispania con unos veinticinco años y tomó Cartago Nova. En 202 a. C. venció a Aníbal en Zama y fue llamado el Africano.
+Colpo lontano ¦ Distant strike ¦ Golpe lejano
++2 dadi quando attacca una città chiave ¦ +2 dice when attacking a key city ¦ +2 dados cuando ataca una ciudad clave
+Lascia il nemico davanti a casa e colpisce la sua. ¦ Leaves the enemy at the gates and strikes their home. ¦ Deja al enemigo ante su puerta y golpea la de él.
+Per farlo tornare, basta andare a casa sua. ¦ To make him go back, just visit his home. ¦ Para que vuelva, basta con ir a su casa.
+La laguna si è ritirata. E loro anche. ¦ The lagoon has drawn back. So have they. ¦ La laguna se ha retirado. Y ellos también.
+Trattate bene la città: ci servirà amica. ¦ Treat the city well: we’ll need it as a friend. ¦ Tratad bien a la ciudad: la necesitaremos como amiga.
+Ho visto Canne. Questo è niente. ¦ I saw Cannae. This is nothing. ¦ Yo vi Cannas. Esto no es nada.
+Si riparte dal mare. ¦ We start again from the sea. ¦ Volvemos a empezar desde el mar.
+Ora anche l’Africa conosce il nostro nome. ¦ Now Africa knows our name too. ¦ Ahora también África conoce nuestro nombre.
+Ho mirato lontano, e ho perso ciò che era vicino. ¦ I aimed far, and lost what was near. ¦ Apunté lejos, y perdí lo que estaba cerca.
+Ho perdonato molti nemici. Un amico così, no. ¦ I have forgiven many enemies. A friend like this, no. ¦ He perdonado a muchos enemigos. A un amigo así, no.
