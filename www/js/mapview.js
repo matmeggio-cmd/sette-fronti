@@ -1,4 +1,4 @@
-import {T,onLang} from './i18n.js';import {MAP,R,IDS,NAT,U,onMap,TH} from './data.js';import {icona} from './epoca.js';
+import {T,onLang} from './i18n.js';import {MAP,R,IDS,NAT,U,onMap,TH} from './data.js';import {icona,stile} from './epoca.js';
 import * as E from './engine.js';
 import {ART,NATO,ROUND,relief,lines,style,svg,vesti} from './art.js';import {inPlay,uranium,SCEN} from './modes.js';import {agio,trama} from './agio.js';import {War,PALE} from './war.js';import {track,train,pt} from './rail.js';
 import * as K from './carta.js';import * as F_ from './effetti.js';import {cornice} from './cornice.js';import {tuta,shapes,paint,box as ubox} from './units.js';import {rilievo,segno,mare} from './rilievo.js';
@@ -26,7 +26,7 @@ const glyph=(c,[t,x,y,s])=>{if(t==='m'){c.fillStyle='#00000030';c.beginPath();c.
   else{c.strokeStyle='#13211f45';c.lineWidth=1;c.beginPath();c.arc(x-3*s,y+3*s,4*s,Math.PI*1.1,Math.PI*1.85);c.arc(x+5*s,y+4*s,4*s,Math.PI*1.15,Math.PI*1.85);c.stroke()}};
 export const facp=()=>icona('fabbrica');
 const BS=1.5,giusto=g=>!g||(SCEN[g.cfg.scen]?.th||'ww')===MAP.th;
-export const FACP='M2 21V11L8 14.500V11L14 14.500V3H19V21ZM5.500 17H7.500V19H5.500ZM10 17H12V19H10ZM14.500 17H16.500V19H14.500Z';const FPT={},FAC=()=>{const d=facp();return FPT[d]??=new Path2D(d)},ANC=new Path2D('M12 7V21M12 7A2.300 2.300 0 1 0 12 2.400A2.300 2.300 0 1 0 12 7M7.500 10.500H16.500M4 14C4.500 18.500 8 21 12 21C16 21 19.500 18.500 20 14');
+export const FACP='M2 21V11L8 14.500V11L14 14.500V3H19V21ZM5.500 17H7.500V19H5.500ZM10 17H12V19H10ZM14.500 17H16.500V19H14.500Z';const FPT={},FAC=()=>{const d=facp();return FPT[d]??=new Path2D(d)},ANC=new Path2D('M12 7V21M12 7A2.300 2.300 0 1 0 12 2.400A2.300 2.300 0 1 0 12 7M7.500 10.500H16.500M4 14C4.500 18.500 8 21 12 21C16 21 19.500 18.500 20 14'),RAZ=new Path2D('M12 2C15.500 5 16 9 16 14H8C8 9 8.500 5 12 2ZM8 10L4.500 15V18L8 16M16 10L19.500 15V18L16 16M10 17L12 22L14 17');
 // unità in arrivo alla prossima consegna
 const piu=(c,d,x,y,k)=>{c.font=`700 ${12*k}px BarlowC`;c.lineWidth=3.4;c.lineJoin='round';c.strokeStyle='#13211f';c.strokeText('+'+d,x,y);c.fillStyle='#ffc93c';c.fillText('+'+d,x,y)};
 export class MapView{
@@ -126,7 +126,7 @@ export class MapView{
   // produzione: una casella per ogni unità che la fabbrica può costruire, piena se già ordinata
   slots(c,z,k){const qy=K.on()?11*k:0,q=this.prod,g=this.g;if(!q||!g)return;for(const {i,u,n} of q.L){const [x,y0]=this.scr(R[i].x,R[i].y);if(x<-90||y0<-60||x>this.w+90||y0>this.h+60)continue;const on=i===q.at,s=(on?9.5:8)*k,gap=2.5*k,ic=(on?21:18)*k,w=ic+n*(s+gap)+11*k,h=(on?27:23)*k,det=z>1.7,rows=Math.max(1,det?Object.values(g.reg[i].u).reduce((a,v)=>a+Math.ceil(Object.keys(v).length/5),0):Object.keys(g.reg[i].u).length),y=y0+(rows-1)*(det?31:22*k+4)+(det?18:11*k)+h/2+4+qy;
       c.globalAlpha=u>=n&&!on?.72:1;c.fillStyle='#13211f';rr(c,x-w/2-2,y-h/2-2,w+4,h+4,8*k);c.fill();c.fillStyle=on?'#ffc93c':'#fffdf2';rr(c,x-w/2,y-h/2,w,h,6.5*k);c.fill();c.save();c.translate(x-w/2+3.5*k,y-ic*.5);c.scale(ic*.86/24,ic*.86/24);c.fillStyle='#13211f';c.fill(FAC(),'evenodd');c.restore();for(let j=0;j<n;j++){const X=x-w/2+ic+4*k+j*(s+gap);c.strokeStyle='#13211f';c.lineWidth=1.6;if(j<u){c.fillStyle='#13211f';c.fillRect(X,y-s/2,s,s)}c.strokeRect(X,y-s/2,s,s)}if(!n){c.fillStyle='#b3261b';c.font=`700 ${13*k}px BarlowC`;c.fillText('ferma',x+ic*.3,y+.5)}c.globalAlpha=1}
-    if(q.sea){const [x,y]=this.scr(R[q.sea].x,R[q.sea].y),Y=y-(Object.keys(g.reg[q.sea].u).length?28*k:0),r=11*k;c.fillStyle='#13211f';c.beginPath();c.arc(x,Y,r+2,0,7);c.fill();c.fillStyle='#ffc93c';c.beginPath();c.arc(x,Y,r,0,7);c.fill();c.save();c.translate(x-r*.72,Y-r*.72);c.scale(r*1.44/24,r*1.44/24);c.strokeStyle='#13211f';c.lineWidth=2.8;c.lineCap='round';c.stroke(ANC);c.restore()}}
+    if(q.sea){const [x,y]=this.scr(R[q.sea].x,R[q.sea].y),Y=y-(Object.keys(g.reg[q.sea].u).length?28*k:0),r=11*k;c.fillStyle='#13211f';c.beginPath();c.arc(x,Y,r+2,0,7);c.fill();c.fillStyle='#ffc93c';c.beginPath();c.arc(x,Y,r,0,7);c.fill();c.save();c.translate(x-r*.72,Y-r*.72);c.scale(r*1.44/24,r*1.44/24);c.strokeStyle='#13211f';c.lineWidth=2.8;c.lineCap='round';c.stroke(stile()?.mare==='stelle'?RAZ:ANC);c.restore()}}
   at(px,py){let x=(px-this.w/2)/this.z+this.x;if(WR)x=((x%W)+W)%W;const y=(py-this.h/2)/this.z+this.y;return y<0||y>=H||x<0||x>=W?null:IDS[grid[(y>>2)*MAP.hw+(x>>2)]]}
   pick(px,py){let mx=(px-this.w/2)/this.z+this.x,my=(py-this.h/2)/this.z+this.y;if(WR)mx=((mx%W)+W)%W;
     // prima le isole piccole con margine di tocco

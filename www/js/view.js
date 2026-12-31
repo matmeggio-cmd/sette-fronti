@@ -12,7 +12,7 @@ export function viewFor(g,ns=[]){const v={};for(const k of PUB)if(g[k]!==undefin
 // Messaggi decrittati (vantaggio britannico): i tre ordini nemici più grossi, senza le unità
 export const spyList=g=>!has(g,'adv')||!g.nat.UK?[]:g.order.filter(m=>NAT[m].s!==NAT.UK.s&&g.nat[m].alive).flatMap(m=>g.nat[m].orders.map(o=>({m,from:o.from,to:o.to,k:cnt(o.u)}))).sort((a,b)=>b.k-a.k).slice(0,3).map(({m,from,to})=>({m,from,to}));
 // ---------- risposte ricevute dagli altri dispositivi: chi ospita le ricontrolla con le regole ----------
-const okU=u=>{const o={};for(const t in u||{})if(U[t]&&Number.isInteger(u[t])&&u[t]>0&&u[t]<9)o[t]=u[t];return o};
+const okU=u=>{const o={};for(const t in u||{})if(U[t]&&Number.isInteger(u[t])&&u[t]>0&&u[t]<1000)o[t]=u[t];return o};
 export function applyPlan(E,g,n,r){const N=g.nat[n];N.orders=[];for(const [a,x] of(Array.isArray(r?.acts)?r.acts:[]).slice(0,9)){if(a==='war'&&NAT[x]&&NAT[x].s!==NAT[n].s&&!E.atPeace(g,n))E.declareWar(g,n,x);if(a==='pact'&&(n==='USSR'||n==='JAP'))E.breakPact(g,n);if(NAT[x]&&a==='tre')P.offer(g,n,x);if(a==='via')P.withdraw(g,n);if(NAT[x]&&(a==='si'||a==='no'))P.reply(g,n,x,a==='si')}
   delete N.card;if(typeof r?.card?.k==='string')C.scegli(g,n,r.card.k,typeof r.card.t==='string'?r.card.t:null);
   let bad=0;for(const o of(Array.isArray(r?.o)?r.o:[]).slice(0,12))if(!g.reg[o?.from]||!g.reg[o?.to]||!R[o.from]||!R[o.to]||E.addOrder(g,n,o.from,o.to,okU(o.u),['T','I','F'].includes(o.nuke)?o.nuke:false))bad++;

@@ -31,6 +31,7 @@ Le regole, i costi, i dadi e le guerre esistenti non cambiano mai. Un pacchetto 
 
 `inizio(g)` stato iniziale dentro `g.sp`; `ordini(g,n)` ordini in più o in meno; `round(g)` a inizio round; `bonus(g,b,give,h)` dadi in battaglia, `give(lato,dadi,motivo)`; `dopo(g,b)` fine battaglia; `preso(g,i,nuovo,vecchio)`; `fine(g)` → `{w,why}` o niente; `chiuso(g,i)` territorio isolato (se il pacco ha una nota per quel territorio, è la nota a spiegarlo); `fuoriTiro(g,n,i)` dove non si può andare; `pista`, `volo`, `magra`, `oltremare`, `freddo`; `gallerie(g,n,i)` → territori lontani dove le truppe di terra possono sbucare da `i` (anche nemici), `largaGalleria` unità al massimo per ordine (4). L'IA li usa da sola; `preda(g,n,i)` → vero se l'IA può invadere il territorio neutrale `i`. **Senza questo gancio l'IA non attacca mai un neutrale**.
 IA: `pregio(g,i)` valore del territorio, `peso(g,n,i)` difesa in più, `presidio(n,i)`, `verso(g,n,i)` direzione, `foga(g,n,i)` prudenza (1 normale), `cauto(g,n,i)`, `rotta(g,n,mare)` flotta.
+Mappe nello spazio: se `<id>-terra.js` ha la chiave `cielo`, `js/spazio.js` disegna stelle, orbite, anelli e nomi dei mondi; il gancio `cielo(g)` → `{luce:[zone], portali:[[a,b]], scudi:[mondi]}` ne dà lo stato. Esempio in `pianeti`.
 Schermo: `note(g,i)` → `[[titolo,testo]]` nella scheda del territorio; `stato(g)` → idem in «Situazione».
 Ogni regola speciale si racconta in `sp`, si vede nella scheda del territorio, compare tra i motivi dei dadi ed è capita dall'IA. Due o tre regole forti, non di più. Lo stato sta in `g.sp`, è JSON e passa in rete.
 
@@ -50,6 +51,7 @@ Tutto parte da `teatro.era`: `www/js/epoca.js` decide sfondo, armi, suoni, music
 | `icone` | `{risorsa, strada, fabbrica}`: `moneta mana plasma petrolio`, `carro navetta treno`, `fucina opificio cupola fabbrica` | moneta, carro e fucina (antica, medio); moneta, carro e opificio (imperi); mana, carro e fucina (fantasy); plasma, navetta e cupola (futuro); petrolio, treno e fabbrica (scena `citta`) |
 | `strade` | `true` strade e carri, `false` binari e treni (per le guerre imperi con la ferrovia) | come `icone.strada` |
 | `monumenti` | `{territorio: disegno}` dietro la battaglia | uno generico della scena |
+| `suoli` | solo scena `spazio`: `[{dove:'sigle dei territori', cielo:[alto,basso], terra:[[scuro,chiaro]×3], strada, v:[chiaro,scuro], alberi}]`, un suolo per ogni mondo | terra rossa con cristalli |
 
 Disegni per `monumenti`: vedi `MONUMENTI` in `js/fondali.js` (tempio, acropoli, mura, faro, colonne, ziggurat, piramide, castello, cattedrale, mulino, sala, palizzata, pagoda, castellojp, monte, torii, palazzo, campanile, arco, elfi, orchi, nani, albero, cupola, antenna, razzo, alieni, rovina, ospedale…). Nella scena `spazio` le zone di mare sono spazio aperto: niente onde, astronavi con i motori accesi.
 L’arma di ogni figura sta in `ARMI` (`js/epoca.js`): una figura nuova va aggiunta lì, altrimenti spara come il suo tipo di unità nell’era. I disegni delle armi sono in `js/armi.js`.
