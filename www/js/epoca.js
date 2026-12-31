@@ -1,14 +1,14 @@
 // L'aspetto e il suono di ogni epoca, in un posto solo: scena di battaglia, arma di ogni figura, icone di risorse, strade e fabbriche.
 // Le guerre moderne non hanno epoca: qui restituiscono sempre vuoto e tutto resta com'era.
 import {U,TH,MAP,onMap,teatroDi,veste,NAT} from './data.js';import {TEATRI} from './teatri.js';import {PACCHI} from './pacchi.js';import {ERE} from './ere.js';
-// quello che un'epoca dà se il pacchetto non dice altro. mare: vela, remi, stelle; suoni: banchi di js/cues.js
-const EPOCA={antica:{scena:'mediterraneo',armi:'antica',mare:'remi',risorsa:'moneta',strada:'carro',fabbrica:'fucina'},
-  medio:{scena:'castelli',armi:'medio',mare:'remi',risorsa:'moneta',strada:'carro',fabbrica:'fucina'},
-  imperi:{scena:'campagna',armi:'imperi',mare:'vela',risorsa:'moneta',strada:'carro',fabbrica:'opificio'},
-  fantasy:{scena:'incanto',armi:'fantasy',mare:'vela',risorsa:'mana',strada:'carro',fabbrica:'fucina'},
-  futuro:{scena:'spazio',armi:'futuro',mare:'stelle',risorsa:'plasma',strada:'navetta',fabbrica:'cupola'}};
+// quello che un'epoca dà se il pacchetto non dice altro. mare: vela, remi, stelle; suoni: banchi audio/suoni_*.mp3; musica: brani calma_, tensione_, battaglia_
+const EPOCA={antica:{musica:'antica',suoni:['ferro'],scena:'mediterraneo',armi:'antica',mare:'remi',risorsa:'moneta',strada:'carro',fabbrica:'fucina'},
+  medio:{musica:'medio',suoni:['ferro','polvere'],scena:'castelli',armi:'medio',mare:'remi',risorsa:'moneta',strada:'carro',fabbrica:'fucina'},
+  imperi:{musica:'imperi',suoni:['polvere','ferro'],scena:'campagna',armi:'imperi',mare:'vela',risorsa:'moneta',strada:'carro',fabbrica:'opificio'},
+  fantasy:{musica:'fantasy',suoni:['ferro','fantasy'],scena:'incanto',armi:'fantasy',mare:'vela',risorsa:'mana',strada:'carro',fabbrica:'fucina'},
+  futuro:{musica:'futuro',suoni:['futuro'],scena:'spazio',armi:'futuro',mare:'stelle',risorsa:'plasma',strada:'navetta',fabbrica:'cupola'}};
 // scene che si portano dietro altro
-const SCENA={citta:{armi:'zombi',mare:'motore'}};
+const SCENA={giappone:{musica:'giappone'},citta:{musica:'zombi',suoni:['zombi'],armi:'zombi',mare:'motore'}};
 export const SCENE=['mediterraneo','oriente','castelli','nordico','giappone','campagna','incanto','spazio','citta'];
 // parola a schermo -> disegno: così l'icona dice sempre quello che dice il testo
 const PAROLE={petrolio:{denaro:'moneta',oro:'moneta',argento:'moneta',mana:'mana',plasma:'plasma',petrolio:'petrolio'},ferrovia:{strada:'carro',navetta:'navetta',ferrovia:'treno'},fabbrica:{fucina:'fucina',officina:'opificio',fabbrica:'fabbrica'}};
@@ -44,7 +44,10 @@ export const MISCHIA=new Set(['lancia','spada','mazza','zanne']);export const PO
 // chi colpito resta sul campo come relitto; uomini e animali invece cadono
 const MACCHINE=new Set('catapulta mura carrofal trabucco bombarda ariete castello palizzata cannonejp castellojp cannone mitragliera ridotta balista cannonenano torre golem plasma drone antigrav mech capsula scudo barricata furgone'.split(' '));
 export const macchina=(t,n)=>{const s=stile();return!s||(MACCHINE.has(figura(t,n))||!(figura(t,n) in ARMI)&&/^(art|bun)$/.test(t))};
-export const animale=f=>/^(elefante|grifone|viverna|drago|stormo|serpente)$/.test(f);
+export const animale=f=>/^(elefante|grifone|viverna|drago|stormo|serpente|lupo|cinghiale|troll|mostro)$/.test(f);
+export const cavallo=f=>/^(cav(?!jap)|carrofal|ulano|ussaro|corazziere|cervo)/.test(f);
+// quanto vola un colpo, in secondi: lo seguono insieme il disegno e il suono
+export const VOLO={pietra:.62,freccia:.52,dardo:.42,magia:.55,fuoco:.5,raggio:.3,acido:.6,moschetto:.36,archibugio:.38,mitraglia:.36},volo=w=>VOLO[w]||.42;
 // ---------- icone 24×24 ----------
 export const RISORSA={petrolio:'M12 4C15 8.500 17 11 17 14A5 5 0 0 1 7 14C7 11 9 8.500 12 4Z',
   moneta:'M12 4.500A7.500 7.500 0 1 0 12 19.500A7.500 7.500 0 1 0 12 4.500ZM12 6.600A5.400 5.400 0 1 1 12 17.400A5.400 5.400 0 1 1 12 6.600ZM12 8L13.200 10.600L16 10.900L13.900 12.800L14.500 15.600L12 14.200L9.500 15.600L10.100 12.800L8 10.900L10.800 10.600Z',
