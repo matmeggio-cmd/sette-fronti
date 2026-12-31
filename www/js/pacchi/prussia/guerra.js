@@ -20,4 +20,4 @@ export default {
    DBA:[['Le due rive del Reno: Strasburgo e Belfort',g=>all(g,'AX',['fpstr','fpbel'])],['La strada per Orléans: Langres e Orléans',g=>all(g,'AX',['fplan','fporl'])]],
    DRE:[['Oltre il confine: Saarbrücken o Palatinato',g=>some(g,'AL',['fpsaa','fppal'])],['La Lorena resta francese: Metz e Nancy',g=>g.round>5&&all(g,'AL',['fpmet','fpnan'])]],
    DLO:[['Dividere la Germania: Baden o Württemberg',g=>some(g,'AL',['fpbad','fpwur'])],['Una spiaggia nemica: Hannover o Amburgo',g=>some(g,'AL',['fphan','fpham'])]]}}),
- sera:{d6:[23,{tech:-3}],dcol:[11,{cmd:4}]}};
+ sera:{d6:[19,{}],dcol:[12,{cmd:3}]}};
