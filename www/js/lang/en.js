@@ -3578,5 +3578,5 @@ s:{
  "Sostituisci": "Replace",
  "Non c’è abbastanza spazio: salvataggio non importato": "Not enough space: saved data not imported"
 }};
-const P={"nat":{},"reg":{},"vc":{},"side":{},"veste":{"fantasy":{}}};for(const x in P)Object.assign(D[x],P[x]);
+const P={"nat":{},"reg":{},"vc":{},"side":{},"veste":{"fantasy":{},"roma":{}}};for(const x in P)Object.assign(D[x],P[x]);
 export default D;
