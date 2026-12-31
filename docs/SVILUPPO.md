@@ -445,7 +445,7 @@ Pacchetto `www/js/pacchi/alessandro/` (id `alessandro`, era `antica`, epoca `ant
 - Quante volte scattano, 40 partite tra IA con tutte le regole (dadi con i numeri, città): Alessandro ferito 25, tesori presi 15, territori arresi 8. L'IA macedone arriva di norma in Cilicia e in Siria, a Tiro in una partita su tre, a Babilonia di rado: la marcia fino all'Indo è alla portata di chi gioca, non dell'IA.
 - Vittoria: 9 città chiave la Macedonia, 15 la Persia; dopo 10 round la Macedonia vince con almeno 7. Con «capitali»: una tra Menfi, Babilonia, Susa e Persepoli, contro Pella oppure Atene e Mitilene.
 - Equilibrio tra IA, vittorie della Macedonia su 200 partite per caso, con 0, 2, 2b, 4 e tutte le regole: dadi con i numeri 48, 56, 46, 53, 53% (città) e 50, 55, 48, 51, 45% (capitali); dadi colorati 57, 56, 51, 48, 45% e 43, 47, 55, 46, 48%. Nessuna partita senza vincitore, durata media 8,9–9,9 round. Con i dadi colorati la puntata iniziale è grande: la Lega parte con 63–87 unità di terra invece di 49–56.
-- Partita in una sera: 700 partite per tipo di dadi, base 20 e 21, nessuna correzione.
+- Partita in una sera: 700 partite per tipo di dadi, base 20 e 21, nessuna correzione; la puntata per «tutte le regole» lì non vale. A controllo, 100 partite per caso: la Macedonia vince il 46 e il 46% (dadi con i numeri, senza regole e con tutte), il 53 e il 52% (colorati).
 - Prove: `test/regole-alessandro.test.mjs`.
 
 ## Giappone dei samurai: 1600
