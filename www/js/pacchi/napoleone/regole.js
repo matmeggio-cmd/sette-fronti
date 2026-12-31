@@ -18,7 +18,8 @@ export default ({R,IDS,NAT,U,E,rg,Up,al})=>{
    if(!truppe(g,b.reg)&&E.foes(g,b.reg,'ZFR','L')>0){g.nat.ZFR.stress+=2;E.log(g,`L’imperatore è sconfitto ${rg(b.reg,'in')}: la Francia riceve 2 punti di stress.`,b.reg)}},
   chiuso:insorge,
   oltremare(g,n){if(n!=='ZUK')return null;const k=aperti(g).length;return[Math.ceil(k/2),0,k>>1]},
-  // IA
+  // IA: a chi interessano i neutrali
+  preda:(g,n,i)=>!!{npdan:'ZFR ZUK',npval:'ZRU ZAU',npcos:'ZRU',npser:'ZAU ZRU'}[i]?.includes(n),
   pregio:(g,i)=>PORTI.includes(i)?3:0,
   peso:(g,n,i)=>n!=='ZFR'&&guardia(g,i)&&guida(g)>0?3:NAT[n].s==='AL'&&insorge(g,i)?-3:0,
   presidio:(n,i)=>n==='ZFR'&&IBERIA.includes(i)?.5:0,
