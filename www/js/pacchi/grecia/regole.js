@@ -30,7 +30,7 @@ export default ({R,IDS,NAT,U,ORDER,E,na,rg,Up,lontano})=>{
    if(i===ATENE&&lato(g,i)==='AL')o.push(['Lunghe Mura',mura(g)?'la flotta tiene il Golfo Saronico: la città non si può attaccare.':'sotto assedio: per questo round la città si può attaccare.']);
    if(i===GOLFO&&lato(g,ATENE)==='AL')o.push(['Il mare di Atene','se a inizio round qui la flotta del Peloponneso è almeno pari, le Lunghe Mura non proteggono più la città.']);
    if((GRANO.includes(i)||ROTTA.includes(i))&&lato(g,ATENE)==='AL')o.push(['Strada del grano',rotto(g)===i?`qui è interrotta: a inizio round Atene riceve ${FAME} punti di stress.`:`da qui passa il pane di Atene: ${PANE} provviste a round.`]);
-   if(PERSIA.includes(i)&&g.reg[i].own==='NEU')o.push(['Terra del Gran Re','chi la attacca perde per sempre l’oro persiano.']);return o},
+   if(PERSIA.includes(i)&&g.reg[i].own==='NEU')o.push(['Terra del Gran Re','chi la conquista perde per sempre l’oro persiano.']);return o},
   stato(g){const r=rotto(g),s=debole(g),nome=s==='AX'?'alla Lega del Peloponneso':'alla Lega di Delo';return[
    ['Lunghe Mura',lato(g,ATENE)!=='AL'?'Atene è caduta.':mura(g)?'Atene non si può attaccare.':'Atene è sotto assedio.'],
    ['Strada del grano',lato(g,ATENE)!=='AL'?'non serve più.':r?`interrotta ${rg(r,'in')}.`:'aperta fino al Pireo.'],
