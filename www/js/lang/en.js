@@ -935,7 +935,7 @@ s:{
  "3 fanterie arrivano subito a Monaco, in Franconia o nel Württemberg.": "3 infantry arrive at once in Munich, Franconia or Württemberg.",
  "Cavalleggeri senza sosta": "Light horse without rest",
  "Dopo la tua prima conquista del round, i corazzieri e la Guardia superstiti occupano anche un territorio vicino rimasto senza difensori.": "After your first conquest of the round, the surviving cuirassiers and Guard also occupy a nearby territory left without defenders.",
- "Il segreto di Meudon": "The secret of Meudon",
+ "La macchina di Meudon": "The machine of Meudon",
  "Le mitragliatrici sparano a ventaglio: +4 dadi quando difendi con almeno 1 cannone.": "The machine guns sweep the field: +4 dice when you defend with at least 1 cannon.",
  "Corazzieri tra i luppoli": "Cuirassiers among the hops",
  "+4 dadi quando attacchi con almeno 2 corazzieri.": "+4 dice when you attack with at least 2 cuirassiers.",

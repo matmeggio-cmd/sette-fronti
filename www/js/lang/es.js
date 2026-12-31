@@ -935,7 +935,7 @@ s:{
  "3 fanterie arrivano subito a Monaco, in Franconia o nel Württemberg.": "3 infanterías llegan enseguida a Múnich, a Franconia o a Württemberg.",
  "Cavalleggeri senza sosta": "Jinetes sin descanso",
  "Dopo la tua prima conquista del round, i corazzieri e la Guardia superstiti occupano anche un territorio vicino rimasto senza difensori.": "Tras tu primera conquista de la ronda, los coraceros y la Guardia supervivientes ocupan también un territorio vecino que se haya quedado sin defensores.",
- "Il segreto di Meudon": "El secreto de Meudon",
+ "La macchina di Meudon": "La máquina de Meudon",
  "Le mitragliatrici sparano a ventaglio: +4 dadi quando difendi con almeno 1 cannone.": "Las ametralladoras disparan en abanico: +4 dados cuando defiendes con al menos 1 cañón.",
  "Corazzieri tra i luppoli": "Coraceros entre los lúpulos",
  "+4 dadi quando attacchi con almeno 2 corazzieri.": "+4 dados cuando atacas con al menos 2 coraceros.",

@@ -16,7 +16,7 @@ P('DBA',{
  fplandwehr:{t:'Padri di famiglia in uniforme',d:'3 fanterie arrivano subito a Monaco, in Franconia o nel Württemberg.',...rin(['fpmon','fpnor','fpwur'],'inf',3)},
  fpcavalleggeri:{t:'Cavalleggeri senza sosta',d:'Dopo la tua prima conquista del round, i corazzieri e la Guardia superstiti occupano anche un territorio vicino rimasto senza difensori.',fx:'sfonda',ia:'sfonda'}});
 P('DRE',{
- fpmitra:{t:'Il segreto di Meudon',d:'Le mitragliatrici sparano a ventaglio: +4 dadi quando difendi con almeno 1 cannone.',...dif(4,con(1,'art'))},
+ fpmitra:{t:'La macchina di Meudon',d:'Le mitragliatrici sparano a ventaglio: +4 dadi quando difendi con almeno 1 cannone.',...dif(4,con(1,'art'))},
  fpcarica:{t:'Corazzieri tra i luppoli',d:'+4 dadi quando attacchi con almeno 2 corazzieri.',...att(4,con(2,'arm'))},
  fpsortita:{t:'Porte aperte all’alba',d:'+4 dadi quando attacchi un territorio vicino a Parigi, Metz o Belfort, se quella fortezza è assediata.',...att(4,x=>FORTI.some(f=>R[f].adj.includes(x.i)&&S(x.g.reg[f].own)===S(x.n)&&assediata(x.g,f)))},
  fppallone:{t:'Posta in mongolfiera',d:'Un alleato a tua scelta riceve 1 denaro, 1 ferro e 2 provviste.',...aiuti([1,1,2])},
