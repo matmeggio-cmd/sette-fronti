@@ -1,6 +1,6 @@
 import {MAP,R,IDS,NAT,U,RES,RATE} from './data.js';
 import * as E from './engine.js';
-import {has,TECH,NUC} from './modes.js';import {preda,freddo,gelo,cauto,BATT,pregio,presidio,peso,verso,foga,riva,missili,RETRO,serbatoi,traghetto,posti,sconto,salvi,QUOTA,rotta,gallerie,largaGalleria} from './regole.js';import {IND} from './indole.js';import {loyal,bound} from './patti.js';import * as CA from './carte.js';import * as V from './trasporti.js';
+import {has,TECH,NUC} from './modes.js';import {preda,freddo,gelo,cauto,BATT,pregio,presidio,guarnigione,peso,verso,foga,riva,missili,RETRO,serbatoi,traghetto,posti,sconto,salvi,QUOTA,rotta,gallerie,largaGalleria} from './regole.js';import {IND} from './indole.js';import {loyal,bound} from './patti.js';import * as CA from './carte.js';import * as V from './trasporti.js';
 const {side,cnt,units,foes,mates,friendlyTerr,rnd}=E;
 const PW={inf:2,art:3,arm:5.5,ftr:5,bmb:5,ss:3,cr:6,cv:9,bb:11,cf:5,mec:3,mar:2.6,par:2.6,htk:8,bun:4,tac:6,dd:4,b29:6,sce:4,tdk:4,gen:6,esc:2.5,shb:17,tra:.8};
 const pw=(u,k)=>{let s=0;for(const t in u)if(!k||U[t].k===k)s+=u[t]*PW[t];return s};
@@ -138,7 +138,7 @@ export function planWith(g,n,P){const N=g.nat[n],max=E.maxOrders(g,n),S=side(n),
   const front=IDS.filter(i=>friendlyTerr(g,n,i)&&R[i].isl!==1&&isFront(g,n,i)&&!MAP.reg[i].sea).map(i=>({i,w:(threat(g,n,i)-matP(g,i,n,'L')*.6)*(R[i].cap?2:1)+worth(g,n,i)*.3+verso(g,n,i)}));
   const rear=own.filter(i=>!R[i].sea&&!isFront(g,n,i)).sort((a,b)=>pw(fr(b,'L'))-pw(fr(a,'L')));
   if(nx==='nebbia'&&now!=='nebbia')planes();
-  function rear_(){for(const i of rear){if(N.orders.length>=max)break;const keep=R[i].cap||E.ind(g,i)?1:0,u=take(fr(i,'L'),8,keep);if(!cnt(u))continue;const d=E.dests(g,n,i,'L');
+  function rear_(){for(const i of rear){if(N.orders.length>=max)break;const keep=R[i].cap||E.ind(g,i)?1:guarnigione(g,n,i),u=take(fr(i,'L'),8,keep);if(!cnt(u))continue;const d=E.dests(g,n,i,'L');
     let f=front.filter(x=>d[x.i]).sort((a,b)=>b.w-a.w)[0];if(!f){ // cammina verso il fronte
       const q=[i],pr={[i]:null};let hit=null;while(q.length&&!hit){const a=q.shift();for(const b of R[a].adj)if(!(b in pr)&&friendlyTerr(g,n,b)&&E.allowed(g,n,b,'L')){pr[b]=a;if(isFront(g,n,b)){hit=b;break}q.push(b)}}
       if(hit){let x=hit;while(pr[x]!==i)x=pr[x];if(d[x]){go(i,x,u);continue}}
