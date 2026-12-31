@@ -1,5 +1,5 @@
 // Figure della Rivoluzione e della guerra civile russa, usabili da ogni guerra moderna: non è un'epoca, porta solo disegni.
-import pezzi from './pezzi.js';
+import pezzi from './pezzi.js';import {imperi as V} from './icone.js';
 const C=(x,y,r)=>`M${x-r} ${y}a${r} ${r} 0 1 0 ${2*r} 0a${r} ${r} 0 1 0 ${-2*r} 0Z`;
 const stella=(x,y,r)=>'M'+Array.from({length:10},(_,i)=>{const a=-Math.PI/2+i*Math.PI/5,q=i%2?r*.42:r;return(x+Math.cos(a)*q).toFixed(2)+' '+(y+Math.sin(a)*q).toFixed(2)}).join('L')+'Z';
 // copricapi, scelti con NAT[…].el: budenovka a punta, papacha di pelo, rogatywka a quattro punte, berretto da marinaio
@@ -36,9 +36,9 @@ const figure=K0=>{const Z=pezzi(K0),{f,bar,o,bx,rnd,run,kneel,helm,CU,NE=['#4d50
   [bar(14,-40,14,-56,1.300),N3[1]],...metti([[bar(0,0,14,-1,4),N3[1]],[bar(0,-1.300,14,-2.300,1.400),'#8b9391'],['M-8-3H1V4H-8Z',N3[0]]],16,-41)].filter(x=>x[1]!=='#0000');
  const nave=p=>({...p,L:'#4a6288',M:'#2f4361',D:'#223149',X:'#172132'});
  const kron=(p,k)=>{const q=nave(p),h=(_,x,y)=>elmi.nastro(q,(d,c)=>[d.replace(/(-?[\d.]+),(-?[\d.]+)/g,(_,a,b)=>`${(+a+x).toFixed(1)} ${(+b+y).toFixed(1)}`),c],x,y);return[...k(q,h),...(k===run?[['M0-52.500L5-52.800L4-43Z','#f4f1e6'],[bar(1,-50.500,4.600,-50.700,1),'#3c62a4'],[bar(2,-48,4.300,-48.200,1),'#3c62a4'],[bar(-9,-50,7,-34,2.400),CU[1]],[bar(-8,-36,7,-50,2.400),CU[1]]]:[[bar(-8,-43,6,-26,2.400),CU[1]]])]};
- return{cavcivile:p=>cav(p,{m:manto[p.n]||'baio',gaz:p.n==='LDE'}),lanciere:p=>cav(p,{m:'baio',lancia:1}),tacanka,trenoblind:treno,kronstadt:p=>kron(p,run),kronstadt2:p=>kron(p,kneel)}};
-const icone={
+ return{cavcivile:p=>cav(p,{m:manto[p.n]||'baio',gaz:p.n==='LDE'}),lanciere:p=>cav(p,{m:'baio',lancia:1}),tacanka:p=>metti(tacanka(p),0,0,0,.86),trenoblind:p=>metti(treno(p),0,0,0,.74),kronstadt:p=>kron(p,run),kronstadt2:p=>kron(p,kneel)}};
+const icone={cavcivile:V.ussaro,lanciere:V.ulano,
  trenoblind:'M.8 6H7V4.500H8.500V2.500H11V4.500H12.500V14.500H.8ZM2.500 7.500V9.500H6V7.500ZM13.500 9H16L17 6.500H20L20.800 7.200L23.500 6.800V8.300L21 8.600V9H23.500V14.500H13.500ZM15 10.500V11.800H17.500V10.500ZM19 10.500V11.800H21.500V10.500Z'+C(3.3,17,2)+C(7.300,17,2)+C(10.900,17,1.600)+C(16,17,2)+C(20.700,17,2)+'M.5 20H23.500V21.500H.5Z',
  tacanka:'M9 5.500A2 2 0 1 1 9 9.500A2 2 0 1 1 9 5.500ZM6.500 10H10.500L12.500 11.200V9L14 8.500L14.500 10.300L22.500 9.700V11.700L14.500 12.300L14.800 14H21.500C21.500 16.500 20 17.500 18 17.500H6C4 17.500 3 16 2.500 13L.8 12L1.500 10.700L4.500 12.500H6.300Z'+C(7,19,3.200)+C(17.500,19.200,3)};
 export default{icone,elmi,figure,base:{cavcivile:'mec',lanciere:'mec',tacanka:'arm',trenoblind:'htk',kronstadt:'mar'},
- riq:{cavcivile:[-46,-112,96,114],lanciere:[-46,-128,96,130],tacanka:[-80,-62,158,64],trenoblind:[-94,-92,192,98],kronstadt:[-32,-74,64,76],kronstadt2:[-30,-66,70,68]}};
+ riq:{cavcivile:[-46,-112,96,114],lanciere:[-46,-128,96,130],tacanka:[-69,-54,136,56],trenoblind:[-70,-68,143,73],kronstadt:[-32,-74,64,76],kronstadt2:[-30,-66,70,68]}};
