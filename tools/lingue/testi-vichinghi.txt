@@ -2,6 +2,8 @@
 Vichinghi ¦ Vikings ¦ Vikingos
 Anno 865. La Grande Armata sbarca in Inghilterra. Le navi lunghe risalgono i fiumi, e i re devono scegliere: combattere o pagare. ¦ The year 865. The Great Army lands in England. Longships row up the rivers, and kings must choose: fight or pay. ¦ Año 865. El Gran Ejército desembarca en Inglaterra. Las naves largas remontan los ríos, y los reyes deben elegir: luchar o pagar.
 Popoli del Nord: York e Londra. Regni d’Occidente: Thetford, Hedeby e Jelling. ¦ Northern Peoples: York and London. Western Kingdoms: Thetford, Hedeby and Jelling. ¦ Pueblos del Norte: York y Londres. Reinos de Occidente: Thetford, Hedeby y Jelling.
+# Vittoria con un numero di città diverso per schieramento
+Su {0#} città chiave, a fine round ne servono {1#} ({2}) o {3#} ({4}) per vincere. ¦ Of {0} key cities, {1} ({2}) or {3} ({4}) are needed at the end of a round to win. ¦ De {0} ciudades clave, al final de la ronda hacen falta {1} ({2}) o {3} ({4}) para ganar.
 # Unità
 la scorta del re, con spada e cotta di maglia ¦ the king’s escort, with sword and mail shirt ¦ la escolta del rey, con espada y cota de malla
 non si muovono, sono forti in difesa e fermano le navi sui fiumi ¦ cannot move, strong in defense, and stop ships on the rivers ¦ no se mueven, son fuertes en defensa y detienen los barcos en los ríos
@@ -11,7 +13,7 @@ le più grandi, anche loro risalgono i fiumi ¦ the largest, they can row up riv
 # Regole speciali
 Navi lunghe: con almeno 1 nave lunga o nave drago alla foce, e nessuna nave nemica, fino a 4 unità vichinghe per ordine partono da una costa amica di quel mare e colpiscono lungo tutto il fiume. Una palizzata nemica ferma le navi: oltre non si passa. ¦ Longships: with at least 1 longship or dragon ship at the river mouth, and no enemy ship, up to 4 Viking units per order leave a friendly coast on that sea and strike anywhere along the river. An enemy palisade stops the ships: they cannot go past it. ¦ Naves largas: con al menos 1 nave larga o nave dragón en la desembocadura, y ningún barco enemigo, hasta 4 unidades vikingas por orden salen de una costa amiga de ese mar y golpean a lo largo de todo el río. Una empalizada enemiga detiene las naves: más allá no se pasa.
 Danegeld: un regno che a fine round ha almeno 6 denaro, e un fiume con la foce in mano ai Vichinghi, ne paga 3 alla loro flotta. Nel round dopo nessuna nave risale quel fiume. ¦ Danegeld: a kingdom that ends the round with at least 6 silver, and with a river whose mouth the Vikings hold, pays 3 to their fleet. In the next round no ship rows up that river. ¦ Danegeld: un reino que termina la ronda con al menos 6 de dinero, y con un río cuya desembocadura está en manos de los vikingos, paga 3 a su flota. En la ronda siguiente ninguna nave remonta ese río.
-Burh di Alfredo: dal round 4, in 8 territori del Wessex e degli Angli, chi difende lancia 1 dado in più per ogni burh vicino ancora presidiato, fino a 3. ¦ Alfred’s burhs: from round 4, in 8 territories of Wessex and the Angles, the defender rolls 1 extra die for each neighboring burh that still has a garrison, up to 3. ¦ Burhs de Alfredo: desde la ronda 4, en 8 territorios de Wessex y de los anglos, quien defiende lanza 1 dado más por cada burh vecino que aún tenga guarnición, hasta 3.
+Burh di Alfredo: dal round 4, in 8 territori del Wessex e degli Angli, chi difende lancia 1 dado in più per ogni burh vicino ancora presidiato, fino a 3. ¦ Alfred’s burhs: from round 4, in 8 territories of Wessex and the Angles, the defender rolls 1 extra die for each neighboring burh that still has a garrison, up to 3. ¦ Burhs de Alfredo: desde la ronda 4, en 8 territorios de Wessex y de los Anglos, quien defiende lanza 1 dado más por cada burh vecino que aún tenga guarnición, hasta 3.
 burh vicini ¦ neighboring burhs ¦ burhs vecinos
 il Tamigi ¦ the Thames ¦ el Támesis
 il Trent ¦ the Trent ¦ el Trent
@@ -77,7 +79,7 @@ La marca di Bretagna: Bretagna e Neustria ¦ The Breton March: Brittany and Neus
 # Carte
 La Grande Armata ¦ The Great Army ¦ El Gran Ejército
 +3 dadi quando attaccate con almeno 4 schiere di guerrieri. ¦ +3 dice when you attack with at least 4 warrior bands. ¦ +3 dados cuando atacáis con al menos 4 bandas de guerreros.
-I cavalli degli Angli ¦ Horses of the Angles ¦ Los caballos de los anglos
+I cavalli degli Angli ¦ Horses of the Angles ¦ Los caballos de los Anglos
 2 drappelli a cavallo arrivano subito in Anglia orientale o in Deira. ¦ 2 mounted bands arrive at once in East Anglia or Deira. ¦ 2 bandas a caballo llegan enseguida a Anglia Oriental o a Deira.
 Le campane tacciono ¦ The Bells Fall Silent ¦ Las campanas callan
 Un nemico a tua scelta perde fino a 3 denaro e 1 provvista. ¦ An enemy of your choice loses up to 3 silver and 1 supply. ¦ Un enemigo a tu elección pierde hasta 3 de dinero y 1 suministro.
@@ -170,7 +172,7 @@ Il libro resta aperto a metà. ¦ The book lies open, half read. ¦ El libro se 
 Avevi giurato sull’anello. Ricordo ogni parola. ¦ You swore on the ring. I remember every word. ¦ Juraste sobre el anillo. Recuerdo cada palabra.
 Etelfleda ¦ Æthelflæd ¦ Etelfleda
 Signora dei Merciani ¦ Lady of the Mercians ¦ Señora de los mercianos
-Figlia di Alfredo. Governò la Mercia da sola dal 911 e la difese con una catena di fortezze. Nel 917 prese Derby ai Danesi. ¦ Alfred’s daughter. She ruled Mercia alone from 911 and defended it with a chain of fortresses. In 917 she took Derby from the Danes. ¦ Hija de Alfredo. Gobernó Mercia sola desde 911 y la defendió con una cadena de fortalezas. En 917 tomó Derby a los daneses.
+Figlia di Alfredo. Governò la Mercia da sola dal 911 e la difese con una catena di fortezze. Nel 917 prese Derby ai Danesi. ¦ Alfred’s daughter. She ruled Mercia alone from 911 and defended it with a chain of fortresses. In 917 she took Derby from the Danes. ¦ Hija de Alfredo. Gobernó Mercia sola desde 911 y la defendió con una cadena de fortalezas. En 917 tomó Derby a los Daneses.
 Catena di fortezze ¦ Chain of Fortresses ¦ Cadena de fortalezas
 Fortifica, aspetta e avanza un passo per volta. ¦ Fortifies, waits and advances one step at a time. ¦ Fortifica, espera y avanza paso a paso.
 Le porte sono chiuse. Le mie, almeno. ¦ The gates are shut. Mine, at least. ¦ Las puertas están cerradas. Las mías, al menos.
@@ -182,7 +184,7 @@ La Mercia non ha più bisogno di pagare. ¦ Mercia no longer needs to pay. ¦ Me
 Mancava una sola fortezza. ¦ We were just one fortress short. ¦ Faltaba una sola fortaleza.
 Mio padre mi avvertì di te. ¦ My father warned me about you. ¦ Mi padre me advirtió sobre ti.
 Carlo il Calvo ¦ Charles the Bald ¦ Carlos el Calvo
-Re dei Franchi occidentali ¦ King of the West Franks ¦ Rey de los francos occidentales
+Re dei Franchi occidentali ¦ King of the West Franks ¦ Rey de los Francos occidentales
 Nipote di Carlo Magno. Pagò più volte i Vichinghi perché se ne andassero, e fece costruire ponti fortificati per chiudere i fiumi. ¦ Charlemagne’s grandson. He paid the Vikings several times to leave, and had fortified bridges built to close the rivers. ¦ Nieto de Carlomagno. Pagó varias veces a los vikingos para que se marcharan, e hizo construir puentes fortificados para cerrar los ríos.
 Ponti e cavalli ¦ Bridges and Horses ¦ Puentes y caballos
 +2 dadi quando attacca con almeno 2 schiere scelte o drappelli a cavallo ¦ +2 dice when attacking with at least 2 elite or mounted bands ¦ +2 dados cuando ataca con al menos 2 bandas escogidas o a caballo

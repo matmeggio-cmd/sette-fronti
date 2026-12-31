@@ -977,6 +977,7 @@ s:{
  "Vichinghi": "Vikings",
  "Anno 865. La Grande Armata sbarca in Inghilterra. Le navi lunghe risalgono i fiumi, e i re devono scegliere: combattere o pagare.": "The year 865. The Great Army lands in England. Longships row up the rivers, and kings must choose: fight or pay.",
  "Popoli del Nord: York e Londra. Regni d’Occidente: Thetford, Hedeby e Jelling.": "Northern Peoples: York and London. Western Kingdoms: Thetford, Hedeby and Jelling.",
+ "Su {0#} città chiave, a fine round ne servono {1#} ({2}) o {3#} ({4}) per vincere.": "Of {0} key cities, {1} ({2}) or {3} ({4}) are needed at the end of a round to win.",
  "la scorta del re, con spada e cotta di maglia": "the king’s escort, with sword and mail shirt",
  "non si muovono, sono forti in difesa e fermano le navi sui fiumi": "cannot move, strong in defense, and stop ships on the rivers",
  "ognuna porta 2 schiere di guerrieri, oppure 1 di guerrieri e 1 scelta": "each carries 2 warrior bands, or 1 warrior band and 1 elite band",
