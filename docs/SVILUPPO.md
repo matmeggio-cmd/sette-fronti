@@ -66,7 +66,6 @@ Misure storiche, precedenti alla difesa della capitale: i valori attuali sono in
 
 Le modalità Capitali e 6 round vanno ancora bilanciate.
 
-
 ## Scene di battaglia
 
 - `www/js/units.js`: le unità illustrate di lato (piani di colore ricavati dalla tinta della nazione, luce da sinistra). `pic(tipo, nazione)` dà l'SVG delle carte di produzione, `shapes` e `paint` servono alla scena.
@@ -461,7 +460,6 @@ Guerra a pacchetto (`www/js/pacchi/napoleone/`, id `napoleone`, era ed epoca `im
 - Figure proprie: `giubba`, `bianco`, `pavlov`, `moschettiere`, in `imperi-figure.js`, a disposizione delle altre guerre dell'era.
 - Prove: `test/regole-napoleone.test.mjs`.
 
-<<<<<<< HEAD
 ## Guerra civile americana: 1861
 
 Guerra a pacchetto (`www/js/pacchi/secessione/`, id `secessione`, era ed epoca `imperi`): 41 territori, 10 mari (due sono tratti navigabili del Mississippi), 4 nazioni, 24 carte. Unione (Potomac, Ovest) contro Confederazione (Virginia, Tennessee). Le ferrovie ci sono: `strade:false` e un `lessico` che cambia solo il petrolio in denaro. In `tools/teatri/secessione.mjs` la lente `LENTE` ingrandisce la Virginia.
@@ -476,7 +474,7 @@ Guerra a pacchetto (`www/js/pacchi/secessione/`, id `secessione`, era ed epoca `
 - Partita in una sera: 700 partite per tipo di dadi, base 18 e 23.
 - Figure nuove dell'era, usabili da tutti: `batteria` (batteria a cavallo) e `cannone6` (cannone con i serventi in kepì), in `imperi-figure.js`.
 - Prove: `test/regole-secessione.test.mjs`.
-=======
+
 ## Futuro: I mondi del Faro
 
 Guerra a pacchetto `pianeti` (`www/js/pacchi/pianeti/`, era `futuro`, anno 2300): 38 territori su 9 mondi, 6 zone di spazio al posto dei mari, 4 popoli, 24 carte. Patto dell'Eclisse (Consorzio, Murmuri) contro Lega del Faro (Coloni, Nomadi); la Lanterna, stazione intorno a una stella morta, è neutrale e vale una città chiave.
@@ -492,7 +490,6 @@ Guerra a pacchetto `pianeti` (`www/js/pacchi/pianeti/`, era `futuro`, anno 2300)
 - Equilibrio IA contro IA, vittorie del Patto su 200 partite per caso, con 0, 2, 2b, 4 e tutte le regole: dadi con i numeri 49, 53, 50, 49, 53% (città) e 45, 47, 49, 50, 54% (capitali); dadi colorati 48, 51, 54, 47, 47% e 48, 51, 53, 47, 48%. Su altri 200 semi, mai usati per la taratura, i casi rimisurati stanno tra 43 e 54%. Nessuna partita senza vincitore.
 - Partita in una sera: 700 partite per tipo di dado, Patto al 50% dopo la correzione.
 - Prove: `test/regole-pianeti.test.mjs`.
->>>>>>> catalogo
 
 ## Scelte di «Nuova partita»
 
