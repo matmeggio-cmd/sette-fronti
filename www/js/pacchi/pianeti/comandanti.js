@@ -1,0 +1,13 @@
+// Chi comanda i quattro popoli: storia, carattere e ritratto. Persone inventate.
+export default {
+ chi:{
+  RCO:['Nives Altacorte','Sindaca di Primo Solco','Ha piantato il primo albero di Smeralda. Ora firma ordini di battaglia con le mani ancora sporche di terra.'],
+  RNO:['Capitan Zeno Trevele','Voce della Carovana','Nato su una nave, sposato su una nave, tre volte dato per disperso. Non ha mai dormito due mesi nello stesso cielo.'],
+  RCN:['Ottone Krall','Amministratore supremo','Ha comprato un pianeta a rate e ha smesso di pagarle. Per lui il Faro è un magazzino con la luce accesa.'],
+  RMU:['Uuln','Prima voce del Grande Coro','Parla con cento gole e dorme da mille anni. Il battito del Faro l’ha svegliato, e non è di buon umore.']},
+ carattere:({T,D,N,k,R,U})=>({
+  RCO:k('Casa per casa','+2 dadi quando difende con almeno 4 unità','Difende ogni solco e poi riparte piano.',[1.08,1.05],.05,x=>D(x)&&x.mio.length>3,'Qui abbiamo piantato noi. E qui restiamo.',['Un campo in più da seminare.','Pulitevi gli stivali, si entra.'],['Si ripianta. Come sempre.','Salvate i semi, il resto ricresce.'],'Domani si lavora la terra, non la guerra.','Il bosco era giovane. Anche noi.','A casa mia chi mente mangia fuori.'),
+  RNO:k('Mordi e fuggi','+2 dadi quando attacca con non più di 4 unità','Compare, colpisce e cambia cielo.',[1,1],.07,x=>T(x)&&x.mio.length<5,'Motori caldi e luci spente. Si balla.',['Parcheggiate dove capita.','Bel posto. Non affezionatevi.'],['Il cielo è grande, si riparte.','Una nave in meno, una canzone in più.'],'Stanotte la Carovana si ferma. Una notte sola.','Non avevamo un posto dove tornare. Lo sapevamo.','Un patto rotto pesa più di un’ancora.'),
+  RCN:k('Costi e ricavi','+2 dadi quando attacca con almeno 3 cannoni al plasma o carri antigravità','Compra macchine e le manda avanti.',[1,1.03],.08,x=>T(x)&&N(x,'art','arm')>2,'Ho fatto i conti. Voi siete una spesa.',['Mettetelo a bilancio.','Cambiate la serratura.'],['Una perdita prevista.','Qualcuno verrà licenziato.'],'Il Faro è nostro. Da domani si paga la luce.','Le azioni… vendete tutto.','Leggerò meglio il contratto, la prossima volta.'),
+  RMU:k('Eco','+2 dadi quando attacca con almeno 5 unità','Avanza in coro, lento e senza paura.',[1,1.02],.08,x=>T(x)&&x.mio.length>4,'Voi. Fate. Troppo rumore.',['Un’altra stanza tace.','Il ghiaccio ricorda questo posto.'],['Il coro perde una nota.','Aspettiamo. Siamo bravi ad aspettare.'],'Ora il cielo dorme. E noi con lui.','Il battito… continua…','La vostra parola suona vuota.')}),
+ ritratti:({bust,volto})=>Object.fromEntries(['RCO','RNO','RCN','RMU'].map(n=>[n,bust('#444','#333')+volto({})]))};

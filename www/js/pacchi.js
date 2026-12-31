@@ -1,3 +1,4 @@
 // Generato da tools/pacchi.mjs: non modificare a mano
 import p0 from './pacchi/fantasy/index.js';
-export const PACCHI=Object.fromEntries([p0].map(p=>[p.id,p]));
+import p1 from './pacchi/pianeti/index.js';
+export const PACCHI=Object.fromEntries([p0,p1].map(p=>[p.id,p]));

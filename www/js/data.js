@@ -55,7 +55,7 @@ export const uq=(t,c)=>`${c} ${c===1?SG[t]:PL[t]||U[t].n.toLowerCase()}`;
 // ---------- italiano: articoli e preposizioni articolate per nazioni, territori e mari ----------
 const ART={la:'la ger fra pol nor fin bie gre lib sib gbr nzl gui cor man cis mal bir tur spa sve mon gro ven','l’':'ita ucr alg kaz est egi ira ind afe afo auo aue ala ics ara afg arg',il:'can cao meo saf sud con mad mes bra gia',i:'blc',gli:'ura use usc usw',le:'haw ido fil car mar sal',lo:'cno'},AN={GER:'la',ITA:'l’',JAP:'il',USSR:'l’',UK:'l’',USA:'gli',CHN:'la',NEU:'i'};
 for(const n in NAZ)AN[n]=NAZ[n].a;const LA={};for(const A of[ART,ARTI])for(const a in A)for(const i of A[a].split(' '))LA[i]=a;
-const mare=n=>/^(Mar|Mare|Largo|Golfo|Capo|Canale|Mediterraneo|Pacifico|Tirreno)\b/.test(n)?'il':/^Stretto/.test(n)?'lo':/^(Atlantico|Oceano)/.test(n)?'l’':/^Approcci/.test(n)?'gli':/^(Acque|Bocche)/.test(n)?'le':'la';
+const mare=n=>/^(Mar|Mare|Largo|Golfo|Capo|Canale|Mediterraneo|Pacifico|Tirreno|Vuoto|Settore)\b/.test(n)?'il':/^Stretto/.test(n)?'lo':/^(Atlantico|Oceano|Abisso|Orbita|Anello)/.test(n)?'l’':/^Approcci/.test(n)?'gli':/^(Acque|Bocche)/.test(n)?'le':'la';
 const RAD={di:'de',a:'a',da:'da',in:'ne',su:'su'},COD={la:'lla ','l’':'ll’',il:'l ',i:'i ',gli:'gli ',le:'lle ',lo:'llo '};
 export const uni=(a,p,n)=>!a?(p?(p==='in'?'a':p)+' ':'')+n:!p?a+(a==='l’'?'':' ')+n:RAD[p]?RAD[p]+COD[a]+n:`${p} ${a}${a==='l’'?'':' '}${n}`;
 // na('GER','di') → «della Germania»; rg('mos','in') → «a Mosca»; rg('fra','in') → «in Francia»
