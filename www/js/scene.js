@@ -1,11 +1,13 @@
 // Scena animata di una battaglia, in stile manifesto. Usa solo ciò che tutti vedono: unità in campo, dadi, perdite.
-import {R,U,NAT,ORDER,TH} from './data.js';import {tuta,shapes,paint,box,vst,mix} from './units.js';import {colpi,cade,arrivo} from './sound.js';import {vibra} from './agio.js';
+import {R,U,NAT,ORDER,TH} from './data.js';import {tuta,shapes,paint,box,vst,mix} from './units.js';import {NUDE,BASE} from './vesti.js';import {colpi,cade,arrivo} from './sound.js';import {vibra} from './agio.js';
 const BX=t=>box(t,ORDER[0]);
 const DES=new Set(['egi','lib','alg','ara','meo','ira','mon','auo','sud','cno']),TRO=new Set(['ind','bir','ics','mal','ido','fil','ngu','sal','car','mar','haw','bra','col','mes','con','afo','afr','mad','aue']),NOR=new Set(['nor','fin','sve','len','mos','bie','sta','ura','sib','eos','gro','ala','cao','can']);
 const DE=i=>DES.has(i)||R[i].cl==='des',TR=i=>TRO.has(i)||R[i].cl==='tro',NO=i=>NOR.has(i)||R[i].cl==='nor';
 // che aria tira in una regione: lo usano gli ambienti sonori
 export const clima=i=>R[i].sea?'mare':DE(i)?'deserto':TR(i)?'giungla':NO(i)?'gelo':'bosco';
 const LX={vhan:'pag',vhue:'pag',vsai:'pag',cphn:'pag',tban:'pag',lvie:'pag',kseo:'pag',knpy:'pag',fsia:'pag',fcin:'pag',fnko:'pag',gcos:'cup',ftur:'cup',gpar:'fra',gpie:'cup',gegi:'pir',fegi:'pir'};
+// fanti, cavalli ed elefanti cadono: non restano sul campo a fumare come i carri
+const vivo=v=>NUDE.has(v)&&/inf|mec|arm|htk/.test(BASE[v])&&v!=='carrofal';
 const VEH=new Set(['bun','gen','htk','arm','tdk','mec','art']),ORD=['htk','arm','tdk','mec','gen','bun','art','sce','mar','inf','par'],SEA=['cv','shb','bb','cr','dd','esc','tra','ss'];
 const INK='#17201f',TAU=Math.PI*2,st=new Map(),pre=a=>{const t=Math.sin(a*91.7)*4e4;return t-Math.floor(t)};
 const still=()=>matchMedia('(prefers-reduced-motion:reduce)').matches||scene.off;export const scene={off:false};
@@ -67,7 +69,7 @@ function draw(s,t,on){const {m,w,h,d}=s,c=s.cv.getContext('2d'),K=kk(s),G=gg(s);
   // colonne di fumo sull'orizzonte: crescono con le perdite
   const lost=all.filter(([u])=>u.dead&&t>u.dead).length;for(let j=0;j<Math.min(5,1+Math.ceil(lost/2));j++){const X=w*(.14+.72*pre(j+3+(R[m.reg].x|0)%11));for(let k=6;k>=0;k--){const e=((T/6500+k/7+j*.3)%1);puff(c,X+(e*e*26+Math.sin(k*2+j)*3)*K,G+(2-e*58)*K,(2.500+e*10)*K,.62*Math.sin(Math.min(1,e*1.150)*Math.PI),e>.6)}}
   const one=(u,dr,q)=>{let a=1,y=u.y,x=u.x,rot=0,dcol=false;const bob=on?(u.air?Math.sin(t/800+u.x)*2.200*K:m.sea?Math.sin(t/900+u.x)*1.300*K:0):0;if(u.air)x+=on?Math.sin(t/1300+u.y)*4*K:0;if(m.sea&&!u.air)rot=on?Math.sin(t/1100+u.x)*.012:0;
-    if(u.dead&&t>u.dead){const e=(t-u.dead)/(u.air||m.sea?1700:800);if(u.air||m.sea){if(e>=1)return;y+=(u.air?(e*e*(G*1.050-u.y)):e*e*24*K);x+=u.air?dr*e*34*K:0;rot+=(u.air?.75:-.26)*e;a=e>.75?(1-e)*4:1;dcol=e>.12;if(u.air)for(let k=0;k<6;k++){const z=Math.max(0,e-k*.055);puff(c,x-dr*(e-z)*60*K,u.y+z*z*(G*1.050-u.y)-2*K,(3+k*1.300)*K,.6-k*.09)}}else if(VEH.has(u.t))dcol=true;else{if(e>=1)return;a=1-e;y+=2*e*K;rot=-.5*e}}
+    if(u.dead&&t>u.dead){const e=(t-u.dead)/(u.air||m.sea?1700:800);if(u.air||m.sea){if(e>=1)return;y+=(u.air?(e*e*(G*1.050-u.y)):e*e*24*K);x+=u.air?dr*e*34*K:0;rot+=(u.air?.75:-.26)*e;a=e>.75?(1-e)*4:1;dcol=e>.12;if(u.air)for(let k=0;k<6;k++){const z=Math.max(0,e-k*.055);puff(c,x-dr*(e-z)*60*K,u.y+z*z*(G*1.050-u.y)-2*K,(3+k*1.300)*K,.6-k*.09)}}else if(VEH.has(u.t)&&!vivo(vst(u.t,nat[q])))dcol=true;else{if(e>=1)return;a=1-e;y+=2*e*K;rot=-.5*e}}
     const sp=sprite(u.v,nat[q],u.k*d,dcol);if(!u.air&&!m.sea&&u.t!=='par'){c.globalAlpha=.26*a;disc(c,INK,x+3*K,y+.500*K,sp.w*u.k*.44,2.800*K);c.globalAlpha=1}
     if(u.t==='par')y-=(4+(on?Math.sin(t/900+u.x)*3:0))*K;c.save();if(m.sea&&!u.air){c.beginPath();c.rect(0,0,w,u.y+2.400*K);c.clip()}c.globalAlpha=a;c.translate(x,y+bob);c.scale(dr,1);c.rotate(rot);c.scale(u.k,u.k);c.drawImage(sp.e,sp.x,sp.y,sp.w,sp.h);
     if(u.air&&on&&!dcol&&!/jet|b52|cobra|zep/.test(vst(u.t,nat[q]))){c.globalAlpha=.3;disc(c,'#fff',u.t==='bmb'?25:u.t==='b29'?28:u.t==='tac'?41:39,u.t==='bmb'?14:u.t==='b29'?12:0,1.500,8+Math.abs(Math.sin(t/23+u.x))*9)}c.restore();
