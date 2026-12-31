@@ -10,7 +10,7 @@ export default {
  arti:{la:'cwget cwnen cwwvi cwman cwshe cwcha cwflo cwshr',il:'cwkan cwmow cwlou cwpad cwcht cwokl cwgal cwtex','l’':'cwcle cwind cwcai cwiow cwsel cwark'},
  nel:'cwkan cwmow cwlou cwpad cwcht cwokl cwgal cwtex cwcle cwcai cwshe',
  schieramenti:{Unione:'l’',Confederazione:'la'},
- vesti:{inf:V('Fanteria','reggimento di fanteria','reggimenti di fanteria','','kepi'),art:V('Cannoni','cannone','cannoni','','cannone'),mec:V('Cavalleria','squadrone a cavallo','squadroni a cavallo','percorre 2 territori, se il primo è amico','cavkepi'),
+ vesti:{inf:V('Fanteria','reggimento di fanteria','reggimenti di fanteria','','kepi'),art:V('Cannoni','cannone','cannoni','','cannone6'),mec:V('Cavalleria','squadrone a cavallo','squadroni a cavallo','percorre 2 territori, se il primo è amico','cavkepi'),
   arm:V('Batterie a cavallo','batteria a cavallo','batterie a cavallo','forti in attacco e in difesa','batteria'),htk:V('Mitragliatrici Gatling','mitragliatrice Gatling','mitragliatrici Gatling','rare e lente, ma quasi inarrestabili','mitragliera'),
   mar:V('Fanti di marina','battaglione di marina','battaglioni di marina','2 dadi in più quando sbarcano','kepi'),bun:V('Ridotte','ridotta','ridotte','non si muovono, ma sono molto forti in difesa','ridotta'),
   tra:V('Vaporetti','vaporetto','vaporetti','ognuno porta 2 fanterie, oppure 1 fanteria e 1 mezzo pesante','vaporetto'),dd:V('Cannoniere','cannoniera','cannoniere','veloci da costruire, buone in ogni flotta','piroscafo'),
