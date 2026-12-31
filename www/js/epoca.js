@@ -1,6 +1,6 @@
 // L'aspetto e il suono di ogni epoca, in un posto solo: scena di battaglia, arma di ogni figura, icone di risorse, strade e fabbriche.
 // Le guerre moderne non hanno epoca: qui restituiscono sempre vuoto e tutto resta com'era.
-import {U,TH,MAP,onMap,teatroDi,veste,NAT} from './data.js';import {TEATRI} from './teatri.js';import {PACCHI} from './pacchi.js';import {ERE} from './ere.js';
+import {U,MAP,teatroDi,veste,NAT} from './data.js';import {TEATRI} from './teatri.js';import {PACCHI} from './pacchi.js';import {ERE} from './ere.js';
 // quello che un'epoca dà se il pacchetto non dice altro. mare: vela, remi, stelle; suoni: banchi audio/suoni_*.mp3; musica: brani calma_, tensione_, battaglia_
 const EPOCA={antica:{musica:'antica',suoni:['ferro'],scena:'mediterraneo',armi:'antica',mare:'remi',risorsa:'moneta',strada:'carro',fabbrica:'fucina'},
   medio:{musica:'medio',suoni:['ferro','polvere'],scena:'castelli',armi:'medio',mare:'remi',risorsa:'moneta',strada:'carro',fabbrica:'fucina'},
@@ -14,12 +14,14 @@ export const SCENE=['mediterraneo','oriente','castelli','nordico','giappone','ca
 const PAROLE={petrolio:{denaro:'moneta',oro:'moneta',argento:'moneta',mana:'mana',plasma:'plasma',petrolio:'petrolio'},ferrovia:{strada:'carro',navetta:'navetta',ferrovia:'treno'},fabbrica:{fucina:'fucina',officina:'opificio',fabbrica:'fabbrica'}};
 const memo={};
 // tutto ciò che distingue la guerra k; null per le guerre moderne
-export function stile(k=MAP.th){const q=PACCHI[k]||{},t=TEATRI[k]||{},e=t.era,b=EPOCA[e];if(!b)return null;const sc=q.scena||t.scena,ch=k+'|'+e+'|'+sc;if(memo[ch])return memo[ch];
+export function stile(k=MAP.th){const q=PACCHI[k]||{},t=TEATRI[k]||{},e=t.era,b=EPOCA[e];if(!b)return null;const sc=q.scena||t.scena,ch=k+'|'+e+'|'+sc+'|'+t.strade;if(memo[ch])return memo[ch];
   const scena=SCENE.includes(sc)?sc:b.scena,o={era:e,...b,scena,...SCENA[scena]},L=q.lessico?.it;
   // un pacchetto con parole sue: ciò che non traduce resta moderno (una ferrovia vera resta un treno)
   if(L){o.risorsa=PAROLE.petrolio[L.petrolio||'petrolio']||b.risorsa;o.strada=PAROLE.ferrovia[L.ferrovia||'ferrovia']||b.strada;if(L.fabbrica||scena==='citta')o.fabbrica=PAROLE.fabbrica[L.fabbrica||'fabbrica']||b.fabbrica}
   else if(scena==='citta')Object.assign(o,{risorsa:'petrolio',strada:'treno',fabbrica:'fabbrica'});
-  return memo[ch]=Object.assign(o,q.icone||t.icone||{})}
+  if(t.strade!==undefined)o.strada=t.strade?'carro':o.strada==='carro'?'treno':o.strada;o.monumenti=q.monumenti||t.monumenti||{};return memo[ch]=Object.assign(o,q.icone||t.icone||{})}
+// strade e carri al posto di binari e treni
+export const strade=()=>stile()?.strada==='carro';
 // ---------- armi: come colpisce ogni figura ----------
 // lancia, spada, mazza, zanne: si va addosso. freccia, dardo, pietra, acido: volano in parabola. moschetto, archibugio, mitraglia, cannone, bombarda: polvere da sparo.
 // magia, fuoco, raggio, plasma. '' : arma moderna, come nelle altre guerre
@@ -54,12 +56,10 @@ export const RISORSA={petrolio:'M12 4C15 8.500 17 11 17 14A5 5 0 0 1 7 14C7 11 9
   mana:'M12 3.500L17 9L12 20.500L7 9ZM12 6.200L9.400 9H14.600ZM9.700 10.400L11.500 15V10.400ZM12.500 10.400V15L14.300 10.400Z',
   plasma:'M12 4A8 8 0 1 0 12 20A8 8 0 1 0 12 4ZM12 6A6 6 0 1 1 12 18A6 6 0 1 1 12 6ZM13.500 6.800L8.500 12.700H11.200L10.200 17.200L15.500 11H12.600Z'};
 export const VIA={treno:'M4 17V8H11V5H15V8H17V4H20V8H21V17H19.500A2.500 2.500 0 0 1 14.500 17H9.500A2.500 2.500 0 0 1 4.500 17Z',
-  carro:'M2.500 13.500V8.500C4 4.500 14 4.500 15.500 8.500V11.500H22.500V13.500H15.500V15H14.200A3.200 3.200 0 1 1 8.300 15H7.200A2.600 2.600 0 1 1 2.500 15ZM5 14.700A1.300 1.300 0 1 0 5 17.300A1.300 1.300 0 1 0 5 14.700ZM11.250 14.700A1.700 1.700 0 1 0 11.250 18.100A1.700 1.700 0 1 0 11.250 14.700Z',
+  carro:'M3 13C2 5 8 3 13 4C18 4 20 8 19 13L22 14V16H20A3.200 3.200 0 0 1 13.700 17H10.300A3.200 3.200 0 0 1 4 16H2V13ZM7 15.300A1.700 1.700 0 1 0 7.010 15.300ZM17 15.300A1.700 1.700 0 1 0 17.010 15.300Z',
   navetta:'M1.500 13C3 9 7.500 7 13 7C17.500 7 21 9.500 22.500 13L18.500 15H5.500ZM12.500 8.500V11.500H18C17 9.700 15 8.600 12.500 8.500ZM4.500 17H9.500V18.800H4.500ZM13 17H18V18.800H13Z'};
 export const FABBRICA={fabbrica:'M2 21V11L8 14.500V11L14 14.500V3H19V21ZM5.500 17H7.500V19H5.500ZM10 17H12V19H10ZM14.500 17H16.500V19H14.500Z',
-  fucina:'M2 6.500H8V4.500H22V7.500C18.500 7.500 16.500 9 16 11.500V13.500H18.500V16H20.500V20.500H7V16H9V13.500H11.500V11.500C8 11.500 4 10.500 2 6.500Z',
+  fucina:'M2 7H15V5.500H22V8C21 10.500 17 11.500 15.500 12.500V15L19 17.500V20.500H5V17.500L8.500 15V12.500C5 12 2.500 10 2 7Z',
   opificio:'M2 21V11L10 6L15 9V2.500H19V21ZM4.500 13V15.500H7V13ZM9 13V15.500H11.500V13ZM8 17V21H12V17ZM15.500 13V15.500H17.500V13Z',
   cupola:'M1.500 20C1.500 10 6 6 11 5.500V2.500H13V5.500C18 6 22.500 10 22.500 20ZM5 17.500H8V14.500H5.800ZM10 17.500H14V11.500H10ZM16 17.500H19L18.200 14.500H16Z'};
 export const icona=k=>{const s=stile();return k==='oil'?RISORSA[s?.risorsa]||RISORSA.petrolio:k==='via'?VIA[s?.strada]||VIA.treno:FABBRICA[s?.fabbrica]||FABBRICA.fabbrica};
-// legami vivi: chi li importa vede sempre il disegno della guerra in corso
-export let LOCO=VIA.treno,FACP=FABBRICA.fabbrica;onMap(()=>{LOCO=icona('via');FACP=icona('fabbrica')});
