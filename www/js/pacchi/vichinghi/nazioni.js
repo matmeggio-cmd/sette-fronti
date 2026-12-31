@@ -1,12 +1,12 @@
 // I cinque popoli, articoli dei luoghi, nomi delle unità, doti e insegne.
-const v=(t,k,o={})=>({t,k,...o}),FIG={inf:'vichingo',arm:'huscarl',mar:'vichingo'},SAS={inf:'sassone',arm:'huscarl',cr:'snekkja',tra:'cocca'};
+const v=(t,k,o={})=>({t,k,...o}),FIG={inf:'vichingo',arm:'huscarl',mar:'vichingo'},SAS={inf:'sassone',arm:'huscarl'};
 export default {
  naz:{
   BDA:{n:'Danesi',a:'i',c:'#b1483c',th:8,cap:'vksel',el:'cap',ag:'dei Danesi',mx:{inf:5,art:2,arm:2.2,mec:.8,mar:1,htk:.4,bun:.2,dd:1,cr:.4},fig:FIG},
   BNO:{n:'Norvegesi',a:'i',c:'#cf8a3a',th:8,cap:'vkvik',el:'cap',ag:'dei Norvegesi',mx:{inf:5,art:1.8,arm:1.8,mec:.4,mar:1.2,htk:.3,bun:.2,dd:1.2,cr:.5},fig:FIG},
   BWE:{n:'Wessex',a:'il',c:'#4f8c5c',th:8,cap:'vkwin',el:'cap',ag:'del Wessex',no:'mar',mx:{inf:5,art:2,arm:2,mec:.8,htk:.4,bun:.8,dd:.6,cr:.2},fig:SAS},
   BAN:{n:'Angli',a:'gli',c:'#4c7aae',th:7,cap:'vkmer',el:'cap',ag:'degli Angli',no:'mar',mx:{inf:5,art:2.2,arm:1.8,mec:.6,htk:.4,bun:1,dd:.4,cr:.1},fig:SAS},
-  BFR:{n:'Franchi',a:'i',c:'#8a70ad',th:8,cap:'vkpar',el:'cap',ag:'dei Franchi',no:'mar',mx:{inf:5,art:2.2,arm:2.4,mec:1.2,htk:.7,bun:.8,dd:.6,cr:.2},fig:{inf:'sassone',arm:'cavnor',cr:'snekkja',tra:'cocca'}}},
+  BFR:{n:'Franchi',a:'i',c:'#8a70ad',th:8,cap:'vkpar',el:'cap',ag:'dei Franchi',no:'mar',mx:{inf:5,art:2.2,arm:2.4,mec:1.2,htk:.7,bun:.8,dd:.6,cr:.2},fig:{inf:'sassone',arm:'cavnor'}}},
  vesti:{inf:['Guerrieri','schiera di guerrieri','schiere di guerrieri','','sassone'],
   art:['Arcieri','schiera di arcieri','schiere di arcieri','','arciere'],
   mec:['Uomini a cavallo','drappello a cavallo','drappelli a cavallo','percorrono 2 territori, se il primo è amico','cavmed'],
