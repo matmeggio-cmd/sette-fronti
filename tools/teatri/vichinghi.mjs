@@ -12,8 +12,8 @@ const taglia=(L,nome,zona,nuovo)=>{const f=L.find(q=>q[0]===nome),fa=op=>{const 
 // a nord dell'Eider comincia il regno dei Danesi; a ovest della Westfalia la terra dei Franchi del Reno
 taglia(DE_,'Schleswig-Holstein',[8,54.33,9,54.31,9.6,54.28,10.2,54.36,10.6,54.42,11.6,54.6,11.6,55.2,8,55.2],'Schleswig');
 taglia(DE_,'Nordrhein-Westfalen',[5.5,50,7.9,50,7.75,50.9,7.55,51.3,7.1,51.65,6.6,52.1,5.5,52.1],'Renania');
-export const PV={Germany:DE_};// Resto: le province che non si giocano
-export const DEAD=['Resto','Poland','Czech Republic','Austria','Switzerland','Liechtenstein','Germany','France','Finland','Aland','Italy','Russia','Isle of Man','Lithuania','Latvia','Estonia'];
+export const PV={Germany:DE_,Toppe:[['Leicester',[[[-1.35,52.5,-.95,52.5,-.95,52.75,-1.35,52.75]]]],['Mersey',[[[-2.98,53.3,-2.7,53.3,-2.7,53.42,-2.98,53.42]]]]]};// Resto: le province che non si giocano
+export const DEAD=['Resto','Poland','Czech Republic','Austria','Switzerland','Liechtenstein','Germany','France','Finland','Aland','Italy','Slovenia','Croatia','Hungary','Slovakia','Russia','Isle of Man','Lithuania','Latvia','Estonia'];
 const GB='United Kingdom',IE='Ireland',NO='Norway',SE='Sweden',DK='Denmark',DE='Germany',FR='France',BE='Belgium',NL='Netherlands';
 const Z=(n,o,sv,r,at,pv,x={})=>({n,o,w:o,sv,r,c:[],s:[],pv:Object.fromEntries(Object.entries(pv).map(([k,v])=>[k,v.split('|')])),at,...x});
 export const T={
@@ -29,24 +29,24 @@ export const T={
   vkrog:Z('Rogaland','BNO',3,[1,2,1],[6.9,58.9],{[NO]:'Rogaland|Vest-Agder|Aust-Agder'},{ind:1,vc:'Avaldsnes'}),
   vkhor:Z('Hordaland','BNO',2,[1,1,1],[6.7,60.3],{[NO]:'Hordaland'}),
   vksog:Z('Sogn','BNO',1,[1,0,1],[6.9,61.45],{[NO]:'Sogn og Fjordane|Møre og Romsdal'}),
-  vkork:Z('Orcadi e Shetland','BNO',2,[1,0,1],[-3,59.02],{[GB]:'Orkney|Shetland Islands'},{isl:1}),
+  vkork:Z('Orcadi e Shetland','BNO',2,[1,0,1],[-3.12,59.03],{[GB]:'Orkney|Shetland Islands'},{isl:1}),
   vkebr:Z('Ebridi','BNO',1,[1,0,1],[-6.6,58.15],{[GB]:'Eilean Siar'},{isl:1}),
   vkdub:Z('Dublino','BNO',4,[3,1,2],[-6.85,53.25],{[IE]:'Louth|Dublin|Dún Laoghaire–Rathdown|Wicklow|Wexford|Meath|Fingal|Kildare|Carlow|Laoighis|South Dublin|Offaly|Westmeath|Kilkenny'},{ind:1,vc:'Dublino'}),
   // terre senza alleati
   vkgot:Z('Götaland','NEU',1,[0,2,1],[14.2,57.9],{[SE]:'Västra Götaland|Östergötland|Kalmar|Gotland|Jönköping|Kronoberg'},{g:{inf:4},tr:'iron'}),
-  vksve:Z('Svealand','NEU',2,[2,2,1],[15.7,59.8],{[SE]:'Uppsala|Stockholm|Södermanland|Västmanland|Orebro|Värmland|Dalarna|Gävleborg'},{g:{inf:6,arm:1},tr:'iron',vc:'Birka'}),
+  vksve:Z('Svealand','NEU',2,[2,2,1],[15.7,59.8],{[SE]:'Uppsala|Stockholm|Södermanland|Västmanland|Orebro|Värmland|Dalarna|Gävleborg'},{g:{inf:7,arm:2},tr:'iron',vc:'Birka'}),
   vkpit:Z('Terra dei Pitti','NEU',2,[0,1,2],[-3.7,57],{[GB]:'Highland|Moray|Aberdeenshire|Aberdeen|Angus|Dundee|Perthshire and Kinross|Fife|Clackmannanshire|Stirling|Argyll and Bute'},{g:{inf:5},tr:'mat'}),
-  vkstr:Z('Strathclyde','NEU',2,[1,1,1],[-4,55.45],{[GB]:'Dumfries and Galloway|South Ayrshire|North Ayshire|Inverclyde|Renfrewshire|West Dunbartonshire|North Lanarkshire|East Dunbartonshire|Glasgow|East Renfrewshire|East Ayrshire|South Lanarkshire|Cumbria'},{g:{inf:4},tr:'mat',vc:'Dumbarton'}),
-  vkuls:Z('Ulster','NEU',2,[1,0,2],[-7,54.65],{[IE]:'Donegal|Cavan|Monaghan|Leitrim',[GB]:'Derry|Strabane|Fermanagh|Dungannon|Armagh|Newry and Mourne|Limavady|Coleraine|Moyle|Larne|Carrickfergus|Newtownabbey|Belfast|North Down|Ards|Down|Magherafelt|Omagh|Mid Ulster|Craigavon|Banbridge|Antrim|Lisburn|Ballymoney|Ballymena|Castlereagh'},{g:{inf:4},tr:'mat',vc:'Armagh'}),
+  vkstr:Z('Strathclyde','NEU',2,[1,1,1],[-4,55.45],{[GB]:'Dumfries and Galloway|South Ayrshire|North Ayshire|Inverclyde|Renfrewshire|West Dunbartonshire|North Lanarkshire|East Dunbartonshire|Glasgow|East Renfrewshire|East Ayrshire|South Lanarkshire|Cumbria'},{g:{inf:6,arm:1},tr:'mat',vc:'Dumbarton'}),
+  vkuls:Z('Ulster','NEU',2,[1,0,2],[-7,54.65],{[IE]:'Donegal|Cavan|Monaghan|Leitrim',[GB]:'Derry|Strabane|Fermanagh|Dungannon|Armagh|Newry and Mourne|Limavady|Coleraine|Moyle|Larne|Carrickfergus|Newtownabbey|Belfast|North Down|Ards|Down|Magherafelt|Omagh|Mid Ulster|Craigavon|Banbridge|Antrim|Lisburn|Ballymoney|Ballymena|Castlereagh'},{g:{inf:6},tr:'mat',vc:'Armagh'}),
   vkcon:Z('Connacht','NEU',1,[0,0,2],[-8.9,53.65],{[IE]:'Galway|Mayo|Sligo|Roscommon|Longford'},{g:{inf:3},tr:'mat'}),
   vkmun:Z('Munster','NEU',2,[1,0,2],[-8.5,52.25],{[IE]:'Waterford|Cork|Kerry|Limerick|Clare|North Tipperary|South Tipperary'},{g:{inf:4},tr:'mat'}),
-  vkgal:Z('Galles','NEU',2,[0,2,1],[-3.6,52.4],{[GB]:'Flintshire|Wrexham|Powys|Monmouthshire|Newport|Cardiff|Vale of Glamorgan|Bridgend|Neath Port Talbot|Swansea|Carmarthenshire|Pembrokeshire|Ceredigion|Gwynedd|Conwy|Denbighshire|Anglesey|Caerphilly|Rhondda, Cynon, Taff|Blaenau Gwent|Torfaen|Merthyr Tydfil'},{g:{inf:6},tr:'iron'}),
-  vkbre:Z('Bretagna','NEU',2,[1,0,2],[-2.6,48.15],{[FR]:"Morbihan|Finistère|Côtes-d'Armor|Ille-et-Vilaine|Loire-Atlantique"},{g:{inf:6,mec:1},tr:'mat'}),
+  vkgal:Z('Galles','NEU',2,[0,2,1],[-3.6,52.4],{[GB]:'Flintshire|Wrexham|Powys|Monmouthshire|Newport|Cardiff|Vale of Glamorgan|Bridgend|Neath Port Talbot|Swansea|Carmarthenshire|Pembrokeshire|Ceredigion|Gwynedd|Conwy|Denbighshire|Anglesey|Caerphilly|Rhondda, Cynon, Taff|Blaenau Gwent|Torfaen|Merthyr Tydfil'},{g:{inf:7,arm:1},tr:'iron'}),
+  vkbre:Z('Bretagna','NEU',2,[1,0,2],[-2.6,48.15],{[FR]:"Morbihan|Finistère|Côtes-d'Armor|Ille-et-Vilaine|Loire-Atlantique"},{g:{inf:7,mec:2},tr:'mat'}),
   // Angli
   vkber:Z('Bernicia','BAN',2,[0,1,1],[-2,55.25],{[GB]:'Northumberland|Durham|North Tyneside|South Tyneside|Sunderland|Hartlepool|Gateshead|Newcastle upon Tyne|Darlington|Stockton-on-Tees|Scottish Borders|Edinburgh|Midlothian|East Lothian|West Lothian|Falkirk'}),
   vkyor:Z('Deira','BAN',4,[2,1,2],[-1.3,54.05],{[GB]:'North Yorkshire|East Riding of Yorkshire|Kingston upon Hull|York|Redcar and Cleveland|Middlesbrough|Leeds|Bradford|Wakefield|Barnsley|Doncaster|Rotherham|Sheffield|Calderdale|Kirklees|Lancashire|Blackpool|Blackburn with Darwen'},{ind:1,vc:'York'}),
-  vklin:Z('Lindsey','BAN',2,[1,0,2],[-.35,53.1],{[GB]:'Lincolnshire|North Lincolnshire|North East Lincolnshire|Nottinghamshire|Nottingham|Rutland|Leicestershire'},{vc:'Lincoln'}),
-  vkmer:Z('Mercia','BAN',4,[2,2,3],[-2.15,52.85],{[GB]:'Cheshire West and Chester|Shropshire|Halton|Knowsley|Liverpool|Sefton|Wigan|Merseyside|Cheshire East|Derbyshire|Derby|Stoke-on-Trent|Telford and Wrekin|Staffordshire|Stockport|Warrington|Salford|Bolton|Trafford|Manchester|Oldham|Rochdale|Tameside|Bury|Birmingham|Sandwell|Walsall|Wolverhampton|Dudley|Solihull|Coventry'},{ind:1,cap:1,vc:'Tamworth'}),
+  vklin:Z('Lindsey','BAN',2,[1,0,2],[-.35,53.1],{[GB]:'Lincolnshire|North Lincolnshire|North East Lincolnshire|Nottinghamshire|Nottingham|Rutland|Leicestershire',Toppe:'Leicester'},{vc:'Lincoln'}),
+  vkmer:Z('Mercia','BAN',4,[2,2,3],[-2.15,52.85],{[GB]:'Cheshire West and Chester|Shropshire|Halton|Knowsley|Liverpool|Sefton|Wigan|Merseyside|Cheshire East|Derbyshire|Derby|Stoke-on-Trent|Telford and Wrekin|Staffordshire|Stockport|Warrington|Salford|Bolton|Trafford|Manchester|Oldham|Rochdale|Tameside|Bury|Birmingham|Sandwell|Walsall|Wolverhampton|Dudley|Solihull|Coventry',Toppe:'Mersey'},{ind:1,cap:1,vc:'Tamworth'}),
   vkhwi:Z('Terra degli Hwicce','BAN',2,[0,2,1],[-2.2,52.02],{[GB]:'Herefordshire|Gloucestershire|Worcestershire|Warwickshire|South Gloucestershire|Bristol'}),
   vklon:Z('Londra','BAN',3,[3,0,1],[-.35,51.95],{[GB]:'Essex|Southend-on-Sea|Thurrock|Wandsworth|Hounslow|Ealing|Richmond upon Thames|Enfield|Hertfordshire|Barnet|Redbridge|Havering|Cambridgeshire|Milton Keynes|Hillingdon|Brent|Luton|Harrow|Central Bedfordshire|Bedford|Northamptonshire|Peterborough|Haringey|Buckinghamshire|Slough'},{ind:1,vc:'Londra'}),
   // Wessex

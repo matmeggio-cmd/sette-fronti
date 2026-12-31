@@ -2,7 +2,7 @@
 export default ({R,IDS,NAT,ORDER,E,na,rg})=>{
  // fiume: nome, mare della foce, territori dalla foce alla sorgente
  const FIUMI={tam:['il Tamigi','vkmfr',['vklon','vkwil']],tre:['il Trent','vkmsn',['vklin','vkmer']],sev:['il Severn','vkmce',['vkhwi','vkmer']],sen:['la Senna','vkmma',['vkneu','vkpar','vkcha']],loi:['la Loira','vkmbi',['vkang','vktur']],ren:['il Reno','vkmfr',['vkfri','vklot']],sha:['lo Shannon','vkmat',['vkmun','vkcon']]},K=Object.keys(FIUMI);
- const CIURMA=4,PREZZO=3,SOGLIA=6,BURH=['vkwin','vkwil','vksom','vkdev','vkken','vkhwi','vkmer','vklon'],ALFREDO=4,RETE=3;
+ const CIURMA=4,PREZZO=3,SOGLIA=6,BURH=['vkwin','vkwil','vksom','vkdev','vkken','vkhwi','vkmer','vklon'],ALFREDO=4,RETE=3,ARMATA=['vkyor','vklin','vkmer','vklon'],META=['vkyor','vklon','vklin','vkeas','vkhed'];
  const lato=(g,i)=>g.reg[i].own==='NEU'?null:NAT[g.reg[i].own].s,somma=(g,i,q,f)=>ORDER.reduce((s,n)=>s+(NAT[n].s===q?f(E.units(g,i,n)):0),0);
  const lunghe=u=>(u.dd||0)+(u.cr||0),terra=(g,i,q)=>somma(g,i,q,u=>E.cnt(u,'L')),flotta=(g,m)=>somma(g,m,'AX',lunghe),guardia=(g,m)=>somma(g,m,'AL',u=>E.cnt(u,'N'));
  // la foce è dei Vichinghi: almeno una nave lunga e nessuna nave nemica
@@ -25,6 +25,8 @@ export default ({R,IDS,NAT,ORDER,E,na,rg})=>{
   gallerie(g,n,i){if(NAT[n].s!=='AX')return[];const o=new Set();for(const f of K)if(aperto(g,f)&&(R[i].adj.includes(FIUMI[f][1])||corso(g,f).includes(i)&&!palizzata(g,i)))for(const j of corso(g,f))if(j!==i)o.add(j);return[...o]},
   // IA
   preda:(g,n,i)=>!!{vkuls:'BNO',vkcon:'BNO',vkmun:'BNO',vkstr:'BNO BDA BAN',vkpit:'BNO',vkgal:'BWE BAN',vkbre:'BFR',vkgot:'BDA',vksve:'BDA BNO'}[i]?.includes(n),
+  pregio:(g,i)=>(g.cfg.victory==='cap'&&META.includes(i)?lato(g,i)==='AL'?14:5:0)+(chiude(g,i).length?1:0)+(ARMATA.includes(i)&&lato(g,i)==='AL'?4:0),
+  foga:(g,n,i)=>NAT[n].s==='AX'&&g.cfg.victory==='cap'&&META.includes(i)?(g.round>5?.65:.8):1,
   peso:(g,n,i)=>NAT[n].s==='AX'?rete(g,i)*1.3:0,
   presidio:(n,i)=>NAT[n].s==='AL'&&fiumiDi(i).length?.45:0,
   verso:(g,n,i)=>NAT[n].s==='AL'&&minaccia(g,i)?4:0,
