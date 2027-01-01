@@ -66,7 +66,9 @@ Miniere d’argento ¦ Silver mines ¦ Minas de plata
 Carica degli elefanti: +2 dadi quando attacca con almeno 1 elefante. ¦ Elephant charge: +2 dice when attacking with at least 1 elephant. ¦ Carga de los elefantes: +2 dados cuando ataca con al menos 1 elefante.
 Argento di Castulo: 1 denaro in più a round. ¦ Castulo silver: 1 extra silver per round. ¦ Plata de Cástulo: 1 de dinero más por ronda.
 Furia gallica: +2 dadi quando attacca con almeno 4 fanterie. ¦ Gallic fury: +2 dice when attacking with at least 4 infantry. ¦ Furia gala: +2 dados cuando ataca con al menos 4 infanterías.
+furia gallica ¦ Gallic fury ¦ furia gala
 Il corvo: +2 dadi nelle battaglie navali. ¦ The corvus: +2 dice in naval battles. ¦ El corvus: +2 dados en las batallas navales.
+Il corvo ¦ The corvus ¦ El corvus
 Leva in Etruria: nei round pari, 1 fanteria gratuita in Etruria. ¦ Etruscan levy: in even rounds, 1 free infantry in Etruria. ¦ Leva en Etruria: en las rondas pares, 1 infantería gratis en Etruria.
 Le isole perdute: Sardegna o Lilibeo ¦ The lost islands: Sardinia or Lilybaeum ¦ Las islas perdidas: Cerdeña o Lilibeo
 La città di Archimede: Siracusa ¦ The city of Archimedes: Syracuse ¦ La ciudad de Arquímedes: Siracusa

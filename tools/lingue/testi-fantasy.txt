@@ -80,6 +80,7 @@ Il re del drago: Monte Sopito e Miniera Vuota ¦ The dragon’s king: Mount Slum
 Arcieri fra i rami: +2 dadi quando difende con almeno 3 fanterie. ¦ Archers in the branches: +2 dice when defending with at least 3 infantry. ¦ Arqueros entre las ramas: +2 dados cuando defiende con al menos 3 infanterías.
 Porte di pietra: +2 dadi quando difende un territorio dei nani. ¦ Doors of stone: +2 dice when defending a dwarf territory. ¦ Puertas de piedra: +2 dados cuando defiende un territorio de los enanos.
 Gente di mare: +2 dadi nelle battaglie navali. ¦ Seafarers: +2 dice in naval battles. ¦ Gente de mar: +2 dados en las batallas navales.
+Gente di mare ¦ Seafarers ¦ Gente de mar
 Carica dei lupi: +2 dadi quando attacca con almeno 2 cavalcature veloci. ¦ Wolf charge: +2 dice when attacking with at least 2 swift mounts. ¦ Carga de los lobos: +2 dados cuando ataca con al menos 2 monturas veloces.
 I caduti si rialzano: nei round pari, 1 fanteria gratuita alla Cripta dei Re. ¦ The fallen rise again: in even rounds, 1 free infantry in the Crypt of Kings. ¦ Los caídos se levantan: en las rondas pares, 1 infantería gratis en la Cripta de los Reyes.
 # Comandanti

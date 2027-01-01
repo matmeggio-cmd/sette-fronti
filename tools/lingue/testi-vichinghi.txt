@@ -78,9 +78,11 @@ Argento d’Oriente ¦ Silver from the East ¦ Plata de Oriente
 # Doti
 Grande Armata: +2 dadi quando attaccano con almeno 5 schiere di guerrieri. ¦ Great Army: +2 dice when they attack with at least 5 warrior bands. ¦ Gran Ejército: +2 dados cuando atacan con al menos 5 bandas de guerreros.
 Nati sul mare: +2 dadi nelle battaglie navali. ¦ Born at sea: +2 dice in naval battles. ¦ Nacidos en el mar: +2 dados en las batallas navales.
+Nati sul mare ¦ Born at sea ¦ Nacidos en el mar
 Nebbie di Athelney: +2 dadi quando difende Hampshire, Wiltshire o Somerset. ¦ Mists of Athelney: +2 dice when it defends Hampshire, Wiltshire or Somerset. ¦ Nieblas de Athelney: +2 dados cuando defiende Hampshire, Wiltshire o Somerset.
 Leva di Mercia: nei round pari, 1 schiera di guerrieri gratuita in Mercia. ¦ Levy of Mercia: in even rounds, 1 free warrior band in Mercia. ¦ Leva de Mercia: en las rondas pares, 1 banda de guerreros gratis en Mercia.
 Cavalieri franchi: +2 dadi quando attaccano con almeno 2 schiere scelte. ¦ Frankish horsemen: +2 dice when they attack with at least 2 elite bands. ¦ Jinetes francos: +2 dados cuando atacan con al menos 2 bandas escogidas.
+cavalieri franchi ¦ Frankish horsemen ¦ jinetes francos
 # Obiettivi
 Il regno di York: Deira e Bernicia ¦ The kingdom of York: Deira and Bernicia ¦ El reino de York: Deira y Bernicia
 Mercanti della costa: Frisia o Fiandre ¦ Merchants of the coast: Frisia or Flanders ¦ Mercaderes de la costa: Frisia o Flandes

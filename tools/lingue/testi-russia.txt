@@ -69,6 +69,7 @@ Porta di Smolensk: Smolensk ¦ The Smolensk gate: Smolensk ¦ La puerta de Smole
 Linee interne: nei round pari, 1 fanteria gratuita a Mosca. ¦ Interior lines: in even rounds, 1 free infantry in Moscow. ¦ Líneas interiores: en las rondas pares, 1 infantería gratuita en Moscú.
 Culla della rivoluzione: +2 dadi quando difende Pietrogrado o Novgorod-Tver’. ¦ Cradle of the revolution: +2 dice when defending Petrograd or Novgorod-Tver. ¦ Cuna de la revolución: +2 dados cuando defiende Petrogrado o Nóvgorod-Tver.
 Cavalleria del Don: +2 dadi quando attacca con almeno 2 cavallerie. ¦ Don cavalry: +2 dice when attacking with at least 2 cavalry. ¦ Caballería del Don: +2 dados cuando ataca con al menos 2 caballerías.
+cavalleria del Don ¦ Don cavalry ¦ caballería del Don
 Oro dello zar: 1 petrolio, 1 ferro e 1 provvista in più a ogni round. ¦ The tsar’s gold: 1 extra oil, 1 iron and 1 supply every round. ¦ Oro del zar: 1 de petróleo, 1 de hierro y 1 suministro más en cada ronda.
 Una patria ritrovata: +2 dadi quando difende i propri territori originari. ¦ A homeland regained: +2 dice when defending its original territories. ¦ Una patria recuperada: +2 dados cuando defiende sus territorios originales.
 # Comandanti

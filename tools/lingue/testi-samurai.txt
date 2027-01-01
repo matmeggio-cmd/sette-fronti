@@ -66,6 +66,7 @@ Nuove miniere d’argento ¦ New silver mines ¦ Nuevas minas de plata
 # Doti dei clan
 Il tesoro di Osaka: 1 denaro e 1 provvista in più a ogni round. ¦ The treasure of Osaka: 1 extra silver and 1 extra supply every round. ¦ El tesoro de Osaka: 1 de dinero y 1 suministro más en cada ronda.
 Signori del Mare Interno: +2 dadi nelle battaglie navali. ¦ Lords of the Inland Sea: +2 dice in naval battles. ¦ Señores del Mar Interior: +2 dados en las batallas navales.
+Signori del Mare Interno ¦ Lords of the Inland Sea ¦ Señores del Mar Interior
 Tiratori di Satsuma: +2 dadi quando difendono con almeno 2 reparti con armi da fuoco. ¦ Marksmen of Satsuma: +2 dice when they defend with at least 2 firearms companies. ¦ Tiradores de Satsuma: +2 dados cuando defienden con al menos 2 compañías con armas de fuego.
 Veterani di Mikawa: +2 dadi quando attaccano con almeno 3 reparti di samurai. ¦ Veterans of Mikawa: +2 dice when they attack with at least 3 samurai companies. ¦ Veteranos de Mikawa: +2 dados cuando atacan con al menos 3 compañías de samuráis.
 Cavalli del nord: +2 dadi quando attaccano con almeno 2 squadroni di cavalieri. ¦ Horses of the north: +2 dice when they attack with at least 2 cavalry squadrons. ¦ Caballos del norte: +2 dados cuando atacan con al menos 2 escuadrones de jinetes.

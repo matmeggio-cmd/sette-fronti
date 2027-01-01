@@ -56,8 +56,10 @@ in mano indiana ¦ in Indian hands ¦ en manos indias
 # Doti e obiettivi
 Miniere del Pangeo: 1 denaro in più a round. ¦ Pangaion mines: 1 extra silver per round. ¦ Minas del Pangeo: 1 de dinero más por ronda.
 Cavalieri tessali: +2 dadi quando attacca con almeno 2 squadroni di cavalleria leggera. ¦ Thessalian horsemen: +2 dice when attacking with at least 2 light cavalry squadrons. ¦ Jinetes tesalios: +2 dados cuando ataca con al menos 2 escuadrones de caballería ligera.
+cavalieri tessali ¦ Thessalian horsemen ¦ jinetes tesalios
 Cavalleria delle satrapie: +2 dadi quando difende con almeno 2 squadroni di cavalleria leggera. ¦ Horsemen of the satrapies: +2 dice when defending with at least 2 light cavalry squadrons. ¦ Jinetes de las satrapías: +2 dados cuando defiende con al menos 2 escuadrones de caballería ligera.
 Rematori fenici: +2 dadi nelle battaglie navali. ¦ Phoenician rowers: +2 dice in naval battles. ¦ Remeros fenicios: +2 dados en las batallas navales.
+rematori fenici ¦ Phoenician rowers ¦ Remeros fenicios
 Muro di elefanti: +2 dadi quando difende con almeno 1 elefante. ¦ Wall of elephants: +2 dice when defending with at least 1 elephant. ¦ Muro de elefantes: +2 dados cuando defiende con al menos 1 elefante.
 Il figlio di Ammone: Menfi ¦ The son of Ammon: Memphis ¦ El hijo de Amón: Menfis
 Il trono del Gran Re: Susa o Persepoli ¦ The Great King’s throne: Susa or Persepolis ¦ El trono del Gran Rey: Susa o Persépolis
