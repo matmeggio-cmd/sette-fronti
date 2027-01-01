@@ -33,7 +33,7 @@ Le regole, i costi, i dadi e le guerre esistenti non cambiano mai. Un pacchetto 
 IA: `pregio(g,i)` valore del territorio, `peso(g,n,i)` difesa in più, `presidio(n,i)`, `guarnigione(g,n,i)` unità da lasciare nelle retrovie, `verso(g,n,i)` direzione, `foga(g,n,i)` prudenza (1 normale), `cauto(g,n,i)`, `rotta(g,n,mare)` flotta.
 Mappe nello spazio: se `<id>-terra.js` ha la chiave `cielo`, `js/spazio.js` disegna stelle, orbite, anelli e nomi dei mondi; il gancio `cielo(g)` → `{luce:[zone], portali:[[a,b]], scudi:[mondi]}` ne dà lo stato. Esempio in `pianeti`.
 Schermo: `note(g,i)` → `[[titolo,testo]]` nella scheda del territorio; `stato(g)` → idem in «Situazione».
-Ogni regola speciale si racconta in `sp`, si vede nella scheda del territorio, compare tra i motivi dei dadi ed è capita dall'IA. Due o tre regole forti, non di più. Lo stato sta in `g.sp`, è JSON e passa in rete.
+Ogni regola speciale si racconta in `sp`, si vede nella scheda del territorio, compare tra i motivi dei dadi ed è capita dall'IA. Due o tre regole forti, non di più. Lo stato sta in `g.sp`, è JSON e passa in rete. Accanto a `sp` ci va `breve`: una frase corta per ogni regola, nello stesso ordine. È la prima cosa che si legge; il testo di `sp` si apre con «Regola completa».
 
 ### Mondi inventati: mappa e disegni
 
@@ -82,7 +82,9 @@ Tutte uniche nel gioco intero (c'è una prova). Territori: cinque lettere minusc
 ## Lingue
 
 Nomi: `tools/lingue/pacchi/<id>.mjs`, `export default {en:{nat,reg,vc,side,veste},es:{…}}` con le stesse forme di `tools/lingue/en.js` ed `es.js`. Frasi: `tools/lingue/testi-<id>.txt`, righe `it ¦ en ¦ es`. Con un popolo al plurale («gli Elfi conquistano») le frasi comuni scelgono da sole il verbo: nelle traduzioni `[captures|capture]`, prima il singolare. Il nome tradotto deve cominciare con `the`, `los` o `las`. Le parole dell'era: `tools/lingue/ere/<era>.mjs` con `{en:{veste:{unità:[…]}},es:{…}}`.
-Il codice usa sempre le parole del motore (petrolio, ferrovia, fabbrica): a schermo le cambia il `lessico`. Nei testi propri si scrive già la parola giusta.
+Il codice usa sempre le parole del motore (petrolio, ferrovia, fabbrica): a schermo le cambia il `lessico`. Nei testi propri si scrive già la parola giusta. Dove il petrolio è denaro, accanto a un numero si contano le monete: «1 moneta», «2 monete» (`js/ere/monete.js`).
+
+Ogni guerra nuova vuole anche la sua medaglia: una riga in `MED` (`carriera.js`), la guerra in `SC` (`premi/premi.js`), simbolo e forma in `premi/medaglie.js`.
 
 Un territorio di terraferma dove non passano strade (un valico) si segna con `isl:2` in `tools/teatri/<id>.mjs`: `1` resta per le isole.
 

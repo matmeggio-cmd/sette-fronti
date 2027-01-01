@@ -13,7 +13,7 @@ export default {
  doti:{
   VFO:[v('Tutti in coda: nei round pari, 1 gruppo gratuito a Lumera Centro.','inf',{r:'zbcen',m:1})],
   VBR:[v('Corsa nel sottobosco: +2 dadi quando attacca con almeno 2 staffette.','atk',{u:'mec',m:2,d:2})],
-  VSO:[v('Nastro giallo: +2 dadi quando difende con almeno 2 lanciatori.','def',{u:'art',m:2,d:2})],
+  VSO:[v('Nastro giallo: +2 dadi quando difende con almeno 2 tiratori.','def',{u:'art',m:2,d:2})],
   VCO:[v('Porte sprangate: +2 dadi quando difende un territorio delle Comunità.','def',{w:1,d:2})]},
  insegne:({O})=>({
   // folla: tre teste e occhi accesi; branco: impronta; soccorso: croce a otto punte con cerchio; comunità: casa con antenna
