@@ -1,0 +1,208 @@
+# Asia 1948
+Asia 1948 ¦ Asia 1948 ¦ Asia 1948
+Settembre 1948: in Cina la guerra civile si decide attorno a poche città circondate. Più a sud gli imperi europei tornano nelle loro colonie, e trovano chi non li vuole più. ¦ September 1948: in China the civil war is being decided around a few surrounded cities. Further south the European empires return to their colonies, and find people who no longer want them. ¦ Septiembre de 1948: en China la guerra civil se decide en torno a unas pocas ciudades cercadas. Más al sur, los imperios europeos vuelven a sus colonias y encuentran a quienes ya no los quieren.
+Blocco rivoluzionario: Pechino, Nanchino e una città tra Shanghai e Hanoi. Blocco occidentale: Shijiazhuang, Yan’an e una sede tra il Viet Bac e Harbin. ¦ Revolutionary Bloc: Beijing, Nanjing and one city out of Shanghai and Hanoi. Western Bloc: Shijiazhuang, Yan’an and one headquarters out of the Viet Bac and Harbin. ¦ Bloque revolucionario: Pekín, Nankín y una ciudad entre Shanghái y Hanói. Bloque occidental: Shijiazhuang, Yan’an y una sede entre el Viet Bac y Harbin.
+Guarnigioni isolate: una città cinese nazionalista senza una strada amica fino a Pechino, Nanchino, Chongqing o Canton resiste un round intero, poi cambia parte senza combattere. Ogni aereo nazionalista entro 2 regioni, fuori dalle città isolate, ne rifornisce una e la salva. ¦ Cut-off garrisons: a Nationalist Chinese city with no friendly road to Beijing, Nanjing, Chongqing or Guangzhou holds out for one full round, then changes sides without a fight. Each Nationalist aircraft within 2 regions, outside the cut-off cities, supplies one of them and saves it. ¦ Guarniciones aisladas: una ciudad china nacionalista sin un camino amigo hasta Pekín, Nankín, Chongqing o Cantón resiste una ronda entera y luego cambia de bando sin combatir. Cada avión nacionalista a 2 regiones o menos, fuera de las ciudades aisladas, abastece una y la salva.
+Basi nelle campagne: dove non c’è una città chiave, i territori del Blocco rivoluzionario crescono di 1 livello a ogni round senza battaglie, fino a 3. Chi li difende lancia 1 dado in più per livello. Al livello 3 nasce 1 fanteria nei round pari. Ogni attacco respinto toglie 1 livello. ¦ Rural bases: where there is no key city, the territories of the Revolutionary Bloc grow by 1 level every round without battles, up to 3. Their defenders roll 1 extra die per level. At level 3, 1 infantry appears in even rounds. Every attack driven back removes 1 level. ¦ Bases rurales: donde no hay una ciudad clave, los territorios del Bloque revolucionario crecen 1 nivel en cada ronda sin batallas, hasta 3. Quien los defiende lanza 1 dado más por nivel. En el nivel 3 nace 1 infantería en las rondas pares. Cada ataque rechazado quita 1 nivel.
+Moneta e isola: a inizio round, dopo gli incassi, la Cina nazionalista perde metà di tutte le sue risorse, quindi conviene spendere subito. Se Nanchino cade, il governo si trasferisce a Taiwan: finché tiene l’isola riceve 2 risorse di ogni tipo a round e il suo fronte interno non supera la zona Arancione. ¦ Currency and island: at the start of the round, after income, Nationalist China loses half of all its resources, so it pays to spend at once. If Nanjing falls, the government moves to Taiwan: while it holds the island it gets 2 resources of each type per round and its home front never goes past the Orange zone. ¦ Moneda e isla: al inicio de la ronda, tras los ingresos, la China nacionalista pierde la mitad de todos sus recursos, así que conviene gastar enseguida. Si cae Nankín, el gobierno se traslada a Taiwán: mientras conserve la isla recibe 2 recursos de cada tipo por ronda y su frente interno no pasa de la zona Naranja.
+# Regole sul campo
+base nelle campagne ¦ rural base ¦ base rural
+Base nelle campagne ¦ Rural base ¦ Base rural
+Basi nelle campagne ¦ Rural bases ¦ Bases rurales
+Guarnigione isolata ¦ Cut-off garrison ¦ Guarnición aislada
+Guarnigioni isolate ¦ Cut-off garrisons ¦ Guarniciones aisladas
+Sede del governo ¦ Seat of government ¦ Sede del gobierno
+L’isola ¦ The island ¦ La isla
+Governo nazionalista ¦ Nationalist government ¦ Gobierno nacionalista
+nessuna strada amica porta a Pechino, Nanchino, Chongqing o Canton, ma un aereo nazionalista la rifornisce: per ora resiste. ¦ no friendly road leads to Beijing, Nanjing, Chongqing or Guangzhou, but a Nationalist aircraft supplies it: for now it holds out. ¦ ningún camino amigo lleva a Pekín, Nankín, Chongqing o Cantón, pero un avión nacionalista la abastece: por ahora resiste.
+nessuna strada amica porta a Pechino, Nanchino, Chongqing o Canton. Le truppe alleate presenti le impediscono di cambiare parte. ¦ no friendly road leads to Beijing, Nanjing, Chongqing or Guangzhou. The allied troops present keep it from changing sides. ¦ ningún camino amigo lleva a Pekín, Nankín, Chongqing o Cantón. Las tropas aliadas presentes le impiden cambiar de bando.
+nessuna strada amica porta a Pechino, Nanchino, Chongqing o Canton. Tra 2 round passa al nemico, se non arriva una strada o un aereo. ¦ no friendly road leads to Beijing, Nanjing, Chongqing or Guangzhou. In 2 rounds it goes over to the enemy, unless a road or an aircraft arrives. ¦ ningún camino amigo lleva a Pekín, Nankín, Chongqing o Cantón. En 2 rondas se pasa al enemigo, si no llega un camino o un avión.
+nessuna strada amica porta a Pechino, Nanchino, Chongqing o Canton. All’inizio del prossimo round passa al nemico, se non arriva una strada o un aereo. ¦ no friendly road leads to Beijing, Nanjing, Chongqing or Guangzhou. At the start of next round it goes over to the enemy, unless a road or an aircraft arrives. ¦ ningún camino amigo lleva a Pekín, Nankín, Chongqing o Cantón. Al inicio de la próxima ronda se pasa al enemigo, si no llega un camino o un avión.
+livello 0 su 3. Cresce di 1 a ogni round senza battaglie. ¦ level 0 of 3. It grows by 1 every round without battles. ¦ nivel 0 de 3. Crece 1 en cada ronda sin batallas.
+livello 1 su 3. Chi la difende lancia 1 dado in più. Cresce di 1 a ogni round senza battaglie. ¦ level 1 of 3. Its defenders roll 1 extra die. It grows by 1 every round without battles. ¦ nivel 1 de 3. Quien la defiende lanza 1 dado más. Crece 1 en cada ronda sin batallas.
+livello 2 su 3. Chi la difende lancia 2 dadi in più. Cresce di 1 a ogni round senza battaglie. ¦ level 2 of 3. Its defenders roll 2 extra dice. It grows by 1 every round without battles. ¦ nivel 2 de 3. Quien la defiende lanza 2 dados más. Crece 1 en cada ronda sin batallas.
+livello 3 su 3. Chi la difende lancia 3 dadi in più. Nei round pari nasce qui 1 fanteria. ¦ level 3 of 3. Its defenders roll 3 extra dice. In even rounds 1 infantry appears here. ¦ nivel 3 de 3. Quien la defiende lanza 3 dados más. En las rondas pares nace aquí 1 infantería.
+qui si stampa moneta che perde valore: a inizio round, dopo gli incassi, la Cina nazionalista perde metà di tutte le sue risorse. ¦ the money printed here keeps losing value: at the start of the round, after income, Nationalist China loses half of all its resources. ¦ aquí se imprime una moneda que pierde valor: al inicio de la ronda, tras los ingresos, la China nacionalista pierde la mitad de todos sus recursos.
+se cade Nanchino, il governo nazionalista si trasferisce qui. ¦ if Nanjing falls, the Nationalist government moves here. ¦ si cae Nankín, el gobierno nacionalista se traslada aquí.
+il governo nazionalista è qui: riceve 2 risorse di ogni tipo a round, e il fronte interno non supera la zona Arancione. ¦ the Nationalist government is here: it gets 2 resources of each type per round, and its home front never goes past the Orange zone. ¦ el gobierno nacionalista está aquí: recibe 2 recursos de cada tipo por ronda, y su frente interno no pasa de la zona Naranja.
+il governo nazionalista non ha più un’isola dove ripararsi. ¦ the Nationalist government no longer has an island to shelter on. ¦ el gobierno nacionalista ya no tiene una isla donde refugiarse.
+{0}. Rifornite dal cielo: {1#}. ¦ {0}. Supplied from the air: {1}. ¦ {0}. Abastecidas desde el aire: {1}.
+{0#}, di cui {1#} al livello 3. ¦ {0}, of which {1} at level 3. ¦ {0}, de las cuales {1} en el nivel 3.
+a Nanchino. La moneta perde valore a ogni round. ¦ in Nanjing. The currency loses value every round. ¦ en Nankín. La moneda pierde valor en cada ronda.
+a Taiwan dal round {0#}. ¦ in Taiwan since round {0}. ¦ en Taiwán desde la ronda {0}.
+senza più una sede. ¦ with no seat left. ¦ ya sin sede.
+La moneta nazionalista si scioglie: {0#} risorse sono svanite. ¦ The Nationalist currency melts away: {0} resources are gone. ¦ La moneda nacionalista se derrite: se han esfumado {0} recursos.
+La moneta nazionalista si scioglie: 1 risorsa è svanita. ¦ The Nationalist currency melts away: 1 resource is gone. ¦ La moneda nacionalista se derrite: se ha esfumado 1 recurso.
+Dalla base di Taiwan arrivano 2 risorse di ogni tipo al governo nazionalista. ¦ From its base in Taiwan the Nationalist government gets 2 resources of each type. ¦ Desde su base en Taiwán, el gobierno nacionalista recibe 2 recursos de cada tipo.
+Nanchino è caduta: il governo nazionalista si trasferisce a Taiwan. ¦ Nanjing has fallen: the Nationalist government moves to Taiwan. ¦ Nankín ha caído: el gobierno nacionalista se traslada a Taiwán.
+Nanchino è caduta, e Taiwan non è più in mano al governo nazionalista. ¦ Nanjing has fallen, and Taiwan is no longer in the hands of the Nationalist government. ¦ Nankín ha caído, y Taiwán ya no está en manos del gobierno nacionalista.
+Ponte aereo: gli aerei nazionalisti riforniscono {0}. ¦ Airlift: Nationalist aircraft supply {0:n}. ¦ Puente aéreo: los aviones nacionalistas abastecen {0}.
+Basi nelle campagne: 1 fanteria nuova per il Blocco rivoluzionario. ¦ Rural bases: 1 new infantry for the Revolutionary Bloc. ¦ Bases rurales: 1 infantería nueva para el Bloque revolucionario.
+Basi nelle campagne: {0#} fanterie nuove per il Blocco rivoluzionario. ¦ Rural bases: {0} new infantry for the Revolutionary Bloc. ¦ Bases rurales: {0} infanterías nuevas para el Bloque revolucionario.
+La guarnigione {0@} cambia parte senza combattere: 1 unità passa alla Cina comunista. ¦ The garrison of {0:n} changes sides without a fight: 1 unit joins Communist China. ¦ La guarnición {0:de} cambia de bando sin combatir: 1 unidad se pasa a la China comunista.
+La guarnigione {0@} cambia parte senza combattere: {1#} unità passano alla Cina comunista. ¦ The garrison of {0:n} changes sides without a fight: {1} units join Communist China. ¦ La guarnición {0:de} cambia de bando sin combatir: {1} unidades se pasan a la China comunista.
+2 fanterie nazionaliste lasciano {0} e passano alla Cina comunista. ¦ 2 Nationalist infantry leave {0:n} and join Communist China. ¦ 2 infanterías nacionalistas dejan {0} y se pasan a la China comunista.
+Lanci di viveri: 1 guarnigione isolata riceve 1 fanteria. ¦ Food drops: 1 cut-off garrison gets 1 infantry. ¦ Lanzamientos de víveres: 1 guarnición aislada recibe 1 infantería.
+Lanci di viveri: {0#} guarnigioni isolate ricevono 1 fanteria. ¦ Food drops: {0} cut-off garrisons get 1 infantry each. ¦ Lanzamientos de víveres: {0} guarniciones aisladas reciben 1 infantería cada una.
+La base nemica {0@} è distrutta. ¦ The enemy base {0:in} is destroyed. ¦ La base enemiga {0:in} queda destruida.
+Nuovi villaggi sorvegliati: le basi nella foresta perdono 2 livelli. ¦ New guarded villages: the forest bases lose 2 levels. ¦ Nuevas aldeas vigiladas: las bases de la selva pierden 2 niveles.
+Nuovi villaggi sorvegliati: le basi nella foresta perdono 2 livelli e gli insorti 1 provvista. ¦ New guarded villages: the forest bases lose 2 levels and the insurgents 1 supply. ¦ Nuevas aldeas vigiladas: las bases de la selva pierden 2 niveles y los insurgentes 1 suministro.
+Nuovi villaggi sorvegliati: le basi nella foresta perdono 2 livelli e gli insorti 2 provviste. ¦ New guarded villages: the forest bases lose 2 levels and the insurgents 2 supplies. ¦ Nuevas aldeas vigiladas: las bases de la selva pierden 2 niveles y los insurgentes 2 suministros.
+# Eventi
+Risaie tranquille ¦ Quiet rice fields ¦ Arrozales tranquilos
+Gli aerei volano una regione in meno per questo round. ¦ Aircraft fly one region less this round. ¦ Los aviones vuelan una región menos en esta ronda.
+Tifone ¦ Typhoon ¦ Tifón
+Monsone ¦ Monsoon ¦ Monzón
+Binari divelti ¦ Torn-up tracks ¦ Vías arrancadas
+Lettere dal villaggio ¦ Letters from the village ¦ Cartas de la aldea
+Piena del fiume ¦ River in flood ¦ Crecida del río
+# Obiettivi
+Le porte della Manciuria: Jinzhou e Shenyang ¦ The gates of Manchuria: Jinzhou and Shenyang ¦ Las puertas de Manchuria: Jinzhou y Shenyang
+Oltre il Fiume Azzurro: Wuhan o Changsha ¦ Across the Yangtze: Wuhan or Changsha ¦ Más allá del Yangtsé: Wuhan o Changsha
+Il delta è nostro: Hanoi ¦ The delta is ours: Hanoi ¦ El delta es nuestro: Hanói
+Tre fronti accesi: Nghe An, Pahang e Monti di Pegu ¦ Three fronts ablaze: Nghe An, Pahang and the Pegu Hills ¦ Tres frentes encendidos: Nghe An, Pahang y las colinas de Pegu
+Il Nord resiste: Pechino e Taiyuan ¦ The North holds: Beijing and Taiyuan ¦ El Norte resiste: Pekín y Taiyuan
+Ritorno a Yan’an ¦ Return to Yan’an ¦ Regreso a Yan’an
+La strada mandarina: Hanoi, Nghe An e Annam ¦ The Mandarin Road: Hanoi, Nghe An and Annam ¦ La ruta mandarina: Hanói, Nghe An y Annam
+Il santuario violato: Viet Bac ¦ The sanctuary breached: the Viet Bac ¦ El santuario violado: el Viet Bac
+La foresta è sicura: Pahang ¦ The forest is safe: Pahang ¦ La selva es segura: Pahang
+Il porto franco: Hong Kong e Canton ¦ The free port: Hong Kong and Guangzhou ¦ El puerto franco: Hong Kong y Cantón
+# Doti
+Ferrovie riparate: nei round pari, 1 fanteria gratuita a Harbin. ¦ Repaired railways: in even rounds, 1 free infantry in Harbin. ¦ Ferrocarriles reparados: en las rondas pares, 1 infantería gratis en Harbin.
+Massa di cannoni: +2 dadi quando attacca con almeno 3 artiglierie. ¦ Massed guns: +2 dice when attacking with at least 3 artillery. ¦ Masa de cañones: +2 dados cuando ataca con al menos 3 artillerías.
+Armi nascoste: 1 ferro e 1 provvista in più a ogni round. ¦ Hidden weapons: 1 extra iron and supply every round. ¦ Armas escondidas: 1 de hierro y 1 suministro más en cada ronda.
+Crediti americani: 1 petrolio e 1 ferro in più a ogni round. ¦ American credits: 1 extra oil and iron every round. ¦ Créditos estadounidenses: 1 de petróleo y 1 de hierro más en cada ronda.
+Battaglioni del cielo: +2 dadi quando attacca con almeno 2 paracadutisti. ¦ Battalions of the sky: +2 dice when attacking with at least 2 paratroopers. ¦ Batallones del cielo: +2 dados cuando ataca con al menos 2 paracaidistas.
+Vecchie rotte: +1 dado nelle battaglie navali. ¦ Old sea routes: +1 die in naval battles. ¦ Viejas rutas: +1 dado en las batallas navales.
+# Comandanti
+Lin Biao ¦ Lin Biao ¦ Lin Biao
+Du Yuming ¦ Du Yuming ¦ Du Yuming
+Gerald Templer ¦ Gerald Templer ¦ Gerald Templer
+Jean de Lattre de Tassigny ¦ Jean de Lattre de Tassigny ¦ Jean de Lattre de Tassigny
+Comandante dell’Armata del Nord-est ¦ Commander of the Northeast Army ¦ Comandante del Ejército del Nordeste
+Generale nazionalista ¦ Nationalist general ¦ General nacionalista
+Comandante del Viet Minh ¦ Commander of the Viet Minh ¦ Comandante del Viet Minh
+Comandante in Indocina ¦ Commander in Indochina ¦ Comandante en Indochina
+Alto commissario in Malesia ¦ High Commissioner in Malaya ¦ Alto comisario en Malasia
+Nato nell’Hubei nel 1907. Nell’autunno del 1948 prese Jinzhou e chiuse in Manciuria le migliori armate nazionaliste. Parlava poco e studiava a lungo le carte. ¦ Born in Hubei in 1907. In the autumn of 1948 he took Jinzhou and trapped the best Nationalist armies in Manchuria. He spoke little and studied his maps at length. ¦ Nacido en Hubei en 1907. En el otoño de 1948 tomó Jinzhou y encerró en Manchuria a los mejores ejércitos nacionalistas. Hablaba poco y estudiaba los mapas durante horas.
+Nato nello Shaanxi nel 1904. Comandò i primi reparti corazzati cinesi. Nel gennaio del 1949 fu catturato alla fine della battaglia di Xuzhou. ¦ Born in Shaanxi in 1904. He commanded China’s first armored units. In January 1949 he was captured at the end of the battle of Xuzhou. ¦ Nacido en Shaanxi en 1904. Mandó las primeras unidades blindadas chinas. En enero de 1949 fue capturado al final de la batalla de Xuzhou.
+Nato nel Quang Binh nel 1911. Insegnava storia, poi formò un esercito partendo da 34 partigiani. Nel 1954 vinse a Dien Bien Phu. ¦ Born in Quang Binh in 1911. He taught history, then built an army starting from 34 partisans. In 1954 he won at Dien Bien Phu. ¦ Nacido en Quang Binh en 1911. Enseñaba historia, y luego formó un ejército a partir de 34 partisanos. En 1954 venció en Dien Bien Phu.
+Nato a Mouilleron-en-Pareds nel 1889. Arrivò ad Hanoi alla fine del 1950 e fortificò il delta. Nel 1951 perse in guerra il figlio Bernard. ¦ Born in Mouilleron-en-Pareds in 1889. He reached Hanoi at the end of 1950 and fortified the delta. In 1951 he lost his son Bernard in the war. ¦ Nacido en Mouilleron-en-Pareds en 1889. Llegó a Hanói a finales de 1950 y fortificó el delta. En 1951 perdió en la guerra a su hijo Bernard.
+Nato a Colchester nel 1898. Arrivò in Malesia nel 1952. Diceva che la risposta non era mandare altre truppe, ma conquistare i cuori e le menti della gente. ¦ Born in Colchester in 1898. He arrived in Malaya in 1952. He said the answer was not to send more troops, but to win the hearts and minds of the people. ¦ Nacido en Colchester en 1898. Llegó a Malasia en 1952. Decía que la respuesta no era enviar más tropas, sino ganarse los corazones y las mentes de la gente.
+Forze riunite ¦ Massed forces ¦ Fuerzas reunidas
+Studia, aspetta, poi colpisce con tutto in un punto solo. ¦ Studies, waits, then strikes with everything at a single point. ¦ Estudia, espera y luego golpea con todo en un solo punto.
+La carta dice già tutto. Basta guardarla abbastanza a lungo. ¦ The map already says it all. You just have to look at it long enough. ¦ El mapa ya lo dice todo. Basta con mirarlo el tiempo suficiente.
+Il punto era giusto. ¦ It was the right point. ¦ El punto era el correcto.
+Adesso la prossima linea. ¦ Now the next line. ¦ Ahora, la próxima línea.
+Troppo pochi, nel posto sbagliato. Correggiamo. ¦ Too few, in the wrong place. Let us correct that. ¦ Muy pocos, en el lugar equivocado. Corrijamos.
+Indietro. La pazienza non costa nulla. ¦ Back. Patience costs nothing. ¦ Atrás. La paciencia no cuesta nada.
+La guerra è finita. Spegnete la lampada. ¦ The war is over. Put out the lamp. ¦ La guerra ha terminado. Apagad la lámpara.
+Ho letto male una sola carta. È bastata. ¦ I misread a single map. It was enough. ¦ Leí mal un solo mapa. Fue suficiente.
+Un accordo vale quanto chi lo firma. ¦ An agreement is worth as much as whoever signs it. ¦ Un acuerdo vale lo que vale quien lo firma.
+La lezione del tempo ¦ The lesson of time ¦ La lección del tiempo
+Professore di storia. Sa che le guerre lunghe le vince chi aspetta. ¦ A history teacher. He knows that long wars are won by those who wait. ¦ Profesor de historia. Sabe que las guerras largas las gana quien espera.
+Ogni giorno che passa è dalla nostra parte. ¦ Every passing day is on our side. ¦ Cada día que pasa está de nuestra parte.
+Prendete appunti: si fa così. ¦ Take notes: this is how it is done. ¦ Tomad apuntes: así se hace.
+Un passo. Ne servono ancora molti. ¦ One step. Many more are needed. ¦ Un paso. Aún hacen falta muchos.
+Torniamo nella foresta. Lei ci conosce. ¦ Back to the forest. It knows us. ¦ Volvamos a la selva. Ella nos conoce.
+Una lezione cara. Non la ripeteremo. ¦ A costly lesson. We will not repeat it. ¦ Una lección cara. No la repetiremos.
+Insegnavo storia. Oggi l’abbiamo scritta. ¦ I used to teach history. Today we wrote it. ¦ Yo enseñaba historia. Hoy la hemos escrito.
+Il libro non è finito. Cambia solo il capitolo. ¦ The book is not finished. Only the chapter changes. ¦ El libro no ha terminado. Solo cambia el capítulo.
+Nei libri di storia i tradimenti hanno sempre una nota in fondo. ¦ In history books betrayals always get a footnote. ¦ En los libros de historia las traiciones siempre tienen una nota al pie.
+Colonna corazzata ¦ Armored column ¦ Columna blindada
++2 dadi quando attacca con almeno 1 corazzato ¦ +2 dice when attacking with at least 1 tank ¦ +2 dados cuando ataca con al menos 1 blindado
+Ufficiale di carriera. Obbedisce a ordini che cambiano ogni giorno. ¦ A career officer. He obeys orders that change every day. ¦ Oficial de carrera. Obedece órdenes que cambian cada día.
+Gli ordini di stamattina annullano quelli di ieri sera. ¦ This morning’s orders cancel last night’s. ¦ Las órdenes de esta mañana anulan las de anoche.
+La strada è aperta. Per quanto? ¦ The road is open. For how long? ¦ El camino está abierto. ¿Por cuánto tiempo?
+Motori accesi: non ci fermiamo qui. ¦ Keep the engines running: we are not stopping here. ¦ Motores en marcha: no nos paramos aquí.
+Chiedete altri viveri. E altri aerei. ¦ Ask for more food. And more aircraft. ¦ Pedid más víveres. Y más aviones.
+Siamo di nuovo circondati. ¦ We are surrounded again. ¦ Estamos rodeados otra vez.
+Non ci credevo più. Scrivetelo ai miei uomini. ¦ I had stopped believing in it. Write that to my men. ¦ Ya no lo creía. Escribídselo a mis hombres.
+Hanno resistito finché c’era da mangiare. ¦ They held out as long as there was food. ¦ Resistieron mientras hubo comida.
+Ero abituato ai nemici davanti, non di fianco. ¦ I was used to enemies in front of me, not beside me. ¦ Estaba acostumbrado a los enemigos de frente, no a mi lado.
+Nessuno arretra ¦ No one falls back ¦ Nadie retrocede
++2 dadi quando difende con almeno 1 artiglieria ¦ +2 dice when defending with at least 1 artillery ¦ +2 dados cuando defiende con al menos 1 artillería
+Severo, elegante, teatrale. Pretende molto, da sé per primo. ¦ Stern, elegant, theatrical. He demands a lot, from himself first. ¦ Severo, elegante, teatral. Exige mucho, a sí mismo el primero.
+Da oggi sarete comandati. Ve lo prometto. ¦ From today you will be commanded. I promise you that. ¦ Desde hoy tendréis mando. Os lo prometo.
+Ecco un esercito che si è ritrovato. ¦ Here is an army that has found itself again. ¦ He aquí un ejército que se ha reencontrado.
+Bene. Lucidate gli stivali e avanti. ¦ Good. Polish your boots and onward. ¦ Bien. Lustrad las botas y adelante.
+Non accetto scuse. Accetto proposte. ¦ I do not accept excuses. I accept proposals. ¦ No acepto excusas. Acepto propuestas.
+Scavate. Domani terremo. ¦ Dig in. Tomorrow we will hold. ¦ Cavad. Mañana aguantaremos.
+Questa vittoria ha i nomi di molti figli. ¦ This victory bears the names of many sons. ¦ Esta victoria lleva los nombres de muchos hijos.
+Ho chiesto tutto ai miei uomini. Me l’hanno dato. ¦ I asked everything of my men. They gave it to me. ¦ Se lo pedí todo a mis hombres. Me lo dieron.
+Mi aspettavo un alleato. Ho trovato un conto da pagare. ¦ I expected an ally. I found a bill to pay. ¦ Esperaba un aliado. Encontré una cuenta por pagar.
+Passo leggero ¦ Light step ¦ Paso ligero
++2 dadi quando attacca con non più di 5 unità ¦ +2 dice when attacking with no more than 5 units ¦ +2 dados cuando ataca con no más de 5 unidades
+Secco e impaziente. Vuole meno cannoni e più strade, scuole e acqua. ¦ Curt and impatient. He wants fewer guns and more roads, schools and water. ¦ Seco e impaciente. Quiere menos cañones y más caminos, escuelas y agua.
+Meno carta, signori. Vado a vedere di persona. ¦ Less paper, gentlemen. I am going to see for myself. ¦ Menos papeles, señores. Voy a verlo en persona.
+Ora un pozzo, una scuola e una strada. ¦ Now a well, a school and a road. ¦ Ahora un pozo, una escuela y un camino.
+Buon lavoro. Non montatevi la testa. ¦ Good work. Do not let it go to your heads. ¦ Buen trabajo. Que no se os suba a la cabeza.
+Avete fatto rumore. La foresta ha orecchie. ¦ You made noise. The forest has ears. ¦ Habéis hecho ruido. La selva tiene oídos.
+Da capo, e questa volta in silenzio. ¦ Once more, and quietly this time. ¦ Otra vez, y ahora en silencio.
+Il più è lasciare le cose meglio di come erano. ¦ What matters most is leaving things better than they were. ¦ Lo importante es dejar las cosas mejor de como estaban.
+Abbiamo perso la gente prima del terreno. ¦ We lost the people before we lost the ground. ¦ Perdimos a la gente antes que el terreno.
+Deplorevole. E nemmeno ben organizzato. ¦ Deplorable. And not even well organized. ¦ Deplorable. Y ni siquiera bien organizado.
+# Carte
+Prima di tutto Jinzhou ¦ Jinzhou first of all ¦ Ante todo, Jinzhou
++4 dadi quando attacchi Jinzhou, Shenyang o Changchun. ¦ +4 dice when you attack Jinzhou, Shenyang or Changchun. ¦ +4 dados cuando atacas Jinzhou, Shenyang o Changchun.
+Carriole di grano ¦ Wheelbarrows of grain ¦ Carretillas de grano
+Fino a 3 fanterie passano subito dallo Shandong orientale a un altro tuo territorio. ¦ Up to 3 infantry move at once from Eastern Shandong to another of your territories. ¦ Hasta 3 infanterías pasan enseguida del Shandong oriental a otro de tus territorios.
+Cannoni presi al nemico ¦ Guns taken from the enemy ¦ Cañones tomados al enemigo
+Una trattativa nella notte ¦ A parley in the night ¦ Una negociación en la noche
+Scegli una guarnigione isolata confinante con il tuo: 2 sue fanterie passano con te, in un tuo territorio vicino. ¦ Choose a cut-off garrison bordering yours: 2 of its infantry join you, in a neighboring territory of yours. ¦ Elige una guarnición aislada que limite con un territorio tuyo: 2 de sus infanterías se pasan a tu bando, en un territorio tuyo vecino.
+Giunche nel vento ¦ Junks in the wind ¦ Juncos al viento
++4 dadi quando sbarchi. ¦ +4 dice when you land from the sea. ¦ +4 dados cuando desembarcas.
+Muri coperti di manifesti ¦ Walls covered in posters ¦ Muros cubiertos de carteles
+Dietro la curva ¦ Around the bend ¦ Detrás de la curva
+La strada coloniale numero 4 ¦ Colonial Route 4 ¦ La ruta colonial número 4
+Scegli un territorio nemico in Indocina: le ferrovie si fermano e chi lo difende lancia 2 dadi in meno, per questo round. ¦ Choose an enemy territory in Indochina: its railways stop and its defenders roll 2 fewer dice, for this round. ¦ Elige un territorio enemigo en Indochina: los ferrocarriles se detienen y quien lo defiende lanza 2 dados menos, en esta ronda.
+Duecento chili a bicicletta ¦ Two hundred kilos per bicycle ¦ Doscientos kilos por bicicleta
++4 dadi quando attacchi con almeno 1 artiglieria e 2 fanterie. ¦ +4 dice when you attack with at least 1 artillery and 2 infantry. ¦ +4 dados cuando atacas con al menos 1 artillería y 2 infanterías.
+Scavare di notte ¦ Digging by night ¦ Cavar de noche
+Una tua base nelle campagne sale subito al livello 3, e lì nasce 1 fanteria. ¦ One of your rural bases rises at once to level 3, and 1 infantry appears there. ¦ Una de tus bases rurales sube enseguida al nivel 3, y allí nace 1 infantería.
+Riso sotto il pavimento ¦ Rice under the floor ¦ Arroz bajo el suelo
+Ombre tra gli alberi della gomma ¦ Shadows among the rubber trees ¦ Sombras entre los árboles del caucho
+Sacchi di riso dal cielo ¦ Sacks of rice from the sky ¦ Sacos de arroz desde el cielo
+Per questo round tutte le tue guarnigioni isolate sono rifornite, e in ognuna nasce 1 fanteria. ¦ For this round all your cut-off garrisons are supplied, and 1 infantry appears in each. ¦ En esta ronda todas tus guarniciones aisladas quedan abastecidas, y en cada una nace 1 infantería.
+Oro in stiva ¦ Gold in the hold ¦ Oro en la bodega
+Ricevi subito 1 petrolio, 1 ferro e 1 provvista. All’inizio del prossimo round le tue risorse non si dimezzano. ¦ You get 1 oil, 1 iron and 1 supply at once. At the start of next round your resources are not halved. ¦ Recibes enseguida 1 de petróleo, 1 de hierro y 1 suministro. Al inicio de la próxima ronda tus recursos no se reducen a la mitad.
+Fortini sul fiume Huangpu ¦ Pillboxes on the Huangpu River ¦ Fortines en el río Huangpu
++4 dadi quando difendi Nanchino, Shanghai o Taiwan. ¦ +4 dice when you defend Nanjing, Shanghai or Taiwan. ¦ +4 dados cuando defiendes Nankín, Shanghái o Taiwán.
+Carri in colonna verso Xuzhou ¦ Tank column to Xuzhou ¦ Columna de tanques hacia Xuzhou
+Gli orsi sulla spiaggia ¦ The bears on the beach ¦ Los osos en la playa
++4 dadi quando difendi un territorio in cui il nemico sbarca. ¦ +4 dice when you defend a territory where the enemy is landing from the sea. ¦ +4 dados cuando defiendes un territorio en el que desembarca el enemigo.
+Leva nelle province del sud ¦ Conscription in the southern provinces ¦ Reclutamiento en las provincias del sur
+4 fanterie arrivano subito a Chongqing, a Canton o nello Yunnan. ¦ 4 infantry arrive at once in Chongqing, Guangzhou or Yunnan. ¦ 4 infanterías llegan enseguida a Chongqing, a Cantón o a Yunnan.
+Paracadute all’alba ¦ Parachutes at dawn ¦ Paracaídas al alba
+Scegli una base nemica nelle campagne, in Indocina, in Siam o in Birmania: torna al livello 0 e perde 1 fanteria. ¦ Choose an enemy rural base in Indochina, Siam or Burma: it goes back to level 0 and loses 1 infantry. ¦ Elige una base rural enemiga en Indochina, en Siam o en Birmania: vuelve al nivel 0 y pierde 1 infantería.
+Cemento intorno al delta ¦ Concrete around the delta ¦ Cemento alrededor del delta
+2 bunker sorgono subito ad Hanoi o in Annam. ¦ 2 bunkers rise at once in Hanoi or in Annam. ¦ 2 búnkeres se levantan enseguida en Hanói o en Annam.
+Flottiglie sui fiumi ¦ River flotillas ¦ Flotillas en los ríos
++3 dadi quando combatti ad Hanoi o a Saigon. ¦ +3 dice when you fight in Hanoi or Saigon. ¦ +3 dados cuando combates en Hanói o en Saigón.
+Il quadrato della Legione ¦ The Legion’s square ¦ El cuadro de la Legión
+Bengala sul campo trincerato ¦ Flares over the entrenched camp ¦ Bengalas sobre el campo atrincherado
+Scegli un territorio nemico entro 2 regioni da un tuo caccia: chi lo difende lancia 2 dadi in meno, per questo round. ¦ Choose an enemy territory within 2 regions of one of your fighters: its defenders roll 2 fewer dice, for this round. ¦ Elige un territorio enemigo a 2 regiones o menos de uno de tus cazas: quien lo defiende lanza 2 dados menos, en esta ronda.
+Il piroscafo da Marsiglia ¦ The steamer from Marseille ¦ El vapor de Marsella
+2 squadre di paracadutisti arrivano subito a Saigon o in Annam. ¦ 2 paratrooper squads arrive at once in Saigon or in Annam. ¦ 2 escuadras de paracaidistas llegan enseguida a Saigón o a Annam.
+Villaggi nuovi ¦ New villages ¦ Aldeas nuevas
+Le basi nemiche nel Pahang e nei Monti di Pegu scendono di 2 livelli, e gli insorti perdono fino a 2 provviste. ¦ The enemy bases in Pahang and the Pegu Hills drop by 2 levels, and the insurgents lose up to 2 supplies. ¦ Las bases enemigas en Pahang y en las colinas de Pegu bajan 2 niveles, y los insurgentes pierden hasta 2 suministros.
+Gurkha sul sentiero ¦ Gurkhas on the trail ¦ Gurkhas en el sendero
++4 dadi quando attacchi e le tue unità di terra sono solo fanterie. ¦ +4 dice when you attack and your land units are all infantry. ¦ +4 dados cuando atacas y tus unidades de tierra son solo infanterías.
+La fregata a luci spente ¦ The frigate with its lights out ¦ La fragata con las luces apagadas
+Gomma e stagno ¦ Rubber and tin ¦ Caucho y estaño
+Cuori e menti ¦ Hearts and minds ¦ Corazones y mentes
+Rinforzi sul Peak ¦ Reinforcements on the Peak ¦ Refuerzos en el Peak
+2 unità di marines arrivano subito a Hong Kong o nel Borneo britannico. ¦ 2 marine units arrive at once in Hong Kong or British Borneo. ¦ 2 unidades de marines llegan enseguida a Hong Kong o al Borneo británico.
+# Notizie dal Fronte
+Bandiera comunista su {0} ¦ Communist flag over {0:n} ¦ Bandera comunista {0:in}
+{0} in mano comunista ¦ {0} in Communist hands ¦ {0}, en manos comunistas
+in mano comunista ¦ in Communist hands ¦ en manos comunistas
+Bandiera nazionalista su {0} ¦ Nationalist flag over {0:n} ¦ Bandera nacionalista {0:in}
+{0} in mano nazionalista ¦ {0} in Nationalist hands ¦ {0}, en manos nacionalistas
+in mano nazionalista ¦ in Nationalist hands ¦ en manos nacionalistas
+Bandiera degli insorti su {0} ¦ Insurgent flag over {0:n} ¦ Bandera de los insurgentes {0:in}
+{0} in mano ai Viet Minh e insorti ¦ {0} in insurgent hands ¦ {0}, en manos de los insurgentes
+in mano ai Viet Minh e insorti ¦ in insurgent hands ¦ en manos de los insurgentes
+Bandiera del Commonwealth su {0} ¦ Commonwealth flag over {0:n} ¦ Bandera de la Commonwealth {0:in}
+{0} in mano al Commonwealth ¦ {0} in Commonwealth hands ¦ {0}, en manos de la Commonwealth
+in mano al Commonwealth ¦ in Commonwealth hands ¦ en manos de la Commonwealth

@@ -1,7 +1,7 @@
 // Le tre regole: guarnigioni isolate e ponte aereo, basi nelle campagne, moneta che si scioglie e governo a Taiwan.
 export default ({R,IDS,NAT,ORDER,E,rg,lontano})=>{
  const NODI=['asnan','asbei','aschq','ascan'],LIMITE=2,VOLO=2,MAXB=3,LEVA=[2,2,2],TETTO=3,PARTENZA={asyim:2,asvib:0,asdab:2,asngh:2,aspah:2,asyom:2,asreh:1,asjil:1},META={AX:['asbei','asnan','ashan'],AL:['asshi','asyan','asvib']};
- const lato=(g,i)=>g.reg[i].own==='NEU'?null:NAT[g.reg[i].own].s,terra=IDS.filter(i=>!R[i].sea),CINA=terra.filter(i=>!R[i].isl&&(R[i].w==='MNA'||R[i].w==='MPL'));
+ const lato=(g,i)=>NAT[g.reg[i].own]?.s||null,terra=IDS.filter(i=>!R[i].sea),CINA=terra.filter(i=>!R[i].isl&&(R[i].w==='MNA'||R[i].w==='MPL'));
  // territori cinesi dell’Occidente senza una strada amica fino a Pechino, Nanchino, Chongqing o Canton
  const memo=new Map(),chiave=g=>terra.map(i=>lato(g,i)==='AL'?1:0).join(''),taglio=k=>{let v=memo.get(k);if(!v){if(memo.size>4000)memo.clear();const p=new Set(terra.filter((i,j)=>k[j]==='1')),c=new Set(NODI.filter(i=>p.has(i))),q=[...c];while(q.length)for(const j of R[q.pop()].adj)if(p.has(j)&&!c.has(j)){c.add(j);q.push(j)}memo.set(k,v=new Set(CINA.filter(i=>p.has(i)&&!c.has(i))))}return v};
  const isolate=g=>[...taglio(chiave(g))].filter(i=>g.reg[i].own==='MNA');
@@ -44,6 +44,6 @@ export default ({R,IDS,NAT,ORDER,E,rg,lontano})=>{
    if(i==='astwn')o.push(['L’isola',taiwan(g)?'il governo nazionalista è qui: riceve 2 risorse di ogni tipo a round, e il fronte interno non supera la zona Arancione.':g.sp.tai?'il governo nazionalista non ha più un’isola dove ripararsi.':'se cade Nanchino, il governo nazionalista si trasferisce qui.']);
    return o},
   stato(g){const a=isolate(g),p=ponte(g),B=terra.filter(i=>base(g,i)>0),N=a.map(i=>R[i].n).join(', ');return[
-   ['Guarnigioni isolate',a.length?`${N}. ${p.size?`Rifornite dal cielo: ${p.size}.`:'Nessuna è rifornita dal cielo.'}`:'nessuna.'],
+   ['Guarnigioni isolate',a.length?`${N}. Rifornite dal cielo: ${p.size}.`:'nessuna.'],
    ['Basi nelle campagne',`${B.length}, di cui ${B.filter(i=>base(g,i)>=MAXB).length} al livello 3.`],
    ['Governo nazionalista',taiwan(g)?`a Taiwan dal round ${g.sp.tai}.`:g.sp.tai?'senza più una sede.':'a Nanchino. La moneta perde valore a ogni round.']]}}};

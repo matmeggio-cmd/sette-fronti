@@ -24,7 +24,7 @@ P('MNA',{
  asorsi:{t:'Gli orsi sulla spiaggia',d:'+4 dadi quando difendi un territorio in cui il nemico sbarca.',...dif(4,sbarco)},
  asleva:{t:'Leva nelle province del sud',d:'4 fanterie arrivano subito a Chongqing, a Canton o nello Yunnan.',...rin(['aschq','ascan','askun'],'inf',4)}});
 P('MFR',{
- asalba:{t:'Paracadute all’alba',d:'Scegli una base nemica nelle campagne, in Indocina o in Siam e Birmania: torna al livello 0 e perde 1 fanteria.',ia:'trappola',mete:g=>basi(g,i=>['asngh','aslao','asann','asyom','assia','asbir'].includes(i)),do:(g,n,i)=>{const b=g.reg[i].own;g.sp.bas[i]=0;if((E.units(g,i,b).inf||0)>1){E.add(g,i,b,'inf',-1);E.casual(g,b,'inf')}return`La base nemica ${rg(i,'in')} è distrutta.`}},
+ asalba:{t:'Paracadute all’alba',d:'Scegli una base nemica nelle campagne, in Indocina, in Siam o in Birmania: torna al livello 0 e perde 1 fanteria.',ia:'trappola',mete:g=>basi(g,i=>['asngh','aslao','asann','asyom','assia','asbir'].includes(i)),do:(g,n,i)=>{const b=g.reg[i].own;g.sp.bas[i]=0;if((E.units(g,i,b).inf||0)>1){E.add(g,i,b,'inf',-1);E.casual(g,b,'inf')}return`La base nemica ${rg(i,'in')} è distrutta.`}},
  aslinea:{t:'Cemento intorno al delta',d:'2 bunker sorgono subito ad Hanoi o in Annam.',...rin(['ashan','asann'],'bun',2)},
  asfiumi:{t:'Flottiglie sui fiumi',d:'+3 dadi quando combatti ad Hanoi o a Saigon.',...pari(3,qui(['ashan','assai']))},
  aslegione:{t:'Il quadrato della Legione',d:DA.inf3,...dif(3,con(3,'inf'))},
