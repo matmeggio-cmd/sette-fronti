@@ -2,14 +2,14 @@
 const V=(n,s,p,h='',f)=>[n,s,p,h,...(f?[f]:[])];
 export const vesti={
  inf:V('Gruppi','gruppo','gruppi','','inf'),
- art:V('Lanciatori','lanciatore','lanciatori','rumorosi: attirano gli infetti','art'),
+ art:V('Tiratori','tiratore','tiratori','rumorosi: attirano gli infetti','art'),
  mec:V('Staffette','staffetta','staffette','percorrono 2 territori, se il primo è amico','furgone'),
- arm:V('Pesi massimi','peso massimo','pesi massimi','rumorosi: attirano gli infetti','carro'),
+ arm:V('Colossi','colosso','colossi','rumorosi: attirano gli infetti','carro'),
  htk:V('Bruti','bruto','bruti','lenti, ma quasi inarrestabili','bruto'),
  mar:V('Nuotatori','nuotatore','nuotatori','2 dadi in più quando sbarcano','inf'),
  par:V('Squadre di elisoccorso','squadra di elisoccorso','squadre di elisoccorso','volano fino a 2 regioni di distanza e attaccano con 1 dado in più','eli'),
  bun:V('Barricate','barricata','barricate','non si muovono, ma sono molto forti in difesa','barricata'),
- ftr:V('Stormi','stormo','stormi','rumorosi: attirano gli infetti','jet'),cf:V('Stormi imbarcati','stormo imbarcato','stormi imbarcati','','jet'),
+ ftr:V('Squadre volanti','squadra volante','squadre volanti','rumorose: attirano gli infetti','jet'),cf:V('Squadre volanti imbarcate','squadra volante imbarcata','squadre volanti imbarcate','','jet'),
  tac:V('Elicotteri pesanti','elicottero pesante','elicotteri pesanti','i più efficaci contro terra e navi','cobra'),bmb:V('Aerocisterne','aerocisterna','aerocisterne','','b52'),
  tra:V('Traghetti','traghetto','traghetti','ognuno porta 2 gruppi, oppure 1 gruppo e 1 mezzo pesante','tra'),
  dd:V('Motovedette','motovedetta','motovedette','veloci e a buon prezzo','dd'),cr:V('Mercantili armati','mercantile armato','mercantili armati','','cr'),

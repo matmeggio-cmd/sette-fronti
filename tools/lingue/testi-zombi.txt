@@ -4,7 +4,7 @@ Invasione di zombi sull’isola di Tramonda. I vivi cercano una cura, gli infett
 Grande Brusio: Bivio Rosso, Mercati Generali e Diga del Lago. Rete dei Vivi: Bivio Rosso, Stazione Grande e Segheria. ¦ Great Hum: Red Junction, the Wholesale Market and the Lake Dam. Network of the Living: Red Junction, the Great Station and the Sawmill. ¦ Gran Zumbido: el Cruce Rojo, el Gran Mercado y la Presa del Lago. Red de los Vivos: el Cruce Rojo, la Gran Estación y el Aserradero.
 # Regole speciali
 Chi cade si rialza: ogni 3 unità di terra perse dai vivi in una battaglia, 1 gruppo si rialza con gli infetti rimasti, fino a 2 per battaglia. Se invece i vivi eliminano lì tutti gli infetti, almeno 3 unità, e tengono un laboratorio, 1 gruppo guarisce e passa con loro. ¦ The fallen get up: for every 3 land units the living lose in a battle, 1 group gets up on the side of the infected still there, up to 2 per battle. If instead the living clear out all the infected there, at least 3 units, and hold a laboratory, 1 group recovers and joins them. ¦ Quien cae se levanta: por cada 3 unidades de tierra que pierden los vivos en una batalla, 1 grupo se levanta con los infectados que quedan, hasta 2 por batalla. Si en cambio los vivos eliminan allí a todos los infectados, al menos 3 unidades, y conservan un laboratorio, 1 grupo se cura y se une a ellos.
-Il rumore: se i vivi combattono con almeno 3 unità rumorose, cioè lanciatori, pesi massimi, stormi o elicotteri, il territorio rimbomba. Nel round dopo gli infetti ci arrivano anche da 2 territori di distanza, fino a 4 unità per ordine, e lì attaccano con 2 dadi in più. Se i vivi attaccano senza unità rumorose vanno in punta di piedi: 2 dadi in più. ¦ Noise: if the living fight with at least 3 noisy units, meaning throwers, heavyweights, flocks or helicopters, the territory echoes. Next round the infected can reach it even from 2 territories away, up to 4 units per order, and attack there with 2 extra dice. If the living attack without noisy units they go on tiptoe: 2 extra dice. ¦ El ruido: si los vivos combaten con al menos 3 unidades ruidosas, es decir, lanzadores, pesos pesados, bandadas o helicópteros, el territorio retumba. En la ronda siguiente los infectados llegan allí incluso desde 2 territorios de distancia, hasta 4 unidades por orden, y atacan con 2 dados más. Si los vivos atacan sin unidades ruidosas van de puntillas: 2 dados más.
+Il rumore: se i vivi combattono con almeno 3 unità rumorose, cioè tiratori, colossi, squadre volanti o elicotteri, il territorio rimbomba. Nel round dopo gli infetti ci arrivano anche da 2 territori di distanza, fino a 4 unità per ordine, e lì attaccano con 2 dadi in più. Se i vivi attaccano senza unità rumorose vanno in punta di piedi: 2 dadi in più. ¦ Noise: if the living fight with at least 3 noisy units, meaning shooters, behemoths, flying squads or helicopters, the territory echoes. Next round the infected can reach it even from 2 territories away, up to 4 units per order, and attack there with 2 extra dice. If the living attack without noisy units they go on tiptoe: 2 extra dice. ¦ El ruido: si los vivos combaten con al menos 3 unidades ruidosas, es decir, tiradores, colosos, escuadrillas o helicópteros, el territorio retumba. En la ronda siguiente los infectados llegan allí incluso desde 2 territorios de distancia, hasta 4 unidades por orden, y atacan con 2 dados más. Si los vivos atacan sin unidades ruidosas van de puntillas: 2 dados más.
 La cura: a inizio round ogni laboratorio tranquillo in mano ai vivi mette da parte 1 provetta, fino a 2. In mano agli infetti ne perde 1. Con 2 provette in tutti e 3 i laboratori, dal round 6, la Rete dei Vivi vince. I laboratori sono Ospedale Grande, Serra Sperimentale e Acquario. ¦ The cure: at the start of each round every quiet laboratory held by the living stores 1 vial, up to 2. Held by the infected, it loses 1. With 2 vials in all 3 laboratories, from round 6, the Network of the Living wins. The laboratories are the Great Hospital, the Test Greenhouse and the Aquarium. ¦ La cura: al inicio de cada ronda, cada laboratorio tranquilo en manos de los vivos guarda 1 probeta, hasta 2. En manos de los infectados pierde 1. Con 2 probetas en los 3 laboratorios, desde la ronda 6, la Red de los Vivos gana. Los laboratorios son el Gran Hospital, el Invernadero Experimental y el Acuario.
 attirati dal rumore ¦ drawn by the noise ¦ atraídos por el ruido
 in punta di piedi ¦ on tiptoe ¦ de puntillas
@@ -38,15 +38,15 @@ Una provetta in più {0@}. ¦ One more vial {0:in}. ¦ Una probeta más {0:in}.
 L’isola cammina in pantofole: per questo round il rumore non conta. ¦ The island walks in slippers: noise doesn’t count this round. ¦ La isla camina en zapatillas: en esta ronda el ruido no cuenta.
 # Unità
 Gruppi ¦ Groups ¦ Grupos
-Lanciatori ¦ Throwers ¦ Lanzadores
+Tiratori ¦ Shooters ¦ Tiradores
 Staffette ¦ Runner crews ¦ Cuadrillas veloces
-Pesi massimi ¦ Heavyweights ¦ Pesos pesados
+Colossi ¦ Behemoths ¦ Colosos
 Bruti ¦ Brutes ¦ Brutos
 Nuotatori ¦ Swimmers ¦ Nadadores
 Squadre di elisoccorso ¦ Heli-rescue teams ¦ Equipos de helirrescate
 Barricate ¦ Barricades ¦ Barricadas
-Stormi ¦ Flocks ¦ Bandadas
-Stormi imbarcati ¦ Carried flocks ¦ Bandadas embarcadas
+Squadre volanti ¦ Flying squads ¦ Escuadrillas
+Squadre volanti imbarcate ¦ Carried flying squads ¦ Escuadrillas embarcadas
 Elicotteri pesanti ¦ Heavy helicopters ¦ Helicópteros pesados
 Aerocisterne ¦ Tanker planes ¦ Aviones cisterna
 Motovedette ¦ Patrol boats ¦ Patrulleras
@@ -55,6 +55,7 @@ Batiscafi ¦ Bathyscaphes ¦ Batiscafos
 Navi piattaforma ¦ Platform ships ¦ Barcos plataforma
 Rompighiaccio ¦ Icebreakers ¦ Rompehielos
 rumorosi: attirano gli infetti ¦ noisy: they draw the infected ¦ ruidosos: atraen a los infectados
+rumorose: attirano gli infetti ¦ noisy: they draw the infected ¦ ruidosas: atraen a los infectados
 veloci e a buon prezzo ¦ fast and cheap ¦ rápidas y baratas
 ognuno porta 2 gruppi, oppure 1 gruppo e 1 mezzo pesante ¦ each carries 2 groups, or 1 group and 1 heavy vehicle ¦ cada uno lleva 2 grupos, o 1 grupo y 1 vehículo pesado
 # Eventi e ricerche
@@ -67,19 +68,19 @@ Auto in doppia fila ¦ Double-parked cars ¦ Coches en doble fila
 Una canzone alla radio ¦ A song on the radio ¦ Una canción en la radio
 Scatolette scadute ¦ Out-of-date tins ¦ Latas caducadas
 Motori truccati ¦ Souped-up engines ¦ Motores trucados
-+1 dado agli stormi ¦ +1 die for flocks ¦ +1 dado a las bandadas
++1 dado alle squadre volanti ¦ +1 die for flying squads ¦ +1 dado a las escuadrillas
 Mira paziente ¦ Patient aim ¦ Puntería paciente
-+1 dado ai lanciatori ¦ +1 die for throwers ¦ +1 dado a los lanzadores
++1 dado ai tiratori ¦ +1 die for shooters ¦ +1 dado a los tiradores
 Fari da ricerca ¦ Searchlights ¦ Focos de búsqueda
 +1 dado agli elicotteri pesanti ¦ +1 die for heavy helicopters ¦ +1 dado a los helicópteros pesados
 Paraurti rinforzati ¦ Reinforced bumpers ¦ Parachoques reforzados
-+1 dado ai pesi massimi e ai bruti ¦ +1 die for heavyweights and brutes ¦ +1 dado a los pesos pesados y a los brutos
++1 dado ai colossi e ai bruti ¦ +1 die for behemoths and brutes ¦ +1 dado a los colosos y a los brutos
 Pompe di riserva ¦ Spare pumps ¦ Bombas de reserva
 +2 benzina a round ¦ +2 fuel per round ¦ +2 de gasolina por ronda
 # Doti e obiettivi
 Tutti in coda: nei round pari, 1 gruppo gratuito a Lumera Centro. ¦ Everyone in line: on even rounds, 1 free group in Lumera Centre. ¦ Todos a la cola: en las rondas pares, 1 grupo gratis en Lumera Centro.
 Corsa nel sottobosco: +2 dadi quando attacca con almeno 2 staffette. ¦ Race through the undergrowth: +2 dice when attacking with at least 2 runner crews. ¦ Carrera por la maleza: +2 dados cuando ataca con al menos 2 cuadrillas veloces.
-Nastro giallo: +2 dadi quando difende con almeno 2 lanciatori. ¦ Yellow tape: +2 dice when defending with at least 2 throwers. ¦ Cinta amarilla: +2 dados cuando defiende con al menos 2 lanzadores.
+Nastro giallo: +2 dadi quando difende con almeno 2 tiratori. ¦ Yellow tape: +2 dice when defending with at least 2 shooters. ¦ Cinta amarilla: +2 dados cuando defiende con al menos 2 tiradores.
 Porte sprangate: +2 dadi quando difende un territorio delle Comunità. ¦ Bolted doors: +2 dice when defending a territory of the Communities. ¦ Puertas atrancadas: +2 dados cuando defiende un territorio de las Comunidades.
 La fila si allunga: Mercati Generali ¦ The queue gets longer: the Wholesale Market ¦ La cola se alarga: el Gran Mercado
 Una gita al mare: Acquario e Cala Pescatori ¦ A day at the seaside: the Aquarium and Fishers’ Cove ¦ Una excursión al mar: el Acuario y la Cala de los Pescadores
@@ -134,9 +135,9 @@ Il sentiero si richiude ¦ The trail closes behind you ¦ El sendero se cierra
 Il guardaparco è cresciuto ¦ The ranger has grown ¦ El guardabosques ha crecido
 1 bruto arriva subito a Selvabruna, nella Segheria o nel Campeggio dei Pini. ¦ 1 brute arrives at once in Brownwood, at the Sawmill or at Pinewood Campsite. ¦ 1 bruto llega enseguida a Selvaparda, al Aserradero o al Camping de los Pinos.
 Lucciole sbagliate ¦ The wrong fireflies ¦ Luciérnagas equivocadas
-Scegli un territorio nemico entro 2 regioni da un tuo stormo: chi lo difende lancia 2 dadi in meno, per questo round. ¦ Choose an enemy territory within 2 regions of one of your flocks: its defenders roll 2 fewer dice this round. ¦ Elige un territorio enemigo a 2 regiones como máximo de una bandada tuya: quien lo defiende lanza 2 dados menos en esta ronda.
+Scegli un territorio nemico entro 2 regioni da una tua squadra volante: chi lo difende lancia 2 dadi in meno, per questo round. ¦ Choose an enemy territory within 2 regions of one of your flying squads: its defenders roll 2 fewer dice this round. ¦ Elige un territorio enemigo a 2 regiones como máximo de una escuadrilla tuya: quien lo defiende lanza 2 dados menos en esta ronda.
 Pioggia di pigne ¦ A rain of pine cones ¦ Lluvia de piñas
-+3 dadi quando difendi un territorio con almeno 1 lanciatore. ¦ +3 dice when you defend a territory with at least 1 thrower. ¦ +3 dados cuando defiendes un territorio con al menos 1 lanzador.
++3 dadi quando difendi un territorio con almeno 1 tiratore. ¦ +3 dice when you defend a territory with at least 1 shooter. ¦ +3 dados cuando defiendes un territorio con al menos 1 tirador.
 Mezz’ora di letargo ¦ Half an hour of hibernation ¦ Media hora de hibernación
 # Elio Sarti
 Elio Sarti ¦ Elio Sarti ¦ Elio Sarti
@@ -183,7 +184,7 @@ Ricevi subito 1 benzina e 4 provviste. ¦ Receive 1 fuel and 4 supplies at once.
 Tutti in pantofole ¦ Everyone in slippers ¦ Todos en zapatillas
 In questo round gli infetti non hanno dadi in più dove il rumore rimbomba, e il rumore che fai non li attira. ¦ This round the infected get no extra dice where noise echoes, and the noise you make doesn’t draw them. ¦ En esta ronda los infectados no tienen dados extra donde el ruido retumba, y el ruido que haces no los atrae.
 Trattori in prima fila ¦ Tractors in the front row ¦ Tractores en primera fila
-+3 dadi quando attacchi con almeno 1 peso massimo. ¦ +3 dice when you attack with at least 1 heavyweight. ¦ +3 dados cuando atacas con al menos 1 peso pesado.
++3 dadi quando attacchi con almeno 1 colosso. ¦ +3 dice when you attack with at least 1 behemoth. ¦ +3 dados cuando atacas con al menos 1 coloso.
 Il cane di guardia ¦ The guard dog ¦ El perro guardián
 1 gruppo nasce subito in ognuno dei tuoi 2 territori più esposti. ¦ 1 group appears at once in each of your 2 most exposed territories. ¦ 1 grupo aparece enseguida en cada uno de tus 2 territorios más expuestos.
 Il passaparola ¦ Word of mouth ¦ El boca a boca
@@ -200,3 +201,6 @@ in mano al Soccorso ¦ in Rescue hands ¦ en manos del Rescate
 Bandiera delle Comunità su {0} ¦ Community flag over {0:n} ¦ Bandera de las Comunidades {0:in}
 {0} in mano alle Comunità ¦ {0} in the Communities’ hands ¦ {0}, en manos de las Comunidades
 in mano alle Comunità ¦ in the Communities’ hands ¦ en manos de las Comunidades
+Quando i vivi perdono molte unità, alcune si rialzano con gli infetti. ¦ When the living lose many units, some get up again on the side of the infected. ¦ Cuando los vivos pierden muchas unidades, algunas se levantan con los infectados.
+Le armi rumorose attirano gli infetti. Se i vivi attaccano in silenzio lanciano 2 dadi in più. ¦ Noisy weapons attract the infected. If the living attack quietly they roll 2 extra dice. ¦ Las armas ruidosas atraen a los infectados. Si los vivos atacan en silencio lanzan 2 dados más.
+I vivi vincono se riempiono di provette i 3 laboratori, dal round 6. ¦ The living win if they fill all 3 laboratories with vials, from round 6. ¦ Los vivos ganan si llenan de probetas los 3 laboratorios, desde la ronda 6.

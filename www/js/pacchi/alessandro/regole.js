@@ -21,7 +21,7 @@ export default ({R,IDS,NAT,U,ORDER,E,na,rg,Up,lontano})=>{
    if(re(g)===b.reg&&b.B.AX.some(x=>x.n===RE&&x.t==='arm'))give('AX',CARICA,'Alessandro in persona')},
   dopo(g,b){if(b.sea||!b.notes.some(t=>/Alessandro in persona/.test(t)))return;g.sp.usa=g.round;const c=q=>b.B[q].filter(x=>U[x.t].k==='L'&&!x.dead&&!x.esc).length;if(c('AX')||!c('AL'))return;
    g.sp.fer=g.round+1;g.nat[RE].stress+=STRESS;E.log(g,`Alessandro è ferito ${rg(b.reg,'in')}: per un round non combatte, +${STRESS} stress ${na(RE,'per')}.`,b.reg)},
-  preso(g,i,n,old){if(!CAPITALI.includes(i)||!old||old==='NEU'||NAT[old].s===NAT[n].s)return;(g.sp.resa??={})[i]=NAT[n].s;g.sp.tes??={};if(!g.sp.tes[i]){g.sp.tes[i]=1;g.nat[n].oil+=TESORO;E.log(g,`${Up(na(n))} ${nv(n,'apre','aprono')} il tesoro ${rg(i,'di')}: ${TESORO} denaro.`,i)}},
+  preso(g,i,n,old){if(!CAPITALI.includes(i)||!old||old==='NEU'||NAT[old].s===NAT[n].s)return;(g.sp.resa??={})[i]=NAT[n].s;g.sp.tes??={};if(!g.sp.tes[i]){g.sp.tes[i]=1;g.nat[n].oil+=TESORO;E.log(g,`${Up(na(n))} ${nv(n,'apre','aprono')} il tesoro ${rg(i,'di')}: ${TESORO} monete.`,i)}},
   // IA
   preda:(g,n,i)=>i==='aetax'&&n!=='XPE',
   pregio:(g,i)=>(CAPITALI.includes(i)?6:0)+(PORTI.includes(i)?4:0)+(g.cfg.victory==='cap'&&(META.includes(i)||BERS.includes(i))?10:META.some(j=>R[i].adj.includes(j))?4:0)+(vasta(g)&&tappa(g,i)?10:0),
@@ -34,7 +34,7 @@ export default ({R,IDS,NAT,U,ORDER,E,na,rg,Up,lontano})=>{
   note(g,i){const o=[],s=lato(g,i);
    if(re(g)===i)o.push(['Alessandro è qui','guida la cavalleria pesante: nella sua battaglia lancia 3 dadi in più. Se perde, è ferito.']);
    const v=prese(g).find(([c,q])=>vicini(c).includes(i)&&cede(g,i,q));if(v)o.push(['Pronti ad arrendersi',`al prossimo round passa ${na(g.reg[v[0]].own,'a')}. Per tenerlo servono almeno ${TIENE} unità.`]);
-   if(CAPITALI.includes(i))o.push(['Capitale del regno',(g.sp.tes?.[i]?'il tesoro è già vuoto. ':`nel tesoro ci sono ${TESORO} denaro. `)+'Se cade, al round dopo si arrendono i territori vicini con meno di 2 unità.']);
+   if(CAPITALI.includes(i))o.push(['Capitale del regno',(g.sp.tes?.[i]?'il tesoro è già vuoto. ':`nel tesoro ci sono ${TESORO} monete. `)+'Se cade, al round dopo si arrendono i territori vicini con meno di 2 unità.']);
    if(PORTI.includes(i))o.push(['Porto della flotta persiana',s==='AL'?'se cade, la flotta persiana lancia 1 dado in meno nel Mediterraneo.':'perduto: la flotta persiana lancia 1 dado in meno nel Mediterraneo.']);return o},
   stato(g){const r=re(g),k=porti(g);return[
    ['Alessandro',!vivo(g)?'non combatte più.':ferito(g)?`è ferito: torna a combattere dal round ${g.sp.fer+1}.`:r?`è ${rg(r,'in')}, con la cavalleria pesante.`:g.sp.usa===g.round?'ha già combattuto in questo round.':'non ha abbastanza cavalleria pesante con sé: ne servono almeno 2 squadroni.'],

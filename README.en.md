@@ -24,17 +24,29 @@ Nobody waits for anyone else's turn. Everyone plans at the same moment, in secre
 
 - **Secret orders.** Everyone's plans are revealed together. Reading the others matters as much as playing well yourself.
 - **Pacts and betrayals.** Offer the enemy a secret truce. Keep it and earn a medal. Break it, and everyone will read about it in the paper.
-- **National cards.** Every nation has a secret deck: 319 cards in all, played face down along with your orders.
+- **National cards.** Every nation has a secret deck: 739 cards in all, played face down along with your orders.
 - **Commanders with character.** Each has an ability, a way of fighting and something to say.
 - **End-of-game trophies.** They reward how you played and how you treated the others.
+- **Medals and gear.** 47 medals and 22 trophies unlock dice, camouflage, frames and titles. They only change how things look, never the rules.
 
-## Twenty scenarios
+## 39 scenarios
 
 | Scenario | What it is about |
 |---|---|
+| **Athens against Sparta 431 BC** | Athens has the ships and the silver of the islands, Sparta has the best soldiers: victory goes to whoever learns to fight the other’s war |
+| **Alexander the Great 334 BC** | A small army crosses into Asia and challenges the largest empire in the world, one capital after another |
+| **Rome against Carthage 218 BC** | Hannibal is in the Alps with his elephants, and a single sea lies between the two cities |
+| **Vikings 865** | Longships that row up the rivers, and kingdoms that pay for peace |
+| **Wars of the Roses 1455** | Two branches of one family, one crown, and a king who passes from hand to hand |
+| **Japan of the Samurai 1600** | Two armies fight over Japan, and some lords have not yet chosen a side |
+| **Napoleon 1805** | One man against four powers, from Lisbon to Moscow |
+| **American Civil War 1861** | Trains, rivers and blockaded ports: the end of slavery is at stake |
+| **Franco-Prussian War 1870** | German trains race to the Rhine, and Paris prepares for a siege |
 | **Great War 1914** | Trenches, gas and cavalry, from Belgium to the Caucasus |
 | **Caporetto and the Piave 1917** | A single battle, in 44 zones: break through and run, or fall back and hold the river |
+| **Russian Civil War 1919** | Reds, Whites and peoples who want a state of their own, along the railways |
 | **September 1939** | Poland stands alone. The USSR and the United States are not yet at war |
+| **Winter War 1939** | Finland holds out in the snow against a much larger army |
 | **Spring 1942** | The war at its height, all over the world |
 | **El Alamein 1942** | A single battle, in 34 zones: little oil, minefields and one gap between the sea and the Qattara Depression |
 | **Stalingrad 1942** | A single battle, in 40 zones: close the pocket, or keep the supply road open |
@@ -47,13 +59,19 @@ Nobody waits for anyone else's turn. Everyone plans at the same moment, in secre
 | **Jutland 1916** | Tactical battle on hexes, all at sea: lines of battleships in the haze, then the night, torpedoes and the minefields on the way home. You choose the reserves. For one player, against the computer |
 | **Midway 1942** | Tactical battle on hexes, all at sea: carriers, scout planes and fleets hidden in the clouds, with reserves you choose. For one player, against the computer |
 | **Yom Kippur 1973** | Tactical battle on hexes: Sinai and the Golan attacked together, one reserve to move between the two fronts, and missiles that keep aircraft away. Invented commanders. For one player, against the computer |
+| **Iwo Jima 1945** | Tactical battle on hexes: an island of black ash, tunnels the enemy reappears from, and entrances to seal one by one. You choose the reserves. For one player, against the computer |
 | **Ardennes 1944** | Tactical battle on hexes: snow, fog and a race to the Meuse, with reserves you choose. For one player, against the computer |
+| **Arnhem 1944** | Tactical battle on hexes: paratroopers and gliders to drop wherever you like, bridges that blow up and a single road to the Rhine. For one player, against the computer |
 | **Berlin 1945** | Tactical battle on hexes: ten days, house by house, one unit at a time. For one player, against the computer |
 | **Cold War 1946** | Alternative history: what if peace did not hold? |
+| **Asia 1948** | China decides its civil war, while further south the European empires meet people who no longer want them |
 | **Korea 1950** | Hold Busan, land at Inchon |
 | **Cold War 1962** | The missiles are in Cuba. Win without setting off the nuclear alert |
 | **Vietnam 1965** | Jungle, helicopters and a trail nobody can close |
 | **Falklands/Malvinas 1982** | A single battle, in 31 zones: a fleet from far away, jets on the coast, islands to retake |
+| **Worlds of the Beacon** | Science fiction: nine worlds around a dead star, and someone who wants to put it out |
+| **The Island of the Hum** | Zombies: the living look for a cure, the infected follow every noise |
+| **Lands of Aurenda** | Fantasy: elves, dwarves and humans against orcs and shadows. A dragon sleeps in between |
 
 There is also a **daily challenge**: one short battle, the same for everyone, with three stars to earn.
 

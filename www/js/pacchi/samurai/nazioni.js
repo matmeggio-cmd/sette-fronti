@@ -21,7 +21,7 @@ export default {
  arti:{in:'sjsat sjhyu sjhig sjhiz sjchi sjbun sjnag sjizu sjaki sjbiz sjina sjhar sjtan sjiyo sjtos sjawa sjset sjyam sjyat sjomi sjise sjmin sjowa sjmik sjsur sjsag sjmus sjkaz sjhit sjsmt sjkai sjshn sjech sjkag sjego sjdew'},nel:'',
  schieramenti:{'Esercito dell’Ovest':'l’','Esercito dell’Est':'l’'},
  doti:{
-  JTY:[v('Il tesoro di Osaka: 1 denaro e 1 provvista in più a ogni round.','res',{v:[1,0,1]})],
+  JTY:[v('Il tesoro di Osaka: 1 moneta e 1 provvista in più a ogni round.','res',{v:[1,0,1]})],
   JMO:[v('Signori del Mare Interno: +2 dadi nelle battaglie navali.','sea',{d:2})],
   JSH:[v('Tiratori di Satsuma: +2 dadi quando difendono con almeno 2 reparti con armi da fuoco.','def',{u:'art',m:2,d:2})],
   JTO:[v('Veterani di Mikawa: +2 dadi quando attaccano con almeno 3 reparti di samurai.','atk',{u:'arm',m:3,d:2})],

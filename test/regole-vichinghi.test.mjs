@@ -11,9 +11,9 @@ test('navi lunghe: dalla foce si risale il fiume, fino a 4 unità',()=>{
  E.add(g,'vkmfr','BDA','cr',1);E.add(g,'vkfia','BFR','inf',4);assert.ok(!vai(g,'BFR','vkfia',{inf:3}).vkwil,'solo i Vichinghi risalgono')});
 test('una palizzata ferma le navi, ma si può assalire',()=>{
  const g=pronta();E.add(g,'vkhed','BDA','inf',6);E.add(g,'vkmfr','BDA','dd',1);E.add(g,'vklon','BAN','bun',1);const d=vai(g,'BDA','vkhed',{inf:3});assert.equal(d.vklon,'galleria');assert.ok(!d.vkwil);assert.equal(d.vklot,'galleria','il Reno resta aperto');assert.ok(noteDi(g,'vkwil').some(q=>/palizzata più a valle/.test(q[1])))});
-test('danegeld: chi ha 6 denaro ne paga 3 e il fiume resta chiuso per un round',()=>{
+test('danegeld: chi ha 6 monete ne paga 3 e il fiume resta chiuso per un round',()=>{
  const g=pronta();E.add(g,'vkhed','BDA','inf',6);E.add(g,'vkmma','BNO','dd',2);for(const n in g.nat)g.nat[n].oil=0;g.nat.BFR.oil=6;E.endRound(g);assert.equal(g.nat.BFR.oil,3);assert.equal(g.nat.BNO.oil,3);assert.equal(g.sp.tre.sen,g.round);
- E.add(g,'vksom','BNO','inf',2);g.reg.vksom.own='BNO';assert.ok(!vai(g,'BNO','vksom',{inf:2}).vkpar,'tregua sulla Senna');assert.ok(noteDi(g,'vkpar').some(q=>/tregua/.test(q[1])));E.endRound(g);assert.equal(g.nat.BFR.oil,3,'con 3 denaro non si paga');assert.equal(vai(g,'BNO','vksom',{inf:2}).vkpar,'galleria','la tregua dura un round')});
+ E.add(g,'vksom','BNO','inf',2);g.reg.vksom.own='BNO';assert.ok(!vai(g,'BNO','vksom',{inf:2}).vkpar,'tregua sulla Senna');assert.ok(noteDi(g,'vkpar').some(q=>/tregua/.test(q[1])));E.endRound(g);assert.equal(g.nat.BFR.oil,3,'con 3 monete non si paga');assert.equal(vai(g,'BNO','vksom',{inf:2}).vkpar,'galleria','la tregua dura un round')});
 test('burh: dal round 4 un dado per ogni burh vicino presidiato, fino a 3',()=>{
  const g=pronta(),prova=()=>{g.reg.vkwil.u={};E.add(g,'vkwil','BWE','inf',2);E.add(g,'vkwil','BDA','inf',2);return note(g,'vkwil')};for(const i of['vkwin','vksom','vkhwi'])E.add(g,i,i==='vkhwi'?'BAN':'BWE','inf',1);
  assert.doesNotMatch(prova(),/burh/);g.round=4;assert.ok(/\+3[^+]*burh vicini/.test(prova()),prova());g.reg.vksom.u={};assert.ok(/\+2[^+]*burh vicini/.test(prova()));E.add(g,'vklon','BAN','inf',1);assert.ok(/\+3/.test(prova()));

@@ -4,7 +4,7 @@ export default {
  naz:{
   TPO:{n:'Armata del Potomac',a:'l’',c:'#3d5f9c',th:9,cap:'cwwas',el:'cap',ag:'dell’Unione',no:'',mx:{inf:6,art:3,mec:1.2,arm:1.2,htk:.5,mar:.6,bun:.4,dd:.8,cr:.5,bb:.2}},
   TOV:{n:'Armate dell’Ovest',a:'le',c:'#7d9fd0',th:9,cap:'cwstl',el:'cap',ag:'dell’Unione',no:'',mx:{inf:6,art:3,mec:1.4,arm:1.2,htk:.5,mar:.5,bun:.3,dd:.7,cr:.4,bb:.1}},
-  TVI:{n:'Armata della Virginia',a:'l’',c:'#9d9f97',th:9,cap:'cwric',el:'cap',ag:'confederata',no:'bb',mx:{inf:7,art:2.4,mec:1.5,arm:1,htk:.2,mar:.1,bun:1,dd:.2,cr:.1}},
+  TVI:{n:'Armata della Virginia',a:'l’',c:'#5f6266',th:9,cap:'cwric',el:'cap',ag:'confederata',no:'bb',mx:{inf:7,art:2.4,mec:1.5,arm:1,htk:.2,mar:.1,bun:1,dd:.2,cr:.1}},
   TTE:{n:'Armata del Tennessee',a:'l’',c:'#c39a62',th:8,cap:'cwatl',el:'cap',ag:'confederata',no:'bb',mx:{inf:7,art:2.4,mec:1.7,arm:1,htk:.2,mar:.1,bun:1,dd:.2,cr:.1}}},
  // chi manca non vuole l’articolo: Richmond, New York, Vicksburg…
  arti:{la:'cwget cwnen cwwvi cwshe cwcha cwflo cwshr',il:'cwkan cwmow cwlou cwpad cwcht cwokl cwgal cwtex','l’':'cwind cwcai cwiow cwsel cwark'},
@@ -16,7 +16,7 @@ export default {
   tra:V('Vaporetti','vaporetto','vaporetti','ognuno porta 2 fanterie, oppure 1 fanteria e 1 mezzo pesante','vaporetto'),dd:V('Cannoniere','cannoniera','cannoniere','veloci da costruire, buone in ogni flotta','piroscafo'),
   cr:V('Monitori','monitore','monitori','','monitor'),bb:V('Navi corazzate','nave corazzata','navi corazzate','','corazzata6')},
  doti:{
-  TPO:[v('Officine del Nord: 1 denaro, 1 ferro e 1 provvista in più a ogni round.','res',{v:[1,1,1]})],
+  TPO:[v('Officine del Nord: 1 moneta, 1 ferro e 1 provvista in più a ogni round.','res',{v:[1,1,1]})],
   TOV:[v('Cannoni in prima fila: +2 dadi quando attacca con almeno 2 cannoni.','atk',{u:'art',m:2,d:2})],
   TVI:[v('Linee interne: +2 dadi quando difende Manassas, la Valle dello Shenandoah o Richmond.','def',{r:['cwman','cwshe','cwric'],d:2})],
   TTE:[v('Cavalcate lontane: +2 dadi quando attacca con almeno 2 cavallerie.','atk',{u:'mec',m:2,d:2})]},

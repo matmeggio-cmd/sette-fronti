@@ -195,3 +195,6 @@ in mano ai Nomadi ¦ in Nomad hands ¦ en manos de los Nómadas
 Bandiera del Consorzio su {0} ¦ Consortium flag over {0:n} ¦ Bandera del Consorcio {0:in}
 {0} in mano al Consorzio ¦ {0} in Consortium hands ¦ {0}, en manos del Consorcio
 in mano al Consorzio ¦ in Consortium hands ¦ en manos del Consorcio
+Quattro archi uniscono mondi lontani, e a ogni round cambiano destinazione. ¦ Four arches join distant worlds, and every round they change destination. ¦ Cuatro arcos unen mundos lejanos, y cada ronda cambian de destino.
+Chi sbarca da una zona illuminata lancia 3 dadi in meno. A ogni round la luce si sposta. ¦ Whoever lands from a lit zone rolls 3 fewer dice. Every round the light moves. ¦ Quien desembarca desde una zona iluminada lanza 3 dados menos. Cada ronda la luz se mueve.
+Smeralda e Ocra hanno uno scudo contro gli sbarchi. Cade se perdono la loro Cupola. ¦ Emerald and Ochre have a shield against landings. It falls if they lose their Dome. ¦ Esmeralda y Ocre tienen un escudo contra los desembarcos. Cae si pierden su Cúpula.

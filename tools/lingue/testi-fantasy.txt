@@ -80,6 +80,7 @@ Il re del drago: Monte Sopito e Miniera Vuota ¦ The dragon’s king: Mount Slum
 Arcieri fra i rami: +2 dadi quando difende con almeno 3 fanterie. ¦ Archers in the branches: +2 dice when defending with at least 3 infantry. ¦ Arqueros entre las ramas: +2 dados cuando defiende con al menos 3 infanterías.
 Porte di pietra: +2 dadi quando difende un territorio dei nani. ¦ Doors of stone: +2 dice when defending a dwarf territory. ¦ Puertas de piedra: +2 dados cuando defiende un territorio de los enanos.
 Gente di mare: +2 dadi nelle battaglie navali. ¦ Seafarers: +2 dice in naval battles. ¦ Gente de mar: +2 dados en las batallas navales.
+Gente di mare ¦ Seafarers ¦ Gente de mar
 Carica dei lupi: +2 dadi quando attacca con almeno 2 cavalcature veloci. ¦ Wolf charge: +2 dice when attacking with at least 2 swift mounts. ¦ Carga de los lobos: +2 dados cuando ataca con al menos 2 monturas veloces.
 I caduti si rialzano: nei round pari, 1 fanteria gratuita alla Cripta dei Re. ¦ The fallen rise again: in even rounds, 1 free infantry in the Crypt of Kings. ¦ Los caídos se levantan: en las rondas pares, 1 infantería gratis en la Cripta de los Reyes.
 # Comandanti
@@ -96,7 +97,7 @@ Urzag Dentelungo ¦ Urzag Longtooth ¦ Urzag Dientelargo
 Capo dei capi ¦ Chief of chiefs ¦ Jefe de jefes
 Ha unito dodici tribù promettendo a tutte la stessa città. Ora gli serve quella città. ¦ He united twelve tribes by promising them all the same city. Now he needs that city. ¦ Unió doce tribus prometiendo a todas la misma ciudad. Ahora necesita esa ciudad.
 Vasmoro il Pallido ¦ Vasmoro the Pale ¦ Vasmoro el Pálido
-Signore della cenere ¦ Lord of ash ¦ Señor de la ceniza
+Re senza tomba ¦ King without a grave ¦ Rey sin tumba
 Fu un re, e non ha mai accettato di smettere. Cerca il drago antico da più di mille anni. ¦ He was once a king, and never agreed to stop. He has sought the ancient dragon for more than a thousand years. ¦ Fue rey, y nunca aceptó dejar de serlo. Busca al dragón antiguo desde hace más de mil años.
 Passo silenzioso ¦ Silent step ¦ Paso silencioso
 +2 dadi quando attacca con non più di 4 unità ¦ +2 dice when attacking with no more than 4 units ¦ +2 dados cuando ataca con 4 unidades como máximo
@@ -223,3 +224,6 @@ in mano nanica ¦ in Dwarven hands ¦ en manos enanas
 Bandiera orchesca su {0} ¦ Orc flag over {0:n} ¦ Bandera orca {0:in}
 {0} in mano orchesca ¦ {0} in Orc hands ¦ {0}, en manos orcas
 in mano orchesca ¦ in Orc hands ¦ en manos orcas
+Dal round 4, chi tiene il Monte Sopito ha il drago dalla sua parte. ¦ From round 4, whoever holds Mount Slumber has the dragon on their side. ¦ Desde la ronda 4, quien tiene el Monte Dormido tiene al dragón de su lado.
+Nel bosco fitto chi difende per il Patto dell’Alba lancia 3 dadi in più. ¦ In the deep woods, defenders of the Dawn Pact roll 3 extra dice. ¦ En el bosque espeso, quien defiende por el Pacto del Alba lanza 3 dados más.
+I nani passano sottoterra da una miniera all’altra. ¦ The dwarves travel underground from one mine to another. ¦ Los enanos pasan bajo tierra de una mina a otra.

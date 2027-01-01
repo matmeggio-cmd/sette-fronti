@@ -1,6 +1,6 @@
 # Napoleone
 Napoleone ¦ Napoleon ¦ Napoleón
-Un uomo contro quattro imperi. Da Lisbona a Mosca, l’Europa cambia padrone a passo di marcia. ¦ One man against four empires. From Lisbon to Moscow, Europe changes hands at marching pace. ¦ Un hombre contra cuatro imperios. De Lisboa a Moscú, Europa cambia de dueño a paso de marcha.
+Un uomo contro quattro potenze. Da Lisbona a Mosca, l’Europa cambia padrone a passo di marcia. ¦ One man against four powers. From Lisbon to Moscow, Europe changes hands at marching pace. ¦ Un hombre contra cuatro potencias. De Lisboa a Moscú, Europa cambia de dueño a paso de marcha.
 Francia: Vienna e Berlino. Coalizione: Alsazia-Renania e Lombardia-Piemonte. ¦ France: Vienna and Berlin. Coalition: Alsace-Rhineland and Lombardy-Piedmont. ¦ Francia: Viena y Berlín. Coalición: Alsacia-Renania y Lombardía-Piamonte.
 Imperi e rivoluzioni ¦ Empires and revolutions ¦ Imperios y revoluciones
 Cannoni, baionette e vascelli. ¦ Cannons, bayonets and ships of the line. ¦ Cañones, bayonetas y navíos de línea.
@@ -38,7 +38,7 @@ Inverno russo ¦ Russian winter ¦ Invierno ruso
 Chi combatte contro la Russia nelle sue terre del nord lancia 3 dadi in meno. ¦ Anyone fighting Russia in its northern lands rolls 3 fewer dice. ¦ Quien combate contra Rusia en sus tierras del norte lanza 3 dados menos.
 Burrasche sull’Atlantico ¦ Atlantic gales ¦ Temporales en el Atlántico
 Prestito dei banchieri ¦ Bankers’ loan ¦ Préstamo de los banqueros
-Tutte le nazioni ricevono 2 denaro. ¦ All nations get 2 gold. ¦ Todas las naciones reciben 2 de dinero.
+Tutte le nazioni ricevono 2 monete. ¦ All nations get 2 coins. ¦ Todas las naciones reciben 2 monedas.
 Ponti bruciati ¦ Burnt bridges ¦ Puentes quemados
 Inno al bivacco ¦ Campfire anthem ¦ Himno en el vivac
 Raccolto magro ¦ Poor harvest ¦ Mala cosecha
@@ -49,7 +49,7 @@ Rimonta dei cavalli ¦ Cavalry remounts ¦ Remonta de caballos
 Forniture di Stato ¦ State supplies ¦ Suministros del Estado
 1 unità in più per ogni arsenale ¦ 1 extra unit for each arsenal ¦ 1 unidad más por cada arsenal
 Carta moneta ¦ Paper money ¦ Papel moneda
-2 denaro in più a round ¦ 2 extra gold per round ¦ 2 más de dinero por ronda
+2 monete in più a round ¦ 2 extra coins per round ¦ 2 monedas más por ronda
 # Obiettivi
 La strada di Vienna: Tirolo-Salisburgo o Vienna ¦ The road to Vienna: Tyrol-Salzburg or Vienna ¦ El camino de Viena: Tirol-Salzburgo o Viena
 Tutta l’Italia: Veneto e Regno di Napoli ¦ All of Italy: Veneto and the Kingdom of Naples ¦ Toda Italia: Véneto y Reino de Nápoles
@@ -65,8 +65,9 @@ Il premio promesso: Hannover ¦ The promised prize: Hanover ¦ El premio prometi
 La battaglia delle nazioni: Sassonia e Boemia ¦ The battle of the nations: Saxony and Bohemia ¦ La batalla de las naciones: Sajonia y Bohemia
 # Punti di forza
 Carica di cavalleria: +2 dadi quando attacca con almeno 2 cavallerie pesanti. ¦ Cavalry charge: +2 dice when attacking with at least 2 heavy cavalry. ¦ Carga de caballería: +2 dados cuando ataca con al menos 2 caballerías pesadas.
-Tributi dei vinti: 1 denaro, 1 ferro e 1 provvista in più a ogni round. ¦ Tribute of the defeated: 1 extra gold, 1 iron and 1 supply every round. ¦ Tributos de los vencidos: 1 de dinero, 1 de hierro y 1 provisión más en cada ronda.
+Tributi dei vinti: 1 moneta, 1 ferro e 1 provvista in più a ogni round. ¦ Tribute of the defeated: 1 extra coin, 1 iron and 1 supply every round. ¦ Tributos de los vencidos: 1 moneda, 1 de hierro y 1 provisión más en cada ronda.
 Padroni del mare: +2 dadi nelle battaglie navali. ¦ Masters of the sea: +2 dice in naval battles. ¦ Dueños del mar: +2 dados en las batallas navales.
+Padroni del mare ¦ Masters of the sea ¦ Dueños del mar
 Tiratori di montagna: +2 dadi quando difende il Tirolo-Salisburgo o l’Illiria. ¦ Mountain marksmen: +2 dice when defending Tyrol-Salzburg or Illyria. ¦ Tiradores de montaña: +2 dados cuando defiende el Tirol-Salzburgo o Iliria.
 Baionette e pazienza: +2 dadi quando difende con almeno 4 fanterie. ¦ Bayonets and patience: +2 dice when defending with at least 4 infantry. ¦ Bayonetas y paciencia: +2 dados cuando defiende con al menos 4 infanterías.
 Riservisti: nei round pari, 1 fanteria gratuita a Berlino. ¦ Reservists: in even rounds, 1 free infantry in Berlin. ¦ Reservistas: en las rondas pares, 1 infantería gratis en Berlín.
@@ -85,7 +86,7 @@ Il sole dopo la nebbia ¦ Sun after the fog ¦ El sol tras la niebla
 +4 dadi quando attacchi la Boemia, la Moravia o Vienna. ¦ +4 dice when you attack Bohemia, Moravia or Vienna. ¦ +4 dados cuando atacas Bohemia, Moravia o Viena.
 Tagliare la linea ¦ Breaking the line ¦ Cortar la línea
 Barili di ghinee ¦ Barrels of guineas ¦ Barriles de guineas
-Un alleato a tua scelta riceve 2 denaro e 1 provvista. ¦ An ally of your choice gets 2 gold and 1 supply. ¦ Un aliado a tu elección recibe 2 de dinero y 1 provisión.
+Un alleato a tua scelta riceve 2 monete e 1 provvista. ¦ An ally of your choice gets 2 coins and 1 supply. ¦ Un aliado a tu elección recibe 2 monedas y 1 provisión.
 Quadrato di baionette ¦ Square of bayonets ¦ Cuadro de bayonetas
 Giubbe rosse sulla spiaggia ¦ Redcoats on the beach ¦ Casacas rojas en la playa
 +4 dadi quando attacchi con uno sbarco dal mare. ¦ +4 dice when you attack with a landing from the sea. ¦ +4 dados cuando atacas con un desembarco desde el mar.
@@ -98,10 +99,10 @@ Ussari dalla pianura ¦ Hussars from the plains ¦ Húsares de la llanura
 Zattere sul Danubio ¦ Rafts on the Danube ¦ Balsas en el Danubio
 Un valzer per dimenticare ¦ A waltz to forget ¦ Un vals para olvidar
 Una carrozza per Parigi ¦ A carriage to Paris ¦ Una carroza a París
-Un matrimonio a corte calma i vicini: la Francia perde 2 medaglie, e tu ricevi 2 denaro. ¦ A royal wedding calms the neighbours: France loses 2 medals, and you get 2 gold. ¦ Una boda en la corte calma a los vecinos: Francia pierde 2 medallas, y tú recibes 2 de dinero.
-La Francia perde 2 medaglie, e l’Austria riceve 2 denaro. ¦ France loses 2 medals, and Austria gets 2 gold. ¦ Francia pierde 2 medallas, y Austria recibe 2 de dinero.
-La Francia perde 1 medaglia, e l’Austria riceve 2 denaro. ¦ France loses 1 medal, and Austria gets 2 gold. ¦ Francia pierde 1 medalla, y Austria recibe 2 de dinero.
-L’Austria riceve 2 denaro. ¦ Austria gets 2 gold. ¦ Austria recibe 2 de dinero.
+Un matrimonio a corte calma i vicini: la Francia perde 2 medaglie, e tu ricevi 2 monete. ¦ A royal wedding calms the neighbours: France loses 2 medals, and you get 2 coins. ¦ Una boda en la corte calma a los vecinos: Francia pierde 2 medallas, y tú recibes 2 monedas.
+La Francia perde 2 medaglie, e l’Austria riceve 2 monete. ¦ France loses 2 medals, and Austria gets 2 coins. ¦ Francia pierde 2 medallas, y Austria recibe 2 monedas.
+La Francia perde 1 medaglia, e l’Austria riceve 2 monete. ¦ France loses 1 medal, and Austria gets 2 coins. ¦ Francia pierde 1 medalla, y Austria recibe 2 monedas.
+L’Austria riceve 2 monete. ¦ Austria gets 2 coins. ¦ Austria recibe 2 monedas.
 Massi giù dal passo ¦ Boulders down the pass ¦ Rocas desde el puerto
 +4 dadi quando difendi il Tirolo-Salisburgo, il Veneto o l’Illiria. ¦ +4 dice when you defend Tyrol-Salzburg, Veneto or Illyria. ¦ +4 dados cuando defiendes el Tirol-Salzburgo, el Véneto o Iliria.
 Due imperatori a cavallo ¦ Two emperors on horseback ¦ Dos emperadores a caballo
@@ -110,7 +111,7 @@ La neve arriva presto ¦ Snow comes early ¦ La nieve llega pronto
 In questo round chi combatte contro di te nei territori russi del nord lancia 2 dadi in meno. ¦ This round, anyone fighting you in the northern Russian territories rolls 2 fewer dice. ¦ En esta ronda quien combate contra ti en los territorios rusos del norte lanza 2 dados menos.
 Fienili in fiamme ¦ Barns ablaze ¦ Graneros en llamas
 Cosacchi alle spalle ¦ Cossacks in the rear ¦ Cosacos a la espalda
-Un nemico a tua scelta perde fino a 1 denaro e 2 provviste. ¦ An enemy of your choice loses up to 1 gold and 2 supplies. ¦ Un enemigo a tu elección pierde hasta 1 de dinero y 2 provisiones.
+Un nemico a tua scelta perde fino a 1 moneta e 2 provviste. ¦ An enemy of your choice loses up to 1 coin and 2 supplies. ¦ Un enemigo a tu elección pierde hasta 1 moneda y 2 provisiones.
 Tutte le campane di Mosca ¦ All the bells of Moscow ¦ Todas las campanas de Moscú
 2 fanterie arrivano subito a Mosca, a Smolensk o in Ucraina. ¦ 2 infantry arrive at once in Moscow, Smolensk or Ukraine. ¦ 2 infanterías llegan de inmediato a Moscú, a Smolensk o a Ucrania.
 La grande ridotta ¦ The great redoubt ¦ El gran reducto
@@ -119,7 +120,7 @@ Guadi di ghiaccio ¦ Fords of ice ¦ Vados de hielo
 +3 dadi quando attacchi con almeno 2 cavallerie leggere. ¦ +3 dice when you attack with at least 2 light cavalry. ¦ +3 dados cuando atacas con al menos 2 caballerías ligeras.
 Avanti, ragazzi! ¦ Forward, lads! ¦ ¡Adelante, muchachos!
 Oro in cambio di ferro ¦ Gold for iron ¦ Oro a cambio de hierro
-Ricevi subito 1 denaro e 4 ferro. ¦ Get 1 gold and 4 iron at once. ¦ Recibe de inmediato 1 de dinero y 4 de hierro.
+Ricevi subito 1 moneta e 4 ferro. ¦ Get 1 coin and 4 iron at once. ¦ Recibe de inmediato 1 moneda y 4 de hierro.
 Croci di latta sui berretti ¦ Tin crosses on their caps ¦ Cruces de hojalata en las gorras
 Una scuola per ufficiali ¦ A school for officers ¦ Una escuela para oficiales
 Apri per sempre un arsenale in un tuo territorio che non ce l’ha. ¦ Open a permanent arsenal in one of your territories that has none. ¦ Abre para siempre un arsenal en un territorio tuyo que no lo tenga.
@@ -201,3 +202,6 @@ in mano austriaca ¦ in Austrian hands ¦ en manos austriacas
 Bandiera prussiana su {0} ¦ Prussian flag over {0:n} ¦ Bandera prusiana {0:in}
 {0} in mano prussiana ¦ {0} in Prussian hands ¦ {0}, en manos prusianas
 in mano prussiana ¦ in Prussian hands ¦ en manos prusianas
+A ogni round la Guardia francese dà 3 dadi in più nella sua prima battaglia. ¦ Every round the French Guard gives 3 extra dice in its first battle. ¦ Cada ronda la Guardia francesa da 3 dados más en su primera batalla.
+Il Regno Unito guadagna da ogni porto aperto al suo commercio. ¦ The United Kingdom earns from every port open to its trade. ¦ El Reino Unido gana con cada puerto abierto a su comercio.
+Dal round 3 Spagna e Portogallo insorgono dove la Francia lascia meno di 3 unità. ¦ From round 3 Spain and Portugal rise up where France leaves fewer than 3 units. ¦ Desde la ronda 3 España y Portugal se sublevan donde Francia deja menos de 3 unidades.

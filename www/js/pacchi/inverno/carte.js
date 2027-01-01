@@ -16,7 +16,7 @@ P('ANO',{
  wfpista:{t:'Ottanta chilometri sugli sci',d:'Fino a 3 fanterie passano subito da Oulu a un altro tuo territorio.',...spedisci('wfoul',(g,n,i)=>mine(g,n,i))},
  wfbuio:{t:'Cinque ore di luce',d:'+4 dadi quando attacchi con almeno 1 reparto di sciatori.',...att(4,con(1,'mec'))}});
 P('APL',{
- wfgranate:{t:'Un giorno di granate',d:'Un settore della linea Mannerheim perde subito 2 dadi.',ia:'trappola',mete:g=>LINEA.filter(i=>fin(g,i)&&(g.sp.lin?.[i]??4)>0),do:(g,n,i)=>{g.sp.lin[i]=Math.max(0,(g.sp.lin[i]??4)-2);return`Trecentomila granate ${rg(i,'su')}: ora chi difende lancia ${g.sp.lin[i]===1?'1 dado':g.sp.lin[i]+' dadi'} in più.`}},
+ wfgranate:{t:'Un giorno di granate',d:'Un settore della linea Mannerheim perde subito 2 dadi.',ia:'trappola',mete:g=>LINEA.filter(i=>fin(g,i)&&(g.sp.lin?.[i]??4)>0),do:(g,n,i)=>{g.sp.lin[i]=Math.max(0,(g.sp.lin[i]??4)-2);return`Trecentomila granate ${rg(i,'su')}: ora chi difende ${g.sp.lin[i]?`lancia ${g.sp.lin[i]===1?'1 dado':g.sp.lin[i]+' dadi'} in più`:'non lancia più dadi in più'}.`}},
  wfslitte:{t:'Slitte dietro i carri',d:'+4 dadi quando attacchi con almeno 2 fanterie e 1 carro leggero.',...att(4,x=>con(2,'inf')(x)&&con(1,'arm')(x))},
  wfbaia:{t:'La baia di notte',d:'+5 dadi quando attacchi Viipuri, Kotka o Käkisalmi. Si gioca dal round 4.',se:g=>g.round>=4,...att(5,qui(['wfvii','wfkot','wfkak']))},
  wfaddestra:{t:'Si ricomincia da capo',d:'4 fanterie arrivano subito a Leningrado o a Volchov.',...rin(['wflen','wfvol'],'inf',4)},

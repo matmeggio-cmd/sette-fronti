@@ -19,7 +19,7 @@ P('DRE',{
  fpmitra:{t:'La macchina di Meudon',d:'Le mitragliatrici sparano a ventaglio: +4 dadi quando difendi con almeno 1 cannone.',...dif(4,con(1,'art'))},
  fpcarica:{t:'Corazzieri tra i luppoli',d:'+4 dadi quando attacchi con almeno 2 corazzieri.',...att(4,con(2,'arm'))},
  fpsortita:{t:'Porte aperte all’alba',d:'+4 dadi quando attacchi un territorio vicino a Parigi, Metz o Belfort, se quella fortezza è assediata.',...att(4,x=>FORTI.some(f=>R[f].adj.includes(x.i)&&S(x.g.reg[f].own)===S(x.n)&&assediata(x.g,f)))},
- fppallone:{t:'Posta in mongolfiera',d:'Un alleato a tua scelta riceve 1 denaro, 1 ferro e 2 provviste.',...aiuti([1,1,2])},
+ fppallone:{t:'Posta in mongolfiera',d:'Un alleato a tua scelta riceve 1 moneta, 1 ferro e 2 provviste.',...aiuti([1,1,2])},
  fpriserva:{t:'La riserva muove da Châlons',d:'Scegli un tuo territorio: se viene attaccato, prima della battaglia accorrono fino a 3 tue unità di terra dai territori vicini.',...cifra},
  fpcartucce:{t:'L’ultima cartuccia',d:'+3 dadi quando difendi con non più di 4 tue unità di terra.',...dif(3,pochi)}});
 P('DLO',{

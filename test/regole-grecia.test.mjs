@@ -18,7 +18,7 @@ test('Strada del grano: pane se è aperta, fame se si spezza in un anello qualsi
  const a=nuova(),b=nuova();for(const g of[a,b])senzaStress(mari(g));E.add(b,'gcpro','YCO','dd',1);E.phaseEconomy(a);E.phaseEconomy(b);assert.equal(a.nat.YAT.mat-b.nat.YAT.mat,3);assert.equal(b.nat.YAT.stress-a.nat.YAT.stress,2)});
 test('Oro del Gran Re: dal round 3, a chi ha meno navi; pari niente; chi attacca la Persia lo perde',()=>{
  const con=(r,o)=>{const g=mari(nuova(),o);g.round=r;return g},oro=g=>{E.phaseEconomy(g);return g.log.filter(l=>/L’oro del Gran Re/.test(l.t)).map(l=>l.t)},P={gcsrn:{YAT:4},gcgco:{YCO:2}};
- assert.equal(oro(con(2,P)).length,0);let g=con(3,P);assert.match(oro(g)[0],/3 denaro e 1 trireme/);assert.equal(nave(g,'gcgco','YCO'),3);
+ assert.equal(oro(con(2,P)).length,0);let g=con(3,P);assert.match(oro(g)[0],/3 monete e 1 trireme/);assert.equal(nave(g,'gcgco','YCO'),3);
  g=con(3,{gcsrn:{YAT:2},gcgco:{YCO:5}});assert.equal(oro(g).length,1);assert.equal(nave(g,'gcsrn','YAT'),3);
  assert.equal(oro(con(3,{gcsrn:{YAT:3},gcgco:{YCO:3}})).length,0);
  g=con(3,P);E.phaseEconomy(g);E.turnOrder(g);E.launchCarriers(g);g.reg.gcsar.u={NEU:{inf:1}};g.reg.gcsar.nside='AL';E.add(g,'gcsar','YSP','arm',30);for(const _ of E.runBattle(g,E.createBattle(g,'gcsar')));assert.equal(g.reg.gcsar.own,'YSP');assert.ok(g.sp.off.AX);

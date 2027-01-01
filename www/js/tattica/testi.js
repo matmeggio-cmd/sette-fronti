@@ -710,6 +710,177 @@ LAGO DI TIBERIADE ¦ SEA OF GALILEE ¦ MAR DE GALILEA
 CANALE DI SUEZ ¦ SUEZ CANAL ¦ CANAL DE SUEZ
 GOLFO DI SUEZ ¦ GULF OF SUEZ ¦ GOLFO DE SUEZ
 STRADA DELLA RISERVA · 400 KM ¦ RESERVE ROAD · 400 KM ¦ CARRETERA DE LA RESERVA · 400 KM
+Cambia zona ¦ Change zone ¦ Cambiar zona
+Lancia ¦ Drop ¦ Lanzar
+{0}: a terra, −{1} ¦ {0}: landed, −{1} ¦ {0}: en tierra, −{1}
+{0}: a terra ¦ {0}: landed ¦ {0}: en tierra
+Il vento lo ha portato in una casella accanto ¦ The wind carried it to a nearby hex ¦ El viento lo llevó a una casilla vecina
+{0}: saltato in aria ¦ {0}: blown up ¦ {0}: volado
+{0}: le cariche non esplodono ¦ {0}: the charges fail ¦ {0}: las cargas no explotan
+{0}: i genieri sono al lavoro ¦ {0}: engineers at work ¦ {0}: los ingenieros trabajan
+{0}: di nuovo aperto ¦ {0}: open again ¦ {0}: abierto de nuevo
+Lancio nemico: {0} ¦ Enemy drop: {0} ¦ Lanzamiento enemigo: {0}
+Arnhem 1944 ¦ Arnhem 1944 ¦ Arnhem 1944
+Mappa di Arnhem a esagoni ¦ Hex map of Arnhem ¦ Mapa hexagonal de Arnhem
+Migliaia di paracadute, una strada sola e i ponti dell’Olanda, fino al Reno. Scegli da che parte stare. ¦ Thousands of parachutes, a single road and the bridges of Holland, all the way to the Rhine. Choose your side. ¦ Miles de paracaídas, una sola carretera y los puentes de Holanda, hasta el Rin. Elige tu bando.
+Attacca: lancia i paracadutisti, prende i ponti e fa passare i carri ¦ Attacks: drops paratroopers, takes the bridges and brings up the tanks ¦ Ataca: lanza paracaidistas, toma los puentes y hace pasar los carros
+Difende: fa saltare i ponti, taglia la strada e tiene Arnhem ¦ Defends: blows the bridges, cuts the road and holds Arnhem ¦ Defiende: vuela los puentes, corta la carretera y mantiene Arnhem
+Tedeschi ¦ Germans ¦ Alemanes
+Caselle di strada che mancano agli Alleati per Arnhem: {0} ¦ Road hexes the Allies still need to reach Arnhem: {0} ¦ Casillas de carretera que faltan a los Aliados hasta Arnhem: {0}
+Il Reno è <b>passato</b> ¦ The Rhine is <b>crossed</b> ¦ El Rin está <b>cruzado</b>
+Strada alleata a <b>1</b> casella dalla meta ¦ Allied road <b>1</b> hex from the goal ¦ Carretera aliada a <b>1</b> casilla de la meta
+Strada alleata a <b>{0}</b> caselle da Arnhem ¦ Allied road <b>{0}</b> hexes from Arnhem ¦ Carretera aliada a <b>{0}</b> casillas de Arnhem
+Ora i lanci: tocca Riserve, scegli Paracadutisti e una zona vicino a un ponte. Oggi hai {0} aerei. Poi muovi verso nord, lungo la strada. ¦ Now the drops: tap Reserves, choose Paratroopers and a zone near a bridge. You have {0} drops today. Then move north along the road. ¦ Ahora los lanzamientos: toca Reservas, elige Paracaidistas y una zona cerca de un puente. Hoy tienes {0} lanzamientos. Luego avanza al norte por la carretera.
+Un reparto all’inizio di un ponte può farlo saltare: toccalo e usa il pulsante. Gli altri vadano verso la strada. ¦ A unit at the end of a bridge can blow it up: tap it and use the button. Send the others towards the road. ¦ Una unidad en la entrada de un puente puede volarlo: tócala y usa el botón. Lleva las demás hacia la carretera.
+Tocca Riserve: dal cielo arrivano 2 reparti al giorno, da sud carri e genieri. I genieri rifanno i ponti saltati. ¦ Tap Reserves: 2 units a day come from the sky, tanks and engineers from the south. Engineers rebuild blown bridges. ¦ Toca Reservas: del cielo llegan 2 unidades al día, del sur carros e ingenieros. Los ingenieros rehacen los puentes volados.
+La barra in alto dice quanta strada manca agli Alleati per Arnhem: conta solo quella collegata al sud. Tutte le regole sono nel menu ≡. ¦ The bar at the top shows how much road the Allies still need to reach Arnhem: only road linked to the south counts. All the rules are in the ≡ menu. ¦ La barra de arriba indica cuánta carretera falta a los Aliados hasta Arnhem: solo cuenta la unida al sur. Todas las reglas están en el menú ≡.
+Lanci: {0} ¦ Drops: {0} ¦ Lanzamientos: {0}
+{0}: il cielo è pieno di aerei, comincia il lancio ¦ {0}: the sky is full of planes, the drop begins ¦ {0}: el cielo está lleno de aviones, empieza el lanzamiento
+{0}: nebbia sugli aeroporti, oggi niente lanci e niente aerei ¦ {0}: fog over the airfields, no drops and no aircraft today ¦ {0}: niebla en los aeródromos, hoy sin lanzamientos ni aviones
+{0}: cielo sereno, si può lanciare ¦ {0}: clear sky, drops are possible ¦ {0}: cielo despejado, se puede lanzar
+Gli Alleati hanno un ponte sul Reno, collegato al sud: {0}. ¦ The Allies hold a bridge over the Rhine, linked to the south: {0}. ¦ Los Aliados tienen un puente sobre el Rin, unido al sur: {0}.
+I tedeschi hanno chiuso il Reno fino al {0}. ¦ The Germans kept the Rhine closed until {0}. ¦ Los alemanes cerraron el Rin hasta el {0}.
+Forza perduta: Alleati <b>{0}</b>, tedeschi <b>{1}</b>. ¦ Strength lost: Allies <b>{0}</b>, Germans <b>{1}</b>. ¦ Fuerza perdida: Aliados <b>{0}</b>, alemanes <b>{1}</b>.
+Gli Alleati vincono se alla fine di un loro turno hanno <b>un ponte sul Reno</b> intero, con la riva nord collegata alla strada che viene da sud, entro il {0}. Altrimenti vincono i tedeschi. ¦ The Allies win if at the end of one of their turns they hold <b>a bridge over the Rhine</b> intact, with the north bank linked to the road from the south, by {0}. Otherwise the Germans win. ¦ Los Aliados ganan si al final de un turno suyo tienen <b>un puente sobre el Rin</b> intacto, con la orilla norte unida a la carretera que viene del sur, antes del final del {0}. Si no, ganan los alemanes.
+<b>Lanci dal cielo.</b> Gli Alleati hanno {0} lanci il primo giorno, poi {1} al giorno se non c’è nebbia. Scegli tu dove: serve terreno aperto. Chi scende può attaccare subito, muove dal giorno dopo e ha scorte per {2} giorni. ¦ <b>Drops from the sky.</b> The Allies have {0} drops on the first day, then {1} a day if there is no fog. You choose where: open ground is needed. A unit that lands can attack at once, moves from the next day and has supplies for {2} days. ¦ <b>Lanzamientos desde el cielo.</b> Los Aliados tienen {0} lanzamientos el primer día, luego {1} al día si no hay niebla. Tú eliges dónde: hace falta terreno abierto. Quien aterriza puede atacar enseguida, se mueve desde el día siguiente y tiene provisiones para {2} días.
+<b>Vento e contraerea.</b> Fuori dalla brughiera i paracadutisti possono finire in una casella accanto. Gli alianti sono precisi, ma non scendono nei polder. I nemici vicini sparano a chi scende, soprattutto i cannoni da 88. ¦ <b>Wind and flak.</b> Away from the heath, paratroopers may land in a nearby hex. Gliders are accurate, but cannot land in polders. Nearby enemies fire at units coming down, above all the 88 mm guns. ¦ <b>Viento y antiaéreos.</b> Fuera del brezal los paracaidistas pueden caer en una casilla vecina. Los planeadores son precisos, pero no aterrizan en los pólderes. Los enemigos cercanos disparan a quien baja, sobre todo los cañones de 88.
+<b>Ponti minati.</b> Un reparto tedesco all’inizio di un ponte può provare una volta a farlo saltare: serve {0} o più con un dado, {1} se sull’altra riva c’è un alleato. Il ponte di Arnhem non è minato: Model lo vuole intero. ¦ <b>Mined bridges.</b> A German unit at the end of a bridge can try once to blow it up: it needs {0} or more on one die, {1} if an Allied unit is on the other bank. The Arnhem bridge is not mined: Model wants it intact. ¦ <b>Puentes minados.</b> Una unidad alemana en la entrada de un puente puede intentar volarlo una vez: necesita {0} o más con un dado, {1} si en la otra orilla hay un aliado. El puente de Arnhem no está minado: Model lo quiere entero.
+<b>Ponti dei genieri.</b> I genieri alleati rifanno un ponte in un giorno, dalla riva o da dietro un reparto amico che la tiene. ¦ <b>Engineer bridges.</b> Allied engineers rebuild a bridge in one day, from the bank or from behind a friendly unit that holds it. ¦ <b>Puentes de ingenieros.</b> Los ingenieros aliados rehacen un puente en un día, desde la orilla o desde detrás de una unidad amiga que la ocupa.
+<b>Una strada sola.</b> Nei polder carri, cannoni, autoblindo e genieri passano solo sulle strade. Il {0} possono muovere solo {1} reparti tedeschi. ¦ <b>A single road.</b> In the polders tanks, guns, armoured cars and engineers can only use the roads. On {0} only {1} German units can move. ¦ <b>Una sola carretera.</b> En los pólderes los carros, cañones, autoblindados e ingenieros solo pasan por las carreteras. El {0} solo pueden moverse {1} unidades alemanas.
+Il suo ponte sul Reno fa vincere gli Alleati. ¦ Its bridge over the Rhine wins the battle for the Allies. ¦ Su puente sobre el Rin da la victoria a los Aliados.
+Paracadutisti e alianti scendono dal cielo: oggi <b>{0}</b> lanci. Gli altri arrivano da sud. Quello che non spendi resta per domani. ¦ Paratroopers and gliders come from the sky: <b>{0}</b> drops today. The others arrive from the south. What you do not spend is kept for tomorrow. ¦ Paracaidistas y planeadores bajan del cielo: hoy <b>{0}</b> lanzamientos. Los demás llegan del sur. Lo que no gastes queda para mañana.
+Nebbia: oggi niente lanci. Gli altri reparti arrivano da sud. Quello che non spendi resta per domani. ¦ Fog: no drops today. The other units arrive from the south. What you do not spend is kept for tomorrow. ¦ Niebla: hoy no hay lanzamientos. Las demás unidades llegan del sur. Lo que no gastes queda para mañana.
+I lanci di oggi sono finiti. Gli altri reparti arrivano da sud. Quello che non spendi resta per domani. ¦ No drops left today. The other units arrive from the south. What you do not spend is kept for tomorrow. ¦ Hoy ya no quedan lanzamientos. Las demás unidades llegan del sur. Lo que no gastes queda para mañana.
+Tocca la zona dove lanciarlo: prima di decidere vedrai vento e contraerea. ¦ Tap the drop zone: you will see wind and flak before you decide. ¦ Toca la zona donde lanzarla: verás viento y antiaéreos antes de decidir.
+Veloci e forti, ma nei polder passano solo sulla strada. ¦ Fast and strong, but in the polders they must keep to the road. ¦ Rápidos y fuertes, pero en los pólderes solo pasan por la carretera.
+Fanteria scelta, buona per prendere un ponte e tenerlo. ¦ Elite infantry, good at taking a bridge and holding it. ¦ Infantería de élite, buena para tomar un puente y mantenerlo.
+Scendono con gli alianti, tutti insieme nel punto scelto. Non si posano nei polder. ¦ They land by glider, all together at the chosen spot. They cannot land in polders. ¦ Bajan en planeador, todos juntos en el punto elegido. No aterrizan en los pólderes.
+Rifanno i ponti saltati in un giorno. In combattimento sono deboli. ¦ They rebuild blown bridges in one day. Weak in combat. ¦ Rehacen los puentes volados en un día. En combate son débiles.
+Micidiali contro i carri, e sparano a chi scende dal cielo entro 2 caselle. ¦ Deadly against tanks, and they fire at units dropping within 2 hexes. ¦ Mortales contra los carros, y disparan a quien baja del cielo a 2 casillas o menos.
+Contraerea: <b>1 dado</b>, con 3 o meno toglie 1 di forza. ¦ Flak: <b>1 die</b>, on 3 or less it takes 1 strength. ¦ Antiaéreos: <b>1 dado</b>, con 3 o menos quita 1 de fuerza.
+Contraerea: <b>{0} dadi</b>, ognuno con 3 o meno toglie 1 di forza. ¦ Flak: <b>{0} dice</b>, each takes 1 strength on 3 or less. ¦ Antiaéreos: <b>{0} dados</b>, cada uno con 3 o menos quita 1 de fuerza.
+Nessun nemico in vista spara a chi scende qui. ¦ No visible enemy can fire at a drop here. ¦ Ningún enemigo a la vista dispara a quien baje aquí.
+Vento: metà delle volte si finisce in una casella accanto. ¦ Wind: half the time the unit lands in a nearby hex. ¦ Viento: la mitad de las veces se cae en una casilla vecina.
+Si scende proprio qui. ¦ The unit lands exactly here. ¦ Se baja justo aquí.
+Fai saltare: {0} ¦ Blow up: {0} ¦ Volar: {0}
+Ricostruisci: {0} ¦ Rebuild: {0} ¦ Reconstruir: {0}
+Scorte per 1 giorno. ¦ Supplies for 1 day. ¦ Provisiones para 1 día.
+Scorte per {0} giorni. ¦ Supplies for {0} days. ¦ Provisiones para {0} días.
+Al lavoro sul ponte: domani è pronto. ¦ At work on the bridge: ready tomorrow. ¦ Trabajando en el puente: mañana estará listo.
+Le cariche si provano una volta sola: il numero sul pulsante è quello da fare con un dado, o di più. ¦ The charges can be tried only once: roll the number on the button or more on one die. ¦ Las cargas solo se prueban una vez: hay que sacar con un dado el número del botón o más.
+Costruire il ponte occupa tutto il giorno. ¦ Building the bridge takes the whole day. ¦ Construir el puente ocupa todo el día.
+Il Reno è passato ¦ The Rhine is crossed ¦ El Rin está cruzado
+La colonna da sud raggiunge il ponte: la strada è aperta fino ad Arnhem ¦ The column from the south reaches the bridge: the road is open all the way to Arnhem ¦ La columna del sur llega al puente: la carretera está abierta hasta Arnhem
+Fermi davanti al Reno ¦ Halted before the Rhine ¦ Parados ante el Rin
+I ponti fino a Nimega sono presi, quello sul Reno resta tedesco ¦ The bridges up to Nijmegen are taken, the one over the Rhine stays German ¦ Los puentes hasta Nimega están tomados, el del Rin sigue siendo alemán
+La colonna si ferma a Nimega ¦ The column halts at Nijmegen ¦ La columna se detiene en Nimega
+Il Waal sbarra la strada ai carri, Arnhem è ancora lontana ¦ The Waal bars the way to the tanks, Arnhem is still far off ¦ El Waal cierra el paso a los carros, Arnhem aún está lejos
+La strada è tagliata ¦ The road is cut ¦ La carretera está cortada
+I carri restano nel Brabante, i paracadutisti combattono da soli ¦ The tanks are stuck in Brabant, the paratroopers fight alone ¦ Los carros se quedan en Brabante, los paracaidistas luchan solos
+{0} 1944 ¦ {0} 1944 ¦ {0} de 1944
+La Gazzetta del Fronte ¦ The Front Gazette ¦ La Gaceta del Frente
+Edizione straordinaria ¦ Special edition ¦ Edición especial
+Lanci dal cielo: <b>{0}</b>. Ponti fatti saltare: <b>{1}</b>. Ponti ricostruiti dai genieri: <b>{2}</b>. ¦ Drops from the sky: <b>{0}</b>. Bridges blown: <b>{1}</b>. Bridges rebuilt by engineers: <b>{2}</b>. ¦ Lanzamientos: <b>{0}</b>. Puentes volados: <b>{1}</b>. Puentes rehechos por los ingenieros: <b>{2}</b>.
+I genieri hanno lavorato giorno e notte, e i mezzi passano in fila sulla sola strada asciutta. ¦ The engineers worked day and night, and the vehicles file along the only dry road. ¦ Los ingenieros trabajaron día y noche, y los vehículos pasan en fila por la única carretera seca.
+I mezzi passano in fila sulla sola strada asciutta, un carro dietro l’altro. ¦ The vehicles file along the only dry road, one tank behind another. ¦ Los vehículos pasan en fila por la única carretera seca, un carro tras otro.
+Nei polder i mezzi non lasciano la strada: bastava un ponte rotto per fermare tutta la colonna. ¦ In the polders vehicles cannot leave the road: one broken bridge was enough to stop the whole column. ¦ En los pólderes los vehículos no dejan la carretera: bastaba un puente roto para parar toda la columna.
+Come andò davvero ¦ What really happened ¦ Lo que pasó de verdad
+Nel settembre 1944 gli Alleati presero i ponti fino a Nimega. Ad Arnhem un battaglione britannico tenne la riva nord del ponte per più di tre giorni, poi dovette arrendersi. ¦ In September 1944 the Allies took the bridges up to Nijmegen. At Arnhem a British battalion held the north end of the bridge for more than three days, then had to surrender. ¦ En septiembre de 1944 los Aliados tomaron los puentes hasta Nimega. En Arnhem un batallón británico mantuvo la orilla norte del puente más de tres días y luego tuvo que rendirse.
+Nella notte fra il 25 e il 26 settembre circa 2400 uomini ripassarono il Reno in barca. Il ponte di Arnhem fu raggiunto solo nell’aprile del 1945. ¦ On the night of 25 to 26 September about 2,400 men crossed back over the Rhine by boat. Arnhem was reached only in April 1945. ¦ En la noche del 25 al 26 de septiembre unos 2400 hombres volvieron a cruzar el Rin en barca. Arnhem no fue alcanzada hasta abril de 1945.
+Divisione corazzata della Guardia ¦ Guards Armoured Division ¦ División Acorazada de la Guardia
+{0}ª Divisione Northumbria ¦ {0}th Northumbrian Division ¦ {0}.ª División Northumbria
+{0}ª Divisione Wessex ¦ {0}rd Wessex Division ¦ {0}.ª División Wessex
+{0}ª Brigata corazzata ¦ {0}th Armoured Brigade ¦ {0}.ª Brigada Acorazada
+Genieri reali ¦ Royal Engineers ¦ Ingenieros reales
+Artiglieria del XXX Corpo ¦ XXX Corps Artillery ¦ Artillería del XXX Cuerpo
+Cavalleria della Guardia ¦ Household Cavalry ¦ Caballería de la Guardia
+Gruppo Walther ¦ Walther Group ¦ Grupo Walther
+{0}° Reggimento paracadutisti ¦ {0}th Parachute Regiment ¦ {0}.º Regimiento Paracaidista
+502° Reggimento paracadutisti ¦ 502nd Parachute Regiment ¦ 502.º Regimiento Paracaidista
+501° Reggimento paracadutisti ¦ 501st Parachute Regiment ¦ 501.º Regimiento Paracaidista
+Cannoni da {0} di Eindhoven ¦ Eindhoven {0} mm guns ¦ Cañones de {0} de Eindhoven
+Guardia al ponte di Son ¦ Son bridge guard ¦ Guardia del puente de Son
+{0}ª Divisione ¦ {0}th Division ¦ {0}.ª División
+Guardia al ponte di Veghel ¦ Veghel bridge guard ¦ Guardia del puente de Veghel
+Guardia al ponte di Grave ¦ Grave bridge guard ¦ Guardia del puente de Grave
+Presidio di Nimega ¦ Nijmegen garrison ¦ Guarnición de Nimega
+Contraerea di Nimega ¦ Nijmegen flak ¦ Antiaéreos de Nimega
+Presidio di Arnhem ¦ Arnhem garrison ¦ Guarnición de Arnhem
+Contraerea di Arnhem ¦ Arnhem flak ¦ Antiaéreos de Arnhem
+Allievi di Oosterbeek ¦ Oosterbeek trainees ¦ Reclutas de Oosterbeek
+{0}ª Divisione corazzata ¦ {0}th Armoured Division ¦ {0}.ª División Acorazada
+Artiglieria di Elst ¦ Elst artillery ¦ Artillería de Elst
+Presidio di ’s-Hertogenbosch ¦ ’s-Hertogenbosch garrison ¦ Guarnición de Bolduque
+Guardia al ponte di Gennep ¦ Gennep bridge guard ¦ Guardia del puente de Gennep
+Brughiera ¦ Heath ¦ Brezal
+Polder ¦ Polder ¦ Pólder
+Nimega ¦ Nijmegen ¦ Nimega
+’s-Hertogenbosch ¦ ’s-Hertogenbosch ¦ Bolduque
+Kleve ¦ Kleve ¦ Cléveris
+{0} settembre ¦ {0} September ¦ {0} de septiembre
+{0}ª riserva: truppe da aliante ¦ Reserve {0}: glider troops ¦ Reserva {0}: tropas de planeadores
+{0}ª riserva: cannoni da {1} ¦ Reserve {0}: {1} mm guns ¦ Reserva {0}: cañones de {1}
+Truppe da aliante ¦ Glider troops ¦ Tropas de planeadores
+Genieri ¦ Engineers ¦ Ingenieros
+Cannoni da {0} ¦ {0} mm guns ¦ Cañones de {0}
+Brian Horrocks ¦ Brian Horrocks ¦ Brian Horrocks
+Avanti sulla strada ¦ Forward along the road ¦ Adelante por la carretera
+{0} dadi in più quando si attacca lungo una strada, tranne l’artiglieria ¦ {0} extra dice when attacking along a road, except for artillery ¦ {0} dados más al atacar por una carretera, salvo la artillería
+Walter Model ¦ Walter Model ¦ Walter Model
+Germania ¦ Germany ¦ Alemania
+Stringere la sacca ¦ Closing the pocket ¦ Cerrar la bolsa
+{0} dadi in più contro chi non è collegato alla strada che viene da sud, tranne l’artiglieria ¦ {0} extra dice against units not linked to the road from the south, except for artillery ¦ {0} dados más contra quien no está unido a la carretera que viene del sur, salvo la artillería
+RENO ¦ RHINE ¦ RIN
+WAAL ¦ WAAL ¦ WAAL
+MOSA ¦ MAAS ¦ MOSA
+{0}° Reggimento da aliante ¦ {0}th Glider Regiment ¦ {0}.º Regimiento de Planeadores
+{0}ª Brigata paracadutisti britannica ¦ British {0}th Parachute Brigade ¦ {0}.ª Brigada Paracaidista británica
+1ª Brigata paracadutisti britannica ¦ British 1st Parachute Brigade ¦ 1.ª Brigada Paracaidista británica
+{0}ª Brigata paracadutisti polacca ¦ Polish {0}st Parachute Brigade ¦ {0}.ª Brigada Paracaidista polaca
+{0}ª Brigata da aliante britannica ¦ British {0}st Glider Brigade ¦ {0}.ª Brigada de Planeadores británica
+Horrocks: avanti sulla strada ¦ Horrocks: forward along the road ¦ Horrocks: adelante por la carretera
+Model: stringere la sacca ¦ Model: closing the pocket ¦ Model: cerrar la bolsa
+Carri fuori strada nel polder ¦ Tanks off the road in the polder ¦ Carros fuera de la carretera en el pólder
+Arnhem ¦ Arnhem ¦ Arnhem
+Grave ¦ Grave ¦ Grave
+Eindhoven ¦ Eindhoven ¦ Eindhoven
+Son ¦ Son ¦ Son
+Veghel ¦ Veghel ¦ Veghel
+Groesbeek ¦ Groesbeek ¦ Groesbeek
+Elst ¦ Elst ¦ Elst
+Oosterbeek ¦ Oosterbeek ¦ Oosterbeek
+Neerpelt ¦ Neerpelt ¦ Neerpelt
+Valkenswaard ¦ Valkenswaard ¦ Valkenswaard
+Sint-Oedenrode ¦ Sint-Oedenrode ¦ Sint-Oedenrode
+Uden ¦ Uden ¦ Uden
+Lent ¦ Lent ¦ Lent
+Driel ¦ Driel ¦ Driel
+Wolfheze ¦ Wolfheze ¦ Wolfheze
+Ede ¦ Ede ¦ Ede
+Gennep ¦ Gennep ¦ Gennep
+Boxmeer ¦ Boxmeer ¦ Boxmeer
+Helmond ¦ Helmond ¦ Helmond
+Best ¦ Best ¦ Best
+Boxtel ¦ Boxtel ¦ Boxtel
+Tiel ¦ Tiel ¦ Tiel
+Zevenaar ¦ Zevenaar ¦ Zevenaar
+Westervoort ¦ Westervoort ¦ Westervoort
+Wageningen ¦ Wageningen ¦ Wageningen
+Renkum ¦ Renkum ¦ Renkum
+Oss ¦ Oss ¦ Oss
+Huissen ¦ Huissen ¦ Huissen
+Deurne ¦ Deurne ¦ Deurne
+Weert ¦ Weert ¦ Weert
+Overloon ¦ Overloon ¦ Overloon
+Ponte di Arnhem ¦ Arnhem bridge ¦ Puente de Arnhem
+Ponte di Oosterbeek ¦ Oosterbeek bridge ¦ Puente de Oosterbeek
+Ponte di Nimega ¦ Nijmegen bridge ¦ Puente de Nimega
+Ponte di Grave ¦ Grave bridge ¦ Puente de Grave
+Ponte di Veghel ¦ Veghel bridge ¦ Puente de Veghel
+Ponte di Son ¦ Son bridge ¦ Puente de Son
+Ponte di Gennep ¦ Gennep bridge ¦ Puente de Gennep
+Ponte di Helmond ¦ Helmond bridge ¦ Puente de Helmond
+Ponte di Best ¦ Best bridge ¦ Puente de Best
 Cominciamo. Tocca la nave con l’anello giallo. ¦ Let’s begin. Tap the ship with the yellow ring. ¦ Empecemos. Toca el barco con el anillo amarillo.
 {0}: posato ¦ {0}: laid ¦ {0}: colocado
 {0} urta una mina: −{1} ¦ {0} hits a mine: −{1} ¦ {0} choca con una mina: −{1}
@@ -872,4 +1043,104 @@ DANIMARCA ¦ DENMARK ¦ DINAMARCA
 GERMANIA ¦ GERMANY ¦ ALEMANIA
 da Scapa Flow ¦ from Scapa Flow ¦ desde Scapa Flow
 da Rosyth ¦ from Rosyth ¦ desde Rosyth
+Gallerie ¦ Tunnels ¦ Túneles
+Ingresso chiuso per sempre: {0} ¦ Entrance sealed for good: {0} ¦ Entrada cerrada para siempre: {0}
+{0}: esce dalle gallerie ¦ {0}: comes out of the tunnels ¦ {0}: sale de los túneles
+Iwo Jima 1945 ¦ Iwo Jima 1945 ¦ Iwo Jima 1945
+Mappa di Iwo Jima a esagoni ¦ Hex map of Iwo Jima ¦ Mapa hexagonal de Iwo Jima
+Un’isola di cenere nera e chilometri di gallerie. Sopra avanzano i marines, sotto resiste la guarnigione. Scegli da che parte stare. ¦ An island of black ash and miles of tunnels. The Marines advance above, the garrison holds out below. Choose your side. ¦ Una isla de ceniza negra y kilómetros de túneles. Arriba avanzan los marines, abajo resiste la guarnición. Elige tu bando.
+Sbarca con carri e genieri, e chiude le gallerie una per una ¦ Lands with tanks and engineers, and seals the tunnels one by one ¦ Desembarca con tanques e ingenieros, y cierra los túneles uno a uno
+Resiste sotto terra e riappare dove il nemico non guarda ¦ Holds out underground and reappears where the enemy isn’t looking ¦ Resiste bajo tierra y reaparece donde el enemigo no mira
+marines ¦ Marines ¦ marines
+Punti dei marines: {0} su {1}. Forza perduta: {2} su {3} ¦ Marine points: {0} of {1}. Strength lost: {2} of {3} ¦ Puntos de los marines: {0} de {1}. Fuerza perdida: {2} de {3}
+Punti <b>{0}/{1}</b>, perdite <b>{2}/{3}</b> ¦ Points <b>{0}/{1}</b>, losses <b>{2}/{3}</b> ¦ Puntos <b>{0}/{1}</b>, bajas <b>{2}/{3}</b>
+La barra in alto segna i punti dei marines e la forza che hanno perduto: con {0} punti vincono loro, con {1} perdite vince la guarnigione. Gli ingressi con il bordo giallo sono gallerie aperte. Tutte le regole sono nel menu ≡. ¦ The bar at the top shows the Marines’ points and the strength they have lost: with {0} points they win, with {1} losses the garrison wins. Entrances with a yellow rim are open tunnels. All the rules are in the ≡ menu. ¦ La barra de arriba marca los puntos de los marines y la fuerza que han perdido: con {0} puntos ganan ellos, con {1} bajas gana la guarnición. Las entradas con borde amarillo son túneles abiertos. Todas las reglas están en el menú ≡.
+Navi: {0} colpi ¦ Ships: {0} salvos ¦ Barcos: {0} salvas
+Ingressi chiusi: {0}/{1} ¦ Entrances sealed: {0}/{1} ¦ Entradas cerradas: {0}/{1}
+{0}: i marines sono a terra, la cenere cede sotto i cingoli ¦ {0}: the Marines are ashore, the ash gives way under the tracks ¦ {0}: los marines están en tierra, la ceniza cede bajo las orugas
+{0}: si combatte sopra e sotto l’isola ¦ {0}: fighting above and below the island ¦ {0}: se combate encima y debajo de la isla
+I marines tengono {0} punti su {1}: l’isola è in mano loro, {2}. ¦ The Marines hold {0} of {1} points: the island is in their hands, {2}. ¦ Los marines tienen {0} de {1} puntos: la isla está en sus manos, {2}.
+Le perdite dei marines sono troppo alte e l’assalto si ferma: {0}. La guarnigione tiene ancora l’isola. ¦ Marine losses are too high and the assault stops: {0}. The garrison still holds the island. ¦ Las bajas de los marines son demasiado altas y el asalto se detiene: {0}. La guarnición aún conserva la isla.
+La guarnigione ha resistito fino al {0}. Punti dei marines: {1} su {2}. ¦ The garrison held out until {0}. Marine points: {1} of {2}. ¦ La guarnición resistió hasta el {0}. Puntos de los marines: {1} de {2}.
+Forza perduta: marines <b>{0}</b>, giapponesi <b>{1}</b>. ¦ Strength lost: Marines <b>{0}</b>, Japanese <b>{1}</b>. ¦ Fuerza perdida: marines <b>{0}</b>, japoneses <b>{1}</b>.
+I marines vincono se alla fine di un loro turno tengono <b>{0} punti su {1}</b>, entro il {2}. I giapponesi vincono se resistono fino ad allora, oppure se i marines perdono <b>{3} di forza</b> in tutto. ¦ The Marines win if at the end of one of their turns they hold <b>{0} of {1} points</b>, by {2}. The Japanese win if they hold out until then, or if the Marines lose <b>{3} strength</b> in all. ¦ Los marines ganan si al final de uno de sus turnos tienen <b>{0} de {1} puntos</b>, antes del {2}. Los japoneses ganan si resisten hasta entonces, o si los marines pierden <b>{3} de fuerza</b> en total.
+<b>Cenere nera.</b> Sulle spiagge i cingoli affondano: un corazzato che parte dalla cenere si sposta di una casella sola. Le riserve americane sbarcano sulle spiagge tenute, una per spiaggia a turno, anche accanto al nemico. ¦ <b>Black ash.</b> Tracks sink on the beaches: a tank that starts on ash moves only one hex. American reserves land on the beaches they hold, one per beach each turn, even next to the enemy. ¦ <b>Ceniza negra.</b> En las playas las orugas se hunden: un tanque que sale de la ceniza avanza una sola casilla. Las reservas americanas desembarcan en las playas que controlan, una por playa y turno, también junto al enemigo.
+<b>Gallerie.</b> Gli ingressi hanno il bordo giallo. Un fante giapponese che sta su un ingresso aperto può uscire da un altro, se è libero, anche alle spalle dei marines, e poi attaccare. Al massimo {0} passaggi a turno. ¦ <b>Tunnels.</b> Entrances have a yellow rim. Japanese infantry on an open entrance can come out of another one, if it is free, even behind the Marines, and then attack. At most {0} passages per turn. ¦ <b>Túneles.</b> Las entradas tienen el borde amarillo. Una infantería japonesa que está en una entrada abierta puede salir por otra, si está libre, incluso detrás de los marines, y luego atacar. Como máximo {0} pasos por turno.
+<b>Chiudere gli ingressi.</b> Genieri o corazzati americani che finiscono il turno su un ingresso lo chiudono per sempre. Gli altri reparti lo tengono solo finché restano lì. Dagli ingressi aperti passano anche i rifornimenti giapponesi. ¦ <b>Sealing entrances.</b> American engineers or tanks that end the turn on an entrance seal it for good. Other units only hold it while they stay there. Japanese supplies also come through open entrances. ¦ <b>Cerrar las entradas.</b> Los ingenieros o tanques americanos que acaban el turno en una entrada la cierran para siempre. Las demás unidades solo la controlan mientras siguen allí. Por las entradas abiertas pasan también los suministros japoneses.
+<b>Casematte.</b> Non si muovono. La fanteria che le attacca lancia 2 dadi in meno. I genieri ne lanciano 3 in più contro casematte, ingressi, alture e roccaforti. ¦ <b>Bunkers.</b> They don’t move. Infantry attacking them rolls 2 fewer dice. Engineers roll 3 more against bunkers, entrances, heights and strongholds. ¦ <b>Búnkeres.</b> No se mueven. La infantería que los ataca tira 2 dados menos. Los ingenieros tiran 3 más contra búnkeres, entradas, alturas y bastiones.
+<b>Colpi contati.</b> Le navi hanno {0} bombardamenti per tutta la battaglia, al massimo 2 a turno. ¦ <b>Counted salvos.</b> The ships have {0} bombardments for the whole battle, at most 2 per turn. ¦ <b>Salvas contadas.</b> Los barcos tienen {0} bombardeos para toda la batalla, como máximo 2 por turno.
+<b>Nessuna resa.</b> I reparti giapponesi tagliati fuori sono più deboli, ma non si arrendono. Il Suribachi ha scorte proprie: il tratto di galleria che doveva raggiungerlo non fu mai finito. ¦ <b>No surrender.</b> Japanese units that are cut off are weaker, but they don’t surrender. Suribachi has its own stores: the tunnel meant to reach it was never finished. ¦ <b>Sin rendición.</b> Las unidades japonesas aisladas son más débiles, pero no se rinden. El Suribachi tiene reservas propias: el tramo de túnel que debía llegar hasta él nunca se terminó.
+Ingresso chiuso: da qui non passa più nessuno. ¦ Sealed entrance: nobody gets through here any more. ¦ Entrada cerrada: por aquí ya no pasa nadie.
+Ingresso delle gallerie: lo chiudono per sempre genieri o corazzati americani, se finiscono qui il turno. ¦ Tunnel entrance: American engineers or tanks seal it for good if they end the turn here. ¦ Entrada de los túneles: los ingenieros o tanques americanos la cierran para siempre si acaban aquí el turno.
+Spiaggia: i marines possono far sbarcare qui le riserve. I corazzati si muovono di una casella. ¦ Beach: the Marines can land reserves here. Tanks move one hex. ¦ Playa: los marines pueden desembarcar aquí las reservas. Los tanques avanzan una casilla.
+Se finisce qui il turno, chiude l’ingresso per sempre. ¦ If it ends the turn here, it seals the entrance for good. ¦ Si acaba aquí el turno, cierra la entrada para siempre.
+Tocca l’ingresso da cui farlo uscire. Dopo può ancora attaccare. Resta 1 passaggio in questo turno. ¦ Tap the entrance where it should come out. It can still attack afterwards. 1 passage left this turn. ¦ Toca la entrada por la que debe salir. Después aún puede atacar. Queda 1 paso en este turno.
+Tocca l’ingresso da cui farlo uscire. Dopo può ancora attaccare. Restano {0} passaggi in questo turno. ¦ Tap the entrance where it should come out. It can still attack afterwards. {0} passages left this turn. ¦ Toca la entrada por la que debe salir. Después aún puede atacar. Quedan {0} pasos en este turno.
+Lanciafiamme ed esplosivi: 3 dadi in più contro casematte, ingressi, alture e roccaforti. Chiudono le gallerie. ¦ Flamethrowers and explosives: 3 more dice against bunkers, entrances, heights and strongholds. They seal the tunnels. ¦ Lanzallamas y explosivos: 3 dados más contra búnkeres, entradas, alturas y bastiones. Cierran los túneles.
+Veloci, ma non sulla cenere. In campo aperto lanciano 3 dadi in più. ¦ Fast, but not on the ash. On open ground they roll 3 more dice. ¦ Rápidos, pero no sobre la ceniza. En campo abierto tiran 3 dados más.
+Veloci, ma non sulla cenere. In campo aperto lanciano 3 dadi in più. Chiudono gli ingressi delle gallerie. ¦ Fast, but not on the ash. On open ground they roll 3 more dice. They seal tunnel entrances. ¦ Rápidos, pero no sobre la ceniza. En campo abierto tiran 3 dados más. Cierran las entradas de los túneles.
+Cemento e roccia: non si muove. Genieri e corazzati la affrontano meglio della fanteria. ¦ Concrete and rock: it doesn’t move. Engineers and tanks handle it better than infantry. ¦ Hormigón y roca: no se mueve. Los ingenieros y los tanques lo afrontan mejor que la infantería.
+I rinforzi sbarcano sulle spiagge che tieni, uno per spiaggia a turno. Quello che non spendi resta per il prossimo turno. ¦ Reinforcements land on the beaches you hold, one per beach each turn. What you don’t spend stays for next turn. ¦ Los refuerzos desembarcan en las playas que controlas, uno por playa y turno. Lo que no gastas queda para el próximo turno.
+Dal mare non arriva più nulla: le poche riserve escono dalle gallerie. Le casematte restano dove le metti. ¦ Nothing comes by sea any more: your few reserves come out of the tunnels. Bunkers stay where you put them. ¦ Por mar ya no llega nada: las pocas reservas salen de los túneles. Los búnkeres se quedan donde los pones.
+<b>Bombardamento navale.</b> Tocca un nemico in rosso. I colpi sono contati per tutta la battaglia. ¦ <b>Naval bombardment.</b> Tap an enemy in red. The salvos are counted for the whole battle. ¦ <b>Bombardeo naval.</b> Toca un enemigo en rojo. Las salvas están contadas para toda la batalla.
+Le casematte non si muovono. ¦ Bunkers don’t move. ¦ Los búnkeres no se mueven.
+{0}° Marines ¦ Marines, regiment {0} ¦ {0}.º de Marines
+Genieri della 5ª Divisione ¦ 5th Division engineers ¦ Ingenieros de la 5.ª División
+Genieri della 4ª Divisione ¦ 4th Division engineers ¦ Ingenieros de la 4.ª División
+4° Battaglione corazzato ¦ 4th Tank Battalion ¦ 4.º Batallón de tanques
+{0}° Battaglione ¦ Battalion {0} ¦ {0}.º Batallón
+Casematte del Suribachi ¦ Suribachi bunkers ¦ Búnkeres del Suribachi
+Casematte di Chidori ¦ Chidori bunkers ¦ Búnkeres de Chidori
+145° Reggimento ¦ 145th Regiment ¦ 145.º Regimiento
+Casematte di Motoyama ¦ Motoyama bunkers ¦ Búnkeres de Motoyama
+Artiglieria di Kaido ¦ Kaido’s artillery ¦ Artillería de Kaido
+2ª Brigata mista ¦ 2nd Mixed Brigade ¦ 2.ª Brigada mixta
+Casematte di Minami ¦ Minami bunkers ¦ Búnkeres de Minami
+26° Reggimento corazzato ¦ 26th Tank Regiment ¦ 26.º Regimiento de tanques
+17° Reggimento misto ¦ 17th Mixed Regiment ¦ 17.º Regimiento mixto
+Mortai della guarnigione ¦ Garrison mortars ¦ Morteros de la guarnición
+Comando di Kuribayashi ¦ Kuribayashi’s headquarters ¦ Cuartel general de Kuribayashi
+Cenere nera ¦ Black ash ¦ Ceniza negra
+Pista d’atterraggio ¦ Airstrip ¦ Pista de aterrizaje
+Fumarole di zolfo ¦ Sulphur vents ¦ Fumarolas de azufre
+Rocce ¦ Rocks ¦ Rocas
+Villaggio in rovina ¦ Ruined village ¦ Aldea en ruinas
+Roccaforte nella roccia ¦ Rock stronghold ¦ Bastión en la roca
+Kita ¦ Kita ¦ Kita
+Monte Suribachi ¦ Mount Suribachi ¦ Monte Suribachi
+Aeroporto {0} ¦ Airfield {0} ¦ Aeródromo {0}
+Quota {0} ¦ Hill {0} ¦ Cota {0}
+Minami ¦ Minami ¦ Minami
+La Cava ¦ The Quarry ¦ La Cantera
+Tachiiwa ¦ Tachiiwa ¦ Tachiiwa
+Nishi ¦ Nishi ¦ Nishi
+Motoyama ¦ Motoyama ¦ Motoyama
+Punta Kitano ¦ Kitano Point ¦ Punta Kitano
+{0} febbraio ¦ {0} February ¦ {0} de febrero
+{0} marzo ¦ {0} March ¦ {0} de marzo
+Spiaggia Verde ¦ Green Beach ¦ Playa Verde
+Spiaggia Rossa ¦ Red Beach ¦ Playa Roja
+Spiaggia Gialla ¦ Yellow Beach ¦ Playa Amarilla
+Spiaggia Blu ¦ Blue Beach ¦ Playa Azul
+{0}ª riserva: marines ¦ Reserve {0}: Marines ¦ {0}.ª reserva: marines
+{0}ª riserva: genieri ¦ Reserve {0}: engineers ¦ {0}.ª reserva: ingenieros
+{0}ª riserva: casematte ¦ Reserve {0}: bunkers ¦ {0}.ª reserva: búnkeres
+{0}ª riserva: mortai ¦ Reserve {0}: mortars ¦ {0}.ª reserva: morteros
+Genieri d’assalto ¦ Assault engineers ¦ Ingenieros de asalto
+Casematte ¦ Bunkers ¦ Búnkeres
+Harry Schmidt ¦ Harry Schmidt ¦ Harry Schmidt
+Marines degli Stati Uniti ¦ United States Marines ¦ Marines de los Estados Unidos
+Carri e fanti insieme ¦ Tanks and infantry together ¦ Tanques e infantería juntos
+la fanteria lancia 2 dadi in più quando attacca con un corazzato accanto ¦ infantry rolls 2 more dice when it attacks with a tank next to it ¦ la infantería tira 2 dados más cuando ataca con un tanque al lado
+Tadamichi Kuribayashi ¦ Tadamichi Kuribayashi ¦ Tadamichi Kuribayashi
+Guarnigione giapponese ¦ Japanese garrison ¦ Guarnición japonesa
+Aspettare, poi colpire ¦ Wait, then strike ¦ Esperar y luego golpear
+2 dadi in più quando attacca chi sta sulla cenere nera delle spiagge ¦ 2 more dice when attacking units on the black ash of the beaches ¦ 2 dados más cuando ataca a quien está en la ceniza negra de las playas
+Lanciafiamme e cariche ¦ Flamethrowers and charges ¦ Lanzallamas y cargas
+Casamatta ¦ Bunker ¦ Búnker
+Schmidt: carri e fanti insieme ¦ Schmidt: tanks and infantry ¦ Schmidt: tanques e infantería
+Kuribayashi: fuoco sulle spiagge ¦ Kuribayashi: fire on the beaches ¦ Kuribayashi: fuego sobre las playas
+OCEANO PACIFICO ¦ PACIFIC OCEAN ¦ OCÉANO PACÍFICO
+1 km ¦ 1 km ¦ 1 km
+Le spiagge che tieni sono piene: sposta prima i reparti verso l’interno, poi fai sbarcare i rinforzi. ¦ The beaches you hold are full: move your units inland first, then land the reinforcements. ¦ Las playas que controlas están llenas: mueve antes las unidades hacia el interior y luego desembarca los refuerzos.
 `;
