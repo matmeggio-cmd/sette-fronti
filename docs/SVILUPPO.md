@@ -432,6 +432,7 @@ La prima guerra a pacchetto (`www/js/pacchi/fantasy/`, id ed epoca `fantasy`): u
 - IA: `preda` e `pregio` la mandano sul monte e su Mezzaluna, `peso` le fa contare la foresta, `foga` la spinge di notte, `presidio` tiene il monte e le miniere.
 - Vittoria: 9 città chiave su 12, oppure Monte Sopito più Martelfondo (Corona) o Bocca di Brace (Patto); dopo 10 round vince chi ha guadagnato più valore strategico.
 - Equilibrio IA contro IA, vittorie della Corona su 200 partite per caso, con 0, 2, 4 e tutte le regole: dadi con i numeri 43, 55, 54, 56% (città) e 50, 55, 57, 52% (capitali); dadi colorati 54, 54, 52, 48% e 53, 52, 49, 49%.
+- Partita in una sera: base 4 (comandanti +4, tecnologie ed eventi +1) e 11 (tecnologie e unità −1). Con 0, 2, 2b, 4 e tutte le regole la Corona vince il 53, 51, 53, 52, 49% (dadi con i numeri) e il 55, 50, 55, 55, 49% (colorati) di 200 partite; prima fino al 65%.
 - Prove: `test/regole-fantasy.test.mjs`.
 
 ## Roma contro Cartagine
