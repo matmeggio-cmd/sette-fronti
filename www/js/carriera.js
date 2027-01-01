@@ -24,6 +24,7 @@ export const MED={
   ponte:['Il punto giusto','Vinci a Midway nel 1942',['#b8503a','#eef3f4','#3f6f9c'],'portaerei',c=>[c.w.midway?1:0,1]],
   fila:['In linea di fila','Vinci allo Jutland nel 1916',['#5c646b','#eef3f4','#2f5f8f'],'corazzata',c=>[c.w.jutland?1:0,1]],
   duefronti:['Due fronti','Vinci nella battaglia di Kippur del 1973',['#b0643a','#eef3f4','#2f6a96'],'bivio',c=>[c.w.kippur?1:0,1]],
+  sottoterra:['Sotto la cenere','Vinci a Iwo Jima nel 1945',['#55743f','#eef3f4','#a8473a'],'grotta',c=>[c.w.iwojima?1:0,1]],
   mondo:['Giro del mondo','Vinci in ogni scenario',['#2f74c0','#f4e9cf','#2f74c0'],'globo',c=>[sc().filter(k=>c.w[k]).length,sc().length]],
   maestro:['Contro i migliori','Vinci al livello più difficile',['#17201f','#d9a514','#17201f'],'corona',c=>[c.hard?1:0,1]],
   lampo:['Campagna lampo','Vinci entro 5 round',['#d9772f','#17201f','#d9772f'],'lampo',c=>[c.fast?1:0,1]],

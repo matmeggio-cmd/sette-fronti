@@ -47,6 +47,7 @@ Nessuno aspetta il turno degli altri: si pianifica nello stesso momento, di nasc
 | **Jutland 1916** | Battaglia tattica a esagoni, tutta in mare: linee di corazzate nella foschia, poi la notte, i siluri e i campi minati sulla strada di casa. Riserve scelte da chi gioca. Per un giocatore, contro il computer |
 | **Midway 1942** | Battaglia tattica a esagoni, tutta in mare: portaerei, ricognitori e flotte nascoste fra le nubi. Riserve scelte da chi gioca. Per un giocatore, contro il computer |
 | **Kippur 1973** | Battaglia tattica a esagoni: Sinai e Golan attaccati insieme, una sola riserva da spostare fra i due fronti e i missili che fermano gli aerei. Comandanti inventati. Per un giocatore, contro il computer |
+| **Iwo Jima 1945** | Battaglia tattica a esagoni: un’isola di cenere nera, gallerie da cui il nemico riappare e ingressi da chiudere uno per uno. Riserve scelte da chi gioca. Per un giocatore, contro il computer |
 | **Ardenne 1944** | Battaglia tattica a esagoni: neve, nebbia e una corsa verso la Mosa. Riserve scelte da chi gioca. Per un giocatore, contro il computer |
 | **Berlino 1945** | Battaglia tattica a esagoni: dieci giorni, casa per casa, un reparto alla volta. Per un giocatore, contro il computer |
 | **Guerra fredda 1946** | Storia alternativa: e se la pace non reggesse? |

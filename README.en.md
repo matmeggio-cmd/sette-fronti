@@ -47,6 +47,7 @@ Nobody waits for anyone else's turn. Everyone plans at the same moment, in secre
 | **Jutland 1916** | Tactical battle on hexes, all at sea: lines of battleships in the haze, then the night, torpedoes and the minefields on the way home. You choose the reserves. For one player, against the computer |
 | **Midway 1942** | Tactical battle on hexes, all at sea: carriers, scout planes and fleets hidden in the clouds, with reserves you choose. For one player, against the computer |
 | **Yom Kippur 1973** | Tactical battle on hexes: Sinai and the Golan attacked together, one reserve to move between the two fronts, and missiles that keep aircraft away. Invented commanders. For one player, against the computer |
+| **Iwo Jima 1945** | Tactical battle on hexes: an island of black ash, tunnels the enemy reappears from, and entrances to seal one by one. You choose the reserves. For one player, against the computer |
 | **Ardennes 1944** | Tactical battle on hexes: snow, fog and a race to the Meuse, with reserves you choose. For one player, against the computer |
 | **Berlin 1945** | Tactical battle on hexes: ten days, house by house, one unit at a time. For one player, against the computer |
 | **Cold War 1946** | Alternative history: what if peace did not hold? |

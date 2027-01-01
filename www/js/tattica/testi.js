@@ -872,4 +872,104 @@ DANIMARCA ¦ DENMARK ¦ DINAMARCA
 GERMANIA ¦ GERMANY ¦ ALEMANIA
 da Scapa Flow ¦ from Scapa Flow ¦ desde Scapa Flow
 da Rosyth ¦ from Rosyth ¦ desde Rosyth
+Gallerie ¦ Tunnels ¦ Túneles
+Ingresso chiuso per sempre: {0} ¦ Entrance sealed for good: {0} ¦ Entrada cerrada para siempre: {0}
+{0}: esce dalle gallerie ¦ {0}: comes out of the tunnels ¦ {0}: sale de los túneles
+Iwo Jima 1945 ¦ Iwo Jima 1945 ¦ Iwo Jima 1945
+Mappa di Iwo Jima a esagoni ¦ Hex map of Iwo Jima ¦ Mapa hexagonal de Iwo Jima
+Un’isola di cenere nera e chilometri di gallerie. Sopra avanzano i marines, sotto resiste la guarnigione. Scegli da che parte stare. ¦ An island of black ash and miles of tunnels. The Marines advance above, the garrison holds out below. Choose your side. ¦ Una isla de ceniza negra y kilómetros de túneles. Arriba avanzan los marines, abajo resiste la guarnición. Elige tu bando.
+Sbarca con carri e genieri, e chiude le gallerie una per una ¦ Lands with tanks and engineers, and seals the tunnels one by one ¦ Desembarca con tanques e ingenieros, y cierra los túneles uno a uno
+Resiste sotto terra e riappare dove il nemico non guarda ¦ Holds out underground and reappears where the enemy isn’t looking ¦ Resiste bajo tierra y reaparece donde el enemigo no mira
+marines ¦ Marines ¦ marines
+Punti dei marines: {0} su {1}. Forza perduta: {2} su {3} ¦ Marine points: {0} of {1}. Strength lost: {2} of {3} ¦ Puntos de los marines: {0} de {1}. Fuerza perdida: {2} de {3}
+Punti <b>{0}/{1}</b>, perdite <b>{2}/{3}</b> ¦ Points <b>{0}/{1}</b>, losses <b>{2}/{3}</b> ¦ Puntos <b>{0}/{1}</b>, bajas <b>{2}/{3}</b>
+La barra in alto segna i punti dei marines e la forza che hanno perduto: con {0} punti vincono loro, con {1} perdite vince la guarnigione. Gli ingressi con il bordo giallo sono gallerie aperte. Tutte le regole sono nel menu ≡. ¦ The bar at the top shows the Marines’ points and the strength they have lost: with {0} points they win, with {1} losses the garrison wins. Entrances with a yellow rim are open tunnels. All the rules are in the ≡ menu. ¦ La barra de arriba marca los puntos de los marines y la fuerza que han perdido: con {0} puntos ganan ellos, con {1} bajas gana la guarnición. Las entradas con borde amarillo son túneles abiertos. Todas las reglas están en el menú ≡.
+Navi: {0} colpi ¦ Ships: {0} salvos ¦ Barcos: {0} salvas
+Ingressi chiusi: {0}/{1} ¦ Entrances sealed: {0}/{1} ¦ Entradas cerradas: {0}/{1}
+{0}: i marines sono a terra, la cenere cede sotto i cingoli ¦ {0}: the Marines are ashore, the ash gives way under the tracks ¦ {0}: los marines están en tierra, la ceniza cede bajo las orugas
+{0}: si combatte sopra e sotto l’isola ¦ {0}: fighting above and below the island ¦ {0}: se combate encima y debajo de la isla
+I marines tengono {0} punti su {1}: l’isola è in mano loro, {2}. ¦ The Marines hold {0} of {1} points: the island is in their hands, {2}. ¦ Los marines tienen {0} de {1} puntos: la isla está en sus manos, {2}.
+Le perdite dei marines sono troppo alte e l’assalto si ferma: {0}. La guarnigione tiene ancora l’isola. ¦ Marine losses are too high and the assault stops: {0}. The garrison still holds the island. ¦ Las bajas de los marines son demasiado altas y el asalto se detiene: {0}. La guarnición aún conserva la isla.
+La guarnigione ha resistito fino al {0}. Punti dei marines: {1} su {2}. ¦ The garrison held out until {0}. Marine points: {1} of {2}. ¦ La guarnición resistió hasta el {0}. Puntos de los marines: {1} de {2}.
+Forza perduta: marines <b>{0}</b>, giapponesi <b>{1}</b>. ¦ Strength lost: Marines <b>{0}</b>, Japanese <b>{1}</b>. ¦ Fuerza perdida: marines <b>{0}</b>, japoneses <b>{1}</b>.
+I marines vincono se alla fine di un loro turno tengono <b>{0} punti su {1}</b>, entro il {2}. I giapponesi vincono se resistono fino ad allora, oppure se i marines perdono <b>{3} di forza</b> in tutto. ¦ The Marines win if at the end of one of their turns they hold <b>{0} of {1} points</b>, by {2}. The Japanese win if they hold out until then, or if the Marines lose <b>{3} strength</b> in all. ¦ Los marines ganan si al final de uno de sus turnos tienen <b>{0} de {1} puntos</b>, antes del {2}. Los japoneses ganan si resisten hasta entonces, o si los marines pierden <b>{3} de fuerza</b> en total.
+<b>Cenere nera.</b> Sulle spiagge i cingoli affondano: un corazzato che parte dalla cenere si sposta di una casella sola. Le riserve americane sbarcano sulle spiagge tenute, una per spiaggia a turno, anche accanto al nemico. ¦ <b>Black ash.</b> Tracks sink on the beaches: a tank that starts on ash moves only one hex. American reserves land on the beaches they hold, one per beach each turn, even next to the enemy. ¦ <b>Ceniza negra.</b> En las playas las orugas se hunden: un tanque que sale de la ceniza avanza una sola casilla. Las reservas americanas desembarcan en las playas que controlan, una por playa y turno, también junto al enemigo.
+<b>Gallerie.</b> Gli ingressi hanno il bordo giallo. Un fante giapponese che sta su un ingresso aperto può uscire da un altro, se è libero, anche alle spalle dei marines, e poi attaccare. Al massimo {0} passaggi a turno. ¦ <b>Tunnels.</b> Entrances have a yellow rim. Japanese infantry on an open entrance can come out of another one, if it is free, even behind the Marines, and then attack. At most {0} passages per turn. ¦ <b>Túneles.</b> Las entradas tienen el borde amarillo. Una infantería japonesa que está en una entrada abierta puede salir por otra, si está libre, incluso detrás de los marines, y luego atacar. Como máximo {0} pasos por turno.
+<b>Chiudere gli ingressi.</b> Genieri o corazzati americani che finiscono il turno su un ingresso lo chiudono per sempre. Gli altri reparti lo tengono solo finché restano lì. Dagli ingressi aperti passano anche i rifornimenti giapponesi. ¦ <b>Sealing entrances.</b> American engineers or tanks that end the turn on an entrance seal it for good. Other units only hold it while they stay there. Japanese supplies also come through open entrances. ¦ <b>Cerrar las entradas.</b> Los ingenieros o tanques americanos que acaban el turno en una entrada la cierran para siempre. Las demás unidades solo la controlan mientras siguen allí. Por las entradas abiertas pasan también los suministros japoneses.
+<b>Casematte.</b> Non si muovono. La fanteria che le attacca lancia 2 dadi in meno. I genieri ne lanciano 3 in più contro casematte, ingressi, alture e roccaforti. ¦ <b>Bunkers.</b> They don’t move. Infantry attacking them rolls 2 fewer dice. Engineers roll 3 more against bunkers, entrances, heights and strongholds. ¦ <b>Búnkeres.</b> No se mueven. La infantería que los ataca tira 2 dados menos. Los ingenieros tiran 3 más contra búnkeres, entradas, alturas y bastiones.
+<b>Colpi contati.</b> Le navi hanno {0} bombardamenti per tutta la battaglia, al massimo 2 a turno. ¦ <b>Counted salvos.</b> The ships have {0} bombardments for the whole battle, at most 2 per turn. ¦ <b>Salvas contadas.</b> Los barcos tienen {0} bombardeos para toda la batalla, como máximo 2 por turno.
+<b>Nessuna resa.</b> I reparti giapponesi tagliati fuori sono più deboli, ma non si arrendono. Il Suribachi ha scorte proprie: il tratto di galleria che doveva raggiungerlo non fu mai finito. ¦ <b>No surrender.</b> Japanese units that are cut off are weaker, but they don’t surrender. Suribachi has its own stores: the tunnel meant to reach it was never finished. ¦ <b>Sin rendición.</b> Las unidades japonesas aisladas son más débiles, pero no se rinden. El Suribachi tiene reservas propias: el tramo de túnel que debía llegar hasta él nunca se terminó.
+Ingresso chiuso: da qui non passa più nessuno. ¦ Sealed entrance: nobody gets through here any more. ¦ Entrada cerrada: por aquí ya no pasa nadie.
+Ingresso delle gallerie: lo chiudono per sempre genieri o corazzati americani, se finiscono qui il turno. ¦ Tunnel entrance: American engineers or tanks seal it for good if they end the turn here. ¦ Entrada de los túneles: los ingenieros o tanques americanos la cierran para siempre si acaban aquí el turno.
+Spiaggia: i marines possono far sbarcare qui le riserve. I corazzati si muovono di una casella. ¦ Beach: the Marines can land reserves here. Tanks move one hex. ¦ Playa: los marines pueden desembarcar aquí las reservas. Los tanques avanzan una casilla.
+Se finisce qui il turno, chiude l’ingresso per sempre. ¦ If it ends the turn here, it seals the entrance for good. ¦ Si acaba aquí el turno, cierra la entrada para siempre.
+Tocca l’ingresso da cui farlo uscire. Dopo può ancora attaccare. Resta 1 passaggio in questo turno. ¦ Tap the entrance where it should come out. It can still attack afterwards. 1 passage left this turn. ¦ Toca la entrada por la que debe salir. Después aún puede atacar. Queda 1 paso en este turno.
+Tocca l’ingresso da cui farlo uscire. Dopo può ancora attaccare. Restano {0} passaggi in questo turno. ¦ Tap the entrance where it should come out. It can still attack afterwards. {0} passages left this turn. ¦ Toca la entrada por la que debe salir. Después aún puede atacar. Quedan {0} pasos en este turno.
+Lanciafiamme ed esplosivi: 3 dadi in più contro casematte, ingressi, alture e roccaforti. Chiudono le gallerie. ¦ Flamethrowers and explosives: 3 more dice against bunkers, entrances, heights and strongholds. They seal the tunnels. ¦ Lanzallamas y explosivos: 3 dados más contra búnkeres, entradas, alturas y bastiones. Cierran los túneles.
+Veloci, ma non sulla cenere. In campo aperto lanciano 3 dadi in più. ¦ Fast, but not on the ash. On open ground they roll 3 more dice. ¦ Rápidos, pero no sobre la ceniza. En campo abierto tiran 3 dados más.
+Veloci, ma non sulla cenere. In campo aperto lanciano 3 dadi in più. Chiudono gli ingressi delle gallerie. ¦ Fast, but not on the ash. On open ground they roll 3 more dice. They seal tunnel entrances. ¦ Rápidos, pero no sobre la ceniza. En campo abierto tiran 3 dados más. Cierran las entradas de los túneles.
+Cemento e roccia: non si muove. Genieri e corazzati la affrontano meglio della fanteria. ¦ Concrete and rock: it doesn’t move. Engineers and tanks handle it better than infantry. ¦ Hormigón y roca: no se mueve. Los ingenieros y los tanques lo afrontan mejor que la infantería.
+I rinforzi sbarcano sulle spiagge che tieni, uno per spiaggia a turno. Quello che non spendi resta per il prossimo turno. ¦ Reinforcements land on the beaches you hold, one per beach each turn. What you don’t spend stays for next turn. ¦ Los refuerzos desembarcan en las playas que controlas, uno por playa y turno. Lo que no gastas queda para el próximo turno.
+Dal mare non arriva più nulla: le poche riserve escono dalle gallerie. Le casematte restano dove le metti. ¦ Nothing comes by sea any more: your few reserves come out of the tunnels. Bunkers stay where you put them. ¦ Por mar ya no llega nada: las pocas reservas salen de los túneles. Los búnkeres se quedan donde los pones.
+<b>Bombardamento navale.</b> Tocca un nemico in rosso. I colpi sono contati per tutta la battaglia. ¦ <b>Naval bombardment.</b> Tap an enemy in red. The salvos are counted for the whole battle. ¦ <b>Bombardeo naval.</b> Toca un enemigo en rojo. Las salvas están contadas para toda la batalla.
+Le casematte non si muovono. ¦ Bunkers don’t move. ¦ Los búnkeres no se mueven.
+{0}° Marines ¦ Marines, regiment {0} ¦ {0}.º de Marines
+Genieri della 5ª Divisione ¦ 5th Division engineers ¦ Ingenieros de la 5.ª División
+Genieri della 4ª Divisione ¦ 4th Division engineers ¦ Ingenieros de la 4.ª División
+4° Battaglione corazzato ¦ 4th Tank Battalion ¦ 4.º Batallón de tanques
+{0}° Battaglione ¦ Battalion {0} ¦ {0}.º Batallón
+Casematte del Suribachi ¦ Suribachi bunkers ¦ Búnkeres del Suribachi
+Casematte di Chidori ¦ Chidori bunkers ¦ Búnkeres de Chidori
+145° Reggimento ¦ 145th Regiment ¦ 145.º Regimiento
+Casematte di Motoyama ¦ Motoyama bunkers ¦ Búnkeres de Motoyama
+Artiglieria di Kaido ¦ Kaido’s artillery ¦ Artillería de Kaido
+2ª Brigata mista ¦ 2nd Mixed Brigade ¦ 2.ª Brigada mixta
+Casematte di Minami ¦ Minami bunkers ¦ Búnkeres de Minami
+26° Reggimento corazzato ¦ 26th Tank Regiment ¦ 26.º Regimiento de tanques
+17° Reggimento misto ¦ 17th Mixed Regiment ¦ 17.º Regimiento mixto
+Mortai della guarnigione ¦ Garrison mortars ¦ Morteros de la guarnición
+Comando di Kuribayashi ¦ Kuribayashi’s headquarters ¦ Cuartel general de Kuribayashi
+Cenere nera ¦ Black ash ¦ Ceniza negra
+Pista d’atterraggio ¦ Airstrip ¦ Pista de aterrizaje
+Fumarole di zolfo ¦ Sulphur vents ¦ Fumarolas de azufre
+Rocce ¦ Rocks ¦ Rocas
+Villaggio in rovina ¦ Ruined village ¦ Aldea en ruinas
+Roccaforte nella roccia ¦ Rock stronghold ¦ Bastión en la roca
+Kita ¦ Kita ¦ Kita
+Monte Suribachi ¦ Mount Suribachi ¦ Monte Suribachi
+Aeroporto {0} ¦ Airfield {0} ¦ Aeródromo {0}
+Quota {0} ¦ Hill {0} ¦ Cota {0}
+Minami ¦ Minami ¦ Minami
+La Cava ¦ The Quarry ¦ La Cantera
+Tachiiwa ¦ Tachiiwa ¦ Tachiiwa
+Nishi ¦ Nishi ¦ Nishi
+Motoyama ¦ Motoyama ¦ Motoyama
+Punta Kitano ¦ Kitano Point ¦ Punta Kitano
+{0} febbraio ¦ {0} February ¦ {0} de febrero
+{0} marzo ¦ {0} March ¦ {0} de marzo
+Spiaggia Verde ¦ Green Beach ¦ Playa Verde
+Spiaggia Rossa ¦ Red Beach ¦ Playa Roja
+Spiaggia Gialla ¦ Yellow Beach ¦ Playa Amarilla
+Spiaggia Blu ¦ Blue Beach ¦ Playa Azul
+{0}ª riserva: marines ¦ Reserve {0}: Marines ¦ {0}.ª reserva: marines
+{0}ª riserva: genieri ¦ Reserve {0}: engineers ¦ {0}.ª reserva: ingenieros
+{0}ª riserva: casematte ¦ Reserve {0}: bunkers ¦ {0}.ª reserva: búnkeres
+{0}ª riserva: mortai ¦ Reserve {0}: mortars ¦ {0}.ª reserva: morteros
+Genieri d’assalto ¦ Assault engineers ¦ Ingenieros de asalto
+Casematte ¦ Bunkers ¦ Búnkeres
+Harry Schmidt ¦ Harry Schmidt ¦ Harry Schmidt
+Marines degli Stati Uniti ¦ United States Marines ¦ Marines de los Estados Unidos
+Carri e fanti insieme ¦ Tanks and infantry together ¦ Tanques e infantería juntos
+la fanteria lancia 2 dadi in più quando attacca con un corazzato accanto ¦ infantry rolls 2 more dice when it attacks with a tank next to it ¦ la infantería tira 2 dados más cuando ataca con un tanque al lado
+Tadamichi Kuribayashi ¦ Tadamichi Kuribayashi ¦ Tadamichi Kuribayashi
+Guarnigione giapponese ¦ Japanese garrison ¦ Guarnición japonesa
+Aspettare, poi colpire ¦ Wait, then strike ¦ Esperar y luego golpear
+2 dadi in più quando attacca chi sta sulla cenere nera delle spiagge ¦ 2 more dice when attacking units on the black ash of the beaches ¦ 2 dados más cuando ataca a quien está en la ceniza negra de las playas
+Lanciafiamme e cariche ¦ Flamethrowers and charges ¦ Lanzallamas y cargas
+Casamatta ¦ Bunker ¦ Búnker
+Schmidt: carri e fanti insieme ¦ Schmidt: tanks and infantry ¦ Schmidt: tanques e infantería
+Kuribayashi: fuoco sulle spiagge ¦ Kuribayashi: fire on the beaches ¦ Kuribayashi: fuego sobre las playas
+OCEANO PACIFICO ¦ PACIFIC OCEAN ¦ OCÉANO PACÍFICO
+1 km ¦ 1 km ¦ 1 km
+Le spiagge che tieni sono piene: sposta prima i reparti verso l’interno, poi fai sbarcare i rinforzi. ¦ The beaches you hold are full: move your units inland first, then land the reinforcements. ¦ Las playas que controlas están llenas: mueve antes las unidades hacia el interior y luego desembarca los refuerzos.
 `;

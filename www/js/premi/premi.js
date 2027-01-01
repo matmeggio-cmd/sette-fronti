@@ -54,7 +54,7 @@ export const TROFEI={
   linea:['Linea rossa','Vinci la guerra fredda del 1962 con l’allarme atomico a 4 o 5.',['titolo','filo'],c=>[c.lr,1],{se:1}]};
 export const vinti=c=>Object.keys(TROFEI).filter(k=>{const[a,b]=TROFEI[k][3](c);return a>=b});
 // ---------- metalli: 0 non vinta, 1 bronzo, 2 argento, 3 oro ----------
-export const SC={giungla:'viet',parallelo:'corea',trincea:'1914',disgelo:'fredda',spiaggia:'normandia',vulcano:'sicilia',sabbia:'alamein',isole:'falkland',argine:'caporetto',tenaglia:'stalingrado',macerie:'berlino',nebbia:'ardenne',alture:'gallipoli',ponte:'midway',duefronti:'kippur',fila:'jutland'};
+export const SC={giungla:'viet',parallelo:'corea',trincea:'1914',disgelo:'fredda',spiaggia:'normandia',vulcano:'sicilia',sabbia:'alamein',isole:'falkland',argine:'caporetto',tenaglia:'stalingrado',macerie:'berlino',nebbia:'ardenne',alture:'gallipoli',ponte:'midway',duefronti:'kippur',fila:'jutland',sottoterra:'iwojima'};
 const mondi=()=>Object.keys(SCEN).filter(k=>!SCEN[k].sfida),SOGLIE={vittoria:[c=>c.v,()=>[1,10,25],'vittorie'],mondo:[c=>fra(c,mondi()),()=>[6,12,mondi().length],'scenari'],maestro:[c=>Math.max(liv(c,3),c.hard?1:0),()=>[1,3,6],'battaglie'],tre:[(c,r)=>S_(r).filter(x=>x.st===3).length,()=>[1,5,15],'sfide'],veterano:[(c,r)=>S_(r).filter(x=>x.st).length,()=>[15,30,60],'sfide'],
   sette:[c=>Object.keys(c.n).filter(n=>ha(NAT,n)).length,()=>[7,15,25],'nazioni']};
 export const UNICHE=['battesimo','fronti','lampo','parola','doppio','rivincita','compagnia','settimana'];
