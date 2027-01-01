@@ -10,4 +10,5 @@ import p7 from './pacchi/rose/index.js';
 import p8 from './pacchi/samurai/index.js';
 import p9 from './pacchi/secessione/index.js';
 import p10 from './pacchi/vichinghi/index.js';
-export const PACCHI=Object.fromEntries([p0,p1,p2,p3,p4,p5,p6,p7,p8,p9,p10].map(p=>[p.id,p]));
+import p11 from './pacchi/zombi/index.js';
+export const PACCHI=Object.fromEntries([p0,p1,p2,p3,p4,p5,p6,p7,p8,p9,p10,p11].map(p=>[p.id,p]));

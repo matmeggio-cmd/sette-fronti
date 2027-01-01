@@ -1,0 +1,13 @@
+// Chi comanda le quattro parti: storia, carattere e ritratto. Persone (ed ex persone) inventate.
+export default {
+ chi:{
+  VFO:['Il Controllore','Capo della Folla','Controllava i biglietti sul tram 9 di Lumera. Il Brusio l’ha preso al capolinea, e da allora sale tutta la città.'],
+  VBR:['Nonna Muschio','Custode di Selvabruna','Era la guardaparco più anziana dell’isola. Non ha lasciato il bosco: è il bosco che le è cresciuto addosso.'],
+  VSO:['Elio Sarti','Capitano del Soccorso','Medico di bordo sull’ultimo traghetto. Doveva restare a Tramonda due giorni, e ha disdetto il ritorno.'],
+  VCO:['Zia Delfina','Voce delle Comunità','Bidella per quarant’anni. Dice che gli infetti sono più ordinati di una terza media all’intervallo.']},
+ carattere:({T,D,N,k,R,U})=>({
+  VFO:k('Tutti a bordo','+2 dadi quando attacca con almeno 5 unità','Riempie le strade e spinge dove c’è posto.',[1,1],.08,x=>T(x)&&x.mio.length>4,'Bigliettiii… bigliettiii…',['Posto… occupato.','Avanti… c’è spazio in fondo.'],['Prossima… fermata.','Corsa… sospesa.'],'Capolinea. Si scende… si resta.','Il mio… turno… è finito?','Senza biglietto… si paga doppio.'),
+  VBR:k('Passi nel muschio','+2 dadi quando attacca con non più di 4 unità','Sbuca a piccoli gruppi e sparisce tra i pini.',[1,1],.06,x=>T(x)&&x.mio.length<5,'Il bosco… ha fame… di compagnia.',['Qui… crescerà… l’erba.','Restate… fa fresco.'],['Le foglie… cadono. Poi… tornano.','Shhh… si dorme… in piedi.'],'Ora è tutto… bosco.','Che silenzio… che pace.','Chi calpesta… i fiori… se lo ricorda.'),
+  VSO:k('Nessuno indietro','+2 dadi quando difende con almeno 4 unità','Tiene le posizioni e protegge i laboratori.',[1.05,1.04],.03,x=>D(x)&&x.mio.length>3,'Piano, in silenzio e tutti insieme. Torniamo a casa tutti.',['Aprite le finestre, arriva aria buona.','Zona sicura. Contate i presenti.'],['Chi è rimasto fuori? Si torna a prenderlo.','Arretriamo. La cura viene prima.'],'Spegnete le sirene. Stanotte si dorme.','Io resto qui. Qualcuno dovrà pur svegliarli.','Mi serviva un alleato, non una ricaduta.'),
+  VCO:k('Silenzio in corridoio','+2 dadi quando difende con meno unità del nemico','Difende le sue porte e riparte con pazienza.',[1.05,1.02],.04,x=>D(x)&&x.L.length<x.en.length,'Nessuno corre nei corridoi. Nemmeno voi laggiù.',['Pulitevi i piedi, che ho appena lavato.','Qui c’era un gran disordine.'],['Suona la campanella, tutti fuori.','Prendo nota. Poi faccio i conti.'],'Brave, bravi. Domani però si rimette a posto.','Le chiavi sono sotto lo zerbino. Trattatela bene.','Questa la scrivo sul registro.')}),
+ ritratti({p,l,o,bust,volto,baf}){return{VFO:bust('#555','#333')+volto({}),VBR:bust('#555','#333')+volto({}),VSO:bust('#555','#333')+volto({}),VCO:bust('#555','#333')+volto({})}}};
