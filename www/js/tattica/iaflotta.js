@@ -6,7 +6,7 @@ const caos=(a,b,c)=>{let t=Math.imul(a^b*7919^c*104729,0x5bd1e995);t^=t>>>13;t=M
 // passi fino alle acque tedesche, girando attorno alle mine se conviene
 const casaD=new Map(),verso=g=>{const k=g.mi.join();let D=casaD.get(k);if(D)return D;D=Array(G.n).fill(99);const Q=[];for(let i=0;i<G.n;i++)if(casa(i)){D[i]=0;Q.push(i)}while(Q.length){let j=0;for(let m=1;m<Q.length;m++)if(D[Q[m]]<D[Q[j]])j=m;const a=Q.splice(j,1)[0];for(const b of G.V[a])if(b>=0&&T[b]!=='terra'&&T[b]!=='secca'){const w=D[a]+1+(mina(g,a)?2.2:0);if(w<D[b]){D[b]=w;Q.push(b)}}}if(casaD.size>60)casaD.clear();casaD.set(k,D);return D};
 const PIANO=E.PILOTA||{R:[{rum:1.8,at:.8,sp:.5,so:.3,ca:.3,fi:0,fu:0},{rum:.25,at:1.2,sp:1.12,so:.3,ca:.8,fi:.5,fu:.25},{rum:0,at:1.2,sp:.22,so:.3,ca:.8,fi:.5,fu:.15,co:.3,cd:3}],
- D:[{rum:1.8,at:.8,sp:.5,so:.3,in:.2,fi:0,fu:0},{rum:.25,at:1.3,sp:.6,so:.3,in:.6,fi:.5,fu:.24,ri:4},{rum:0,at:1.3,sp:.6,so:.3,in:.36,fi:.5,fu:.09,ri:4,co:.3,cd:2.4,id:2.4,ta:.55}]};
+ D:[{rum:1.8,at:.8,sp:.5,so:.3,in:.2,fi:0,fu:0},{rum:.25,at:1.3,sp:.6,so:.3,in:.6,fi:.5,fu:.24,ri:4},{rum:0,at:1.5,sp:.6,so:.3,in:.28,fi:.8,fu:.09,ri:4,co:.3,cd:2.4,id:2.4,ta:.55}]};
 // danni attesi contro perdite attese. Le grandi navi decidono la battaglia: affondarle vale di più
 function vale(g,u,e,da,K,P_,sp=.8){const c=conto(g,u,e,da),q=stima(c),d=Math.min(q.e,e.f),cade=q.e>=e.f*.85?1:0,p=PRE[e.t]+(val(e)?.35:0);return d*p*(1+(10-e.f)*.06)*(P_?.co?1+P_.co*Math.min(1,(K.get(e.id)||0)/e.f):1)+cade*p*(P_?.cd??2.4)-Math.min(q.a,u.f)*(PRE[u.t]+(val(u)?.25:0))*sp}
 const tracce=(g,s,N)=>[...N.map(e=>({x:e.x,g:grande(e),e})),...g.av[s].filter(a=>!N.some(e=>e.id===a[1])).map(a=>({x:a[0],g:a[3]===1}))];
