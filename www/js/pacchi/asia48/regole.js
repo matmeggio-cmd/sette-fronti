@@ -32,6 +32,8 @@ export default ({R,IDS,NAT,ORDER,E,rg,lontano})=>{
   // IA
   preda:(g,n,i)=>n==='MVM'&&i==='asbir'&&g.round>2,
   pregio(g,i){let v=0;if(CINA.includes(i)){const k=chiave(g),j=terra.indexOf(i),h=k.slice(0,j)+(k[j]==='1'?'0':'1')+k.slice(j+1);v+=Math.min(14,Math.abs(taglio(h).size-taglio(k).size)*4)}if(base(g,i)>1)v+=3;if(g.cfg.victory==='cap'&&lato(g,i)&&META[E.foe(lato(g,i))].includes(i))v+=12;return v},
+  // una guarnigione che cederà al round dopo non va assalita: aspettare costa meno
+  cauto:(g,n,i)=>NAT[n].s==='AX'&&g.sp.iso?.[i]===1&&g.reg[i].own==='MNA'&&soli(g,i)&&isolate(g).includes(i)&&!ponte(g).has(i),
   peso:(g,n,i)=>NAT[n].s==='AL'?base(g,i)*1.2:0,
   presidio:(n,i)=>NAT[n].cap===i?.5:META[E.foe(NAT[n].s)].includes(i)?.4:0,
   verso(g,n,i){const s=NAT[n].s,m=META[s].filter(j=>lato(g,j)!==s);return m.length?Math.max(0,6-lontano(m,i))*(g.cfg.victory==='cap'?2:.7):0},
