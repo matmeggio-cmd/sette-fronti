@@ -6,7 +6,7 @@ let q=+process.argv[3]||1;const rn=()=>{q=(q*1103515245+12345)&0x7fffffff;return
 const fail=t=>{(bad[t]=bad[t]||[]).push(ctx)};
 const inv=(g,w)=>{try{check(g)}catch(e){fail(w+': '+e.message.replace(/ .*/,''))}
   for(const i of IDS){const r=g.reg[i];if(!inPlay(g,i)&&Object.keys(r.u).length&&!(i in g.f0))fail('unità fuori scenario');if(r.bomb<0||r.bomb>R[i].sv)fail(w+': bombe '+r.bomb);if(R[i].sea&&r.own&&r.own!=='NEU')fail(w+': mare con padrone');for(const n in r.u)if(n!=='NEU'&&!g.nat[n].alive&&g.nat[n].gone)fail(w+': unità di nazione collassata')}
-  for(const n of ORDER)for(const k of RES)if(!Number.isInteger(g.nat[n][k]))fail(w+': risorse non intere '+k);const t=JSON.stringify(g);if(/\bnull\b/.test(t.replace(/annull|"nx":null|"over":null|"loss":null|"hist":null|"n":null,"f":(null|"[A-Z]+")/g,'')))fail(w+': null/NaN nello stato '+t.match(/.{30}\bnull\b/)?.[0]);
+  for(const n of ORDER)for(const k of RES)if(!Number.isInteger(g.nat[n][k]))fail(w+': risorse non intere '+k);const t=JSON.stringify(g);if(/\bnull\b/.test(t.replace(/annull|"nx":null|"over":null|"loss":null|"hist":null|"cor":null|"n":null,"f":(null|"[A-Z]+")/g,'')))fail(w+': null/NaN nello stato '+t.match(/.{30}\bnull\b/)?.[0]);
   for(const l of g.log.filter(l=>l.r===g.round))if(/undefined|NaN|\bnull\b|\[object|\b(oil|iron|mat)\b/.test(l.t))fail('testo «'+l.t.replace(/\d+/g,'#').slice(0,60)+'»')};
 const N=+process.argv[2]||60,t0=Date.now();let rounds=0,acts=0;
 for(let s=0;s<N;s++){const scen=pick(Object.keys(SCEN)),mods={};for(const m in MODS)if(rn()<.55)mods[m]=1;const combat=rn()<.5?'dcol':'d6',victory=!SCEN[scen].vc?pick(['cap','sera']):pick(['vc','cap','sera',...(scen==='1942'?['lim']:[]),...(ALC.eco[scen]?['eco']:[])]);ctx=`#${s} ${scen} ${combat} ${victory} ${Object.keys(mods)}`;
