@@ -1,0 +1,10 @@
+// Genera www/js/anteprime.js: mappe semplificate e ritratti per i menu di scelta, così non serve caricare le guerre intere. Uso: npm run sw
+import fs from 'node:fs';import {caricaTutto} from '../www/js/carica.js';await caricaTutto();
+const {MAP,R,IDS,teatroDi}=await import('../www/js/data.js'),{SCEN,EPOCHE}=await import('../www/js/modes.js'),{newGame}=await import('../www/js/engine.js'),{quadro}=await import('../www/js/replay.js'),{PACCHI}=await import('../www/js/pacchi.js'),{attrezzi}=await import('../www/js/comandanti.js');await import('../www/js/people.js');
+// vertici arrotondati a una griglia: i confini in comune restano in comune
+const snello=(d,G)=>{let o='';for(const a of d.split('M').slice(1)){const q=[];for(const [,x,y] of a.matchAll(/(-?[\d.]+)[ ,]?(-?[\d.]+)/g)){const p=[Math.round(x/G),Math.round(y/G)],u=q.at(-1),v=q.at(-2);if(u&&u[0]===p[0]&&u[1]===p[1])continue;if(v&&(u[0]-v[0])*(p[1]-u[1])===(u[1]-v[1])*(p[0]-u[0])&&(u[0]-v[0])*(p[0]-u[0])+(u[1]-v[1])*(p[1]-u[1])>0)q.pop();q.push(p)}
+  if(q.length<3||q.length<5&&Math.abs(q.reduce((a,[x,y],i)=>{const [X,Y]=q[(i+1)%q.length];return a+x*Y-X*y},0))<4)continue;let [x,y]=q[0];o+=`M${x} ${y}l`+q.slice(1).map(([a,b])=>{const s=`${a-x} ${b-y}`;x=a;y=b;return s}).join(' ').replace(/ -/g,'-')+'z'}return o};
+export function make(){const M={},grandi=new Set(Object.values(EPOCHE).map(e=>e.m));for(const k in SCEN){const s=SCEN[k];if(!s.th||s.th==='ww'||PACCHI[s.th]?.carta?.cielo)continue;const g=newGame({human:[],scen:k}),q=quadro(k).map(Math.round),G=grandi.has(k)?2.5:5,L=IDS.filter(i=>!R[i].sea);M[k]={G,q,m:snello(MAP.dead,G),r:L.map(i=>[s.play&&!s.play.includes(i)?'NEU':g.reg[i].own,snello(R[i].p,G)])}}
+  const F={};for(const e in EPOCHE)for(const n of EPOCHE[e].v){const q=PACCHI[teatroDi(n)];if(q)F[n]=q.ritratti(attrezzi)[n]}
+  return`// Generato da tools/anteprime.mjs: non modificare a mano\nexport const MAPPE=${JSON.stringify(M)};\nexport const VOLTI=${JSON.stringify(F)};\n`}
+if(process.argv[1]===new URL(import.meta.url).pathname){fs.writeFileSync(new URL('../www/js/anteprime.js',import.meta.url),make());console.log('www/js/anteprime.js aggiornato')}

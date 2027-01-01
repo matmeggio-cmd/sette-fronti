@@ -17,12 +17,16 @@ export const insieme=f=>prima.push(f);
 export const pronta=k=>!VIE[k]||fatte.has(k);
 export const caricate=()=>[...fatte.keys()];
 const epoche=()=>figure??=import('./ere/figure.js').then(m=>{for(const e in m.default)Object.assign(ERE[e],m.default[e]);disegni=1;for(const f of ere)f()},e=>{figure=null;throw e});
-// pagina di una versione e file di un'altra non vanno mescolati: il confronto passa dalla stessa strada dei file (memoria senza rete oppure sito)
-let stessa=0;
-async function versione(){if(!globalThis.document||stessa>Date.now()-6e4)return;let t='';try{const r=await fetch(new URL('versione.js',import.meta.url),{cache:'no-store'});if(r.ok)t=await r.text()}catch{}const v=t.match(/VERSIONE='(.+?)'/)?.[1];if(v&&v!==VERSIONE)throw Object.assign(Error('È uscita una versione nuova'),{vecchia:1});stessa=Date.now()}
+// pagina di una versione e file di un'altra non vanno mescolati: il confronto passa dalla stessa strada dei file (memoria senza rete oppure sito).
+// Dopo un tentativo di ricarica andato a vuoto (la memoria del browser dà ancora la pagina vecchia) si va avanti comunque
+const NV='settefronti.ricarica',gia=()=>{try{return sessionStorage.getItem(NV)}catch{return VERSIONE}};let stessa=0;
+async function versione(){if(!globalThis.document||stessa>Date.now()-6e4)return;let t='';try{const r=await fetch(new URL('versione.js',import.meta.url),{cache:'no-store'});if(r.ok)t=await r.text()}catch{}const v=t.match(/VERSIONE='(.+?)'/)?.[1];if(v&&v!==VERSIONE&&gia()!==v)throw Object.assign(Error('È uscita una versione nuova'),{vecchia:v});stessa=Date.now()}
+// vero se la pagina sta per ripartire con la versione nuova
+export const riparte=e=>{if(!e?.vecchia)return false;try{sessionStorage.setItem(NV,e.vecchia)}catch{return false}location.reload();return true};
 const riprova=async f=>{try{return await f()}catch(e){if(e.vecchia||!globalThis.document)throw e;await new Promise(r=>setTimeout(r,900));return f()}};
 export function carica(k){if(pronta(k))return Promise.resolve();return corso[k]??=riprova(()=>Promise.all([VIE[k](),PACCHI[k]&&epoche(),versione(),...prima.map(f=>f(k))])).then(([d])=>{fatte.set(k,d);if(PACCHI[k])Object.assign(PACCHI[k],d);for(const f of subs)f(k,d)}).finally(()=>{delete corso[k]})}
 // per le prove e gli strumenti: tutto insieme, sempre nello stesso ordine
 export async function caricaTutto(){for(const k of TUTTE)await carica(k);return PACCHI}
-// messaggi che arrivano da un altro dispositivo: se parlano di una guerra non ancora caricata aspettano in fila, nell'ordine in cui sono arrivati
-export const inFila=(f,guerra,{apre=carica,segno=()=>{},no=()=>{}}={})=>{let q=null;const io=m=>{if(q)return void q.push(m);const k=guerra(m);if(!k||pronta(k))return f(m);q=[m];segno(1);const via=()=>{const l=q;q=null;segno(0);for(const x of l)io(x)};apre(k).then(via,e=>{q=null;segno(0);no(e)})};return io};
+// messaggi che arrivano da un altro dispositivo: se parlano di una guerra non ancora caricata aspettano in fila, nell'ordine in cui sono arrivati.
+// guerra(m) dice il teatro del messaggio; segno(1|0|-1): comincia, finisce, non riesce (si riprova da soli)
+export const inFila=(f,guerra,segno=()=>{})=>{let q=null;const io=m=>{if(q)return void q.push(m);const k=guerra(m);if(!k||pronta(k))return f(m);q=[m];segno(1);const prova=()=>carica(k).then(()=>{const l=q;q=null;segno(0);for(const x of l)io(x)},e=>{if(riparte(e))return;segno(-1);setTimeout(prova,3000)});prova()};io.ferma=()=>!!q;return io};

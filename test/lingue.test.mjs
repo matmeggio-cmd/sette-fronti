@@ -1,9 +1,9 @@
 import './tutto.mjs';
 import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';
-import {T,setLang,LANGS} from '../www/js/i18n.js';import {make,rows} from '../tools/lingue.mjs';
+import {T,setLang,LANGS} from '../www/js/i18n.js';import {make,makeGuerra,rows} from '../tools/lingue.mjs';import {PACCHI} from '../www/js/pacchi.js';
 import * as E from '../www/js/engine.js';import {playRound} from './sim.mjs';import {SCEN,MODS,setScenario} from '../www/js/modes.js';import {IDS,R,NAT,ORDER,U,rg} from '../www/js/data.js';
 const miss=async(L,l)=>{const M=new Set();globalThis.SFmiss=(t,w)=>{if(w)M.add(t)};await setLang(l,false);for(const s of L)T(s);await setLang('it',false);globalThis.SFmiss=null;return[...M]};
-test('lingue: i file generati sono aggiornati',()=>{for(const l of['en','es'])assert.equal(fs.readFileSync(new URL(`../www/js/lang/${l}.js`,import.meta.url),'utf8'),make(l),'lancia: npm run lingue');assert.ok(rows().size>900)});
+test('lingue: i file generati sono aggiornati',()=>{const f=x=>fs.readFileSync(new URL(`../www/js/lang/${x}.js`,import.meta.url),'utf8');for(const l of['en','es']){assert.equal(f(l),make(l),'lancia: npm run lingue');for(const k in PACCHI)assert.equal(f(l+'-'+k),makeGuerra(l,k),'lancia: npm run lingue')}assert.ok(rows().size>900)});
 test('lingue: ogni frase vista in partita è tradotta',async()=>{const L=fs.readFileSync(new URL('frasi.txt',import.meta.url),'utf8').split('\n').filter(Boolean);for(const l of['en','es'])assert.deepEqual(await miss(L,l),[],l)});
 test('lingue: regioni, nazioni, unità e scenari hanno un nome in ogni lingua',async()=>{const L=[...IDS.flatMap(i=>[R[i].n,R[i].vc].filter(Boolean)),...ORDER.map(n=>NAT[n].n),...Object.values(U).map(u=>u.n),...Object.values(SCEN).flatMap(s=>[s.n,s.d,s.t,s.capT]),...Object.values(MODS).flat()];for(const l of['en','es'])assert.deepEqual(await miss(L,l),[],l);
   await setLang('en',false);assert.equal(T('L’Unione Sovietica conquista i Balcani: +1 medaglia. Per la Germania, +2 stress.'),'The Soviet Union captures the Balkans: +1 medal. For Germany, +2 stress.');assert.equal(T('Battaglia a Mosca. Perdite dell’Asse: 1 caccia e 2 caccia. Perdite degli Alleati: nessuna.'),'Battle in Moscow. Losses of the Axis: 1 fighter and 2 fighters. Losses of the Allies: none.');

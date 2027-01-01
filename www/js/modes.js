@@ -1,5 +1,5 @@
 // Scenari e moduli opzionali.
-import {R,IDS,NAT,SIDE,U,SETUP,ORDER,MAP,teatro,TH} from './data.js';import {DOTI,TEATRI} from './teatri.js';import guerre from './guerre.js';import {PACCHI} from './pacchi.js';import {carica,pronta} from './carica.js';import {ERE} from './ere.js';
+import {R,IDS,NAT,SIDE,U,SETUP,ORDER,MAP,teatro,teatroDi,TH} from './data.js';import {DOTI,TEATRI} from './teatri.js';import guerre from './guerre.js';import {PACCHI} from './pacchi.js';import {carica,pronta} from './carica.js';import {ERE} from './ere.js';
 const p=s=>Object.fromEntries(s.split(' ').map(x=>{const [,n,t]=x.match(/^(\d+)(\w+)$/);return [t,+n]}));
 const setup=o=>{const r={};for(const n in o){r[n]={};for(const i in o[n])r[n][i]=p(o[n][i])}return r};
 const own=(o)=>{const r={};for(const n in o)for(const i of o[n].split(' '))r[i]=n;return r};
@@ -104,6 +104,8 @@ export const NUC={stages:4,tries:4,cost:{lab:7,res:1,rea:6,hw:4,bomb:2},wait:{re
   home:{GER:['ger'],ITA:['ita'],JAP:['gia'],USSR:['mos','len','sta','ura','kaz','sib','est'],CHN:['cin','cis','cno']},free:['Teoria','Reazione','Progetto','Collaudo']};
 // da chiamare (e aspettare) prima di aprire uno scenario, di crearne o leggerne una partita
 export const teatroDelloScenario=id=>(Object.hasOwn(SCEN,id)&&SCEN[id].th)||'ww',apri=id=>carica(teatroDelloScenario(id)),aperto=id=>pronta(teatroDelloScenario(id));
+// teatro di un messaggio in rete (stato, domanda o sala d'attesa)
+export const teatroDelMessaggio=m=>m.g?.cfg?teatroDelloScenario(m.g.cfg.scen):m.t==='lobby'&&m.seats?.[0]?teatroDi(m.seats[0].n):null;
 // testi di eventi e ricerche del teatro in uso
 const EV0={...EVENTS},TE0={...TECH};
 export let attuale='1942';

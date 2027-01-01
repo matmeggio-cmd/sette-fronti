@@ -37,6 +37,9 @@ export function leggi(t){const no=err=>({err});if(typeof t!=='string'||t.length>
   if(o.slot){const q={};for(const x of elenco(o.slot).slice(0,POSTI)){const {id,...v}=x;if(sana(v))q[id]=v;else persa=true}o.slot=q}
   for(const k in TATT)if(o[k]&&!(TATT[k].flotta?flotta:TATT[k].oceano?marina:motore)(TATT[k]).regge(o[k])){delete o[k];persa=true}
   if(o.carriera)o.carriera=pulita(o.carriera);if(o.corredo)o.corredo=pulito(o.corredo);if(o.scelte)o.scelte=pulite(o.scelte);return{dati:o,quando:Number.isFinite(Date.parse(f.quando))?f.quando:null,persa}}
+// scenari delle partite nel testo di un file: le loro guerre vanno caricate prima di leggi()
+export const scenari=d=>[d?.v1?.cfg?.scen,d?.v1?.g?.cfg?.scen,...Object.values(d?.slot||{}).map(x=>x?.g?.cfg?.scen)].filter(k=>typeof k==='string'&&Object.hasOwn(SCEN,k));
+export const scenariNelFile=t=>{try{return typeof t==='string'&&t.length<=LIMITE?scenari(JSON.parse(JSON.parse(t).dati)):[]}catch{return[]}};
 // ciò che si mostra prima di sostituire
 export const riassunto=d=>{const c=pulita(d.carriera),g=d.v1?.g;return{g:g?{scen:g.cfg.scen,r:g.round}:null,p:c.p|0,v:c.v|0,gl:c.g|0,s:elenco(d.slot).length,t:Object.values(d.trofei||{}).reduce((a,x)=>a+(x|0),0)}};
 export const qui=ls=>{const o={};for(const k of['v1','slot','carriera','trofei'])try{o[k]=JSON.parse(E.vecchio(ls.getItem(PRE+k)))||undefined}catch{}return o};

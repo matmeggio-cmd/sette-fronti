@@ -2,3 +2,7 @@
 Scegli un territorio nemico confinante con uno amico: le ferrovie si fermano e chi lo difende lancia 2 dadi in meno, per questo round. ¦ Choose an enemy territory next to a friendly one: its railways stop and its defenders roll 2 fewer dice this round. ¦ Elige un territorio enemigo junto a uno amigo: los ferrocarriles se paran y quien lo defiende lanza 2 dados menos, durante esta ronda.
 Signore del Nord ¦ Lord of the North ¦ Señor del Norte
 in mano prussiana ¦ in Prussian hands ¦ en manos prusianas
+Carico la guerra… ¦ Loading the war… ¦ Cargando la guerra…
+La guerra non si è caricata ¦ The war did not load ¦ La guerra no se ha cargado
+Controlla la connessione e riprova. ¦ Check your connection and try again. ¦ Comprueba la conexión e inténtalo de nuevo.
+La guerra non si è caricata: riprovo da solo ¦ The war did not load: trying again ¦ La guerra no se ha cargado: lo intento de nuevo
