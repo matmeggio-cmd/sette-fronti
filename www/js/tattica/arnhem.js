@@ -49,7 +49,7 @@ export const VIA=PERCORSI[0].slice(0,PERCORSI[0].indexOf(h('arn'))+1);
 const r=i=>i/G.C|0;export const PROPRIE=T.map((_,i)=>r(i)>=20&&i%G.C<8||r(i)===19&&i%G.C<2?'R':'D');
 const q=(s,t,p,f,tr,n)=>[s,t,typeof p==='string'?h(p):H(...p),f,tr,n];
 export const SCHIERA=[
- q('R','car','nee',10,0,'Divisione corazzata della Guardia'),q('R','fan',[1,20],10,0,'50ª Divisione Northumbria'),q('R','fan',[3,20],10,0,'43ª Divisione Wessex'),q('R','car',[4,20],8,0,'8ª Brigata corazzata'),q('R','gen',[5,20],7,0,'Genieri reali'),q('R','art',[0,20],8,0,'Artiglieria del XXX Corpo'),q('R','esp',[6,20],6,0,'Cavalleria della Guardia'),
+ q('R','car','nee',10,0,'Divisione corazzata della Guardia'),q('R','fan',[1,20],10,0,'50ª Divisione Northumbria'),q('R','fan',[3,20],10,0,'43ª Divisione Wessex'),q('R','car',[4,20],8,0,'8ª Brigata corazzata'),q('R','pon',[5,20],7,0,'Genieri reali'),q('R','art',[0,20],8,0,'Artiglieria del XXX Corpo'),q('R','esp',[6,20],6,0,'Cavalleria della Guardia'),
  q('D','fan','val',5,1,'Gruppo Walther'),q('D','par',[3,18],5,0,'6° Reggimento paracadutisti'),q('D','fla','ein',4,0,'Cannoni da 88 di Eindhoven'),q('D','fan','son',4,1,'Guardia al ponte di Son'),q('D','fan','bes',3,0,'59ª Divisione'),q('D','fan','veg',3,0,'Guardia al ponte di Veghel'),q('D','fan','gra',3,1,'Guardia al ponte di Grave'),q('D','fan','nij',5,1,'Presidio di Nimega'),q('D','fla','len',5,0,'Contraerea di Nimega'),
  q('D','fan','arn',4,1,'Presidio di Arnhem'),q('D','fla','mal',4,1,'Contraerea di Arnhem'),q('D','fan','oos',5,1,'Allievi di Oosterbeek'),q('D','car',[11,1],5,0,'9ª Divisione corazzata'),q('D','car','zev',5,0,'10ª Divisione corazzata'),q('D','art','els',3,0,'Artiglieria di Elst'),q('D','car','deu',4,0,'107ª Brigata corazzata'),q('D','fan','hos',3,0,'Presidio di ’s-Hertogenbosch'),q('D','fan','gen',4,0,'Guardia al ponte di Gennep')];
 export const TURNI=10,GIORNI=[17,18,19,20,21,22,23,24,25,26].map(x=>x+' settembre');
@@ -57,8 +57,8 @@ const bordo=f=>Array.from({length:G.n},(_,i)=>i).filter(i=>f(i%G.C,r(i)));
 export const FONTI={R:bordo((c,r)=>r===20&&c>0&&c<5),D:bordo((c,r)=>r===0||c===0&&r<18||c===G.C-1)};
 const SULLA_VIA=new Set([...STRADE].flatMap(k=>[k/G.n|0,k%G.n])),VIE_D=FONTI.D.filter(i=>SULLA_VIA.has(i));
 // dal cielo scendono solo i reparti scelti da chi gioca, tanti quanti sono gli aerei del turno
-export const DALCIELO=['par','ali'],VOLI=t=>t===1?6:2,SCORTE=4,MINA=[4,6],MEZZI=new Set(['car','art','fla','esp','gen']);
-export const RISERVE={R:{base:8,inizio:36,punti:.5,max:30,dove:()=>FONTI.R,tipi:{par:[5,8,'paracadutisti'],ali:[6,8,'truppe da aliante'],fan:[4,8,'fanteria'],car:[7,8,'corazzati'],art:[6,7,'artiglieria'],gen:[4,6,'genieri']}},
+export const DALCIELO=['par','ali'],VOLI=t=>t===1?6:2,SCORTE=4,MINA=[4,6],MEZZI=new Set(['car','art','fla','esp','pon']);
+export const RISERVE={R:{base:8,inizio:36,punti:.5,max:30,dove:()=>FONTI.R,tipi:{par:[5,8,'paracadutisti'],ali:[6,8,'truppe da aliante'],fan:[4,8,'fanteria'],car:[7,8,'corazzati'],art:[6,7,'artiglieria'],pon:[4,6,'genieri']}},
  D:{base:3,punti:.1,max:18,dove:()=>VIE_D,tipi:{fan:[4,8,'granatieri'],par:[5,8,'paracadutisti'],car:[7,8,'corazzati'],fla:[5,6,'cannoni da 88'],art:[6,7,'artiglieria']}}};
 // le divisioni scese dal cielo: chi cade a nord del Waal, chi fra la Mosa e il Waal, chi più a sud
 const NOMI=[['1ª Brigata paracadutisti britannica','4ª Brigata paracadutisti britannica','1ª Brigata paracadutisti polacca'],['505° Reggimento paracadutisti','508° Reggimento paracadutisti','504° Reggimento paracadutisti'],['506° Reggimento paracadutisti','502° Reggimento paracadutisti','501° Reggimento paracadutisti']],ALI=['1ª Brigata da aliante britannica','325° Reggimento da aliante','327° Reggimento da aliante'];

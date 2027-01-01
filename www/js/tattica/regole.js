@@ -3,7 +3,7 @@
 export const TIPI={
  fan:{n:'Fanteria',m:4,a:[2,1],g:1,v:2},fuc:{n:'Fucilieri',m:4,a:[2,1],g:1,v:2},ass:{n:'Gruppi d’assalto',m:4,a:[2,2],g:1,v:2},par:{n:'Paracadutisti',m:4,a:[2,2],g:1,v:2},vol:{n:'Volkssturm',m:3,a:[1,2],g:1,v:2},
  car:{n:'Corazzati',m:8,a:[2,3],g:1,v:2,c:1},esp:{n:'Esploratori',m:10,a:[2,1],g:1,v:4},art:{n:'Artiglieria',m:4,a:[2,1],g:3,v:1,l:1},raz:{n:'Lanciarazzi',m:5,a:[2,1],g:2,v:1,l:1},mis:{n:'Batteria di missili',m:4,a:[1,1],g:1,v:2},
- ali:{n:'Truppe da aliante',m:4,a:[2,3],g:1,v:2},gen:{n:'Genieri',m:6,a:[1,1],g:1,v:2},fla:{n:'Cannoni da 88',m:3,a:[2,4],g:1,v:2}};
+ ali:{n:'Truppe da aliante',m:4,a:[2,3],g:1,v:2},pon:{n:'Genieri',m:6,a:[1,1],g:1,v:2},fla:{n:'Cannoni da 88',m:3,a:[2,4],g:1,v:2}};
 // le regole applicate a una battaglia: B porta mappa, terreni, reparti, punti e giorni
 export function motore(B){const {G,T,TERRA,ACQUA,STRADE,PUNTI,TORRI,SCHIERA,TURNI,FONTI,RISERVE,lato}=B,CIELO=B.CIELO||'R',RAID=B.RAID||1,raid=t=>typeof RAID==='function'?RAID(t):RAID;
 const altro=s=>s==='R'?'D':'R';
@@ -97,7 +97,7 @@ function atterra(g,t,i){const r=rischio(g,t,i);let x=i;if(r.v&&d6(g)<=r.v){const
 const minabili=(g,u)=>!PO||u.s!=='D'||g.q!=='D'||g.fine||u.at||u.f<=0?[]:PO.filter(p=>p.m&&(p.a===u.x||p.b===u.x)&&!g.rp.includes(p.k)&&!g.br.includes(p.k)),soglia=(g,u,p)=>su(g,oltre(p,u.x))?.s==='R'?B.MINA[1]:B.MINA[0];
 function brilla(g,id,k){const u=g.u.find(e=>e.id===id),p=u&&minabili(g,u).find(p=>p.k===k);if(!p)return null;const s=soglia(g,u,p),d=d6(g),ok=d>=s;u.at=1;g.br.push(k);if(ok)g.rp.push(k);g.log.push({t:g.t,s:'D',k:'mina',n:p.n,p:k,ok});return{d,s,ok,p,n:u.n}}
 // i genieri lavorano un turno intero dalla riva, o da dietro se la riva è tenuta da un reparto amico: il ponte è pronto all'inizio del turno dopo, se sono ancora al loro posto
-const gettabili=(g,u)=>!PO||u.t!=='gen'||u.s!==g.q||g.fine||u.at||u.f<=0?[]:PO.filter(p=>g.rp.includes(p.k)&&capo(g,u,p)&&!di(g,u.s).some(e=>e!==u&&e.ba===p.k));
+const gettabili=(g,u)=>!PO||u.t!=='pon'||u.s!==g.q||g.fine||u.at||u.f<=0?[]:PO.filter(p=>g.rp.includes(p.k)&&capo(g,u,p)&&!di(g,u.s).some(e=>e!==u&&e.ba===p.k));
 function getta(g,id,k){const u=g.u.find(e=>e.id===id),p=u&&gettabili(g,u).find(p=>p.k===k);if(!p)return null;u.mo=u.at=1;u.ba=k;return p}
 const finisci=(g,ev)=>{for(const u of di(g,'R')){if(u.ba&&g.rp.includes(u.ba)&&capo(g,u,PO.find(p=>p.k===u.ba))){g.rp=g.rp.filter(k=>k!==u.ba);g.log.push({t:g.t,s:'R',k:'bailey',p:u.ba});ev.push({k:'bailey',s:'R',i:u.x,p:PO.find(p=>p.k===u.ba)})}delete u.ba}};
 // ---------- fine turno ----------
