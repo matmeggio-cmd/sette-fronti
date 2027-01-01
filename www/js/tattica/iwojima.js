@@ -49,7 +49,7 @@ export const RISERVE={
   porte:(g,E)=>SPIAGGE.filter(s=>!g.u.some(u=>u.ar===g.t&&u.s==='R'&&s.h.includes(u.x))).flatMap(s=>s.h.filter(i=>!E.su(g,i)&&g.own[i]==='R'))},
  D:{base:2,punti:.12,max:12,dove:()=>BOCCHE,tipi:{fan:[5,6,'fanteria'],bun:[4,6,'casematte',2],art:[6,6,'mortai']}}};
 // navi: colpi contati per tutta la battaglia, al massimo due a turno. SERVE punti ai marines; oltre TROPPE perdite l'assalto si ferma
-export const NAVI=1,COLPI=10,RAID=2,DADI=8,A_TURNI=1,SERVE=16,TROPPE=140,PULISCE=1,OLTRANZA='D';
+export const NAVI=1,COLPI=10,RAID=2,DADI=8,A_TURNI=1,SERVE=17,TROPPE=145,PULISCE=1,OLTRANZA='D';
 export const presa=(g,E)=>E.valore(g,'R')>=SERVE;
 export const doti=({g,u,e,da,L,E},A)=>{const roc=e.t==='bun'||GALLERIE.includes(e.x);if(u.t==='gen'&&(roc||TERRA[T[e.x]].d>1))A.push(['Lanciafiamme e cariche',3]);else if(e.t==='bun'&&!L&&u.t!=='car')A.push(['Casamatta',-2]);
  if(u.s==='R'&&u.t==='fan'&&g.u.some(a=>a.s==='R'&&a.t==='car'&&a.f>0&&G.dist(a.x,da)===1))A.push(['Schmidt: carri e fanti insieme',2]);if(u.s==='D'&&T[e.x]==='cenere')A.push(['Kuribayashi: fuoco sulle spiagge',2])};
