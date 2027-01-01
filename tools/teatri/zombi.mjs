@@ -12,8 +12,8 @@ export const T=Object.fromEntries([
   G('sel','Selvabruna','VBR',5,{ind:1,cap:1,vc:'Selvabruna',r:[2,1,3]}),G('seg','Segheria','VBR',3,{ind:1,vc:'Segheria',r:[0,2,1]}),G('cam','Campeggio dei Pini','VBR',2,{r:[1,0,1]}),G('tor','Torbiera','VBR',2,{r:[1,0,1]}),
   G('cor','Monte Corvo','VBR',2,{r:[0,2,0]}),G('cav','Cava Bianca','VBR',2,{r:[0,2,0]}),G('ter','Terme Vecchie','VBR',3,{vc:'Terme Vecchie',r:[1,0,2]}),G('far','Faro del Nord','VBR',1,{isl:1,r:[1,0,0]}),G('rif','Rifugio Alto','VBR',2,{r:[0,1,1]}),
   G('cen','Lumera Centro','VFO',5,{ind:1,cap:1,vc:'Lumera Centro',r:[2,1,3]}),G('sta','Stazione Grande','VFO',3,{ind:1,vc:'Stazione Grande',r:[1,2,0]}),G('por','Porto Vecchio','VFO',3,{ind:1,r:[1,1,1]}),G('gra','Grattacieli','VFO',2,{r:[1,1,0]}),
-  G('aer','Aeroporto','VFO',3,{vc:'Aeroporto',r:[2,0,0]}),G('zoo','Zoo Comunale','VFO',2,{r:[0,0,2]}),G('per','Periferia','VFO',2,{r:[0,1,1]}),G('acq','Acquario','VFO',3,{r:[1,0,1]}),G('fie','Isola della Fiera','VFO',2,{isl:1,r:[1,0,1]}),G('lid','Lido di Levante','VFO',2,{r:[0,0,2]})]);
+  G('aer','Aeroporto','VFO',3,{vc:'Aeroporto',r:[2,0,0]}),G('zoo','Zoo Comunale','VFO',2,{r:[0,0,2]}),G('per','Periferia','VFO',2,{r:[0,1,1]}),G('acq','Acquario','VFO',3,{isl:1,r:[1,0,1]}),G('fie','Luna Park','VFO',2,{r:[1,0,1]}),G('lid','Lido di Levante','VFO',2,{r:[0,0,2]})]);
 export const S={zbpnt:['Mare di Ponente',[[60,980],[60,500],[250,1230]]],zbneb:['Mare delle Nebbie',[[180,90],[800,60],[1120,30]]],zblev:['Mare di Levante',[[1700,80],[2060,800],[1950,1150]]],
   zbsir:['Golfo della Sirena',[[1290,860],[1400,1080],[1130,1080]]],zbsud:['Mare Basso',[[600,1270],[1150,1270],[1560,1275]]]},DEAD=[],STRAITS=[],DAMS=[],CONVOYS=[],GRID=[[],[]],RELIEF=[];
-// ponti: la Fiera è collegata ai Mercati e all'Acquario
-export const LINKS=[['zbmer','zbfie'],['zbacq','zbfie']];
+// ponti: l'isola dell'Acquario è collegata ai Mercati e al Luna Park
+export const LINKS=[['zbmer','zbacq'],['zbacq','zbfie']];

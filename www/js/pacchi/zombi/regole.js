@@ -24,12 +24,12 @@ export default ({R,IDS,NAT,U,ORDER,E,na,rg,Up})=>{
    if(b.B.AX.length&&!zitti(g)&&forti(b.B.AL)>=CHIASSO)(g.sp.eco=g.sp.eco||{})[i]=g.round+1;
    const ax=primo(g,i,'AX'),al=primo(g,i,'AL');
    if(ax){const k=Math.min(2,Math.floor(terra(b.dead.AL)/3));if(k){E.add(g,i,ax,'inf',k);E.log(g,`Chi cade si rialza ${rg(i,'in')}: ${k===1?'1 gruppo passa':k+' gruppi passano'} con gli infetti.`,i)}}
-   else if(al&&terra(b.dead.AX)>=3&&tenuti(g,'AL')>=2){E.add(g,i,al,'inf',1);E.log(g,`Qualcuno guarisce ${rg(i,'in')}: 1 gruppo torna con i vivi.`,i)}},
+   else if(al&&terra(b.dead.AX)>=3&&tenuti(g,'AL')){E.add(g,i,al,'inf',1);E.log(g,`Qualcuno guarisce ${rg(i,'in')}: 1 gruppo torna con i vivi.`,i)}},
   largaGalleria:4,
   gallerie:(g,n,i)=>NAT[n].s==='AX'?due(i).filter(j=>eco(g,j)):[],
   fine:g=>g.round>=CURA&&pronta(g)?{w:'AL',why:'la cura è pronta in tutti e 3 i laboratori'}:null,
   // IA
-  pregio:(g,i)=>LAB.includes(i)?6:0,
+  pregio:(g,i)=>LAB.includes(i)?lato(g,i)==='AL'&&prov(g,i)||prov(g,i)<PIENO?14:6:0,
   peso:(g,n,i)=>0,
   preda:(g,n,i)=>i==='zbser'||i==='zbbiv',
   presidio:(n,i)=>LAB.includes(i)?.5:0,
