@@ -392,3 +392,5 @@ p.tip.nor{display:block}
 /* carta aperta: le notizie aspettano, le risposte a chi tocca stanno in fondo */
 body:has(#dlg:not([hidden]) .crt) #toast{bottom:calc(14px + var(--b))}body:has(#dlg:not([hidden]) .crt) #toast .ntz{display:none}
 .spr details{margin:-2px 0 0}.spr summary{display:inline-flex;align-items:center;min-height:40px;font-weight:600;color:var(--ott2);cursor:pointer;list-style:none;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}.spr summary::-webkit-details-marker{display:none}.spr details p{margin:2px 0 8px;padding-left:10px;border-left:2px solid var(--ott)}.spr:has(details) li{margin:9px 0}
+.chs.epc{margin-bottom:6px;border-bottom:1px solid #3f7480;padding-bottom:0}.chs.epc button{background:none;color:#c6d9dc;border:0;border-radius:0;box-shadow:none;border-bottom:3px solid #0000;padding:8px 10px;font:700 calc(17px*var(--tx,1)) BarlowC}.chs.epc .on{background:none;color:#ffc93c;border-bottom-color:#ffc93c}
+@media(min-width:700px){.chs.epc{flex-wrap:wrap;gap:0}.chs.epc button{padding:8px 7px;font-size:calc(16px*var(--tx,1))}}
