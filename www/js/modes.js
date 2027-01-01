@@ -118,13 +118,14 @@ export const inPlay=(g,i)=>{if(g.reg&&!(i in g.reg))return false;const p=SCEN[g.
 // le epoche del menu: ogni scenario sta in una sola, in ordine di data. v: due comandanti rivali, m: mappa di sfondo
 const EP={
   gg:{n:'Grande Guerra',y:'1914–1918',d:'Trincee, gas e cavalleria.',c:'#7a5a3a',v:['WGE','WFR'],m:'1914',s:['1914','caporetto'],t:['gallipoli']},
-  ww:{n:'Seconda guerra mondiale',y:'1939–1945',d:'Dalla Polonia alle isole del Pacifico.',c:'#9c3226',v:['GER','UK'],m:'1942',s:['1939','east','1942','pac','alamein','stalingrado','1943','sicilia','normandia'],t:['midway','ardenne','berlino']},
+  ww:{n:'Seconda guerra mondiale',y:'1939–1945',d:'Dalla Polonia alle isole del Pacifico.',c:'#9c3226',v:['GER','UK'],m:'1942',s:['1939','east','1942','pac','alamein','stalingrado','1943','sicilia','normandia'],t:['midway','ardenne','iwojima','berlino']},
   gf:{n:'Guerra fredda',y:'1946–1982',d:'Corea, Cuba, Vietnam, Falkland. E l’allarme atomico.',c:'#2c6b8a',v:['CSU','CUS'],m:'fredda',s:['1946','corea','fredda','viet','falkland'],t:['kippur']}};
 // le guerre dei pacchi entrano nella loro epoca in ordine di data (campo data); le epoche nuove appaiono quando hanno almeno una guerra
 export const EPOCHE={};{const N=['antichita','medioevo','imperi','gg','ww','gf','futuro','fantasy'],Q=Object.values(PACCHI);for(const e of N){const l=Q.filter(q=>q.epoca===e).sort((a,b)=>a.data-b.data),b=EP[e]||Object.values(ERE).flatMap(x=>Object.entries(x.epoche||{})).find(([k])=>k===e)?.[1];if(!b||!EP[e]&&!l.length)continue;const D={1914:1914,caporetto:1917,1939:1939,east:1941.4,1942:1942,pac:1942.1,alamein:1942.6,stalingrado:1942.8,1943:1943,sicilia:1943.5,normandia:1944,1946:1946,corea:1950,fredda:1962,viet:1965,falkland:1982},w=k=>PACCHI[k]?.data??D[k];
   EPOCHE[e]={...b,s:[...(b.s||[]),...l.map(q=>q.id)].sort((x,y)=>w(x)-w(y))};if(!EPOCHE[e].s.includes(b.m))EPOCHE[e].m=EPOCHE[e].s[0];if(!NAT[b.v?.[0]]||!NAT[b.v?.[1]]){const S=SCEN[EPOCHE[e].s[0]];EPOCHE[e].v=['AX','AL'].map(q=>S.nat.find(n=>S.sides[n]===q))}}}
 // battaglie tattiche: stesso menu e stessa carriera, regole a esagoni in js/tattica
-export const TATTICHE={kippur:{n:'Kippur 1973',d:'Due fronti lontani, una sola riserva da dividere.',t:'Battaglia tattica a esagoni',pag:'tattica.html#kippur',key:'settefronti.kippur.1',f:{R:'KAM',D:'HRD'}},
+export const TATTICHE={iwojima:{n:'Iwo Jima 1945',d:'Cenere nera, gallerie e colpi contati. Ogni ingresso va chiuso.',t:'Battaglia tattica a esagoni',pag:'tattica.html#iwojima',key:'settefronti.iwojima.1',f:{R:'SMD',D:'KUB'}},
+ kippur:{n:'Kippur 1973',d:'Due fronti lontani, una sola riserva da dividere.',t:'Battaglia tattica a esagoni',pag:'tattica.html#kippur',key:'settefronti.kippur.1',f:{R:'KAM',D:'HRD'}},
  midway:{n:'Midway 1942',d:'Due flotte si cercano nell’oceano. Chi trova l’altra, colpisce.',t:'Battaglia tattica a esagoni',pag:'tattica.html#midway',key:'settefronti.midway.1',f:{R:'JAP',D:'NIM'}},
  gallipoli:{n:'Gallipoli 1915',d:'Uno sbarco su spiagge strette, sotto alture ben difese.',t:'Battaglia tattica a esagoni',pag:'tattica.html#gallipoli',key:'settefronti.gallipoli.1',f:{R:'HAM',D:'WOT'}},
  ardenne:{n:'Ardenne 1944',d:'Neve, nebbia e una corsa verso la Mosa.',t:'Battaglia tattica a esagoni',pag:'tattica.html#ardenne',key:'settefronti.ardenne.1',f:{R:'GER',D:'USA'}},

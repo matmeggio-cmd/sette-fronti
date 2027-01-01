@@ -2,7 +2,8 @@
 // m passi (un esagono ne costa 2, su strada 1), a dadi contro truppe e contro corazzati: colpisce con quel numero o meno; g gittata, v vista
 export const TIPI={
  fan:{n:'Fanteria',m:4,a:[2,1],g:1,v:2},fuc:{n:'Fucilieri',m:4,a:[2,1],g:1,v:2},ass:{n:'Gruppi d’assalto',m:4,a:[2,2],g:1,v:2},par:{n:'Paracadutisti',m:4,a:[2,2],g:1,v:2},vol:{n:'Volkssturm',m:3,a:[1,2],g:1,v:2},
- car:{n:'Corazzati',m:8,a:[2,3],g:1,v:2,c:1},esp:{n:'Esploratori',m:10,a:[2,1],g:1,v:4},art:{n:'Artiglieria',m:4,a:[2,1],g:3,v:1,l:1},raz:{n:'Lanciarazzi',m:5,a:[2,1],g:2,v:1,l:1},mis:{n:'Batteria di missili',m:4,a:[1,1],g:1,v:2}};
+ car:{n:'Corazzati',m:8,a:[2,3],g:1,v:2,c:1},esp:{n:'Esploratori',m:10,a:[2,1],g:1,v:4},art:{n:'Artiglieria',m:4,a:[2,1],g:3,v:1,l:1},raz:{n:'Lanciarazzi',m:5,a:[2,1],g:2,v:1,l:1},mis:{n:'Batteria di missili',m:4,a:[1,1],g:1,v:2},
+ gen:{n:'Genieri d’assalto',m:4,a:[2,2],g:1,v:2},bun:{n:'Casematte',m:0,a:[2,2],g:1,v:2}};
 // le regole applicate a una battaglia: B porta mappa, terreni, reparti, punti e giorni
 export function motore(B){const {G,T,TERRA,ACQUA,STRADE,PUNTI,TORRI,SCHIERA,TURNI,FONTI,RISERVE,lato}=B,CIELO=B.CIELO||'R',RAID=B.RAID||1,raid=t=>typeof RAID==='function'?RAID(t):RAID;
 const altro=s=>s==='R'?'D':'R';
@@ -12,7 +13,9 @@ const nuovo=(g,[s,t,x,f,tr,n])=>({id:++g.id,s,t,x,f,tr,n,mo:0,at:0,so:0});
 function nuova(seme=1){const g={v:1,s:seme|0,id:0,t:1,q:'R',u:[],own:[],pt:{},me:'sereno',md:'sereno',ae:raid(1),log:[],fine:null,persi:{R:0,D:0},ri:{R:0,D:0},nR:0,nD:0,mc:0,vi:[]};
   g.u=SCHIERA.map(q=>nuovo(g,q));const R=g.u.filter(u=>u.s==='R'),D=g.u.filter(u=>u.s==='D');
   const vic=(i,L)=>Math.min(...L.map(u=>G.dist(i,u.x)));for(let i=0;i<G.n;i++)g.own[i]=B.PROPRIE?.[i]||(vic(i,R)<vic(i,D)?'R':'D');if(B.PROPRIE)for(const u of g.u)g.own[u.x]=u.s;if(!B.SPIAGGE)for(const i of FONTI.R)if(!su(g,i))g.own[i]='R';for(const p of PUNTI)g.own[p.i]='D';
-  g.me=B.meteo?.(1)||'sereno';g.md=tempo(g,2);g.ri.R=RISERVE.R.inizio||entrate(g,'R');return g}
+  g.me=B.meteo?.(1)||'sereno';g.md=tempo(g,2);g.ri.R=RISERVE.R.inizio||entrate(g,'R');if(B.COLPI){g.co=B.COLPI;g.ae=raid_(g,1)}if(B.GALLERIE){g.ch=[];g.gp=0}return g}
+// colpi contati per tutta la battaglia (navi)
+const raid_=(g,t)=>Math.min(raid(t),g.co??99);
 const tempo=(g,t)=>{const c=caso(g);return B.meteo?B.meteo(t):c<.36?'fumo':'sereno'};
 const su=(g,i)=>g.u.find(u=>u.x===i&&u.f>0);
 const di=(g,s)=>g.u.filter(u=>u.s===s&&u.f>0);
@@ -21,11 +24,11 @@ const ponte=(a,b)=>STRADE.has(lato(a,b)),fiume=(a,b)=>ACQUA.has(lato(a,b))&&!pon
 function vede(g,s){const o=new Set();for(const u of di(g,s))for(const i of G.entro(u.x,Math.max(1,TIPI[u.t].v-(g.me==='fumo'&&TIPI[u.t].v>1?1:0))))o.add(i);return o}
 const nemici=(g,s,V=vede(g,s))=>di(g,altro(s)).filter(u=>V.has(u.x));
 // ---------- rifornimenti: collegato a una fonte passando solo per zone proprie ----------
-function rifornite(g,s){const o=new Set(),q=[];for(const i of FONTI[s])if(g.own[i]===s&&su(g,i)?.s!==altro(s)){o.add(i);q.push(i)}while(q.length){const a=q.pop();for(const b of G.V[a])if(b>=0&&!o.has(b)&&g.own[b]===s&&su(g,b)?.s!==altro(s)){o.add(b);q.push(b)}}return o}
+function rifornite(g,s){const o=new Set(),q=[];for(const i of FONTI[s])if(g.own[i]===s&&su(g,i)?.s!==altro(s)&&!g.ch?.includes(i)){o.add(i);q.push(i)}while(q.length){const a=q.pop();for(const b of G.V[a])if(b>=0&&!o.has(b)&&g.own[b]===s&&su(g,b)?.s!==altro(s)){o.add(b);q.push(b)}}return o}
 // ---------- movimento ----------
-const passo=(u,a,b)=>{if(TERRA[T[b]].x)return 999;if(fiume(a,b))return 99;if(STRADE.has(lato(a,b)))return 1;return u.t==='car'&&TERRA[T[b]].l?3:2};
+const passo=(u,a,b)=>{if(TERRA[T[b]].x)return 999;if(fiume(a,b)||TERRA[T[a]].sab&&TIPI[u.t].c)return 99;if(STRADE.has(lato(a,b)))return 1;return u.t==='car'&&TERRA[T[b]].l?3:2};
 // ordini contati: in certe battaglie solo alcuni reparti al giorno possono muovere (carburante, sorpresa). null = nessun limite
-const ordini=(g,s=g.q)=>B.ordini?.(g,s)??null,contato=(g,u)=>{const o=ordini(g,u.s);return!!o&&(!o.t||o.t.includes(u.t))},fermo_=(g,u)=>contato(g,u)&&g.mc>=ordini(g,u.s).n;
+const ordini=(g,s=g.q)=>B.ordini?.(g,s)??null,contato=(g,u)=>{const o=ordini(g,u.s);return!!o&&(!o.t||o.t.includes(u.t))},fermo_=(g,u)=>!TIPI[u.t].m||contato(g,u)&&g.mc>=ordini(g,u.s).n;
 const vicinoNemico=(g,s,i,N)=>G.V[i].some(j=>j>=0&&N.has(j));
 // caselle raggiungibili: {casella:{r passi rimasti, da}}. Chi arriva accanto a un nemico visto si ferma; senza ponte un fiume chiede tutto il turno
 function raggio(g,u,N=new Set(nemici(g,u.s).map(e=>e.x))){const o={[u.x]:{r:TIPI[u.t].m,da:-1}};if(u.mo||u.f<=0||fermo_(g,u))return o;const Q=[u.x];
@@ -64,8 +67,8 @@ function attacca(g,id,ide){const u=g.u.find(x=>x.id===id),e=g.u.find(x=>x.id===i
   o.pe=togli(g,e,ha,ev);o.pu=togli(g,u,hb,ev);if(TIPI[u.t].l&&e.tr>0&&ha)e.tr--;
   // chi difende cede se perde almeno 3 punti e più di chi attacca; dalle fortezze non ci si ritira
   if(e.f>0&&!TIPI[u.t].l&&o.pe>=4&&o.pe>o.pu&&T[e.x]!=='forte'){const b=fuga(g,e,u.x);if(b!==undefined){e.x=b;e.tr=0;ev.push({k:'ritirata',s:e.s,da:x0,a:b,n:e.n})}
-    else if(!D.has(e.x)&&e.f<=4){const n=e.f;togli(g,e,n,[]);ev.push({k:'resa',s:e.s,i:x0,n:e.n})}else{const n=togli(g,e,2,ev);ev.push({k:'stretto',s:e.s,i:x0,n:e.n,p:n})}}
-  else if(e.f>0&&!D.has(e.x)&&e.f<=2){togli(g,e,e.f,[]);ev.push({k:'resa',s:e.s,i:x0,n:e.n})}
+    else if(!D.has(e.x)&&e.f<=4&&B.OLTRANZA!==e.s){const n=e.f;togli(g,e,n,[]);ev.push({k:'resa',s:e.s,i:x0,n:e.n})}else{const n=togli(g,e,2,ev);ev.push({k:'stretto',s:e.s,i:x0,n:e.n,p:n})}}
+  else if(e.f>0&&!D.has(e.x)&&e.f<=2&&B.OLTRANZA!==e.s){togli(g,e,e.f,[]);ev.push({k:'resa',s:e.s,i:x0,n:e.n})}
   o.avanza=u.f>0&&!TIPI[u.t].l&&!su(g,x0)&&!fiume(u.x,x0);g.log.push({t:g.t,s:u.s,k:'lotta',i:x0,n:u.n,m:e.n,pu:o.pu,pe:o.pe});return o}
 function avanza(g,id,i){const u=g.u.find(x=>x.id===id);if(!u||su(g,i)||!G.V[u.x].includes(i))return null;u.x=i;u.tr=0;u.mo=1;const ev=[];prendi(g,i,u.s,ev);return ev}
 // ---------- aerei: una incursione a turno, solo con il cielo sereno ----------
@@ -73,13 +76,18 @@ const torri=(g,i)=>TORRI.filter(t=>G.dist(t,i)<=2&&su(g,t)?.s==='D').length;
 // certe battaglie hanno le navi al posto degli aerei: colpiscono solo vicino alla costa
 const puoVolare=g=>g.q===CIELO&&g.ae>0&&g.me==='sereno'&&!g.fine,coperto=(g,i)=>!!B.OMBRELLO&&di(g,altro(CIELO)).some(u=>u.t==='mis'&&G.dist(u.x,i)<=B.OMBRELLO),arriva=(i,g)=>(!B.TIRO||B.TIRO.has(i))&&!(g&&coperto(g,i));
 const dadiAerei=(g,e)=>Math.max(2,(B.DADI||9)-3*torri(g,e.x)-Math.ceil(TERRA[T[e.x]].d/2));
-function incursione(g,ide){const e=g.u.find(x=>x.id===ide);if(!e||e.s===CIELO||!puoVolare(g)||!arriva(e.x,g))return null;g.ae--;const n=dadiAerei(g,e),da=[...Array(n)].map(()=>d6(g)),h=da.filter(x=>x<=2).length,ev=[],j=e.x;if(e.tr&&h)e.tr--;const pe=togli(g,e,h,ev);g.log.push({t:g.t,s:CIELO,k:'aerei',i:j,m:e.n,pe});return{da,pe,j,ev,va:2}}
+function incursione(g,ide){const e=g.u.find(x=>x.id===ide);if(!e||e.s===CIELO||!puoVolare(g)||!arriva(e.x,g))return null;g.ae--;if(g.co)g.co--;const n=dadiAerei(g,e),da=[...Array(n)].map(()=>d6(g)),h=da.filter(x=>x<=2).length,ev=[],j=e.x;if(e.tr&&h)e.tr--;const pe=togli(g,e,h,ev);g.log.push({t:g.t,s:CIELO,k:'aerei',i:j,m:e.n,pe});return{da,pe,j,ev,va:2}}
 // ---------- cambio di fronte: dove due fronti sono lontani, un reparto libero parte oggi e arriva al turno dopo ----------
 const liberi=(g,s,k)=>B.INGRESSI[k].filter(i=>g.own[i]===s&&!su(g,i)&&!g.vi.some(v=>v.x===i)&&!G.V[i].some(j=>j>=0&&su(g,j)?.s===altro(s)));
 const cambio=(g,u)=>u.s!==B.CAMBIO||u.s!==g.q||g.fine||u.mo||u.at||u.f<=0||fermo_(g,u)||G.V[u.x].some(j=>j>=0&&su(g,j)?.s===altro(u.s))||!rifornite(g,u.s).has(u.x)?[]:liberi(g,u.s,1-B.FRONTE(u.x));
 function cambia(g,id,i){const u=g.u.find(e=>e.id===id);if(!u||!cambio(g,u).includes(i))return null;if(contato(g,u))g.mc++;g.u=g.u.filter(e=>e!==u);g.vi.push({...u,x:i,tr:0});return{n:u.n,i,t:u.t}}
 // chi trova la strada occupata aspetta un altro turno
 const giungi=(g,s,ev)=>{const r=g.vi;g.vi=[];const resta=[];for(const u of r){const L=liberi(g,s,B.FRONTE(u.x)),i=L.includes(u.x)?u.x:L.sort((a,b)=>G.dist(a,u.x)-G.dist(b,u.x)||a-b)[0];if(i===undefined){resta.push(u);continue}g.u.push({...u,x:i,mo:0,at:0,so:0});ev.push({k:'giunto',s,i,n:u.n})}g.vi=resta};
+// ---------- gallerie: chi sta su un ingresso aperto riappare su un altro, libero, anche dietro il nemico. Genieri e corazzati fermi su un ingresso lo chiudono per sempre ----------
+const sbocchi=(g,u)=>!B.GALLERIE||u.s!==B.TALPE||u.s!==g.q||g.fine||u.mo||u.f<=0||TIPI[u.t].l||TIPI[u.t].c||fermo_(g,u)||g.gp>=B.PASSAGGI||!B.GALLERIE.includes(u.x)||g.ch.includes(u.x)?[]:B.GALLERIE.filter(i=>i!==u.x&&!g.ch.includes(i)&&!su(g,i));
+function sbuca(g,id,i){const u=g.u.find(e=>e.id===id);if(!u||!sbocchi(g,u).includes(i))return null;const da=u.x,ev=[];g.gp++;u.x=i;u.tr=0;u.mo=1;prendi(g,i,u.s,ev);return{n:u.n,da,i,ev}}
+const sigilla=(g,s,ev)=>{for(const u of di(g,s))if(s!==B.TALPE&&(u.t==='gen'||TIPI[u.t].c)&&B.GALLERIE.includes(u.x)&&!g.ch.includes(u.x)){g.ch.push(u.x);ev.push({k:'chiusa',s,i:u.x,n:u.n})}};
+const troppe=g=>!!B.TROPPE&&g.persi.R>=B.TROPPE;
 // ---------- fine turno ----------
 const tenuti=(g,s)=>PUNTI.filter(p=>g.own[p.i]===s);
 const valore=(g,s)=>tenuti(g,s).reduce((a,p)=>a+p.v,0);
@@ -90,20 +98,21 @@ const pulisci=(g,s)=>{const e=altro(s),F=rifornite(g,e),V=new Set();for(let i=0;
 function chiudi(g){if(B.PULISCE)pulisci(g,g.q);const s=g.q,F=rifornite(g,s),ev=[],N=new Set(di(g,altro(s)).map(e=>e.x));
   for(const u of di(g,s)){const fermo=!u.mo&&!u.at,sotto=vicinoNemico(g,s,u.x,N);if(!u.mo&&!u.at||!u.mo&&TIPI[u.t].l)u.tr=Math.min(T[u.x]==='campo'?2:3,u.tr+(fermo?B.SCAVA?.[s]||1:0));if(fermo&&F.has(u.x)&&u.f<10)u.f=Math.min(10,u.f+(sotto?1:2));if(!F.has(u.x)&&u.f>1&&g.t>1){u.f--;g.persi[s]++}u.mo=u.at=0}
   for(const u of di(g,altro(s)))u.so=0;for(const u of di(g,s))u.so=0;
-  if(s==='R'){if(presa(g)){g.fine={v:'R',t:g.t};return ev}g.q='D';g.mc=0;if(CIELO==='D')g.ae=raid(g.t);incassa(g);if(B.CAMBIO==='D'&&g.vi.length)giungi(g,'D',ev);return ev}
-  if(g.t>=TURNI){g.fine={v:'D',t:g.t};return ev}g.t++;g.q='R';g.mc=0;g.me=g.md;g.md=tempo(g,g.t+1);if(CIELO==='R')g.ae=raid(g.t);incassa(g);return ev}
+  if(B.GALLERIE){sigilla(g,s,ev);g.gp=0}if(!(s==='R'&&presa(g))&&troppe(g)){g.fine={v:'D',t:g.t};return ev}
+  if(s==='R'){if(presa(g)){g.fine={v:'R',t:g.t};return ev}g.q='D';g.mc=0;if(CIELO==='D')g.ae=raid_(g,g.t);incassa(g);if(B.CAMBIO==='D'&&g.vi.length)giungi(g,'D',ev);return ev}
+  if(g.t>=TURNI){g.fine={v:'D',t:g.t};return ev}g.t++;g.q='R';g.mc=0;g.me=g.md;g.md=tempo(g,g.t+1);if(CIELO==='R')g.ae=raid_(g,g.t);incassa(g);return ev}
 // ---------- riserve: ogni giorno arrivano rifornimenti, chi gioca sceglie quali reparti e in quale casella ----------
 const entrate=(g,s)=>{const r=RISERVE[s];return r.base+Math.floor(tenuti(g,s).reduce((a,p)=>a+p.v,0)*r.punti)};
 const incassa=g=>{if(g.t>1||g.q==='D')g.ri[g.q]=Math.min(RISERVE[g.q].max,g.ri[g.q]+entrate(g,g.q))};
 // dove possono arrivare: caselle libere, collegate ai rifornimenti e lontane dai nemici
 const porte=(g,s=g.q,F=rifornite(g,s))=>{if(RISERVE[s].porte)return RISERVE[s].porte(g,E_);const N=di(g,altro(s));return RISERVE[s].dove(g,E_).filter(i=>g.own[i]===s&&F.has(i)&&!su(g,i)&&!N.some(e=>G.dist(e.x,i)<2))};
 const listino=s=>Object.entries(RISERVE[s].tipi).map(([t,[c,f,n]])=>({t,c,f,n}));
-const compra=(g,t,i)=>{const s=g.q,v=RISERVE[s].tipi[t];if(!v||g.fine||g.ri[s]<v[0]||!porte(g).includes(i))return null;g.ri[s]-=v[0];const u=nuovo(g,[s,t,i,v[1],0,`${++g['n'+s]}ª riserva: ${v[2]}`]);u.mo=u.at=1;u.ar=g.t;g.u.push(u);prendi(g,i,s);return u};
+const compra=(g,t,i)=>{const s=g.q,v=RISERVE[s].tipi[t];if(!v||g.fine||g.ri[s]<v[0]||!porte(g).includes(i))return null;g.ri[s]-=v[0];const u=nuovo(g,[s,t,i,v[1],v[3]||0,`${++g['n'+s]}ª riserva: ${v[2]}`]);u.mo=u.at=1;u.ar=g.t;g.u.push(u);prendi(g,i,s);return u};
 // le partite salvate prima delle riserve
 const adatta=g=>{g.ri??={R:0,D:0};g.nR??=0;g.nD??=0;g.mc??=0;g.vi??=[];return g};
 // una partita letta da un file deve avere solo cose che esistono
 function regge(x){try{const g=x.g,n=v=>Number.isInteger(v),due=s=>s==='R'||s==='D';if(g.v!==1||!due(x.io)||!n(g.s)||!n(g.t)||g.t<1||g.t>TURNI||!due(g.q)||!['fumo','sereno'].includes(g.me)||!['fumo','sereno'].includes(g.md)||!Array.isArray(g.log)||!n(g.persi.R)||!n(g.persi.D))return false;
   if(g.fine&&(!due(g.fine.v)||!n(g.fine.t)||!(g.fine.t>=1&&g.fine.t<=TURNI)))return false;if(!Array.isArray(g.own)||g.own.length!==G.n||!g.own.every((o,i)=>due(o)||o==='M'&&TERRA[T[i]].x)||!Array.isArray(g.u)||g.u.length>200)return false;const X=new Set(),I=new Set();
   for(const u of g.u){if(!due(u.s)||!Object.hasOwn(TIPI,u.t)||!n(u.x)||u.x<0||u.x>=G.n||!n(u.f)||u.f>10||!n(u.tr)||u.tr<0||u.tr>3||!n(u.id)||u.id>g.id||I.has(u.id)||typeof u.n!=='string')return false;I.add(u.id);if(u.f>0){if(X.has(u.x))return false;X.add(u.x)}}
-  const c=JSON.parse(JSON.stringify(adatta(g)));if(!Array.isArray(c.vi)||c.vi.length&&!B.CAMBIO||c.vi.length>40||!c.vi.every(u=>u&&u.s===B.CAMBIO&&Object.hasOwn(TIPI,u.t)&&B.INGRESSI.some(L=>L.includes(u.x))&&n(u.f)&&u.f>0&&u.f<=10&&u.tr===0&&n(u.id)&&u.id<=c.id&&!I.has(u.id)&&I.add(u.id)&&typeof u.n==='string'))return false;if(![c.ri.R,c.ri.D,c.nR,c.nD,c.mc,c.ae].every(k=>n(k)&&k>=0&&k<999))return false;if(!c.fine){for(const u of di(c,c.q))raggio(c,u);chiudi(c)}return true}catch{return false}}
-const E_={CHIAVI:new Set(B.CHIAVI||[]),TIPI,G,T,TERRA,ACQUA,STRADE,PUNTI,TORRI,TURNI,lato,altro,caso,nuova,su,di,ponte,fiume,vede,nemici,rifornite,raggio,cammino,muovi,gittata,puo,conto,stima,attacca,avanza,torri,puoVolare,arriva,coperto,PIANI:B.PIANI,CAMBIO:B.CAMBIO,FRONTE:B.FRONTE,cambio,cambia,raid,dadiAerei,incursione,tenuti,valore,TOTALE,presa,chiudi,regge,SERVE,CIELO,ordini,fermo:fermo_,entrate,porte,listino,compra,adatta};return E_}
+  if(B.GALLERIE&&(!Array.isArray(g.ch)||!g.ch.every(i=>B.GALLERIE.includes(i))||!n(g.gp)||g.gp<0)||B.COLPI&&!(n(g.co)&&g.co>=0&&g.co<=B.COLPI))return false;const c=JSON.parse(JSON.stringify(adatta(g)));if(!Array.isArray(c.vi)||c.vi.length&&!B.CAMBIO||c.vi.length>40||!c.vi.every(u=>u&&u.s===B.CAMBIO&&Object.hasOwn(TIPI,u.t)&&B.INGRESSI.some(L=>L.includes(u.x))&&n(u.f)&&u.f>0&&u.f<=10&&u.tr===0&&n(u.id)&&u.id<=c.id&&!I.has(u.id)&&I.add(u.id)&&typeof u.n==='string'))return false;if(![c.ri.R,c.ri.D,c.nR,c.nD,c.mc,c.ae].every(k=>n(k)&&k>=0&&k<999))return false;if(!c.fine){for(const u of di(c,c.q))raggio(c,u);chiudi(c)}return true}catch{return false}}
+const E_={GALLERIE:B.GALLERIE,sbocchi,sbuca,CHIAVI:new Set(B.CHIAVI||[]),TIPI,G,T,TERRA,ACQUA,STRADE,PUNTI,TORRI,TURNI,lato,altro,caso,nuova,su,di,ponte,fiume,vede,nemici,rifornite,raggio,cammino,muovi,gittata,puo,conto,stima,attacca,avanza,torri,puoVolare,arriva,coperto,PIANI:B.PIANI,CAMBIO:B.CAMBIO,FRONTE:B.FRONTE,cambio,cambia,raid,dadiAerei,incursione,tenuti,valore,TOTALE,presa,chiudi,regge,SERVE,CIELO,ordini,fermo:fermo_,entrate,porte,listino,compra,adatta};return E_}
