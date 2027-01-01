@@ -71,7 +71,7 @@ const testi={};let comuni=null,chiesta=0;
 const testo=async(l,k)=>{if(PACCHI[k])testi[l+k]??=(await import(`./lang/${l}-${k}.js`)).default};
 const unisci=(D,l)=>{const o={...D,lg:l};for(const k of TUTTE){const q=caricate().includes(k)&&testi[l+k];if(q)for(const x of['s','reg','vc','veste'])o[x]={...o[x],...q[x]}}return o};
 insieme(k=>lang==='it'?null:testo(lang,k));
-quando(k=>{if(lang==='it'||!PACCHI[k])return;const l=lang,f=()=>{if(lang===l&&comuni)build(unisci(comuni,l))};if(testi[l+k])f();else testo(l,k).then(()=>{f();if(globalThis.document)walk(document.body)},()=>{})});
+quando(k=>{if(lang==='it')return;const l=lang,f=()=>{if(lang===l&&comuni)build(unisci(comuni,l))};if(!PACCHI[k]||testi[l+k])f();else testo(l,k).then(()=>{f();if(globalThis.document)walk(document.body)},()=>{})});
 export async function setLang(l,save=true){if(!LANGS[l])return;const io=++chiesta;if(l!=='it'){const D=(await import(`./lang/${l}.js`)).default;for(let m;(m=caricate().filter(k=>PACCHI[k]&&!testi[l+k])).length;)await Promise.all(m.map(k=>testo(l,k)));if(io!==chiesta)return;comuni=D;build(unisci(D,l))}lang=l;rilex();if(save)try{localStorage.setItem(KEY,l)}catch{}if(globalThis.document){document.documentElement.lang=l;watch();walk(document.body);ob.takeRecords()}for(const f of subs)f(l)}
 if(globalThis.addEventListener)addEventListener('storage',e=>{if(e.key===KEY&&LANGS[e.newValue]&&e.newValue!==lang)setLang(e.newValue,false)});
 onMap(()=>{if(X)abiti(MAP.th);const e=TH().era,q=PACCHI[MAP.th];setLessico(q?.lessico?MAP.th:e,q?.lessico||ERE[e]?.lessico)});

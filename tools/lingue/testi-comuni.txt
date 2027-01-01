@@ -6,3 +6,4 @@ Carico la guerra… ¦ Loading the war… ¦ Cargando la guerra…
 La guerra non si è caricata ¦ The war did not load ¦ La guerra no se ha cargado
 Controlla la connessione e riprova. ¦ Check your connection and try again. ¦ Comprueba la conexión e inténtalo de nuevo.
 La guerra non si è caricata: riprovo da solo ¦ The war did not load: trying again ¦ La guerra no se ha cargado: lo intento de nuevo
+Stalingrado ¦ Stalingrad ¦ Stalingrado

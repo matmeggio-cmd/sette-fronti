@@ -75,6 +75,7 @@ s:{
  "La guerra non si è caricata": "La guerra no se ha cargado",
  "Controlla la connessione e riprova.": "Comprueba la conexión e inténtalo de nuevo.",
  "La guerra non si è caricata: riprovo da solo": "La guerra no se ha cargado: lo intento de nuevo",
+ "Stalingrado": "Stalingrado",
  "Terre di Aurenda": "Tierras de Aurenda",
  "Elfi, nani e uomini contro orchi e ombre. In mezzo dorme un drago, e non dormirà a lungo.": "Elfos, enanos y humanos contra orcos y sombras. En medio duerme un dragón, y no dormirá mucho más.",
  "Fantasy": "Fantasía",
