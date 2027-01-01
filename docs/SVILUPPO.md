@@ -566,6 +566,21 @@ Guerra a pacchetto `pianeti` (`www/js/pacchi/pianeti/`, era `futuro`, anno 2300)
 - Partita in una sera: 700 partite per tipo di dado, Patto al 50% dopo la correzione.
 - Prove: `test/regole-pianeti.test.mjs`.
 
+## Guerra delle due rose: 1455
+
+Guerra a pacchetto (`www/js/pacchi/rose/`, id `rose`, era `medio`, epoca `medioevo`): 37 territori (36 contee e terre vicine più il Lothian scozzese) e 8 mari, 5 casate, 30 carte. Casa di Lancaster (Lancaster, Tudor, Percy) contro Casa di York (York, Gloucester). È pensata più corta delle altre: 8 round al massimo. La mappa nasce da `tools/teatri/rose.mjs` con `FINI=1`, da province vere, con una lente sul Sud-Est; il Richmondshire è staccato dallo Yorkshire e Calais dal Pas-de-Calais. Lancaster è lo schieramento `AX` e York `AL`: così i colori dei pannelli (rosso e blu) seguono le casate.
+
+- Il re prigioniero (`g.sp.re`, all'inizio nell'Oxfordshire): dal round 2 segue l'esercito più numeroso tra il suo territorio e quelli amici vicini, contando solo i territori di confine. Chi lo tiene riceve 2 denaro e 2 provviste e lancia 2 dadi in più dove si trova.
+- Incoronazione (`fine`, `g.sp.cor`, in ogni modalità): si conta dal round 3 e servono 4 round di fila, quindi mai prima della fine del round 6. York: re e Londra. Lancaster: re e Londra, oppure re, Shropshire e Northamptonshire, i due castelli degli York. Con la sola Londra Lancaster non ci arrivava quasi mai. L'IA cerca i territori che le mancano (`cerca`) e, quando il nemico ha tutto, attacca quei territori o il re con più rischio (`posta`, `foga`).
+- Warwick, creatore di re: sta con chi non ha il re e dal round 2 sbarca 2 reparti di fanti a round, 3 se il suo schieramento tiene Calais: nel Kent per York, nel Devon per Lancaster. Porto nemico o sotto attacco: nessuno sbarco. La carta «In ginocchio ad Angers» lo lega a Lancaster per 2 round (`g.sp.pat`).
+- Nobili alla finestra: Stanley (Cheshire), Grey (Bedfordshire) e Mowbray (Norfolk) sono neutrali; passano a chi vince una battaglia confinante contro almeno 4 unità di terra. Se attaccati, passano al nemico. Il Lothian resta neutrale e fermo.
+- IA: `pregio`, `peso` e `verso` la mandano verso il re e Londra; `presidio` tiene truppe a Londra e nel porto di Warwick.
+- In campo, su 60 partite tra IA per tipo di dadi: il re è catturato 0,6 volte a partita (0,4 con i dadi colorati), i nobili che scelgono sono 2,2 e 1,3, Warwick sbarca 16 e 19 reparti.
+- Vittoria: 15 città chiave su 19 Lancaster, 12 York; oppure Londra e Ludlow (Lancaster), Coventry e York (York); oppure l'incoronazione; dopo 8 round vince chi ha guadagnato più valore strategico.
+- Equilibrio, vittorie di Lancaster su 200 partite per caso, con 0, 2 (eventi e comandanti), 2 (tecnologie e unità), 4 e tutte le regole: dadi con i numeri 51, 55, 45, 55, 53% (città) e 50, 54, 46, 55, 57% (capitali); dadi colorati 53, 54, 55, 48, 53% e 53, 55, 55, 48, 53%. Incoronazioni (Lancaster+York), negli stessi casi: 8+14, 11+15, 8+14, 11+14, 6+17% e 11+19, 11+19, 12+19, 13+16, 14+21%; 5+11, 6+9, 9+11, 6+14, 8+8% e 6+13, 6+11, 9+12, 6+15, 9+14%. Nessuna partita senza vincitore; durata media 6,3–7,9 round. È una guerra sensibile: un reparto in più nel Northamptonshire fa partire l'assalto al re al primo round e sposta fino a 15 punti. Per questo `bid` rinforza York lontano da lì (Suffolk, Herefordshire, Cumberland).
+- Partita in una sera: 700 partite per tipo di dadi, base 4 e −5. Finisce prima del round 6, quindi senza incoronazioni.
+- Prove: `test/regole-rose.test.mjs`.
+
 ## Scelte di «Nuova partita»
 
 `scelte.js`, chiave `settefronti.scelte`: si salva a ogni tocco, non solo quando la guerra comincia. Mappa, difficoltà, dadi, regole aggiuntive, passaggio del dispositivo e tempo per decidere valgono per tutte le mappe; nazioni e obiettivo si ricordano mappa per mappa. `ul` è l'ultima mappa aperta, anche tattica, e riempie «L'ultima scelta». Una partita ripresa usa le scelte con cui era nata. Una battaglia tattica parte dalla difficoltà del menu finché non se ne sceglie una lì. I valori sconosciuti si scartano (`pulite`), perché possono arrivare da un file importato.
