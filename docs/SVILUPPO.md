@@ -444,8 +444,10 @@ La seconda guerra punica dal 218 a.C. (`www/js/pacchi/roma/`, era `antica`): 42 
 - IA: `pregio` e `presidio` per Cirta e le città del sud, `verso` e `peso` la fanno scendere dalle Alpi, `foga` la spinge sulle città italiane.
 - Quante volte scattano, 40 partite tra IA: neve 55, scontri con discesa dalle Alpi in quasi tutte, sconfitte romane 143 e vittorie 96, città che cambiano campo 19 (una partita su due).
 - Vittoria: 12 città chiave su 16, o 10 a Cartagine dopo 10 round; con «capitali» Cartagine vuole Roma oppure due tra Piacenza, Arezzo, Capua, Taranto e Siracusa, i Romani Cartagine oppure Nuova Cartagine, Sagunto e Cirta.
-- Equilibrio tra IA, vittorie di Cartagine su 200 partite per caso, con 0, 2, 4 e tutte le regole: dadi con i numeri 44, 49, 44, 49% (città) e 47, 49, 50, 47% (capitali); dadi colorati 51, 50, 47, 50% e 46, 52, 46, 47%. Nessuna partita senza vincitore.
-- Partita in una sera: `sera` ricavata da 1000 partite per tipo di dadi. A controllo, 100 partite per caso: Cartagine vince tra il 43 e il 64% (il massimo con i dadi colorati e tutte le regole).
+- Equilibrio tra IA, rimisurato e corretto con i `bid`, vittorie di Cartagine su 200 partite per caso, con 0, 2, 2b, 4 e tutte le regole: dadi con i numeri 43, 48, 46, 46, 48% (città) e 47, 45, 54, 43, 49% (capitali); dadi colorati 52, 42, 45, 51, 51% e 46, 46, 57, 44, 48%. Nessuna partita senza vincitore. Prima della correzione sei casi erano fuori dalla fascia, dal 30 al 71%.
+- Debolezza nota dell’IA: in una partita su tre Cartagine resta senza navi da guerra dal round 5, e gli eserciti cartaginesi restano fermi in Africa (l’IA non imbarca in un mare con navi nemiche). Roma non sbarca quasi mai a Cartagine.
+- Debolezza nota dell’IA: in una partita su tre Cartagine resta senza navi da guerra dal round 5, e gli eserciti cartaginesi restano fermi in Africa (l’IA non imbarca in un mare con navi nemiche). Roma non sbarca quasi mai a Cartagine.
+- Partita in una sera: base 13 (carte +4, eventi −2, vantaggi −1) e 14. Con 0, 2, 4 e tutte le regole Cartagine vince il 49, 46, 45, 46% e il 54, 50, 53, 54% di 200 partite.
 - Prove: `test/regole-roma.test.mjs`. Le parole dell'era in inglese e spagnolo stanno in `tools/lingue/ere/antica.mjs` e all'inizio di `testi-roma.txt`; valgono anche per le altre guerre antiche.
 
 ## Alessandro Magno: l'Asia del 334 a.C.
@@ -473,7 +475,7 @@ Pacchetto `www/js/pacchi/grecia/` (id `grecia`, era `antica`, epoca `antichita`)
 - Quante volte scattano, 40 partite tra IA (dadi con i numeri, città, nessuna regola): assedi 16, round di fame 37 contro 359 di pane, oro 277 volte al Peloponneso e 14 ad Atene.
 - Vittoria: 12 città chiave il Peloponneso, 16 la Lega di Delo; dopo 10 round conta chi ha guadagnato di più. Con «capitali»: Atene, oppure due tra Bisanzio, Anfipoli, Corcira e Lesbo; Sparta, oppure due tra Corinto, Tebe, Siracusa e Megara.
 - Equilibrio tra IA, vittorie del Peloponneso su 200 partite per caso, con 0, 2, 2b, 4 e tutte le regole: dadi con i numeri 55, 46, 48, 52, 56% (città) e 56, 48, 54, 52, 46% (capitali); dadi colorati 47, 44, 49, 57, 46% e 45, 48, 55, 54, 50%. Nessuna partita senza vincitore, durata media 8,8–9,8 round. I cinque casi più lontani dal 50%, rifatti con 600 partite: tra 45 e 56%. Attenzione: poche fanterie in Eubea o in Attica spostano il risultato di 20 punti; per ritoccare usare la Tessaglia.
-- Partita in una sera: 700 partite per tipo di dadi, base −6 e −4. A controllo il Peloponneso vince il 50% (dadi con i numeri) e il 49% (colorati) senza regole, 100 partite; il 52 e il 47% con tutte, 200 partite.
+- Partita in una sera: base −6 (carte +5, eventi −2, comandanti −1) e −4. Con 0, 2, 2b, 4 e tutte le regole il Peloponneso vince il 53, 56, 46, 53, 54% di 200 partite con i dadi con i numeri; con i colorati, non toccati, il 53, 43, 49, 50, 43%.
 - Figure nuove dell'era, utili anche ad altre guerre antiche: `spartano`, `peltasta`, `trirpes`. In `fondali.js` il monumento `monte` ha il portale solo nella scena `giappone`.
 - Prove: `test/regole-grecia.test.mjs`.
 
@@ -487,6 +489,7 @@ Pacchetto `www/js/pacchi/samurai/` (id `samurai`, era `medio`, epoca `medioevo`)
 - IA: `peso` le fa contare le mura, `pregio` la manda sui castelli, `presidio` e `verso` tengono truppe nelle province incerte.
 - Vittoria: 11 città chiave su 16, oppure Kiyosu ed Edo (Ovest), Sawayama e Osaka (Est); dopo 10 round vince chi ha guadagnato più valore strategico.
 - Equilibrio vittorie dell'Ovest su 200 partite per caso, con 0, 2 (eventi e comandanti), 2 (tecnologie e unità), 4 e tutte le regole: dadi con i numeri 52, 54, 50, 55, 50% (città) e 51, 53, 49, 55, 50% (capitali); dadi colorati 49, 54, 55, 47, 53% e 49, 54, 55, 46, 53%. Nessuna partita senza vincitore. Con le capitali quasi tutte le partite arrivano al round 10. Con i comandanti accesi l'Ovest gioca meglio: per questo in `bid` i rinforzi vanno all'Est.
+- Partita in una sera: base 0 (carte e comandanti +2, tecnologie −2) e −4 (unità e comandanti +2, carte −1). Con 0, 2, 2b, 4 e tutte le regole l’Ovest vince il 49, 53, 52, 53, 51% e il 46, 46, 54, 44, 52% di 200 partite; prima due casi erano al 68 e al 65%.
 - Prove: `test/regole-samurai.test.mjs`.
 
 ## Vichinghi: 865
@@ -499,7 +502,7 @@ Pacchetto `www/js/pacchi/vichinghi/` (id `vichinghi`, era `medio`, epoca `medioe
 - IA: `rotta` porta le flotte alle foci, `verso` e `presidio` coprono i territori sui fiumi, `peso` fa contare i burh, `pregio` e `foga` guidano verso le città degli obiettivi, `preda` assegna i neutrali.
 - Quante volte scattano, in 10 partite tra IA con i dadi con i numeri: 80 ordini verso territori di fiume non confinanti con la partenza (qualcuno può essere uno sbarco), 41 pagamenti del danegeld.
 - Vittoria: 15 città chiave il Nord, 20 i Regni, su 25; oppure York e Londra (Nord), Thetford, Hedeby e Jelling (Regni). Dopo 10 round vince chi ha guadagnato più valore strategico.
-- Equilibrio, vittorie del Nord su 200 partite per caso, con 0, 2 (eventi e comandanti), 2 (tecnologie e unità), 4 e tutte le regole: dadi con i numeri 57, 54, 57, 53, 53% (città) e 52, 50, 47, 47, 51% (capitali); dadi colorati 56, 56, 54, 50, 53% e 52, 55, 49, 52, 55%. Nessuna partita senza vincitore; durata media 7,6–9,6 round. Con gli stessi rinforzi i dadi con i numeri favoriscono i Regni: per questo `bid` aiuta soprattutto il Nord. L'esito è sensibile: 1 o 2 unità in Anglia orientale spostano parecchi punti.
+- Equilibrio, vittorie del Nord su 200 partite per caso, con 0, 2 (eventi e comandanti), 2 (tecnologie e unità), 4 e tutte le regole: dadi con i numeri 57, 54, 57, 53, 53% (città) e 52, 50, 47, 47, 51% (capitali); dadi colorati 56, 56, 54, 50, 53% e 52, 55, 49, 52, 55%. Nessuna partita senza vincitore; durata media 7,6–9,6 round. Con gli stessi rinforzi i dadi con i numeri favoriscono i Regni: per questo `bid` aiuta soprattutto il Nord. L'esito è sensibile: 1 o 2 unità in Anglia orientale spostano parecchi punti. Rimisurato: con i dadi con i numeri, a città, eventi e comandanti davano il 60% al Nord; due fanterie a Londra lo riportano al 53%.
 - Partita in una sera: 700 partite per tipo di dadi, base 29 e 28.
 - Insegne: corvo, nave, drago, due croci. Niente rune né elmi con le corna.
 - Prove: `test/regole-vichinghi.test.mjs`.
