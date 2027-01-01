@@ -53,7 +53,7 @@ Risaie tranquille ¦ Quiet rice fields ¦ Arrozales tranquilos
 Gli aerei volano una regione in meno per questo round. ¦ Aircraft fly one region less this round. ¦ Los aviones vuelan una región menos en esta ronda.
 Tifone ¦ Typhoon ¦ Tifón
 Monsone ¦ Monsoon ¦ Monzón
-Binari divelti ¦ Torn-up tracks ¦ Vías arrancadas
+Binari divelti ¦ Tracks torn up ¦ Vías arrancadas
 Lettere dal villaggio ¦ Letters from the village ¦ Cartas de la aldea
 Piena del fiume ¦ River in flood ¦ Crecida del río
 # Obiettivi
