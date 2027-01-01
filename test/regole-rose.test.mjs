@@ -23,10 +23,13 @@ test('nobili: si uniscono a chi vince una battaglia vicina contro almeno 4 unitÃ
  const p=(k,i='rssta')=>{const g=pronta();E.add(g,'rsche','NEU','inf',3);E.add(g,i,'EYO','inf',30);E.add(g,i,'EYO','arm',10);E.add(g,i,'ELA','inf',k);for(let n=0;n<6&&E.embattled(g,i);n++)assalta(g,i);return g};
  let g=p(4);assert.equal(g.reg.rsche.own,'EYO');assert.equal(terra(g,'rsche','EYO'),3);assert.ok(!g.reg.rsche.u.NEU);assert.equal(g.reg.rsbed.own,'NEU','il Bedfordshire non confina');
  assert.equal(p(2).reg.rsche.own,'NEU','scontro troppo piccolo');assert.equal(p(4,'rsken').reg.rsche.own,'NEU','troppo lontano')});
-test('corona: il re e Londra per 3 round di fila, in ogni tipo di vittoria',()=>{
+test('corona: York con il re e Londra per 4 round di fila dal terzo, in ogni tipo di vittoria',()=>{
  for(const victory of['vc','cap']){const g=nuova({victory});g.sp.re='rslon';const fine=()=>{E.endRound(g);return g.over};
-  assert.ok(!fine());assert.deepEqual(g.sp.cor,['AL',1]);g.reg.rslon.own='ELA';g.reg.rslon.u={};g.sp.re='rsnhp';assert.ok(!fine());assert.equal(g.sp.cor,null,'il conto riparte');
-  g.reg.rslon.own='EYO';g.sp.re='rslon';for(let k=0;k<2;k++)assert.ok(!fine(),`${victory} ${k}`);const o=fine();assert.ok(o);assert.match(o.why,/incoronazione/)}});
+  assert.ok(!fine()&&!fine());assert.equal(g.sp.cor,null,'nei primi 2 round non conta');assert.equal(g.round,3);assert.ok(!fine());assert.deepEqual(g.sp.cor,['AL',1]);g.reg.rslon.own='ELA';g.reg.rslon.u={};g.sp.re='rsnhp';assert.ok(!fine());assert.equal(g.sp.cor,null,'il conto riparte')}
+ const g=nuova();g.sp.re='rslon';for(let k=0;k<5;k++){E.endRound(g);assert.ok(!g.over,`round ${k+1}`)}E.endRound(g);assert.equal(g.over.w,'AL');assert.match(g.over.why,/incoronazione/);assert.equal(g.round,7,'mai prima della fine del round 6')});
+test('corona: a Lancaster bastano Londra o i due castelli degli York',()=>{
+ const p=L=>{const g=nuova();g.round=3;for(const i of L){g.reg[i].u={};g.reg[i].own='ELA';E.add(g,i,'ELA','inf',2)}for(let k=0;k<4&&!g.over;k++)E.endRound(g);return g};
+ for(const L of[['rslon'],['rsshr','rsnhp']]){const g=p(L);assert.equal(g.over?.w,'AX',L.join());assert.match(g.over.why,/incoronazione/)}assert.ok(!p(['rsnhp']).sp.cor,'un castello solo non basta')});
 test('carta Angers: Warwick torna con Lancaster anche se tiene il re',()=>{const g=vuota(nuova());E.add(g,'rsken','EYO','inf',1);E.add(g,'rsdev','ETU','inf',1);CARTE.rsanger.do(g,'ELA');round(g,2);assert.equal(terra(g,'rsdev','ETU'),3);assert.equal(terra(g,'rsken','EYO'),1);round(g,4);assert.equal(g.sp.war,'AL')});
 test('in dieci partite dellâ€™IA ogni regola entra in gioco',()=>{let c=0,n=0,a=0;for(let s=0;s<10;s++){const g=nuova({seed:s*7919+1});for(let k=0;k<8&&!g.over;k++)playRound(g);c+=(g.sp.cat||[]).length;n+=Object.keys(g.sp.nob).length;a+=Object.keys(g.sp.arr||{}).length}assert.ok(c>=2&&n>=8&&a>=20,`${c} ${n} ${a}`)});
 test('note e situazione raccontano lo stato delle regole',()=>{const g=nuova();for(const i of['rsoxf','rslon','rsken','rsdev','rscal','rsche','rsbed','rsnor'])assert.ok(noteDi(g,i).length,i);assert.equal(statoDi(g).length,3)});
