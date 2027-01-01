@@ -777,6 +777,7 @@ La colonna si ferma a Nimega ¦ The column halts at Nijmegen ¦ La columna se de
 Il Waal sbarra la strada ai carri, Arnhem è ancora lontana ¦ The Waal bars the way to the tanks, Arnhem is still far off ¦ El Waal cierra el paso a los carros, Arnhem aún está lejos
 La strada è tagliata ¦ The road is cut ¦ La carretera está cortada
 I carri restano nel Brabante, i paracadutisti combattono da soli ¦ The tanks are stuck in Brabant, the paratroopers fight alone ¦ Los carros se quedan en Brabante, los paracaidistas luchan solos
+{0} 1944 ¦ {0} 1944 ¦ {0} de 1944
 La Gazzetta del Fronte ¦ The Front Gazette ¦ La Gaceta del Frente
 Edizione straordinaria ¦ Special edition ¦ Edición especial
 Lanci dal cielo: <b>{0}</b>. Ponti fatti saltare: <b>{1}</b>. Ponti ricostruiti dai genieri: <b>{2}</b>. ¦ Drops from the sky: <b>{0}</b>. Bridges blown: <b>{1}</b>. Bridges rebuilt by engineers: <b>{2}</b>. ¦ Lanzamientos: <b>{0}</b>. Puentes volados: <b>{1}</b>. Puentes rehechos por los ingenieros: <b>{2}</b>.
