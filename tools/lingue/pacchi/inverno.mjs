@@ -1,0 +1,11 @@
+// Guerra d’inverno: comandi, territori, mari, città e schieramenti.
+const uguali='Terijoki|Rautu|Summa|Muolaa|Taipale|Viipuri|Käkisalmi|Helsinki|Turku|Tampere|Kotka|Mikkeli|Sortavala|Salmi|Tolvajärvi|Ilomantsi|Joensuu|Lieksa|Kuhmo|Suomussalmi|Kajaani|Kuopio|Jyväskylä|Vaasa|Oulu|Rovaniemi|Salla|Inari|Petsamo'.split('|'),ID='wfter wfrau wfsum wfmuo wftai wfvii wfkak wfhel wftur wftam wfkot wfmik wfsor wfsal wftol wfilo wfjoe wflie wfkuh wfsuo wfkaj wfkuo wfjyv wfvaa wfoul wfrov wfsla wfina wfpet'.split(' '),S=Object.fromEntries(ID.map((i,k)=>[i,uguali[k]])),C=Object.fromEntries(uguali.map(c=>[c,c]));
+export default {
+ en:{veste:{mec:['ski troop unit','ski troop units'],arm:['light tank','light tanks'],bun:['bunker','bunkers'],cr:['armored ship','armored ships'],mar:['naval infantry battalion','naval infantry battalions']},
+  nat:{AIS:'the Army of the Isthmus',ANO:'the Northern Group',APL:'the Leningrad Front',AKA:'the Armies of Karelia'},side:{Finlandia:'Finland'},
+  vc:{...C,Leningrado:'Leningrad',Volchov:'Volkhov',Petrozavodsk:'Petrozavodsk','Kem’':'Kem','Kandalakša':'Kandalaksha',Murmansk:'Murmansk'},
+  reg:{...S,wflen:'Leningrad',wfvol:'Volkhov',wfolo:'Olonets',wfpek:'Petrozavodsk',wfreb:'Reboly',wfuch:'Ukhta',wfkem:'Kem',wfkan:'Kandalaksha',wfmur:'Murmansk',wfsgf:'the Gulf of Finland',wfsbo:'the Gulf of Bothnia',wfsld:'Lake Ladoga',wfsbi:'the White Sea',wfsar:'the Barents Sea'}},
+ es:{veste:{mec:['unidad de esquiadores','unidades de esquiadores'],arm:['carro ligero','carros ligeros'],bun:['fortín','fortines'],cr:['buque acorazado','buques acorazados'],mar:['batallón de infantería de marina','batallones de infantería de marina']},
+  nat:{AIS:'el Ejército del Istmo',ANO:'el Grupo del Norte',APL:'el Frente de Leningrado',AKA:'los Ejércitos de Carelia'},side:{Finlandia:'Finlandia'},
+  vc:{...C,Leningrado:'Leningrado',Volchov:'Vóljov',Petrozavodsk:'Petrozavodsk','Kem’':'Kem','Kandalakša':'Kandalaksha',Murmansk:'Múrmansk'},
+  reg:{...S,wflen:'Leningrado',wfvol:'Vóljov',wfolo:'Olónets',wfpek:'Petrozavodsk',wfreb:'Reboly',wfuch:'Ujtá',wfkem:'Kem',wfkan:'Kandalaksha',wfmur:'Múrmansk',wfsgf:'el Golfo de Finlandia',wfsbo:'el Golfo de Botnia',wfsld:'el Lago Ladoga',wfsbi:'el Mar Blanco',wfsar:'el Mar de Barents'}}};

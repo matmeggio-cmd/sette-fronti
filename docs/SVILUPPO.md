@@ -344,6 +344,20 @@ Primo scenario che racconta una battaglia invece di una guerra: 35 zone di terra
 - `tempo:'AX'` nello scenario: con la vittoria a obiettivi, se gli Alleati non finiscono entro il round 10 vince chi difende.
 - Equilibrio IA contro IA, vittorie dell'Asse su 200 partite per caso, con 0, 2, 4 e tutte le regole: dadi con i numeri 53, 40, 43, 44% (città) e 52, 46, 48, 49% (obiettivi); dadi colorati 50, 54, 57, 57% e 44, 50, 57, 53%. I rinforzi iniziali (`bid`) dipendono da quante regole sono accese.
 
+## Guerra d'inverno: 1939
+
+Guerra a pacchetto (`www/js/pacchi/inverno/`, id `inverno`, epoca `ww`, senza `era`): 38 territori, 5 mari, 4 nazioni, 24 carte. Unione Sovietica (Fronte di Leningrado, Armate della Carelia) contro Finlandia (Armata dell'Istmo, Gruppo del Nord). Svezia, Norvegia ed Estonia sono sfondo. Confini finlandesi del 1939, Petsamo e Carelia comprese, disegnati in `CONFINE` di `tools/teatri/inverno.mjs`; la lente `LENTE` ingrandisce l'istmo e `taglia` ne fa le zone. Ferrovie vere, 46 tratte; i territori di foresta hanno `isl:2`, senza binari.
+
+- Linea Mannerheim (`LINEA`: Summa, Muolaa, Taipale): +4 dadi a chi la difende. Ogni attacco sovietico con almeno 3 artiglierie ne toglie 1 per sempre (`g.sp.lin`); un settore conquistato è distrutto.
+- Colonne nella foresta (`FORESTA`, 7 territori): il gancio `bonus` toglie dalla battaglia le unità sovietiche di terra oltre la quinta. Restano nel territorio, senza dadi e senza perdite, e la Finlandia lancia 2 dadi in più.
+- Strade di ghiaccio (`PISTE`, 4 coppie): dal round 4, con i ganci `gallerie` e `largaGalleria`, 4 unità per ordine per tutti. Chi attacca solo da lì lancia 2 dadi in meno.
+- Quanto scattano, su 40 partite (d6 a città con tutte le regole / dadi colorati a città / d6 a capitali): una breccia con l'artiglieria 58, 30, 60%; un settore distrutto 90, 100, 95%; una colonna spezzata 83, 85, 70%; un attacco solo dal ghiaccio 28, 13, 13%. Il ghiaccio serve all'IA più per spostarsi che per attaccare.
+- Vittoria: 12 città chiave i sovietici, 15 i finlandesi; oppure Viipuri, Käkisalmi e Sortavala (i territori ceduti con la pace di Mosca) contro Petrozavodsk e Murmansk. Dopo 9 round i sovietici vincono con almeno 10 città, altrimenti vince la Finlandia, che quindi vince quasi sempre resistendo.
+- Equilibrio IA contro IA, vittorie sovietiche su 200 partite per caso, con 0, 2, 2b, 4 e tutte le regole: dadi con i numeri 50, 48, 54, 54, 47% (città) e 49, 51, 55, 48, 43% (capitali); dadi colorati 52, 55, 56, 50, 54% e 45, 44, 55, 48 (su 300), 56%. Nessuna partita senza vincitore; durata media 7,2–8,8 round. L'evento del gelo toglie 3 dadi ai sovietici: per questo i `bid` guardano `m.ev`.
+- Partita in una sera: base 28 (dadi con i numeri) e 21 (colorati), perché i sovietici partono molto avanti. Con 0, 1, 2 e 7 regole vincono il 43–54% e il 51–56% di 200 partite.
+- Figure nuove: `sciatore`, `fante_neve` e `controcarro`, usabili dalle guerre moderne. `teatro.neve` dà la neve a ogni battaglia di terra. Le coccarde finlandesi sono bianche e azzurre: la svastica storica degli aerei non compare.
+- Prove: `test/regole-inverno.test.mjs`.
+
 ## Stalingrado 1942: la sacca
 
 40 zone di terra, nessun mare, 4 comandanti. Le regole valgono solo qui (`th:'st'`); con le altre mappe le partite restano identiche.
@@ -579,6 +593,24 @@ Guerra a pacchetto `pianeti` (`www/js/pacchi/pianeti/`, era `futuro`, anno 2300)
 - Equilibrio IA contro IA, vittorie del Patto su 200 partite per caso, con 0, 2, 2b, 4 e tutte le regole: dadi con i numeri 49, 53, 50, 49, 53% (città) e 45, 47, 49, 50, 54% (capitali); dadi colorati 48, 51, 54, 47, 47% e 48, 51, 53, 47, 48%. Su altri 200 semi, mai usati per la taratura, i casi rimisurati stanno tra 43 e 54%. Nessuna partita senza vincitore.
 - Partita in una sera: 700 partite per tipo di dado, Patto al 50% dopo la correzione.
 - Prove: `test/regole-pianeti.test.mjs`.
+
+## Futuro: L'isola del Brusio
+
+Guerra a pacchetto `zombi` (`www/js/pacchi/zombi/`, era `futuro`, anno 2040): un'invasione di zombi sull'isola inventata di Tramonda. 37 territori (due isolette e l'isola dell'Acquario comprese), 5 mari, 4 nazioni, 24 carte. Grande Brusio (`AX`: Folla, Branco) contro Rete dei Vivi (`AL`: Soccorso, Comunità); Serra Sperimentale e Bivio Rosso sono neutrali. Tono da film per ragazzi: gli infetti si fermano e si curano, niente sangue.
+
+- Mappa: `tools/teatri/zombi.mjs` e `zombi-terreno.json`, disegnata da zero con `terreno.py`. L'isola dell'Acquario è unita da due ponti ai Mercati Generali e al Luna Park (`LINKS`). I simboli nuovi (palazzi, ruota, ponte, diga, ospedale, serra e altri) stanno in `www/js/simboli.js` e valgono per ogni mappa.
+- Chi cade si rialza (`dopo`): ogni 3 unità di terra perse dai vivi, barricate escluse, 1 gruppo passa agli infetti rimasti, al massimo 2 per battaglia. Se i vivi eliminano lì almeno 3 infetti e tengono un laboratorio, 1 gruppo guarisce. Con 1 gruppo ogni 2 perdite gli infetti vincevano oltre il 90% delle partite.
+- Il rumore (`g.sp.eco[territorio]=round`): con almeno 3 unità rumorose dei vivi (`art`, `arm`, `htk`, `ftr`, `tac`) il territorio rimbomba nel round dopo. Gli infetti ci arrivano da 2 territori, fino a 4 unità (`gallerie`, `largaGalleria`), con 2 dadi in più. I vivi che attaccano senza unità rumorose hanno 2 dadi in più. La carta «Tutti in pantofole» lo spegne per un round (`g.sp.zitti`).
+- La cura (`g.sp.prov`, `fine`): Ospedale Grande, Serra Sperimentale e Acquario mettono da parte 1 provetta a round, massimo 2, e ne perdono 1 in mano agli infetti. Con 6 provette, dal round 6, vincono i vivi.
+- IA: `pregio` dà valore ai laboratori; gli infetti li cercano finché non sono pieni o se possono svuotarli.
+- In campo, 200 partite tra IA: 29-43 battaglie a partita, 9-13 gruppi rialzati, 6-7 guariti, circa 9 territori che rimbombano.
+- Unità: i nomi (gruppi, lanciatori, staffette, pesi massimi…) valgono per vivi e infetti; le figure cambiano con `fig`. Le Comunità hanno il trattore (`trattore` in `ere/futuro-infetti.js`).
+- Vittoria: 10 città chiave su 13; oppure Bivio Rosso, Mercati Generali e Diga del Lago (Brusio), Bivio Rosso, Stazione Grande e Segheria (Rete); oppure la cura; al più 10 round.
+- Equilibrio IA contro IA, vittorie del Brusio su 200 partite per caso, con 0, 2, 2b, 4 e tutte le regole: dadi con i numeri 53, 55, 50, 56, 47% (città) e 53, 57, 49, 57, 50% (capitali); dadi colorati 49, 52, 51, 47, 54% e 51, 53, 52, 48, 53%. Su altri 200 semi tutti i casi stanno tra 46 e 56%. Nessuna partita senza vincitore; durata media 6,1-6,5 round con i numeri, 7,8-8,1 con i colori.
+- Vittorie con la cura, stessi casi: 8, 8, 8, 6, 15% e 10, 10, 12, 7, 15%; dadi colorati 13, 14, 13, 12, 14% e 14, 15, 12, 12, 14%.
+- È una guerra sensibile: con i dadi colorati e 4 regole, un gruppo in più nella Torbiera porta il Brusio dal 44 al 72%. I rinforzi di `bid` vanno cambiati uno alla volta e rimisurati.
+- Partita in una sera: 700 partite per tipo di dado, base -1 e -5. Finisce prima del round 6, quindi senza cura.
+- Prove: `test/regole-zombi.test.mjs`.
 
 ## Guerra delle due rose: 1455
 

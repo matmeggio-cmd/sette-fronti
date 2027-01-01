@@ -1,0 +1,178 @@
+# Guerra d’inverno
+Guerra d’inverno ¦ Winter War ¦ Guerra de Invierno
+30 novembre 1939: l’Armata Rossa attacca la Finlandia senza dichiarare guerra. Ha molti più uomini, carri e aerei. Ma le strade sono poche, la notte è lunga e la neve è alta un metro. ¦ November 30, 1939: the Red Army attacks Finland without declaring war. It has far more men, tanks and planes. But roads are few, the night is long and the snow is a meter deep. ¦ 30 de noviembre de 1939: el Ejército Rojo ataca Finlandia sin declarar la guerra. Tiene muchos más hombres, tanques y aviones. Pero los caminos son pocos, la noche es larga y la nieve mide un metro.
+Unione Sovietica: Viipuri, Käkisalmi e Sortavala. Finlandia: Petrozavodsk e Murmansk, oppure resistere fino alla fine. ¦ Soviet Union: Viipuri, Käkisalmi and Sortavala. Finland: Petrozavodsk and Murmansk, or hold out to the end. ¦ Unión Soviética: Viipuri, Käkisalmi y Sortavala. Finlandia: Petrozavodsk y Múrmansk, o resistir hasta el final.
+# Regole
+La linea Mannerheim ha tre settori: Summa, Muolaa e Taipale. Chi li difende lancia 4 dadi in più. Ogni attacco sovietico con almeno 3 artiglierie toglie 1 dado a quel settore, per sempre. ¦ The Mannerheim Line has three sectors: Summa, Muolaa and Taipale. Their defenders roll 4 extra dice. Every Soviet attack with at least 3 artillery takes 1 die away from that sector, for good. ¦ La línea Mannerheim tiene tres sectores: Summa, Muolaa y Taipale. Quien los defiende lanza 4 dados más. Cada ataque soviético con al menos 3 artillerías le quita 1 dado a ese sector, para siempre.
+Le strade nella foresta: a Salmi, Tolvajärvi, Ilomantsi, Lieksa, Kuhmo, Suomussalmi e Salla combattono al massimo 5 unità sovietiche di terra. Se la colonna è più lunga, le altre restano in coda e la Finlandia lancia 2 dadi in più. ¦ The forest roads: in Salmi, Tolvajärvi, Ilomantsi, Lieksa, Kuhmo, Suomussalmi and Salla at most 5 Soviet land units can fight. If the column is longer, the others wait in the queue and Finland rolls 2 extra dice. ¦ Los caminos del bosque: en Salmi, Tolvajärvi, Ilomantsi, Lieksa, Kuhmo, Suomussalmi y Salla combaten como máximo 5 unidades soviéticas de tierra. Si la columna es más larga, las demás esperan en la cola y Finlandia lanza 2 dados más.
+Dal round 4 il mare e il Ladoga gelano lungo le rive. Si può passare sul ghiaccio, con 4 unità per ordine, tra Terijoki e Viipuri, tra Summa e Kotka, tra Rautu e Käkisalmi, tra Salmi e Sortavala. Chi attacca solo dal ghiaccio lancia 2 dadi in meno. ¦ From round 4 the sea and Lake Ladoga freeze along the shores. You can cross the ice, with 4 units per order, between Terijoki and Viipuri, Summa and Kotka, Rautu and Käkisalmi, Salmi and Sortavala. Anyone attacking only across the ice rolls 2 fewer dice. ¦ Desde la ronda 4 el mar y el Ladoga se hielan junto a las orillas. Se puede pasar sobre el hielo, con 4 unidades por orden, entre Terijoki y Viipuri, entre Summa y Kotka, entre Rautu y Käkisalmi, entre Salmi y Sortavala. Quien ataca solo desde el hielo lanza 2 dados menos.
+Trenta gradi sotto zero: il golfo e il Ladoga gelano lungo le rive, e si può passare sul ghiaccio. ¦ Thirty degrees below zero: the gulf and Lake Ladoga freeze along the shores, and troops can cross the ice. ¦ Treinta grados bajo cero: el golfo y el Ladoga se hielan junto a las orillas, y se puede pasar sobre el hielo.
+linea Mannerheim ¦ Mannerheim Line ¦ línea Mannerheim
+colonna spezzata ¦ broken column ¦ columna rota
+allo scoperto sul ghiaccio ¦ in the open on the ice ¦ al descubierto sobre el hielo
+Breccia nella linea Mannerheim {0@}: ora chi difende lancia 1 dado in più. ¦ Breach in the Mannerheim Line {0:in}: the defender now rolls 1 extra die. ¦ Brecha en la línea Mannerheim {0:in}: ahora quien defiende lanza 1 dado más.
+Breccia nella linea Mannerheim {0@}: ora chi difende lancia {1#} dadi in più. ¦ Breach in the Mannerheim Line {0:in}: the defender now rolls {1} extra dice. ¦ Brecha en la línea Mannerheim {0:in}: ahora quien defiende lanza {1} dados más.
+La linea Mannerheim è distrutta {0@}. ¦ The Mannerheim Line is destroyed {0:in}. ¦ La línea Mannerheim está destruida {0:in}.
+Linea Mannerheim ¦ Mannerheim Line ¦ Línea Mannerheim
+chi difende lancia 1 dado in più. Ogni attacco sovietico con almeno 3 artiglierie ne toglie 1 per sempre. ¦ the defender rolls 1 extra die. Every Soviet attack with at least 3 artillery takes 1 away for good. ¦ quien defiende lanza 1 dado más. Cada ataque soviético con al menos 3 artillerías quita 1 para siempre.
+chi difende lancia {0#} dadi in più. Ogni attacco sovietico con almeno 3 artiglierie ne toglie 1 per sempre. ¦ the defender rolls {0} extra dice. Every Soviet attack with at least 3 artillery takes 1 away for good. ¦ quien defiende lanza {0} dados más. Cada ataque soviético con al menos 3 artillerías quita 1 para siempre.
+questo settore è distrutto: nessun dado in più. ¦ this sector is destroyed: no extra dice. ¦ este sector está destruido: ningún dado más.
+Strada nella foresta ¦ Forest road ¦ Camino del bosque
+qui combattono al massimo {0#} unità sovietiche di terra. Se sono di più, la Finlandia lancia 2 dadi in più. ¦ at most {0} Soviet land units can fight here. If there are more, Finland rolls 2 extra dice. ¦ aquí combaten como máximo {0} unidades soviéticas de tierra. Si son más, Finlandia lanza 2 dados más.
+colonna troppo lunga. Combattono solo {0#} unità sovietiche di terra, 1 resta in coda, e la Finlandia lancia 2 dadi in più. ¦ the column is too long. Only {0} Soviet land units fight, 1 waits in the queue, and Finland rolls 2 extra dice. ¦ columna demasiado larga. Solo combaten {0} unidades soviéticas de tierra, 1 espera en la cola, y Finlandia lanza 2 dados más.
+colonna troppo lunga. Combattono solo {0#} unità sovietiche di terra, {1#} restano in coda, e la Finlandia lancia 2 dadi in più. ¦ the column is too long. Only {0} Soviet land units fight, {1} wait in the queue, and Finland rolls 2 extra dice. ¦ columna demasiado larga. Solo combaten {0} unidades soviéticas de tierra, {1} esperan en la cola, y Finlandia lanza 2 dados más.
+Strada di ghiaccio ¦ Ice road ¦ Camino de hielo
+dal round 4 si potrà passare sul ghiaccio fino a {0}. ¦ from round 4 troops can cross the ice to {0}. ¦ desde la ronda 4 se podrá pasar sobre el hielo hasta {0}.
+si passa sul ghiaccio fino a {0}, con 4 unità per ordine. Chi attacca solo dal ghiaccio lancia 2 dadi in meno. ¦ troops can cross the ice to {0}, with 4 units per order. Anyone attacking only across the ice rolls 2 fewer dice. ¦ se pasa sobre el hielo hasta {0}, con 4 unidades por orden. Quien ataca solo desde el hielo lanza 2 dados menos.
+Summa {0#}, Muolaa {1#}, Taipale {2#}. Sono i dadi in più per chi la difende. ¦ Summa {0}, Muolaa {1}, Taipale {2}. These are the defender’s extra dice. ¦ Summa {0}, Muolaa {1}, Taipale {2}. Son los dados de más para quien la defiende.
+Colonne nella foresta ¦ Forest columns ¦ Columnas en el bosque
+nessuna colonna sovietica è troppo lunga. ¦ no Soviet column is too long. ¦ ninguna columna soviética es demasiado larga.
+troppo lunga {0@}. ¦ too long {0:in}. ¦ demasiado larga {0:in}.
+{0#} colonne sono troppo lunghe. ¦ {0} columns are too long. ¦ {0} columnas son demasiado largas.
+Strade di ghiaccio ¦ Ice roads ¦ Caminos de hielo
+aperte: Terijoki e Viipuri, Summa e Kotka, Rautu e Käkisalmi, Salmi e Sortavala. ¦ open: Terijoki and Viipuri, Summa and Kotka, Rautu and Käkisalmi, Salmi and Sortavala. ¦ abiertos: Terijoki y Viipuri, Summa y Kotka, Rautu y Käkisalmi, Salmi y Sortavala.
+si aprono al round {0#}. ¦ they open in round {0}. ¦ se abren en la ronda {0}.
+# Obiettivi segreti
+Il porto sul golfo: Viipuri ¦ The port on the gulf: Viipuri ¦ El puerto del golfo: Viipuri
+Le due ali della linea: Summa e Taipale ¦ Both wings of the line: Summa and Taipale ¦ Las dos alas de la línea: Summa y Taipale
+Tagliare in due il paese: Kajaani o Oulu ¦ Cut the country in two: Kajaani or Oulu ¦ Partir el país en dos: Kajaani u Oulu
+La riva nord del Ladoga: Salmi e Sortavala ¦ The north shore of Ladoga: Salmi and Sortavala ¦ La orilla norte del Ladoga: Salmi y Sortavala
+La linea tiene: Summa, Muolaa e Taipale ¦ The line holds: Summa, Muolaa and Taipale ¦ La línea resiste: Summa, Muolaa y Taipale
+Città al sicuro: Viipuri e Käkisalmi ¦ Cities kept safe: Viipuri and Käkisalmi ¦ Ciudades a salvo: Viipuri y Käkisalmi
+Nessuno passa: Suomussalmi e Kuhmo ¦ No one gets through: Suomussalmi and Kuhmo ¦ Nadie pasa: Suomussalmi y Kuhmo
+Oltre il confine: Reboly o Uchta ¦ Across the border: Reboly or Ukhta ¦ Más allá de la frontera: Reboly o Ujtá
+# Eventi e ricerche
+Neve che cade ¦ Falling snow ¦ Nieve que cae
+Quaranta sotto zero ¦ Forty below zero ¦ Cuarenta bajo cero
+In ogni battaglia di terra l’Unione Sovietica lancia 3 dadi in meno. ¦ In every land battle the Soviet Union rolls 3 fewer dice. ¦ En cada batalla terrestre la Unión Soviética lanza 3 dados menos.
+Mare di lastre ¦ A sea of ice floes ¦ Mar de placas de hielo
+Notte polare ¦ Polar night ¦ Noche polar
+Cisterne dalla ferrovia ¦ Tank cars by rail ¦ Cisternas por ferrocarril
+Pattuglie sugli sci ¦ Ski patrols ¦ Patrullas sobre esquís
+Posta dal fronte ¦ Mail from the front ¦ Correo del frente
+Pane gelato ¦ Frozen bread ¦ Pan helado
+Motori al caldo ¦ Warm engines ¦ Motores calientes
+Tiro preparato ¦ Prepared fire ¦ Tiro preparado
+Carri dipinti di bianco ¦ Tanks painted white ¦ Tanques pintados de blanco
+Legna al posto della benzina ¦ Wood instead of gasoline ¦ Leña en vez de gasolina
+# Unità e doti
+Sciatori ¦ Ski troops ¦ Esquiadores
+Fortini ¦ Bunkers ¦ Fortines
+Navi corazzate ¦ Armored ships ¦ Buques acorazados
+Fanteria di marina ¦ Naval infantry ¦ Infantería de marina
+Sisu: +2 dadi quando difende i propri territori originari. ¦ Sisu: +2 dice when defending its own original territories. ¦ Sisu: +2 dados cuando defiende sus propios territorios originales.
+Sci ai piedi: +2 dadi quando attacca con almeno 2 reparti di sciatori. ¦ Skis on: +2 dice when attacking with at least 2 ski troop units. ¦ Con los esquís puestos: +2 dados cuando ataca con al menos 2 unidades de esquiadores.
+Montagne di granate: +2 dadi quando attacca con almeno 4 artiglierie. ¦ Mountains of shells: +2 dice when attacking with at least 4 artillery. ¦ Montañas de granadas: +2 dados cuando ataca con al menos 4 artillerías.
+Divisioni in treno: nei round pari, 2 fanterie gratuite a Petrozavodsk. ¦ Divisions by train: in even rounds, 2 free infantry in Petrozavodsk. ¦ Divisiones en tren: en las rondas pares, 2 infanterías gratis en Petrozavodsk.
+# Comandanti
+Comandante in capo finlandese ¦ Finnish commander-in-chief ¦ Comandante en jefe finlandés
+Colonnello finlandese ¦ Finnish colonel ¦ Coronel finlandés
+Comandante d’armata sovietico ¦ Soviet army commander ¦ Comandante de ejército soviético
+Nato ad Askainen nel 1867. Servì per trent’anni nell’esercito dello zar. A settantadue anni guidò la difesa della Finlandia dal quartier generale di Mikkeli. ¦ Born in Askainen in 1867. He served for thirty years in the Tsar’s army. At seventy-two he led the defense of Finland from his headquarters in Mikkeli. ¦ Nacido en Askainen en 1867. Sirvió treinta años en el ejército del zar. A los setenta y dos años dirigió la defensa de Finlandia desde el cuartel general de Mikkeli.
+Nato a Helsinki nel 1892. Avvocato e soldato, a Suomussalmi e sulla strada di Raate sconfisse due divisioni sovietiche molto più grandi della sua. ¦ Born in Helsinki in 1892. A lawyer and a soldier, at Suomussalmi and on the Raate road he defeated two Soviet divisions far larger than his own. ¦ Nacido en Helsinki en 1892. Abogado y soldado, en Suomussalmi y en el camino de Raate derrotó a dos divisiones soviéticas mucho mayores que la suya.
+Nato a Furmanivka, in Ucraina, nel 1895. Da gennaio del 1940 riorganizzò l’attacco, addestrò le truppe e a febbraio ruppe la linea a Summa. ¦ Born in Furmanivka, Ukraine, in 1895. From January 1940 he reorganized the attack, trained the troops and in February broke the line at Summa. ¦ Nacido en Furmánivka, Ucrania, en 1895. Desde enero de 1940 reorganizó el ataque, entrenó a las tropas y en febrero rompió la línea en Summa.
+Nato a Smila, in Ucraina, nel 1900. Guidò l’Ottava Armata a nord del Ladoga, dove le sue divisioni restarono accerchiate nella neve. Fu fucilato nel 1941. ¦ Born in Smila, Ukraine, in 1900. He led the Eighth Army north of Lake Ladoga, where his divisions were surrounded in the snow. He was shot in 1941. ¦ Nacido en Smila, Ucrania, en 1900. Dirigió el Octavo Ejército al norte del Ladoga, donde sus divisiones quedaron cercadas en la nieve. Fue fusilado en 1941.
+Economia di uomini ¦ Sparing with men ¦ Economía de hombres
+Ha poco di tutto, e non spreca niente. ¦ He is short of everything, and wastes nothing. ¦ Tiene poco de todo, y no desperdicia nada.
+Non abbiamo riserve. Abbiamo una buona linea. ¦ We have no reserves. We have a good line. ¦ No tenemos reservas. Tenemos una buena línea.
+Bene. Ora tornate al riparo. ¦ Good. Now get back under cover. ¦ Bien. Ahora volved a cubierto.
+Ringraziate gli uomini uno per uno. ¦ Thank the men, one by one. ¦ Dad las gracias a los hombres, uno por uno.
+Si arretra di notte, in silenzio. ¦ We fall back at night, in silence. ¦ Nos retiramos de noche, en silencio.
+Ho chiesto troppo a quei ragazzi. ¦ I asked too much of those boys. ¦ Les pedí demasiado a esos muchachos.
+Siamo ancora una nazione. Era questo lo scopo. ¦ We are still a nation. That was the point. ¦ Seguimos siendo una nación. De eso se trataba.
+Abbiamo dato più di quanto avevamo. ¦ We gave more than we had. ¦ Dimos más de lo que teníamos.
+Conosco le corti. Questa mossa l’avevo già vista. ¦ I know royal courts. I have seen this move before. ¦ Conozco las cortes. Esta jugada ya la había visto.
+Prima la strada, poi la colonna ¦ First the road, then the column ¦ Primero el camino, luego la columna
++2 dadi quando attacca con meno unità del nemico ¦ +2 dice when attacking with fewer units than the enemy ¦ +2 dados cuando ataca con menos unidades que el enemigo
+Gira attorno, taglia la strada e aspetta il freddo. ¦ He goes around, cuts the road and waits for the cold. ¦ Da un rodeo, corta el camino y espera al frío.
+Loro hanno la strada. Noi abbiamo tutto il resto. ¦ They have the road. We have everything else. ¦ Ellos tienen el camino. Nosotros, todo lo demás.
+La strada è tagliata in tre punti. ¦ The road is cut in three places. ¦ El camino está cortado en tres puntos.
+Raccogliete i cannoni. Ci servono. ¦ Pick up the guns. We need them. ¦ Recoged los cañones. Nos hacen falta.
+Nel bosco, in fretta. Ci ritroviamo al lago. ¦ Into the woods, quickly. We meet at the lake. ¦ Al bosque, deprisa. Nos vemos en el lago.
+Erano troppi perfino per il freddo. ¦ They were too many even for the cold. ¦ Eran demasiados incluso para el frío.
+Nessuno credeva a quei numeri. Nemmeno io. ¦ No one believed those numbers. Not even me. ¦ Nadie creía esas cifras. Yo tampoco.
+Mancavano sempre gli stessi: gli uomini. ¦ It was always the same thing we lacked: men. ¦ Siempre nos faltaba lo mismo: hombres.
+Una causa persa. Da avvocato ne ho viste altre. ¦ A lost cause. As a lawyer I have seen others. ¦ Una causa perdida. Como abogado he visto otras.
+Di nuovo, ma meglio ¦ Again, but better ¦ Otra vez, pero mejor
++2 dadi quando attacca con almeno 2 artiglierie e 1 carro ¦ +2 dice when attacking with at least 2 artillery and 1 tank ¦ +2 dados cuando ataca con al menos 2 artillerías y 1 tanque
+Ferma tutto, prepara tutto, poi colpisce in un punto solo. ¦ He stops everything, prepares everything, then strikes at a single point. ¦ Lo detiene todo, lo prepara todo y luego golpea en un solo punto.
+A dicembre abbiamo sbagliato. Adesso si fa sul serio. ¦ In December we got it wrong. Now we do it properly. ¦ En diciembre nos equivocamos. Ahora va en serio.
+Cannoni, carri, fanteria: in quest’ordine. ¦ Guns, tanks, infantry: in that order. ¦ Cañones, tanques, infantería: en ese orden.
+Il settore è nostro. Avanti i genieri. ¦ The sector is ours. Engineers forward. ¦ El sector es nuestro. Adelante los zapadores.
+Si torna alle basi e si ripete la prova. ¦ Back to base, and we rehearse it again. ¦ Volvemos a las bases y repetimos el ensayo.
+Mancava il fuoco. Ne avrete di più. ¦ There was not enough fire. You will get more. ¦ Faltaba fuego. Tendréis más.
+Abbiamo vinto. Ora contiamo quanto è costato. ¦ We have won. Now let us count what it cost. ¦ Hemos ganado. Ahora contemos lo que ha costado.
+Una lezione amara, e serviva a noi. ¦ A bitter lesson, and we were the ones who needed it. ¦ Una lección amarga, y nos hacía falta a nosotros.
+Lo scriverò nel rapporto, con il nome. ¦ It goes in my report, with the name. ¦ Lo pondré en el informe, con el nombre.
+Avanti sulla strada ¦ Forward along the road ¦ Adelante por el camino
+Avanza su ogni strada che trova, anche se è una sola. ¦ He advances on every road he finds, even if there is only one. ¦ Avanza por cada camino que encuentra, aunque solo haya uno.
+La carta mostra una strada. Dovrà bastare. ¦ The map shows one road. It will have to do. ¦ El mapa muestra un camino. Tendrá que bastar.
+La colonna è passata. Quasi tutta. ¦ The column got through. Almost all of it. ¦ La columna ha pasado. Casi toda.
+Un villaggio, un lago, un altro villaggio. ¦ A village, a lake, another village. ¦ Un pueblo, un lago, otro pueblo.
+Accendete i fuochi e chiudete i carri in cerchio. ¦ Light the fires and draw the tanks into a circle. ¦ Encended las hogueras y cerrad los tanques en círculo.
+Le cucine non arrivano più. ¦ The field kitchens are not getting through. ¦ Las cocinas ya no llegan.
+Il nord è nostro, e pesa come il ghiaccio. ¦ The north is ours, and it weighs like ice. ¦ El norte es nuestro, y pesa como el hielo.
+Ci avevano detto dodici giorni. ¦ They told us twelve days. ¦ Nos habían dicho doce días.
+Nella foresta non si vede mai chi arriva alle spalle. ¦ In the forest you never see who is coming up behind you. ¦ En el bosque nunca se ve quién llega por la espalda.
+# Carte
+Bottiglie contro i carri ¦ Bottles against tanks ¦ Botellas contra los tanques
++4 dadi quando difendi un territorio attaccato da almeno 1 carro. ¦ +4 dice when you defend a territory attacked by at least 1 tank. ¦ +4 dados cuando defiendes un territorio atacado por al menos 1 tanque.
+Pale e tronchi, di notte ¦ Shovels and logs, by night ¦ Palas y troncos, de noche
+Un settore danneggiato della linea Mannerheim recupera subito 2 dadi. ¦ A damaged sector of the Mannerheim Line recovers 2 dice at once. ¦ Un sector dañado de la línea Mannerheim recupera enseguida 2 dados.
+La linea Mannerheim è riparata {0@}: ora chi difende lancia {1#} dadi in più. ¦ The Mannerheim Line is repaired {0:in}: the defender now rolls {1} extra dice. ¦ La línea Mannerheim está reparada {0:in}: ahora quien defiende lanza {1} dados más.
+Ordini letti via radio ¦ Orders read by radio ¦ Órdenes leídas por radio
+Padri e figli al fronte ¦ Fathers and sons at the front ¦ Padres e hijos en el frente
+3 fanterie arrivano subito a Viipuri, a Kotka o a Käkisalmi. ¦ 3 infantry arrive at once in Viipuri, Kotka or Käkisalmi. ¦ 3 infanterías llegan enseguida a Viipuri, a Kotka o a Käkisalmi.
+Espulsi da Ginevra ¦ Expelled from Geneva ¦ Expulsados de Ginebra
+Un nemico a tua scelta riceve 3 punti di stress. ¦ An enemy of your choice takes 3 stress points. ¦ Un enemigo de tu elección recibe 3 puntos de estrés.
+Una sauna in prima linea ¦ A sauna on the front line ¦ Una sauna en primera línea
+Perdi subito fino a 5 punti di stress. ¦ You lose up to 5 stress points at once. ¦ Pierdes enseguida hasta 5 puntos de estrés.
+Motti ¦ Motti ¦ Motti
+Scegli un territorio di foresta con almeno 6 unità sovietiche di terra: 2 unità in coda alla colonna si arrendono subito. ¦ Choose a forest territory with at least 6 Soviet land units: 2 units at the tail of the column surrender at once. ¦ Elige un territorio de bosque con al menos 6 unidades soviéticas de tierra: 2 unidades de la cola de la columna se rinden enseguida.
+Colonna tagliata {0@}: 1 unità si arrende. ¦ Column cut off {0:in}: 1 unit surrenders. ¦ Columna cortada {0:in}: 1 unidad se rinde.
+Colonna tagliata {0@}: {1#} unità si arrendono. ¦ Column cut off {0:in}: {1} units surrender. ¦ Columna cortada {0:in}: {1} unidades se rinden.
+Un’ombra tra le betulle ¦ A shadow among the birches ¦ Una sombra entre los abedules
+Volontari dalla Svezia ¦ Volunteers from Sweden ¦ Voluntarios de Suecia
+2 fanterie e 1 caccia arrivano subito a Rovaniemi o a Oulu. ¦ 2 infantry and 1 fighter arrive at once in Rovaniemi or Oulu. ¦ 2 infanterías y 1 caza llegan enseguida a Rovaniemi o a Oulu.
+La zuppa ancora calda ¦ The soup still warm ¦ La sopa aún caliente
+Ottanta chilometri sugli sci ¦ Eighty kilometers on skis ¦ Ochenta kilómetros sobre esquís
+Fino a 3 fanterie passano subito da Oulu a un altro tuo territorio. ¦ Up to 3 infantry move at once from Oulu to another territory of yours. ¦ Hasta 3 infanterías pasan enseguida de Oulu a otro territorio tuyo.
+Cinque ore di luce ¦ Five hours of daylight ¦ Cinco horas de luz
++4 dadi quando attacchi con almeno 1 reparto di sciatori. ¦ +4 dice when you attack with at least 1 ski troop unit. ¦ +4 dados cuando atacas con al menos 1 unidad de esquiadores.
+Un giorno di granate ¦ A day of shelling ¦ Un día de granadas
+Un settore della linea Mannerheim perde subito 2 dadi. ¦ A sector of the Mannerheim Line loses 2 dice at once. ¦ Un sector de la línea Mannerheim pierde enseguida 2 dados.
+Trecentomila granate {0@}: ora chi difende lancia 1 dado in più. ¦ Three hundred thousand shells {0:on}: the defender now rolls 1 extra die. ¦ Trescientas mil granadas {0:on}: ahora quien defiende lanza 1 dado más.
+Trecentomila granate {0@}: ora chi difende lancia {1#} dadi in più. ¦ Three hundred thousand shells {0:on}: the defender now rolls {1} extra dice. ¦ Trescientas mil granadas {0:on}: ahora quien defiende lanza {1} dados más.
+Slitte dietro i carri ¦ Sleds behind the tanks ¦ Trineos tras los tanques
++4 dadi quando attacchi con almeno 2 fanterie e 1 carro leggero. ¦ +4 dice when you attack with at least 2 infantry and 1 light tank. ¦ +4 dados cuando atacas con al menos 2 infanterías y 1 carro ligero.
+La baia di notte ¦ The bay by night ¦ La bahía de noche
++5 dadi quando attacchi Viipuri, Kotka o Käkisalmi. Si gioca dal round 4. ¦ +5 dice when you attack Viipuri, Kotka or Käkisalmi. Playable from round 4. ¦ +5 dados cuando atacas Viipuri, Kotka o Käkisalmi. Se juega desde la ronda 4.
+Si ricomincia da capo ¦ Starting over ¦ Se empieza de nuevo
+4 fanterie arrivano subito a Leningrado o a Volchov. ¦ 4 infantry arrive at once in Leningrad or Volkhov. ¦ 4 infanterías llegan enseguida a Leningrado o a Vóljov.
+Cestini dal cielo ¦ Baskets from the sky ¦ Cestas desde el cielo
+Un gigante d’acciaio ¦ A steel giant ¦ Un gigante de acero
+1 carro pesante arriva subito a Leningrado. ¦ 1 heavy tank arrives at once in Leningrad. ¦ 1 tanque pesado llega enseguida a Leningrado.
+Un governo di carta ¦ A paper government ¦ Un gobierno de papel
+Ricevi subito 1 medaglia, e altre 2 se Terijoki è sovietica. ¦ You get 1 medal at once, and 2 more if Terijoki is in Soviet hands. ¦ Recibes enseguida 1 medalla, y otras 2 si Terijoki es soviética.
+Le Armate della Carelia ricevono 1 medaglia. ¦ The Armies of Karelia receive 1 medal. ¦ Los Ejércitos de Carelia reciben 1 medalla.
+Le Armate della Carelia ricevono {0#} medaglie. ¦ The Armies of Karelia receive {0} medals. ¦ Los Ejércitos de Carelia reciben {0} medallas.
+Sciatori di Siberia ¦ Skiers from Siberia ¦ Esquiadores de Siberia
+2 reparti di sciatori arrivano subito a Petrozavodsk o a Kem’. ¦ 2 ski troop units arrive at once in Petrozavodsk or Kem. ¦ 2 unidades de esquiadores llegan enseguida a Petrozavodsk o a Kem.
+Una strada più larga ¦ A wider road ¦ Un camino más ancho
+In questo round, nella foresta, combattono fino a 8 unità sovietiche invece di 5. ¦ This round, up to 8 Soviet units can fight in the forest instead of 5. ¦ En esta ronda, en el bosque, combaten hasta 8 unidades soviéticas en vez de 5.
+I genieri allargano le strade nella foresta. ¦ The engineers widen the forest roads. ¦ Los zapadores ensanchan los caminos del bosque.
+Pacchi sulla neve ¦ Parcels on the snow ¦ Paquetes sobre la nieve
+Ricevi subito 1 petrolio, 1 ferro e 3 provviste. ¦ You get 1 oil, 1 iron and 3 supplies at once. ¦ Recibes enseguida 1 de petróleo, 1 de hierro y 3 suministros.
+La ferrovia di Murmansk ¦ The Murmansk railway ¦ El ferrocarril de Múrmansk
+Fino a 3 fanterie passano subito da Murmansk a un altro tuo territorio. ¦ Up to 3 infantry move at once from Murmansk to another territory of yours. ¦ Hasta 3 infanterías pasan enseguida de Múrmansk a otro territorio tuyo.
+Carri in cerchio ¦ Tanks in a circle ¦ Tanques en círculo
++4 dadi quando difendi con almeno 1 carro leggero. ¦ +4 dice when you defend with at least 1 light tank. ¦ +4 dados cuando defiendes con al menos 1 carro ligero.
+# Notizie dal Fronte
+Bandiera finlandese {0} ¦ Finnish flag over {0:n} ¦ Bandera finlandesa {0:in}
+{0} in mano finlandese ¦ {0} in Finnish hands ¦ {0}, en manos finlandesas
+in mano finlandese ¦ in Finnish hands ¦ en manos finlandesas
+Le ferrovie di un territorio in mano sovietica sono fuori uso per questo round. ¦ The railways of a territory in Soviet hands are out of action this round. ¦ Los ferrocarriles de un territorio en manos soviéticas quedan fuera de servicio esta ronda.
+Semën Timošenko ¦ Semyon Timoshenko ¦ Semión Timoshenko
+Carl Gustaf Emil Mannerheim ¦ Carl Gustaf Emil Mannerheim ¦ Carl Gustaf Emil Mannerheim
+Grigorij Štern ¦ Grigory Shtern ¦ Grigori Shtern
+Hjalmar Siilasvuo ¦ Hjalmar Siilasvuo ¦ Hjalmar Siilasvuo
