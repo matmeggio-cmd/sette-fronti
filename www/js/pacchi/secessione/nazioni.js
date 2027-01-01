@@ -4,7 +4,7 @@ export default {
  naz:{
   TPO:{n:'Armata del Potomac',a:'l’',c:'#3d5f9c',th:9,cap:'cwwas',el:'cap',ag:'dell’Unione',no:'',mx:{inf:6,art:3,mec:1.2,arm:1.2,htk:.5,mar:.6,bun:.4,dd:.8,cr:.5,bb:.2}},
   TOV:{n:'Armate dell’Ovest',a:'le',c:'#7d9fd0',th:9,cap:'cwstl',el:'cap',ag:'dell’Unione',no:'',mx:{inf:6,art:3,mec:1.4,arm:1.2,htk:.5,mar:.5,bun:.3,dd:.7,cr:.4,bb:.1}},
-  TVI:{n:'Armata della Virginia',a:'l’',c:'#9d9f97',th:9,cap:'cwric',el:'cap',ag:'confederata',no:'bb',mx:{inf:7,art:2.4,mec:1.5,arm:1,htk:.2,mar:.1,bun:1,dd:.2,cr:.1}},
+  TVI:{n:'Armata della Virginia',a:'l’',c:'#5f6266',th:9,cap:'cwric',el:'cap',ag:'confederata',no:'bb',mx:{inf:7,art:2.4,mec:1.5,arm:1,htk:.2,mar:.1,bun:1,dd:.2,cr:.1}},
   TTE:{n:'Armata del Tennessee',a:'l’',c:'#c39a62',th:8,cap:'cwatl',el:'cap',ag:'confederata',no:'bb',mx:{inf:7,art:2.4,mec:1.7,arm:1,htk:.2,mar:.1,bun:1,dd:.2,cr:.1}}},
  // chi manca non vuole l’articolo: Richmond, New York, Vicksburg…
  arti:{la:'cwget cwnen cwwvi cwshe cwcha cwflo cwshr',il:'cwkan cwmow cwlou cwpad cwcht cwokl cwgal cwtex','l’':'cwind cwcai cwiow cwsel cwark'},
