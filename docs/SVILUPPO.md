@@ -630,7 +630,7 @@ Guerra a pacchetto (`www/js/pacchi/rose/`, id `rose`, era `medio`, epoca `medioe
 - In campo, su 60 partite tra IA per tipo di dadi: il re è catturato 0,6 volte a partita (0,4 con i dadi colorati), i nobili che scelgono sono 2,2 e 1,3, Warwick sbarca 16 e 19 reparti.
 - Vittoria: 15 città chiave su 19 Lancaster, 12 York; oppure Londra e Ludlow (Lancaster), Coventry e York (York); oppure l'incoronazione; dopo 8 round vince chi ha guadagnato più valore strategico.
 - Equilibrio, vittorie di Lancaster su 200 partite per caso, con 0, 2 (eventi e comandanti), 2 (tecnologie e unità), 4 e tutte le regole: dadi con i numeri 51, 55, 45, 55, 53% (città) e 50, 54, 46, 55, 57% (capitali); dadi colorati 53, 54, 55, 48, 53% e 53, 55, 55, 48, 53%. Incoronazioni (Lancaster+York), negli stessi casi: 8+14, 11+15, 8+14, 11+14, 6+17% e 11+19, 11+19, 12+19, 13+16, 14+21%; 5+11, 6+9, 9+11, 6+14, 8+8% e 6+13, 6+11, 9+12, 6+15, 9+14%. Nessuna partita senza vincitore; durata media 6,3–7,9 round. È una guerra sensibile: un reparto in più nel Northamptonshire fa partire l'assalto al re al primo round e sposta fino a 15 punti. Per questo `bid` rinforza York lontano da lì (Suffolk, Herefordshire, Cumberland).
-- Partita in una sera: 700 partite per tipo di dadi, base 4 e −5. Finisce prima del round 6, quindi senza incoronazioni.
+- Partita in una sera: base 3 (vantaggi +4, eventi −4, tecnologie −5, carte −1) e −5. Con 0, 2, 2b, 4 e tutte le regole Lancaster vince il 49, 49, 48, 51, 51% (dadi con i numeri, prima fino al 33%) e il 49, 42, 49, 50, 55% (colorati) di 200 partite. Finisce prima del round 6, quindi senza incoronazioni.
 - Prove: `test/regole-rose.test.mjs`.
 
 ## Scelte di «Nuova partita»
