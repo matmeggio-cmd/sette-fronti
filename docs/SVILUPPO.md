@@ -526,11 +526,11 @@ Guerra a pacchetto (`www/js/pacchi/secessione/`, id `secessione`, era ed epoca `
 - Tono: la descrizione, le note dei comandanti e le carte dicono che la Confederazione nacque per conservare la schiavitù. Insegne: niente bandiera di battaglia; per la Virginia la prima bandiera del 1861 semplificata.
 - Blocco navale: 7 porti (`PORTI`); ognuno confederato e aperto rende 1 denaro e 1 ferro (`oltremare`). Lo chiude una nave da guerra dell'Unione nel mare davanti, se non ci sono navi da guerra nemiche.
 - Mississippi: chi ha navi da guerra sul fiume, senza nemici, ha +2 dadi sulle rive; con Memphis, Vicksburg e New Orleans all'Unione i sei territori confederati a ovest sono `chiusi`.
-- Kentucky neutrale: chi ne invade una metà consegna l'altra al nemico con 3 fanterie in più; se nessuno lo tocca, al round 4 passa all'Unione. `g.sp.mossa`, dal seme della partita, decide se e quando l'IA lo invade.
-- Quanto scattano, in 180 partite dell'IA: Kentucky invaso in 102 (15 dall'Unione), unito all'Unione da solo in 73, mai deciso in 5; Confederazione divisa in due in 33; i porti aperti scendono da circa 5 a 2 o 3.
+- Kentucky neutrale: chi ne invade una metà consegna l'altra al nemico con 3 fanterie in più; se nessuno lo tocca, al round 4 passa all'Unione. `g.sp.mossa`, dal seme della partita, decide se e quando l'IA lo invade. In due partite su sei è l’Unione a volerlo (dal round 2), in tre la Confederazione, in una nessuno; chi lo vuole attacca con meno prudenza (`foga`).
+- Quanto scattano, in 180 partite dell'IA: Kentucky invaso in 102 (15 dall'Unione), unito all'Unione da solo in 73, mai deciso in 5; Confederazione divisa in due in 33; i porti aperti scendono da circa 5 a 2 o 3. Dopo il lavoro sull’IA, 100 partite con i dadi con i numeri: l’Unione entra per prima nel 29% delle partite (prima 11%), la Confederazione nel 48%, nessuno nel 23%.
 - Vittoria: 21 città chiave l'Unione, 20 la Confederazione; oppure due città tra Richmond, Atlanta e Vicksburg contro Washington, o Pennsylvania centrale e Kentucky orientale. Dopo 10 round l'Unione vince con almeno 18 città, altrimenti vince la Confederazione.
-- Equilibrio IA contro IA, vittorie dell'Unione su 200 partite per caso, con 0, 2, 2b, 4 e tutte le regole: dadi con i numeri 47, 52, 56, 50, 50% (città) e 52, 43, 53, 53, 50% (capitali); dadi colorati 50, 48, 46, 49, 53% e 52, 50, 50, 49, 51%. Nessuna partita senza vincitore; durata media 8,0–9,3 round.
-- Partita in una sera: 700 partite per tipo di dadi, base 18 e 23.
+- Equilibrio IA contro IA, vittorie dell’Unione su 200 partite per caso, con 0, 2, 2b, 4 e tutte le regole: dadi con i numeri 51, 44, 50, 49, 46% (città) e 45, 51, 47, 50, 47% (capitali); dadi colorati 43, 47, 52, 50, 50% e 49, 47, 47, 45, 53%. Nessuna partita senza vincitore; durata media 7,5–9,0 round.
+- Partita in una sera: base 13 e 18. Con 0, 2, 4 e tutte le regole l’Unione vince il 52, 50, 50, 51% e il 52, 48, 50, 58% di 200 partite.
 - Figure nuove dell'era, usabili da tutti: `batteria` (batteria a cavallo) e `cannone6` (cannone con i serventi in kepì), in `imperi-figure.js`.
 - Prove: `test/regole-secessione.test.mjs`.
 
