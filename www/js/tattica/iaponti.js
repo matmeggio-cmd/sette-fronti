@@ -2,8 +2,8 @@
 // Vede solo ciò che vede il suo lato e usa le stesse stime mostrate a chi gioca. Recluta giudica male, Veterano è il livello su cui è fatto l'equilibrio, Stratega pesa meglio ogni scelta
 export function geniere(E,B){const {G,T,TERRA,TIPI,PUNTI,PONTI,altro,di,su,nemici,vede,raggio,rifornite,rete,puo,conto,stima,puoVolare,dadiAerei,muovi,attacca,avanza,incursione,chiudi,listino,porte,compra,rischio,minabili,soglia,brilla,gettabili,getta,CIELI,lato,STRADE,ACQUA}=E,{VIA,MEZZI}=B;
 const PRE={art:1.25,car:1.25,par:1.15,ali:1.15,fan:1,esp:.8,gen:.9,fla:1.1},IV=new Map(VIA.map((i,k)=>[i,k])),ARN=PUNTI[0].i,KP=new Set(PONTI.filter(p=>p.r||IV.has(p.a)).flatMap(p=>[p.a,p.b]));
-// pesi: sp perdite proprie, p attacchi, t soglia d'attacco, r riposo sotto forza f, m voglia di arrivare alla meta, b valore dei ponti
-const PESI={R:[{sp:.72,p:1.5,t:.15,f:0,r:0,m:1,b:1,v:1,h:1,n:4,l:1,c:6},{sp:.6,p:1.5,t:.15,f:3,r:3,m:1,b:1,v:.9,h:1,n:4,l:1},{sp:.37,p:1.72,t:.12,f:4,r:4,m:1,b:1,v:.56,h:1.2,n:4,l:1}],D:[{sp:1.3,p:1.1,t:1.1,f:0,r:0,m:.5,b:.4,v:1,h:.6,n:2,l:1,c:10},{sp:.95,p:1.5,t:.5,f:3,r:3,m:1,b:1,v:1,h:1,n:4,l:1},{sp:1.9,p:.93,t:.18,f:4,r:.8,m:.69,b:1.68,v:.37,h:1,n:4.63,l:1}]};
+// pesi (c: errore di giudizio della Recluta; k: voglia di sgombrare la strada davanti alla colonna): sp perdite proprie, p attacchi, t soglia d'attacco, r riposo sotto forza f, m voglia di arrivare alla meta, b valore dei ponti
+const PESI={R:[{sp:.72,p:1.5,t:.15,f:0,r:0,m:1,b:1,v:1,h:1,n:4,l:1,c:8},{sp:.9,p:1.5,t:.2,f:3,r:3,m:1,b:1.1,v:.8,h:1,n:4,l:1},{sp:.45,p:1.5,t:.15,f:3,r:3,m:1,b:1,v:.9,h:1,n:4,l:1,k:4}],D:[{sp:1.3,p:1.1,t:1.1,f:0,r:0,m:.5,b:.4,v:1,h:.6,n:2,l:1,c:10},{sp:.95,p:1.5,t:.5,f:3,r:3,m:1,b:1,v:1,h:1,n:4,l:1},{sp:1.9,p:.93,t:.18,f:4,r:.8,m:.69,b:1.68,v:.37,h:1,n:4.63,l:1}]};
 const caos=(a,b,c)=>{let t=Math.imul(a^b*7919^c*104729,0x5bd1e995);t^=t>>>13;t=Math.imul(t,0x5bd1e995);return((t^t>>>15)>>>0)/4294967296-.5};
 // distanza vera da una casella alle mete, in passi da una casella: la strada costa metà, i mezzi non entrano nei polder e aspettano davanti ai ponti rotti
 const CO=new Map();
@@ -37,20 +37,20 @@ function posto(g,s,u,x,N,Q,P){const te=TERRA[T[x]],L=TIPI[u.t].l,vic=N.filter(e=
 function vale(g,u,e,da,R,D,sp){const c=conto(g,u,e,da,R,D),q=stima(c),p=PUNTI.find(p=>p.i===e.x),cade=q.e>=e.f*.85?1:0,cede=q.e>=3&&q.e>q.a?1:0;
   return Math.min(q.e,e.f)*PRE[e.t]*(1+(10-e.f)*.03)-Math.min(q.a,u.f)*PRE[u.t]*sp-(q.a>=u.f*.9?3:0)+cade*2.2+cede*1.2+(p?(cade+cede)*2.5*p.v+.35*p.v:0)+(KP.has(e.x)||IV.has(e.x)?(cade+cede)*1.5+.4:0)+(e.ba?2.5:0)-(KP.has(da)&&da===u.x&&!TIPI[u.t].l?u.tr*.5:0)}
 const riposo=(P,u,x,N,F)=>u.f<=P.f&&x===u.x&&!u.mo&&F.has(x)&&!N.some(e=>!TIPI[e.t].l&&G.dist(e.x,x)===1)?P.r*(1-u.f/10):0;
-function scegli(g,f,liv=1){const s=g.q,P=PESI[s][liv],V=vede(g,s),N=nemici(g,s,V),R=rifornite(g,s),D=rifornite(g,altro(s)),NX=new Set(N.map(e=>e.x)),Q=quadro(g);
+function scegli(g,f,liv=1){const s=g.q,P=PESI[s][liv],V=vede(g,s),N=nemici(g,s,V),R=rifornite(g,s),D=rifornite(g,altro(s)),NX=new Set(N.map(e=>e.x)),Q=quadro(g),TR=new Set(s==='R'?[VIA[Q.fb],VIA[Q.fb+1]]:[]);
   // il ponte prima di tutto: si rompe se il nemico è vicino, si rifà appena si può
   for(const u of di(g,s)){if(f.has('p'+u.id))continue;const b=s==='D'?minabili(g,u)[0]:0;if(b){const m=Math.min(...N.map(e=>Math.min(G.dist(e.x,b.a),G.dist(e.x,b.b))),9),vic=IV.has(b.a)?Math.abs(Math.min(IV.get(b.a),IV.get(b.b))-Q.fb):9;
       if((m<=3||vic<=5)&&(liv||caos(g.t,u.id,3)>0)&&(soglia(g,u,b)<6||!N.some(e=>puo(g,u,e)&&vale(g,u,e,u.x,R,D,P.sp)>.8)))return{k:'brilla',u:u.id,p:b.k};f.add('p'+u.id)}
     const c=s==='R'&&gettabili(g,u).find(p=>Q.rotti.includes(p));if(c&&Q.F.has(u.x))return{k:'getta',u:u.id,p:c.k}}
   if(puoVolare(g)&&N.length&&(liv||g.t%2)){const l=N.map(e=>[e,Math.min(dadiAerei(g,e)/3,e.f)*PRE[e.t]+(PUNTI.some(p=>p.i===e.x)?.8:0)+(KP.has(e.x)?.8:0)+(di(g,s).some(u=>G.dist(u.x,e.x)<=2)?.6:0)]).sort((a,b)=>b[1]-a[1])[0];if(l[1]>1.2)return{k:'aerei',e:l[0].id}}
   const ordine=u=>TIPI[u.t].l?0:u.t==='esp'?1:u.t==='gen'?5:u.t==='car'?2:3,prof=u=>s==='R'?strada(g,[VIA[Q.fb]],MEZZI.has(u.t))[u.x]*.01:0,M=di(g,s).filter(u=>!f.has(u.id)&&!(u.mo&&u.at)).sort((a,b)=>ordine(a)+prof(a)-ordine(b)-prof(b)||b.f-a.f||a.id-b.id);
-  for(const u of M){let best=null;const r=raggio(g,u,NX);for(const k in r){const x=+k;if(u.mo&&x!==u.x)continue;const p=posto(g,s,u,x,N,Q,P)+riposo(P,u,x,N,Q.F)+(liv?0:caos(g.t*31+u.id,x,7)*P.c);let a=null;if(!u.at&&u.t!=='gen')for(const e of N)if(puo(g,u,e,x)){const w=vale(g,u,e,x,R,D,P.sp)+(liv?0:caos(g.t,u.id,e.id)*P.c/2-.9);if(!a||w>a[1])a=[e,w]}
+  for(const u of M){let best=null;const r=raggio(g,u,NX);for(const k in r){const x=+k;if(u.mo&&x!==u.x)continue;const p=posto(g,s,u,x,N,Q,P)+riposo(P,u,x,N,Q.F)+(liv?0:caos(g.t*31+u.id,x,7)*P.c);let a=null;if(!u.at&&u.t!=='gen')for(const e of N)if(puo(g,u,e,x)){const w=vale(g,u,e,x,R,D,P.sp)+(P.k&&TR.has(e.x)?P.k:0)+(liv?0:caos(g.t,u.id,e.id)*P.c/2-.9);if(!a||w>a[1])a=[e,w]}
       const ok=a&&a[1]>P.t,t=p+(ok?a[1]*P.p:0);if(!best||t>best.t+1e-9)best={t,x,e:ok?a[0]:null}}
     if(best&&best.x!==u.x&&!u.mo)return{k:'muovi',u:u.id,x:best.x};if(best?.e)return{k:'attacca',u:u.id,e:best.e.id};f.add(u.id)}
   return null}
 // ---------- riserve ----------
 // quanto conta ogni ponte per i lanci, e quanto i vari acquisti: lo Stratega ha i suoi pesi
-const V_={a:5,ni:4.5,g:3.2,ve:2,s:2.2,o:2.5,so:1.1,co:.6,pv:1.7,pl:.45,car:3.4,fan:3,art:2.2,gen:3},ACQ=[V_,V_,{...V_}],NP={'Ponte di Arnhem':'a','Ponte di Nimega':'ni','Ponte di Grave':'g','Ponte di Veghel':'ve','Ponte di Son':'s','Ponte di Oosterbeek':'o'};
+const V_={a:5,ni:4.5,g:3.2,ve:2,s:2.2,o:2.5,so:1.1,co:.6,pv:1.7,pl:.45,car:3.4,fan:3,art:2.2,gen:3},ACQ=[V_,V_,{...V_,pv:2.2,pl:.3}],NP={'Ponte di Arnhem':'a','Ponte di Nimega':'ni','Ponte di Grave':'g','Ponte di Veghel':'ve','Ponte di Son':'s','Ponte di Oosterbeek':'o'};
 // chi scende accanto a un nemico può attaccarlo subito: quanto vale il colpo di mano
 const colpo=(g,t,i,N,r)=>{const u={id:-1,s:'R',t,x:i,f:Math.max(2,Math.round(8-r.d*.5)),tr:0,at:0},R=new Set([i]),D=rifornite(g,'D');return Math.max(0,...N.filter(e=>G.dist(e.x,i)===1).map(e=>vale(g,u,e,i,R,D,.72)))*(r.v?.6:1)};
 function zona(g,t,N,Q,S=V_){let b=null;const U=di(g,'R'),lon=p=>{const k=IV.has(p.a)?Math.min(IV.get(p.a),IV.get(p.b)):VIA.length-1,r=k-Q.av;return g.t===1?1:r<-2?.1:r<=6?S.pv:S.pl};for(const i of porte(g,'R',t)){const r=rischio(g,t,i,N);let v=-r.d*.45-r.v*.06-N.filter(e=>G.dist(e.x,i)===1).length*.35+colpo(g,t,i,N,r)*S.co+(g.t>1?Math.min(3,U.filter(u=>G.dist(u.x,i)===1).length)*.3:0);
