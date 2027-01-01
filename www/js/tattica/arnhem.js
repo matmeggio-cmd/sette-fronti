@@ -71,6 +71,8 @@ export const presa=(g,E)=>{const F=E.rete(g,'R');return PONTI.some(p=>p.r&&!g.rp
 export const doti=({g,u,e,da,L,E},A)=>{if(u.s==='R'&&!L&&E.ponte(da,e.x,g))A.push(['Horrocks: avanti sulla strada',2]);if(u.s==='D'&&!L&&!E.rete(g,'R').has(e.x))A.push(['Model: stringere la sacca',2]);if(u.t==='car'&&TERRA[T[e.x]].pa&&!E.ponte(da,e.x,g))A.push(['Carri fuori strada nel polder',-3])};
 export const olanda=1,COPERTINA=[.5,.12],ZC={R:'UK',D:'GER'},ORLO={R:'#6b5426',D:'#33383f'},VELO={R:'#ffb03a2a',D:'#4a5f8a10'},PARTE={R:'AL',D:'AX'},STELLA='#f4f7f7';
 
+// ponticelli senza nome: si passano sempre, nessuno li può rompere
+export const PICCOLI=[...STRADE].filter(k=>ACQUA.has(k)&&!PONTI.some(p=>p.k===k)).map(k=>({a:k/G.n|0,b:k%G.n,k}));
 // su quale fiume sta un ponte (indice in FIUMI)
-const vicino=(L,x,y)=>{let m=1e9;for(let k=1;k<L.length;k++){const [a,b]=L[k-1],[c,d]=L[k],l=(c-a)**2+(d-b)**2||1,t=Math.max(0,Math.min(1,((x-a)*(c-a)+(y-b)*(d-b))/l));m=Math.min(m,Math.hypot(x-a-t*(c-a),y-b-t*(d-b)))}return m},FP=new Map(PONTI.map(p=>[p.k,FIUMI.map((L,k)=>[vicino(L,(G.X[p.a]+G.X[p.b])/2,(G.Y[p.a]+G.Y[p.b])/2),k]).sort((a,b)=>a[0]-b[0])[0][1]]));
+const vicino=(L,x,y)=>{let m=1e9;for(let k=1;k<L.length;k++){const [a,b]=L[k-1],[c,d]=L[k],l=(c-a)**2+(d-b)**2||1,t=Math.max(0,Math.min(1,((x-a)*(c-a)+(y-b)*(d-b))/l));m=Math.min(m,Math.hypot(x-a-t*(c-a),y-b-t*(d-b)))}return m},FP=new Map([...PONTI,...PICCOLI].map(p=>[p.k,FIUMI.map((L,k)=>[vicino(L,(G.X[p.a]+G.X[p.b])/2,(G.Y[p.a]+G.Y[p.b])/2),k]).sort((a,b)=>a[0]-b[0])[0][1]]));
 export const fiumeDi=p=>FP.get(p.k);

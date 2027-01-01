@@ -830,7 +830,7 @@ Avanti sulla strada ¦ Forward along the road ¦ Adelante por la carretera
 Walter Model ¦ Walter Model ¦ Walter Model
 Germania ¦ Germany ¦ Alemania
 Stringere la sacca ¦ Closing the pocket ¦ Cerrar la bolsa
-{0} dadi in più contro chi non è collegato alla strada che viene da sud ¦ {0} extra dice against units not linked to the road from the south ¦ {0} dados más contra quien no está unido a la carretera que viene del sur
+{0} dadi in più contro chi non è collegato alla strada che viene da sud, tranne l’artiglieria ¦ {0} extra dice against units not linked to the road from the south, except for artillery ¦ {0} dados más contra quien no está unido a la carretera que viene del sur, salvo la artillería
 RENO ¦ RHINE ¦ RIN
 WAAL ¦ WAAL ¦ WAAL
 MOSA ¦ MAAS ¦ MOSA
