@@ -1,6 +1,6 @@
 // Le regole di Roma contro Cartagine, una prova per ciascuna.
 import test from 'node:test';import assert from 'node:assert/strict';import * as E from '../www/js/engine.js';import {CARTE} from '../www/js/carte.js';import {SCEN} from '../www/js/modes.js';import {playRound} from './sim.mjs';
-import {noteDi,statoDi} from '../www/js/regole.js';
+import {noteDi,statoDi} from '../www/js/regole.js';import {R} from '../www/js/data.js';
 const nuova=(o={})=>E.newGame({human:[],scen:'roma',combat:'d6',victory:'vc',seed:5,...o}),vuota=g=>{for(const i in g.reg)g.reg[i].u={};return g};
 const terra=(g,i,n)=>E.cnt(g.reg[i].u[n]||{},'L'),note=(g,i,att)=>{const b=E.createBattle(g,i);if(att)assert.equal(b.att,att);return b.notes.join(' ')},gioca=(g,i)=>{for(const _ of E.runBattle(g,E.createBattle(g,i)));};
 test('neve: dal round 2 perde 1 unità ogni 3 chi è sulle Alpi; la carta dell’aceto la ferma per un round',()=>{
@@ -27,3 +27,4 @@ test('vittoria per obiettivi: due città italiane, o Roma; i Romani con Cartagin
  p(['rcnov','rcsag'],'QSC');assert.ok(!c.AL(g));p(['rccir'],'QSC');assert.ok(c.AL(g));p(['rccir'],'QCA');p(['rccar'],'QRO');assert.ok(c.AL(g))});
 test('l’IA scende dalle Alpi e contende l’Italia',()=>{let giu=0,it=0;for(let s=0;s<6;s++){const g=nuova({seed:s*7919+1});for(let k=0;k<3&&!g.over;k++)playRound(g);giu+=terra(g,'rcalp','QBA')<6;it+=['rctau','rcpla','rclig','rcetr','rcven'].some(i=>['QBA','QGA'].includes(g.reg[i].own)&&i!=='rclig'||g.reg[i].own==='QBA')}assert.ok(giu>=5&&it>=4,`${giu} ${it}`)});
 test('note e situazione raccontano lo stato delle regole',()=>{const g=nuova();for(const i of['rcalp','rccir','rccap'])assert.ok(noteDi(g,i).length,i);assert.equal(statoDi(g).length,2)});
+test('sbarchi: Cartagine manda truppe fuori dall’Africa e Roma ci arriva',()=>{const AF=['rccar','rcuti','rchad'];let fuori=0,dentro=0;for(let s=0;s<10;s++){const g=E.newGame({human:[],scen:'roma',combat:'d6',victory:'vc',seed:s*7919+1});let f=0,d=0;while(!g.over&&g.round<12){playRound(g);for(const n of['QCA','QRO'])for(const o of g.nat[n].orders)if(o.k==='L'&&R[o.from].sea&&!R[o.to].sea)n==='QCA'&&!AF.includes(o.to)?f=1:n==='QRO'&&AF.includes(o.to)&&(d=1)}fuori+=f;dentro+=d}assert.ok(fuori>=8&&dentro>=3,`Cartagine ${fuori}, Roma ${dentro} su 10`)});

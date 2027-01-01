@@ -1,6 +1,6 @@
 import {MAP,R,IDS,NAT,U,RES,RATE} from './data.js';
 import * as E from './engine.js';
-import {has,TECH,NUC} from './modes.js';import {preda,freddo,gelo,cauto,BATT,pregio,presidio,guarnigione,peso,verso,foga,riva,missili,RETRO,serbatoi,traghetto,posti,sconto,salvi,QUOTA,rotta,gallerie,largaGalleria} from './regole.js';import {IND} from './indole.js';import {loyal,bound} from './patti.js';import * as CA from './carte.js';import * as V from './trasporti.js';
+import {has,TECH,NUC} from './modes.js';import {preda,freddo,gelo,cauto,BATT,pregio,presidio,guarnigione,sbarchi,peso,verso,foga,riva,missili,RETRO,serbatoi,traghetto,posti,sconto,salvi,QUOTA,rotta,gallerie,largaGalleria} from './regole.js';import {IND} from './indole.js';import {loyal,bound} from './patti.js';import * as CA from './carte.js';import * as V from './trasporti.js';
 const {side,cnt,units,foes,mates,friendlyTerr,rnd}=E;
 const PW={inf:2,art:3,arm:5.5,ftr:5,bmb:5,ss:3,cr:6,cv:9,bb:11,cf:5,mec:3,mar:2.6,par:2.6,htk:8,bun:4,tac:6,dd:4,b29:6,sce:4,tdk:4,gen:6,esc:2.5,shb:17,tra:.8};
 const pw=(u,k)=>{let s=0;for(const t in u)if(!k||U[t].k===k)s+=u[t]*PW[t];return s};
@@ -10,6 +10,8 @@ const enemyT=(g,n,i)=>!R[i].sea&&(g.reg[i].own==='NEU'?preda(g,n,i):side(g.reg[i
 const worth=(g,n,i)=>R[i].sv*2+R[i].r.reduce((a,b)=>a+b,0)+(R[i].cap?14:0)+(R[i].vc?5:0)+(R[i].w===n?4:0)+(E.ind(g,i)?3:0)+pregio(g,i);
 const threat=(g,n,i)=>{let s=foeP(g,i,n,'L');for(const j of R[i].adj)if(!R[j].sea||foes(g,j,n,'L'))s+=foeP(g,j,n,'L')*.8;return s};
 const isFront=(g,n,i)=>foes(g,i,n,'L')>0||R[i].adj.some(j=>enemyT(g,n,j)||(R[j].sea&&foes(g,j,n,'L')));
+// porto dove si possono costruire navi: nelle retrovie o, con sbarchi(), anche davanti a un mare nemico
+const cantiere=(g,n,i)=>!isFront(g,n,i)||!!sbarchi(g,n)&&!foes(g,i,n,'L')&&!R[i].adj.some(j=>!R[j].sea&&enemyT(g,n,j)&&g.reg[j].own!=='NEU');
 // forza nemica che può colpire una regione in questo round: truppe e aerei vicini, più sfondamenti e aerei da due territori
 export const reach=(g,n,i)=>{let s=foeP(g,i,n,'L')+foeP(g,i,n,'A');const near=new Set([i,...R[i].adj]),far=new Set();for(const j of R[i].adj){s+=foeP(g,j,n,'L')+foeP(g,j,n,'A')*.7;for(const k of R[j].adj)if(!near.has(k))far.add(R[j].sea||!enemyT(g,n,j)?'-'+k:k)}
   for(const x of far){const k=x.replace('-','');if(x!==k&&far.has(k))continue;s+=foeP(g,k,n,'A')*.5;if(x===k&&has(g,'units')&&!R[k].sea)for(const m in g.reg[k].u)if(m!=='NEU'&&E.hostile(g,n,m)){const u=g.reg[k].u[m];s+=(u.arm||0)*PW.arm+(u.mec||0)*PW.mec}}return s};
@@ -94,9 +96,9 @@ export function planWith(g,n,P){const N=g.nat[n],max=E.maxOrders(g,n),S=side(n),
   const W=g.cfg.combat==='dcol'?[1,1,1,1]:[1.15,.75,.9,1.2]; // con i dadi colorati reagire all'inverno non migliora i risultati e sbilancia 1943 e 1946
   const GE=gelo(g),wint=i=>!freddo(i)||now===nx?1:now==='inverno'?(S===GE?W[0]:W[1]):nx==='inverno'?(S===GE?W[2]:W[3]):1;
   // 1. trasporti già in mare
-  const sd=seaDist(g,n);
+  const sd=seaDist(g,n),SB=sbarchi(g,n);if(SB)for(const j in SB.mete)for(const z of R[j].adj)if(R[z].sea&&E.allowed(g,n,j,'L')){sd[z]=Math.min(sd[z]??99,0);for(const y of E.seaAdj(g,S,z))sd[y]=Math.min(sd[y]??99,1)}
   for(const i of own.filter(i=>R[i].sea)){let u=fr(i,'L');if(!cnt(u))continue;const p=pw(u);const d=E.dests(g,n,i,'L');const blocked=foes(g,i,n,'N')>mates(g,i,n,'N');
-    const tg=Object.keys(d).filter(j=>!R[j].sea).map(j=>{if(enemyT(g,n,j))return blocked||cauto(g,n,j)?null:[j,worth(g,n,j)*Math.min(2,(p+matP(g,j,n))/(foeP(g,j,n)+2))-((p+matP(g,j,n))<foeP(g,j,n)*.9?99:0)];if(friendlyTerr(g,n,j)&&isFront(g,n,j)&&R[j].isl!==1)return[j,3+threat(g,n,j)/10];return null}).filter(x=>x&&x[1]>0).sort((a,b)=>b[1]-a[1]);
+    const tg=Object.keys(d).filter(j=>!R[j].sea).map(j=>{if(enemyT(g,n,j))return blocked&&!SB||cauto(g,n,j)?null:[j,((SB?.mete[j]||0)+worth(g,n,j))*Math.min(2,(p+matP(g,j,n))/(foeP(g,j,n)+2))-((p+matP(g,j,n))<foeP(g,j,n)*.9?99:0)];if(friendlyTerr(g,n,j)&&isFront(g,n,j)&&R[j].isl!==1)return[j,3+(SB?.mete[j]||0)+threat(g,n,j)/10];return SB?.mete[j]&&friendlyTerr(g,n,j)?[j,SB.mete[j]/2]:null}).filter(x=>x&&x[1]>0).sort((a,b)=>b[1]-a[1]);
     // sbarco su più spiagge insieme: a ognuna la forza che serve, l’eccesso alla prima
     if(tg[0]&&(MAP.th==='no'||MAP.th==='fa'||MAP.th==='si')){tg.sort((a,b)=>BATT.includes(a[0])-BATT.includes(b[0]));for(const [j] of tg.slice(0,4)){u=fr(i,'L');if(!cnt(u))break;const f=foeP(g,j,n);go(i,j,take(u,f?Math.ceil((f*1.5+4-matP(g,j,n))/2.6):3))}u=fr(i,'L');if(cnt(u))go(i,tg[0][0],take(u,8));continue}
     if(tg[0]){go(i,tg[0][0],take(u,8));continue}
@@ -107,6 +109,12 @@ export function planWith(g,n,P){const N=g.nat[n],max=E.maxOrders(g,n),S=side(n),
   if(g.nuk?.[n]&&(g.nuk[n].b>0||g.nuk[n].st>=NUC.stages)&&!Object.keys(hit).length)rebase(g,n,own,go);
   // 1c. capitale in pericolo: le regioni vicine accorrono prima di attaccare altrove
   const cp=NAT[n].cap;if(P.help&&friendlyTerr(g,n,cp)){let gap=reach(g,n,cp)*P.help-stay(g,n,cp),no=0;if(gap>3)for(const i of own.filter(i=>i!==cp&&!R[i].sea).sort((a,b)=>pw(fr(b,'L'))-pw(fr(a,'L')))){if(gap<=0||no>=3||N.orders.length>=max-1)break;if(!E.dests(g,n,i,'L')[cp])continue;const u=take(fr(i,'L'),Math.ceil(gap/2.4)),pin=Math.max(0,foes(g,i,n,'L')-(mates(g,i,n,'L')-cnt(u)));if(cnt(u)>pin&&go(i,cp,u)){gap-=pw(u);no++}}}
+  // sbarchi dei pacchetti: le navi da guerra liberano il mare davanti al porto, poi le truppe si imbarcano con la scorta
+  if(SB){let no=0;for(const a of SB.da.filter(a=>friendlyTerr(g,n,a)&&!foes(g,a,n,'L')).sort((a,b)=>pw(fr(b,'L'))-pw(fr(a,'L')))){if(no>=SB.max||N.orders.length>=max-2)break;
+    const f=fr(a,'L'),need=Math.max(SB.resta,reach(g,n,a)*SB.riserva);let left=stay(g,n,a);const u={};let c=0;for(const t of['htk','arm','mec','art','mar','inf'])while(f[t]>0&&c<8&&left-PW[t]>=need){f[t]--;left-=PW[t];u[t]=(u[t]||0)+1;c++}if(c<2)continue;
+    const z=R[a].adj.filter(j=>R[j].sea&&sd[j]!=null).map(j=>{const e=foeP(g,j,n,'N'),s=own.filter(x=>x!==j&&R[x].sea&&cnt(fr(x,'N'))&&E.dests(g,n,x,'N',fr(x,'N'))[j]).map(x=>[x,fr(x,'N')]);return{j,e,s,m:pw(units(g,j,n),'N'),k:sd[j]}}).filter(x=>x.e<=(x.m+x.s.reduce((t,y)=>t+pw(y[1]),0))*SB.rischio).sort((x,y)=>x.k-y.k||x.e-y.e)[0];if(!z)continue;
+    let m=z.m;for(const [x,y] of z.s){if(m*SB.rischio>=z.e+4||N.orders.length>=max-1)break;if(go(x,z.j,take(y,8)))m+=pw(y)}
+    if(go(a,z.j,u))no++}}
   // Caporetto: chi sta per essere travolto a est del Piave si sgancia verso il fiume e lascia una retroguardia
   if(MAP.th==='cp'&&g.round<4&&(n==='PIT'||n==='PTE')){let no=0;for(const i of own.filter(i=>!R[i].sea&&isFront(g,n,i)&&reach(g,n,i)>stay(g,n,i)*1.7).sort((a,b)=>pw(fr(b,'L'))-pw(fr(a,'L')))){if(no>=3||N.orders.length>=max-2)break;
     const d=E.dests(g,n,i,'L'),u=take(fr(i,'L'),8,1),b=Object.keys(d).filter(j=>d[j]==='ferrovia'&&friendlyTerr(g,n,j)&&(riva(j)||!isFront(g,n,j))).map(j=>[j,(riva(j)?6:0)+(R[j].cap?2:0)+threat(g,n,j)/3-matP(g,j,n,'L')*.6]).sort((x,y)=>y[1]-x[1])[0];if(b&&cnt(u)>1&&go(i,b[0],u))no++}}
@@ -165,9 +173,11 @@ export function produce(g,n){const N=g.nat[n];if(!N.alive)return;
   const pl=IDS.filter(i=>g.reg[i].own===n&&(E.ind(g,i)||(NAT[n].mil&&R[i].mob))).map(i=>({i,w:threat(g,n,i)+(isFront(g,n,i)?8:0)+(R[i].cap?3:0)+rnd(g)*3})).sort((a,b)=>b.w-a.w);
   if(has(g,'alc')){if(n==='USSR'&&N.mat>5&&(threat(g,n,'mos')>14||g.round>3))E.alcDo(g,n,'con');const T=N.oil+N.iron+N.mat;if(T>20&&pl[0]&&E.ind(g,pl[0].i))E.alcDo(g,n,'hi',pl[0].i);if(T>26&&g.nuk&&E.ind(g,NAT[n].cap))E.alcDo(g,n,'ug',NAT[n].cap)}
   const lv=levelOf(g,n);if(lv!=='easy'&&has(g,'tech')&&N.oil+N.iron+N.mat>22&&rnd(g)<.5){if(!N.prj)E.setProject(g,n,pickTech(g,n));E.research(g,n)}
+  // con sbarchi(): prima la scorta, finché la flotta non regge il confronto con quella nemica
+  {const SB=sbarchi(g,n);if(SB){const F=q=>IDS.reduce((s,i)=>s+(R[i].sea?q(g,i,n,'N'):0),0),io=(g,i)=>pw(units(g,i,n),'N');for(let k=0;k<SB.navi&&F(io)+k*5<Math.min(SB.flotta,F(foeP)*SB.pari);k++){const t=['cr','dd'].find(t=>E.afford(g,n,t)),p=t&&pl.find(x=>cantiere(g,n,x.i)&&!E.canBuild(g,n,x.i,t));if(!p)break;E.build(g,n,p.i,t)}}}
   // trasporti: ne compra quanti ne sono mancati nel piano rifatto adesso, al massimo 2 a round
-  if(lv!=='easy'&&V.marina(g,n)&&E.typesFor(g,n).includes('tra')){const h=E.clone({...g,log:[],hist:[]});for(const m in h.nat)h.nat[m].orders=[];planWith(h,n,style(g,n,PAR.norm));for(let k=Math.min(NAVI.max,h.nat[n].manca||0);k-->0;){const p=pl.filter(x=>E.ports(g,x.i).length&&!isFront(g,n,x.i)).find(x=>!E.canBuild(g,n,x.i,'tra'));if(!p)break;E.build(g,n,p.i,'tra')}}
-  const mx={...(MIX[n]||NAT[n].mx),...(has(g,'alc')?HX[n]:{}),...(has(g,'units')&&n!=='CHN'?XT[n]:{})},made={};if(E.typesFor(g,n).includes('b29'))mx.b29=g.nuk?.USA.b||g.nuk?.USA.st>1?1.2:.4;for(let k=0;k<60;k++){const ts=Object.keys(mx).map(t=>[t,(made[t]||0)/mx[t]+rnd(g)*(lv==='easy'?2:.3)]).sort((a,b)=>a[1]-b[1]);let ok=false;for(const [t] of ts){if(!E.afford(g,n,t))continue;const p=pl.find(x=>!E.canBuild(g,n,x.i,t)&&!(U[t].k==='N'&&g.reg[x.i].u&&isFront(g,n,x.i)));if(p){E.build(g,n,p.i,t);made[t]=(made[t]||0)+1;ok=true;break}}if(!ok)break}
+  if(lv!=='easy'&&V.marina(g,n)&&E.typesFor(g,n).includes('tra')){const h=E.clone({...g,log:[],hist:[]});for(const m in h.nat)h.nat[m].orders=[];planWith(h,n,style(g,n,PAR.norm));for(let k=Math.min(NAVI.max,h.nat[n].manca||0);k-->0;){const p=pl.filter(x=>E.ports(g,x.i).length&&cantiere(g,n,x.i)).find(x=>!E.canBuild(g,n,x.i,'tra'));if(!p)break;E.build(g,n,p.i,'tra')}}
+  const mx={...(MIX[n]||NAT[n].mx),...(has(g,'alc')?HX[n]:{}),...(has(g,'units')&&n!=='CHN'?XT[n]:{})},made={};if(E.typesFor(g,n).includes('b29'))mx.b29=g.nuk?.USA.b||g.nuk?.USA.st>1?1.2:.4;for(let k=0;k<60;k++){const ts=Object.keys(mx).map(t=>[t,(made[t]||0)/mx[t]+rnd(g)*(lv==='easy'?2:.3)]).sort((a,b)=>a[1]-b[1]);let ok=false;for(const [t] of ts){if(!E.afford(g,n,t))continue;const p=pl.find(x=>!E.canBuild(g,n,x.i,t)&&!(U[t].k==='N'&&g.reg[x.i].u&&!cantiere(g,n,x.i)));if(p){E.build(g,n,p.i,t);made[t]=(made[t]||0)+1;ok=true;break}}if(!ok)break}
   while(N.oil+N.iron+N.mat>(lv!=='easy'&&g.nx==='sciopero'?6:14)&&(N.stress||N.zone)&&N.medals<12)if(!E.buyGoods(g,n))break}
 function atomAI(g,n){const z=g.nuk[n],N=g.nat[n],T=()=>N.oil+N.iron+N.mat,ind=IDS.filter(i=>g.reg[i].own===n&&E.ind(g,i)).sort((a,b)=>threat(g,n,a)-threat(g,n,b)||R[b].sv-R[a].sv);if(N.zone>2||!ind.length)return;
   if(!z.m){if(n==='UK'&&T()>24)E.atom(g,n,'lab');return}for(let k=0;k<(T()>22?3:2);k++)if(z.st<NUC.stages&&T()>12)E.atom(g,n,'res');if(z.st<1)return;const mine=k=>IDS.some(i=>g.reg[i].own===n&&g.reg[i][k]);
