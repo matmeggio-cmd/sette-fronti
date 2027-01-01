@@ -9,7 +9,6 @@ Cavalleria pesante ¦ Heavy cavalry ¦ Caballería pesada
 Elefanti da guerra ¦ War elephants ¦ Elefantes de guerra
 Fanti di marina ¦ Marines ¦ Infantería de marina
 Mura ¦ Walls ¦ Murallas
-Navi da carico ¦ Cargo ships ¦ Naves de carga
 Triremi ¦ Triremes ¦ Trirremes
 Quinqueremi ¦ Quinqueremes ¦ Quinquerremes
 Navi ammiraglie ¦ Flagships ¦ Naves capitanas

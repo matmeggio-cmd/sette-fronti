@@ -20,7 +20,9 @@ const chiave=()=>lang+lexk;
 const PREP=['','di','a','da','in','su','con','per'],SI=PARTI;
 const Up=s=>s.replace(/^[^\p{L}\d]*\p{L}/u,c=>c.toUpperCase()),Lo=s=>/^\p{Lu}{2}|^\p{Lu}-/u.test(s)?s:s[0].toLowerCase()+s.slice(1),esc=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
 // etichetta accanto a un numero qualsiasi: «Cavalleria», non «squadroni di cavalleria»
-const arma=s=>/^escuadrones de jinetes$/i.test(s)?'caballería':/^infanterías$/i.test(s)?'infantería':s.match(/^(.*(?:cavalry|infantry|artillery)) \w+s$/i)?.[1]||s.match(/^\S+ de ((?:caballería|infantería|artillería).*)$/i)?.[1]||s;
+const arma=s=>/^escuadr(ón|ones) de jinetes$/i.test(s)?'caballería':/^infanterías$/i.test(s)?'infantería':s.match(/^(.*(?:cavalry|infantry|artillery)) \w+$/i)?.[1]||s.match(/^\S+ de ((?:caballería|infantería|artillería).*)$/i)?.[1]||s;
+// due guerre possono dare lo stesso nome italiano a unità diverse («nave corazzata»): valgono le traduzioni della guerra aperta
+function abiti(k){for(const t in VESTI[k]){const v=VESTI[k][t],q=X.veste[k]?.[t];if(!q)continue;un[v[1]]=un[v[2]]=q;low[v[0].toLowerCase()]=Up(arma(q[1]));low[v[0].toLowerCase()+'\u200b']=Up(arma(q[0]));if(v[1].toLowerCase()!==v[0].toLowerCase())low[v[1].toLowerCase()]=Up(q[0])}mem.clear()}
 function build(D){X=D;mem=new Map();ent={};un={};low={};P=[];
   // popoli al plurale dei pacchi («gli Elfi conquistano»): nelle traduzioni [captures|capture] sceglie la seconda forma quando il soggetto {0} è uno di loro
   PL=new Set(ORDER.filter(n=>Object.values(PACCHI).some(p=>p.naz[n])&&/^(i|gli|le)$/.test(NAT[n].a)&&/^(the (?!United )|los |las )/.test(D.nat[n])).map(n=>na(n).toLowerCase()));
@@ -28,12 +30,12 @@ function build(D){X=D;mem=new Map();ent={};un={};low={};P=[];
   for(const i of IDS){put(R[i].n,D.reg[i],'bare');if(R[i].vc)put(R[i].vc,D.vc[i]||D.vc[R[i].vc]||D.reg[i],'bare')}for(const n of ORDER)put(NAT[n].n,D.nat[n],'bare');for(const s in SI)put(s,D.side[s],'bare');put('Neutrale',D.neutral,'bare');
   for(const p of PREP){for(const n of[...ORDER,'NEU'])put(na(n,p),n==='NEU'?D.neutrals:D.nat[n],p);for(const i of IDS)put(rg(i,p),D.reg[i],p);for(const s in SI)put(uni(SI[s],p,s),D.side[s],p)}
   for(const k in VESTI)for(const t in VESTI[k]){const v=VESTI[k][t],q=D.veste[k][t];un[v[1]]=un[v[2]]=q;low[v[0].toLowerCase()]=Up(arma(q[1]));low[v[1].toLowerCase()]??=Up(q[0])}
-  for(const t in BU){un[BU[t][0]]=un[BU[t][1]]=D.unit[t];low[BU[t][2].toLowerCase()]=Up(D.unit[t][1]);low[BU[t][0].toLowerCase()]??=Up(D.unit[t][0])}
+  for(const t in BU){un[BU[t][0]]=un[BU[t][1]]=D.unit[t];low[BU[t][2].toLowerCase()]=Up(D.unit[t][1]);low[BU[t][2].toLowerCase()+'\u200b']=Up(D.unit[t][0]);low[BU[t][0].toLowerCase()]??=Up(D.unit[t][0])}
   for(const k in D.s){if(/[{[]/.test(k)){const id=[];const re=esc(k).replace(/\\\[(.+?)\\\]/g,(_,x)=>'(?:'+x.replace(/\\\|/g,'|')+')').replace(/\\\{(\d)(#|@|\\\*)?\\\}/g,(_,j,f)=>{id.push([+j,f?.at(-1)]);return f==='#'?'([+−-]?\\d+(?:[.,]\\d+)?)':f==='@'?'((?:(?:da|ne|a|su|de)(?:l|i|gli|lla|lle|llo) |(?:da|ne|a|su|de)ll’|(?:da|in|a|di|su) ).+?)':'(.+?)'});const Rx=x=>new RegExp('^'+x+'$','siu');P.push({re:Rx(re),alt:id.some(x=>x[1]==='@')&&re.includes('(.+?)')?re:0,id,to:D.s[k],w:k.replace(/\{.*?\}|\|.*?\]/g,'').length})}else low[k.toLowerCase()]=D.s[k]}
   const PQ='((?:(?:da|ne|a|su|de)(?:l|i|gli|lla|lle|llo) |(?:da|ne|a|su|de)ll’|(?:da|in|a|di|su) ).+?)',FAM=['da','ne','de','a','su'].map(x=>`((?:${x}(?:l|i|gli|lla|lle|llo) |${x}ll’|${x==='ne'?'in':x==='de'?'di':x} ).+?)`);
   // i nomi possono contenere preposizioni («caccia a reazione», «Altopiano dei Bolovens»): se la prima divisione non torna si provano le altre
   Alt=q=>q.alt?q.res||(q.res=[q.alt.replaceAll('(.+?)','(.+)'),...FAM.flatMap(f=>[q.alt.replaceAll(PQ,f),q.alt.replaceAll(PQ,f).replaceAll('(.+?)','(.+)')]),...(q.alt.split(PQ).length>2?FAM.map(f=>q.alt.replace(PQ,()=>f).replaceAll(PQ,()=>FAM[0])):[])].map(x=>new RegExp('^'+x+'$','su'))):[];
-  P.sort((a,b)=>b.w-a.w)}
+  P.sort((a,b)=>b.w-a.w);abiti(MAP.th)}
 const give=(e,p)=>X.form(e,p);
 const letters=/\p{L}/u;let depth=0;
 // restituisce [testo, pezzi non tradotti]
@@ -63,4 +65,4 @@ function watch(){if(ob)return;ob=new MutationObserver(L=>{if(lang==='it'&&!lex)r
 const subs=[];export const onLang=f=>subs.push(f);
 export async function setLang(l,save=true){if(!LANGS[l])return;const D=l==='it'?null:(await import(`./lang/${l}.js`)).default;if(D)build(D);lang=l;rilex();if(save)try{localStorage.setItem(KEY,l)}catch{}if(globalThis.document){document.documentElement.lang=l;watch();walk(document.body);ob.takeRecords()}for(const f of subs)f(l)}
 if(globalThis.addEventListener)addEventListener('storage',e=>{if(e.key===KEY&&LANGS[e.newValue]&&e.newValue!==lang)setLang(e.newValue,false)});
-onMap(()=>{const e=TH().era,q=PACCHI[MAP.th];setLessico(q?.lessico?MAP.th:e,q?.lessico||ERE[e]?.lessico)});
+onMap(()=>{if(X)abiti(MAP.th);const e=TH().era,q=PACCHI[MAP.th];setLessico(q?.lessico?MAP.th:e,q?.lessico||ERE[e]?.lessico)});
