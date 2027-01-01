@@ -12,7 +12,7 @@ veloci da costruire, risalgono i fiumi ¦ quick to build, they can row up rivers
 le più grandi, anche loro risalgono i fiumi ¦ the largest, they can row up rivers too ¦ las más grandes, también remontan los ríos
 # Regole speciali
 Navi lunghe: con almeno 1 nave lunga o nave drago alla foce, e nessuna nave nemica, fino a 4 unità vichinghe per ordine partono da una costa amica di quel mare e colpiscono lungo tutto il fiume. Una palizzata nemica ferma le navi: oltre non si passa. ¦ Longships: with at least 1 longship or dragon ship at the river mouth, and no enemy ship, up to 4 Viking units per order leave a friendly coast on that sea and strike anywhere along the river. An enemy palisade stops the ships: they cannot go past it. ¦ Naves largas: con al menos 1 nave larga o nave dragón en la desembocadura, y ningún barco enemigo, hasta 4 unidades vikingas por orden salen de una costa amiga de ese mar y golpean a lo largo de todo el río. Una empalizada enemiga detiene las naves: más allá no se pasa.
-Danegeld: un regno che a fine round ha almeno 6 denaro, e un fiume con la foce in mano ai Vichinghi, ne paga 3 alla loro flotta. Nel round dopo nessuna nave risale quel fiume. ¦ Danegeld: a kingdom that ends the round with at least 6 silver, and with a river whose mouth the Vikings hold, pays 3 to their fleet. In the next round no ship rows up that river. ¦ Danegeld: un reino que termina la ronda con al menos 6 de dinero, y con un río cuya desembocadura está en manos de los vikingos, paga 3 a su flota. En la ronda siguiente ninguna nave remonta ese río.
+Danegeld: un regno che a fine round ha almeno 6 monete, e un fiume con la foce in mano ai Vichinghi, ne paga 3 alla loro flotta. Nel round dopo nessuna nave risale quel fiume. ¦ Danegeld: a kingdom that ends the round with at least 6 coins, and with a river whose mouth the Vikings hold, pays 3 to their fleet. In the next round no ship rows up that river. ¦ Danegeld: un reino que termina la ronda con al menos 6 monedas, y con un río cuya desembocadura está en manos de los vikingos, paga 3 a su flota. En la ronda siguiente ninguna nave remonta ese río.
 Burh di Alfredo: dal round 4, in 8 territori del Wessex e degli Angli, chi difende lancia 1 dado in più per ogni burh vicino ancora presidiato, fino a 3. ¦ Alfred’s burhs: from round 4, in 8 territories of Wessex and the Angles, the defender rolls 1 extra die for each neighboring burh that still has a garrison, up to 3. ¦ Burhs de Alfredo: desde la ronda 4, en 8 territorios de Wessex y de los Anglos, quien defiende lanza 1 dado más por cada burh vecino que aún tenga guarnición, hasta 3.
 burh vicini ¦ neighboring burhs ¦ burhs vecinos
 il Tamigi ¦ the Thames ¦ el Támesis
@@ -40,11 +40,11 @@ Fiumi aperti ¦ Open rivers ¦ Ríos abiertos
 nessuno: ogni foce è chiusa ai Vichinghi. ¦ none: every river mouth is closed to the Vikings. ¦ ninguno: todas las desembocaduras están cerradas a los vikingos.
 Danegeld ¦ Danegeld ¦ Danegeld
 tregua in questo round lungo {0}. ¦ truce this round along {0}. ¦ tregua en esta ronda en {0}.
-nessuna tregua. Paga chi chiude il round con almeno 6 denaro e una foce in mano ai Vichinghi. ¦ no truce. Any kingdom that ends the round with at least 6 silver and a river mouth in Viking hands pays. ¦ ninguna tregua. Paga quien termina la ronda con al menos 6 de dinero y una desembocadura en manos de los vikingos.
+nessuna tregua. Paga chi chiude il round con almeno 6 monete e una foce in mano ai Vichinghi. ¦ no truce. Any kingdom that ends the round with at least 6 coins and a river mouth in Viking hands pays. ¦ ninguna tregua. Paga quien termina la ronda con al menos 6 monedas y una desembocadura en manos de los vikingos.
 Burh di Alfredo ¦ Alfred’s burhs ¦ Burhs de Alfredo
 dal round 4. ¦ from round 4. ¦ desde la ronda 4.
 {0#} su 8 in mano ai Regni. ¦ {0} out of 8 held by the Kingdoms. ¦ {0} de 8 en manos de los Reinos.
-Danegeld: {0} [paga|pagano] 3 denaro {1}. Nel prossimo round nessuna nave risale {2}. ¦ Danegeld: {0} [pays|pay] 3 silver {1}. Next round no ship rows up {2}. ¦ Danegeld: {0} [paga|pagan] 3 de dinero {1}. En la próxima ronda ninguna nave remonta {2}.
+Danegeld: {0} [paga|pagano] 3 monete {1}. Nel prossimo round nessuna nave risale {2}. ¦ Danegeld: {0} [pays|pay] 3 coins {1}. Next round no ship rows up {2}. ¦ Danegeld: {0} [paga|pagan] 3 monedas {1}. En la próxima ronda ninguna nave remonta {2}.
 Alfredo fortifica i borghi: da questo round i burh vicini si aiutano a vicenda. ¦ Alfred fortifies the towns: from this round neighboring burhs help one another. ¦ Alfredo fortifica las villas: desde esta ronda los burhs vecinos se ayudan entre sí.
 # Notizie dal Fronte
 Bandiera dei Danesi su {0} ¦ Danish flag over {0:n} ¦ Bandera danesa {0:in}
@@ -100,7 +100,7 @@ La Grande Armata ¦ The Great Army ¦ El Gran Ejército
 I cavalli degli Angli ¦ Horses of the Angles ¦ Los caballos de los Anglos
 2 drappelli a cavallo arrivano subito in Anglia orientale o in Deira. ¦ 2 mounted bands arrive at once in East Anglia or Deira. ¦ 2 bandas a caballo llegan enseguida a Anglia Oriental o a Deira.
 Le campane tacciono ¦ The Bells Fall Silent ¦ Las campanas callan
-Un nemico a tua scelta perde fino a 3 denaro e 1 provvista. ¦ An enemy of your choice loses up to 3 silver and 1 supply. ¦ Un enemigo a tu elección pierde hasta 3 de dinero y 1 suministro.
+Un nemico a tua scelta perde fino a 3 monete e 1 provvista. ¦ An enemy of your choice loses up to 3 coins and 1 supply. ¦ Un enemigo a tu elección pierde hasta 3 monedas y 1 suministro.
 Campo d’inverno ¦ Winter Camp ¦ Campamento de invierno
 +4 dadi quando difendi con almeno 1 palizzata, oppure in Mercia, in Deira o in Anglia orientale. ¦ +4 dice when you defend with at least 1 palisade, or in Mercia, Deira or East Anglia. ¦ +4 dados cuando defiendes con al menos 1 empalizada, o en Mercia, en Deira o en Anglia Oriental.
 Lo stendardo del corvo ¦ The Raven Banner ¦ El estandarte del cuervo
@@ -111,7 +111,7 @@ Sbarco all’alba ¦ Landing at Dawn ¦ Desembarco al alba
 Fratelli delle isole ¦ Brothers from the Isles ¦ Hermanos de las islas
 3 schiere di guerrieri arrivano subito a Dublino, nelle Orcadi o nelle Ebridi. ¦ 3 warrior bands arrive at once in Dublin, Orkney or the Hebrides. ¦ 3 bandas de guerreros llegan enseguida a Dublín, a las Orcadas o a las Hébridas.
 Il mercato di Dublino ¦ The Market of Dublin ¦ El mercado de Dublín
-Ricevi subito 3 denaro e 1 ferro. Serve Dublino in mano ai Popoli del Nord. ¦ Receive 3 silver and 1 iron at once. The Northern Peoples must hold Dublin. ¦ Recibes enseguida 3 de dinero y 1 de hierro. Dublín debe estar en manos de los Pueblos del Norte.
+Ricevi subito 3 monete e 1 ferro. Serve Dublino in mano ai Popoli del Nord. ¦ Receive 3 coins and 1 iron at once. The Northern Peoples must hold Dublin. ¦ Recibes enseguida 3 monedas y 1 de hierro. Dublín debe estar en manos de los Pueblos del Norte.
 Cantiere nel fiordo ¦ Shipyard in the Fjord ¦ Astillero en el fiordo
 2 navi lunghe arrivano subito nel Mare di Norvegia o nel Mare d’Irlanda, se non ci sono navi nemiche. ¦ 2 longships arrive at once in the Norwegian Sea or the Irish Sea, if there are no enemy ships. ¦ 2 naves largas llegan enseguida al Mar de Noruega o al Mar de Irlanda, si no hay barcos enemigos.
 Lo scaldo canta ¦ The Skald Sings ¦ El escaldo canta

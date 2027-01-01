@@ -18,7 +18,7 @@ export default {
   DPR:[v('Cannoni d’acciaio: +2 dadi quando attacca con almeno 3 cannoni.','atk',{u:'art',m:3,d:2}),v('Orari di guerra: nei round pari, 1 fanteria gratuita a Colonia.','inf',{r:'fpcol',m:1})],
   DBA:[v('Cacciatori bavaresi: +2 dadi quando attacca con almeno 4 fanterie.','atk',{u:'inf',m:4,d:2})],
   DRE:[v('Fucili a lunga gittata: +2 dadi quando difende con almeno 3 fanterie.','def',{u:'inf',m:3,d:2})],
-  DLO:[v('Prestito nazionale: 1 denaro, 1 ferro e 1 provvista in più a ogni round.','res',{v:[1,1,1]})]},
+  DLO:[v('Prestito nazionale: 1 moneta, 1 ferro e 1 provvista in più a ogni round.','res',{v:[1,1,1]})]},
  insegne:({O,star})=>({
   // aquila nera semplice, losanghe bianche e azzurre, aquila d’oro su tricolore, berretto e tricolore della Repubblica
   DPR:[[O(11),'#1b1f24'],[O(8.900),'#f4f1e6'],['M12 7.200C12.800 6 14.300 5.800 15 6.900L13.700 7.600L13.900 9.300C15.800 8.300 17.900 7.300 19.300 7.600C19.500 10.500 17.900 13.200 15.100 14.200L16.200 16.900L13.800 16.200L12 19.300L10.200 16.200L7.800 16.900L8.900 14.200C6.100 13.200 4.500 10.500 4.700 7.600C6.100 7.300 8.200 8.300 10.700 9.800Z','#1b1f24']],

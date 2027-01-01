@@ -1,6 +1,6 @@
 // Fantasy: un mondo nostro, con elfi, orchi, nani, uomini e draghi.
 import disegni from './fantasy-figure.js';import antica from './antica.js';
-const V=(n,s,p,h,f)=>[n,s,p,h,f],L=antica.lessico;
+const V=(n,s,p,h,f)=>[n,s,p,h,f],L=Object.fromEntries(Object.entries(antica.lessico).map(([l,o])=>[l,Object.fromEntries(Object.entries(o).filter(x=>!/^\d/.test(x[0])))])); // qui il petrolio è mana: niente monete
 export default {
  vesti:{inf:V('Fanteria','reparto di fanteria','reparti di fanteria','','umano'),
   art:V('Baliste','balista','baliste','','balista'),

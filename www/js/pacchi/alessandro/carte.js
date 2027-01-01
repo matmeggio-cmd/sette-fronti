@@ -9,7 +9,7 @@ P('XMA',{
  aecuneo:{t:'Il cuneo dei Compagni',d:'Dopo la tua prima conquista del round, la cavalleria pesante superstite occupa anche un territorio vicino rimasto senza difensori.',fx:'sfonda',ia:'sfonda'}});
 P('XGR',{
  aetessali:{t:'L’ala di Parmenione',d:'+3 dadi quando difendi con almeno 2 squadroni di cavalleria.',...dif(3,con(2,'mec','arm'))},
- aedamasco:{t:'Il tesoro di Damasco',d:'Ricevi subito 4 denaro. Serve la Siria in mano al tuo schieramento; altrimenti ne ricevi 2.',ia:'dono',do:(g,n)=>K.dai(g,n,[amico(g,n,'aesir')?4:2,0,0])},
+ aedamasco:{t:'Il tesoro di Damasco',d:'Ricevi subito 4 monete. Serve la Siria in mano al tuo schieramento; altrimenti ne ricevi 2.',ia:'dono',do:(g,n)=>K.dai(g,n,[amico(g,n,'aesir')?4:2,0,0])},
  aescudi:{t:'Trecento armature ad Atena',d:'Perdi subito fino a 4 punti di stress.',...calma(4)},
  aemacchine:{t:'Le macchine di Diade',d:'2 catapulte arrivano subito in un tuo territorio.',...rin(null,'art',2)},
  aeflotta:{t:'Navi da Atene',d:'2 triremi arrivano subito nel Mare Egeo o nel Mar Ionio, se non ci sono navi nemiche.',ia:'dono',mete:(g,n)=>['aeege','aeion'].filter(i=>!E.foes(g,i,n,'N')),do:(g,n,i)=>arriva(g,i,n,'dd',2)},
@@ -34,5 +34,5 @@ P('XIN',{
  aevedette:{t:'Vedette lungo il fiume',d:'Scegli un tuo territorio: se viene attaccato, prima della battaglia accorrono fino a 3 tue unità di terra dai territori vicini.',...cifra},
  aearchi:{t:'Archi alti come un uomo',d:'+3 dadi quando difendi con almeno 3 fanterie.',...dif(3,con(3,'inf'))},
  aefreccia:{t:'La freccia dei Malli',d:'Alessandro è ferito: in questo round non combatte.',ia:'dono',se:g=>!!g.nat.XMA?.alive&&(g.sp.fer||0)<g.round,do:g=>{g.sp.fer=g.round;return'Una freccia ferisce Alessandro: in questo round non combatte.'}},
- aesemi:{t:'Riso, cotone e avorio',d:'Ricevi subito 2 denaro, 1 ferro e 3 provviste.',...dono([2,1,3])}});
+ aesemi:{t:'Riso, cotone e avorio',d:'Ricevi subito 2 monete, 1 ferro e 3 provviste.',...dono([2,1,3])}});
 return C};

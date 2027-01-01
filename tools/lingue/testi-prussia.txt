@@ -51,7 +51,7 @@ Orari di guerra: nei round pari, 1 fanteria gratuita a Colonia. ¦ War timetable
 Cacciatori bavaresi: +2 dadi quando attacca con almeno 4 fanterie. ¦ Bavarian light infantry: +2 dice when attacking with at least 4 infantry. ¦ Cazadores bávaros: +2 dados cuando ataca con al menos 4 infanterías.
 cacciatori bavaresi ¦ Bavarian light infantry ¦ cazadores bávaros
 Fucili a lunga gittata: +2 dadi quando difende con almeno 3 fanterie. ¦ Long-range rifles: +2 dice when defending with at least 3 infantry. ¦ Fusiles de largo alcance: +2 dados cuando defiende con al menos 3 infanterías.
-Prestito nazionale: 1 denaro, 1 ferro e 1 provvista in più a ogni round. ¦ National loan: 1 extra gold, iron and supply every round. ¦ Préstamo nacional: 1 de dinero, 1 de hierro y 1 suministro más en cada ronda.
+Prestito nazionale: 1 moneta, 1 ferro e 1 provvista in più a ogni round. ¦ National loan: 1 extra coin, iron and supply every round. ¦ Préstamo nacional: 1 moneda, 1 de hierro y 1 suministro más en cada ronda.
 # Comandanti
 Helmuth von Moltke ¦ Helmuth von Moltke ¦ Helmuth von Moltke
 Ludwig von der Tann ¦ Ludwig von der Tann ¦ Ludwig von der Tann
@@ -135,7 +135,7 @@ Corazzieri tra i luppoli ¦ Cuirassiers among the hops ¦ Coraceros entre los l�
 Porte aperte all’alba ¦ Gates open at dawn ¦ Puertas abiertas al alba
 +4 dadi quando attacchi un territorio vicino a Parigi, Metz o Belfort, se quella fortezza è assediata. ¦ +4 dice when you attack a territory next to Paris, Metz or Belfort, if that fortress is besieged. ¦ +4 dados cuando atacas un territorio vecino a París, Metz o Belfort, si esa fortaleza está sitiada.
 Posta in mongolfiera ¦ Mail by balloon ¦ Correo en globo
-Un alleato a tua scelta riceve 1 denaro, 1 ferro e 2 provviste. ¦ An ally of your choice gets 1 gold, 1 iron and 2 supplies. ¦ Un aliado de tu elección recibe 1 de dinero, 1 de hierro y 2 suministros.
+Un alleato a tua scelta riceve 1 moneta, 1 ferro e 2 provviste. ¦ An ally of your choice gets 1 coin, 1 iron and 2 supplies. ¦ Un aliado de tu elección recibe 1 moneda, 1 de hierro y 2 suministros.
 La riserva muove da Châlons ¦ The reserve moves from Châlons ¦ La reserva sale de Châlons
 La riserva muove da Châlons: accorre 1 unità {0@}. ¦ The reserve moves from Châlons: 1 unit rushes {0:a}. ¦ La reserva sale de Châlons: 1 unidad acude {0:a}.
 La riserva muove da Châlons: accorrono {1#} unità {0@}. ¦ The reserve moves from Châlons: {1} units rush {0:a}. ¦ La reserva sale de Châlons: {1} unidades acuden {0:a}.

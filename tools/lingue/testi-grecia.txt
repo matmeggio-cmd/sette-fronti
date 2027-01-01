@@ -4,7 +4,7 @@ Atene contro Sparta ¦ Athens against Sparta ¦ Atenas contra Esparta
 Lega del Peloponneso: Atene, oppure due territori tra Bisanzio, Anfipoli, Corcira e Lesbo. Lega di Delo: Sparta, oppure due territori tra Corinto, Tebe, Siracusa e Megara. ¦ Peloponnesian League: Athens, or two territories among Byzantium, Amphipolis, Corcyra and Lesbos. Delian League: Sparta, or two territories among Corinth, Thebes, Syracuse and Megara. ¦ Liga del Peloponeso: Atenas, o dos territorios entre Bizancio, Anfípolis, Córcira y Lesbos. Liga de Delos: Esparta, o dos territorios entre Corinto, Tebas, Siracusa y Mégara.
 Le Lunghe Mura: finché la flotta ateniese controlla il Golfo Saronico, nessuno può attaccare Atene. Se all’inizio del round la flotta nemica nel golfo è almeno pari alla sua, le mura sono sotto assedio e per quel round la città si può attaccare. ¦ The Long Walls: while the Athenian fleet controls the Saronic Gulf, nobody can attack Athens. If at the start of the round the enemy fleet in the gulf is at least equal to hers, the walls are under siege and for that round the city can be attacked. ¦ Los Muros Largos: mientras la flota ateniense controle el Golfo Sarónico, nadie puede atacar Atenas. Si al empezar la ronda la flota enemiga en el golfo es al menos igual a la suya, los muros están asediados y durante esa ronda la ciudad se puede atacar.
 La strada del grano: il pane di Atene arriva dal Mar Nero. Se a inizio round Bisanzio ed Ellesponto sono della Lega di Delo e in nessun mare fino al Pireo la flotta nemica è almeno pari alla sua, Atene riceve 3 provviste. Altrimenti riceve 2 punti di stress. ¦ The grain route: the bread of Athens comes from the Black Sea. If at the start of the round Byzantium and the Hellespont belong to the Delian League, and in no sea as far as Piraeus is the enemy fleet at least equal to its own, Athens gains 3 supplies. Otherwise she gains 2 stress points. ¦ La ruta del grano: el pan de Atenas llega del Mar Negro. Si al empezar la ronda Bizancio y el Helesponto son de la Liga de Delos y en ningún mar hasta el Pireo la flota enemiga es al menos igual a la suya, Atenas recibe 3 suministros. Si no, recibe 2 puntos de estrés.
-L’oro del Gran Re: dal round 3 la Persia paga chi è più debole sul mare. Lo schieramento con meno navi da guerra riceve 3 denaro e 1 trireme. Ma chi conquista una terra persiana perde per sempre questo aiuto. ¦ The Great King’s gold: from round 3 Persia pays whoever is weaker at sea. The side with fewer warships gains 3 silver and 1 trireme. But whoever conquers a Persian land loses this help for good. ¦ El oro del Gran Rey: desde la ronda 3 Persia paga a quien es más débil en el mar. El bando con menos naves de guerra recibe 3 de dinero y 1 trirreme. Pero quien conquista una tierra persa pierde para siempre esta ayuda.
+L’oro del Gran Re: dal round 3 la Persia paga chi è più debole sul mare. Lo schieramento con meno navi da guerra riceve 3 monete e 1 trireme. Ma chi conquista una terra persiana perde per sempre questo aiuto. ¦ The Great King’s gold: from round 3 Persia pays whoever is weaker at sea. The side with fewer warships gains 3 coins and 1 trireme. But whoever conquers a Persian land loses this help for good. ¦ El oro del Gran Rey: desde la ronda 3 Persia paga a quien es más débil en el mar. El bando con menos naves de guerra recibe 3 monedas y 1 trirreme. Pero quien conquista una tierra persa pierde para siempre esta ayuda.
 Tregua dei Giochi ¦ Truce of the Games ¦ Tregua de los Juegos
 Buona annata d’olio ¦ A good year for oil ¦ Buen año de aceite
 Banditi nei passi ¦ Bandits in the passes ¦ Bandidos en los pasos
@@ -44,8 +44,8 @@ il prossimo va alla Lega di Delo, che ha meno navi da guerra. ¦ the next goes t
 per ora non va a nessuno. ¦ for now it goes to nobody. ¦ por ahora no va a nadie.
 Il grano del Mar Nero arriva al Pireo: 3 provviste. ¦ The Black Sea grain reaches Piraeus: 3 supplies. ¦ El grano del Mar Negro llega al Pireo: 3 suministros.
 La strada del grano è chiusa {0@}: Atene ha fame, +2 stress. ¦ The grain route is closed {0:in}: Athens goes hungry, +2 stress. ¦ La ruta del grano está cerrada {0:in}: Atenas pasa hambre, +2 de estrés.
-L’oro del Gran Re: {0} riceve 3 denaro e 1 trireme. ¦ The Great King’s gold: {0} gains 3 silver and 1 trireme. ¦ El oro del Gran Rey: {0} recibe 3 de dinero y 1 trirreme.
-L’oro del Gran Re: {0} riceve 3 denaro. ¦ The Great King’s gold: {0} gains 3 silver. ¦ El oro del Gran Rey: {0} recibe 3 de dinero.
+L’oro del Gran Re: {0} riceve 3 monete e 1 trireme. ¦ The Great King’s gold: {0} gains 3 coins and 1 trireme. ¦ El oro del Gran Rey: {0} recibe 3 monedas y 1 trirreme.
+L’oro del Gran Re: {0} riceve 3 monete. ¦ The Great King’s gold: {0} gains 3 coins. ¦ El oro del Gran Rey: {0} recibe 3 monedas.
 La flotta nemica è davanti al Pireo: le Lunghe Mura sono sotto assedio. ¦ The enemy fleet lies off Piraeus: the Long Walls are under siege. ¦ La flota enemiga está frente al Pireo: los Muros Largos están asediados.
 Il Golfo Saronico è libero: le Lunghe Mura proteggono di nuovo Atene. ¦ The Saronic Gulf is clear: the Long Walls protect Athens again. ¦ El Golfo Sarónico está libre: los Muros Largos vuelven a proteger Atenas.
 {0} ha preso una terra del Gran Re: niente più oro persiano per il suo schieramento. ¦ {0} has taken a land of the Great King: no more Persian gold for that side. ¦ {0} ha tomado una tierra del Gran Rey: se acabó el oro persa para su bando.
@@ -70,7 +70,7 @@ Rematori del Pireo: +2 dadi nelle battaglie navali. ¦ Rowers of Piraeus: +2 dic
 Rematori del Pireo ¦ Rowers of Piraeus ¦ Remeros del Pireo
 Gente di mare: +2 dadi quando attacca con uno sbarco. ¦ Sea people: +2 dice when attacking with a landing. ¦ Gente de mar: +2 dados cuando ataca con un desembarco.
 Addestrati da bambini: +2 dadi quando attacca con almeno 4 fanterie. ¦ Trained from childhood: +2 dice when attacking with at least 4 infantry. ¦ Entrenados desde niños: +2 dados cuando ataca con al menos 4 infanterías.
-Pedaggi dell’Istmo: 1 denaro in più a round. ¦ Tolls of the Isthmus: 1 extra silver per round. ¦ Peajes del Istmo: 1 de dinero más por ronda.
+Pedaggi dell’Istmo: 1 moneta in più a round. ¦ Tolls of the Isthmus: 1 extra coin per round. ¦ Peajes del Istmo: 1 moneda más por ronda.
 Righe profonde: +2 dadi quando difende con almeno 4 fanterie. ¦ Deep ranks: +2 dice when defending with at least 4 infantry. ¦ Filas profundas: +2 dados cuando defiende con al menos 4 infanterías.
 Liberare i Greci: Anfipoli o Lesbo ¦ Free the Greeks: Amphipolis or Lesbos ¦ Liberar a los griegos: Anfípolis o Lesbos
 Chiudere Atene in casa: Attica ed Eubea ¦ Pen Athens in: Attica and Euboea ¦ Encerrar a Atenas en casa: el Ática y Eubea
@@ -86,7 +86,7 @@ Basi attorno a Sparta: Messenia o Melo ¦ Bases around Sparta: Messenia or Melos
 Tutti dentro le mura ¦ Everyone inside the walls ¦ Todos dentro de los muros
 +4 dadi quando difendi Atene o l’Attica. ¦ +4 dice when you defend Athens or Attica. ¦ +4 dados cuando defiendes Atenas o el Ática.
 Il tributo delle isole ¦ Tribute of the islands ¦ El tributo de las islas
-Ricevi subito 1 denaro per ogni isola tra Lesbo, Chio, Samo, Nasso, Rodi e Lemno in mano al tuo schieramento. ¦ Gain at once 1 silver for each island among Lesbos, Chios, Samos, Naxos, Rhodes and Lemnos held by your side. ¦ Recibe enseguida 1 de dinero por cada isla entre Lesbos, Quíos, Samos, Naxos, Rodas y Lemnos en manos de tu bando.
+Ricevi subito 1 moneta per ogni isola tra Lesbo, Chio, Samo, Nasso, Rodi e Lemno in mano al tuo schieramento. ¦ Gain at once 1 coin for each island among Lesbos, Chios, Samos, Naxos, Rhodes and Lemnos held by your side. ¦ Recibe enseguida 1 moneda por cada isla entre Lesbos, Quíos, Samos, Naxos, Rodas y Lemnos en manos de tu bando.
 Un forte a Pilo ¦ A fort at Pylos ¦ Un fuerte en Pilos
 Gli iloti scappano dai padroni: Sparta perde 1 fanteria in Messenia, se c’è, e riceve 2 punti di stress. ¦ The helots flee their masters: Sparta loses 1 infantry in Messenia, if there is one, and gains 2 stress points. ¦ Los ilotas huyen de sus amos: Esparta pierde 1 infantería en Mesenia, si la hay, y recibe 2 puntos de estrés.
 Gli iloti fuggono a Pilo: per Sparta 1 fanteria in meno e 2 punti di stress. ¦ The helots flee to Pylos: 1 infantry fewer and 2 stress points for Sparta. ¦ Los ilotas huyen a Pilos: 1 infantería menos y 2 puntos de estrés para Esparta.
@@ -102,7 +102,7 @@ Argo entra in guerra accanto ad Atene. ¦ Argos enters the war beside Athens. ¦
 Frombolieri di Rodi ¦ Slingers of Rhodes ¦ Honderos de Rodas
 +3 dadi nelle battaglie di terra in cui hai almeno 1 reparto di peltasti. ¦ +3 dice in land battles where you have at least 1 peltast unit. ¦ +3 dados en las batallas de tierra en que tienes al menos 1 unidad de peltastas.
 Le navi del grano ¦ The grain ships ¦ Las naves del grano
-Ricevi subito 1 denaro e 4 provviste. ¦ Gain at once 1 silver and 4 supplies. ¦ Recibe enseguida 1 de dinero y 4 suministros.
+Ricevi subito 1 moneta e 4 provviste. ¦ Gain at once 1 coin and 4 supplies. ¦ Recibe enseguida 1 moneda y 4 suministros.
 La festa di Delo ¦ The festival of Delos ¦ La fiesta de Delos
 Le navi di Chio ¦ The ships of Chios ¦ Las naves de Quíos
 2 triremi arrivano subito nel Mare Egeo, nel Mare di Tracia o nel Mare Icario, se non ci sono navi nemiche. ¦ 2 triremes arrive at once in the Aegean Sea, the Thracian Sea or the Icarian Sea, if there are no enemy ships. ¦ 2 trirremes llegan enseguida al Mar Egeo, al Mar de Tracia o al Mar de Icaria, si no hay naves enemigas.
@@ -122,7 +122,7 @@ La peste entra ad Atene: 2 fanterie in meno e 2 punti di stress. ¦ The plague e
 La peste entra ad Atene: 1 fanteria in meno e 2 punti di stress. ¦ The plague enters Athens: 1 infantry fewer and 2 stress points. ¦ La peste entra en Atenas: 1 infantería menos y 2 puntos de estrés.
 La peste entra ad Atene: 2 punti di stress. ¦ The plague enters Athens: 2 stress points. ¦ La peste entra en Atenas: 2 puntos de estrés.
 Un forte a Decelea ¦ A fort at Decelea ¦ Un fuerte en Decelia
-Un nemico a tua scelta perde fino a 3 denaro e 1 ferro. ¦ An enemy of your choice loses up to 3 silver and 1 iron. ¦ Un enemigo a tu elección pierde hasta 3 de dinero y 1 de hierro.
+Un nemico a tua scelta perde fino a 3 monete e 1 ferro. ¦ An enemy of your choice loses up to 3 coins and 1 iron. ¦ Un enemigo a tu elección pierde hasta 3 monedas y 1 de hierro.
 Il messaggio sul bastone ¦ The message on the staff ¦ El mensaje en el bastón
 # Carte di Corinto
 Nuovi cantieri ¦ New shipyards ¦ Nuevos astilleros
@@ -136,7 +136,7 @@ Prue rinforzate ¦ Reinforced prows ¦ Proas reforzadas
 +4 dadi nelle battaglie navali in cui hai almeno 1 trireme pesante. ¦ +4 dice in naval battles where you have at least 1 heavy trireme. ¦ +4 dados en las batallas navales en que tienes al menos 1 trirreme pesado.
 Un trofeo sull’Istmo ¦ A trophy on the Isthmus ¦ Un trofeo en el Istmo
 L’oro dei santuari ¦ Gold of the sanctuaries ¦ El oro de los santuarios
-Ricevi subito 2 denaro, più 1 per Delfi e 1 per Olimpia, se la Focide e l’Elide sono in mano al tuo schieramento. ¦ Gain at once 2 silver, plus 1 for Delphi and 1 for Olympia, if your side holds Phocis and Elis. ¦ Recibe enseguida 2 de dinero, más 1 por Delfos y 1 por Olimpia, si Fócida y Élide están en manos de tu bando.
+Ricevi subito 2 monete, più 1 per Delfi e 1 per Olimpia, se la Focide e l’Elide sono in mano al tuo schieramento. ¦ Gain at once 2 coins, plus 1 for Delphi and 1 for Olympia, if your side holds Phocis and Elis. ¦ Recibe enseguida 2 monedas, más 1 por Delfos y 1 por Olimpia, si Fócida y Élide están en manos de tu bando.
 # Carte di Tebe
 Venticinque file di scudi ¦ Twenty-five rows of shields ¦ Veinticinco filas de escudos
 Il tubo che soffia fuoco ¦ The fire-blowing tube ¦ El tubo que sopla fuego

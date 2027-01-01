@@ -2,8 +2,8 @@
 const W=(n,d)=>[n,d],AX=['JTY','JMO','JSH'],AL=['JTO','JDA'];
 export default {
  teatro:{n:'Giappone dei samurai',ord:['JTY','JTO','JMO','JDA','JSH'],no:['par','ftr','tac','bmb','b29','cv','bb','ss'],inv:null,scena:'giappone',col:['#3f6f78','#234650'],terra:'#93906c',
-  ev:{inverno:null,nebbia:null,calmo:W('Cielo sereno','Nessun evento in questo round.'),tempesta:W('Tifone','Nessuna incursione sui convogli in questo round.'),oro:W('Buon raccolto','Ogni clan vende il riso in più e riceve 2 denaro.'),partigiani:W('Leghe di contadini','Le strade di un territorio occupato sono chiuse per questo round.'),fervore:W('Cerimonia del tè','Il clan più provato riceve 2 medaglie.'),sciopero:W('Riso bagnato','Ogni clan perde 1 provvista.')},
-  tech:{jet:null,sub:null,hvb:null,raz:W('Salve a rotazione','+1 dado alle armi da fuoco'),pan:W('Corazze a prova di palla','+1 dado ai samurai e alla guardia'),ind:W('Fonderie di quartiere','1 unità in più per ogni fucina'),syn:W('Nuove miniere d’argento','+2 denaro a round')}},
+  ev:{inverno:null,nebbia:null,calmo:W('Cielo sereno','Nessun evento in questo round.'),tempesta:W('Tifone','Nessuna incursione sui convogli in questo round.'),oro:W('Buon raccolto','Ogni clan vende il riso in più e riceve 2 monete.'),partigiani:W('Leghe di contadini','Le strade di un territorio occupato sono chiuse per questo round.'),fervore:W('Cerimonia del tè','Il clan più provato riceve 2 medaglie.'),sciopero:W('Riso bagnato','Ogni clan perde 1 provvista.')},
+  tech:{jet:null,sub:null,hvb:null,raz:W('Salve a rotazione','+1 dado alle armi da fuoco'),pan:W('Corazze a prova di palla','+1 dado ai samurai e alla guardia'),ind:W('Fonderie di quartiere','1 unità in più per ogni fucina'),syn:W('Nuove miniere d’argento','+2 monete a round')}},
  monumenti:{sjset:'castellojp',sjmus:'castellojp',sjhig:'castellojp',sjowa:'castellojp',sjued:'castellojp',sjaiz:'castellojp',sjyam:'pagoda',sjyat:'pagoda',sjise:'torii',sjizu:'torii',sjaki:'torii',sjsur:'monte',sjkai:'monte'},
  quadro:[960,560,900],
  scen:({setup,all,some,held,quante})=>({

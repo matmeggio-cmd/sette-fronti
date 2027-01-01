@@ -51,7 +51,7 @@ Temporeggiare: per due round il nemico non incassa nulla {0@}. ¦ Playing for ti
 # Eventi e ricerche
 Auspici favorevoli ¦ Good omens ¦ Buenos auspicios
 Bottino di guerra ¦ Spoils of war ¦ Botín de guerra
-Ogni nazione riceve 2 denaro. ¦ Each nation gets 2 silver. ¦ Cada nación recibe 2 de dinero.
+Ogni nazione riceve 2 monete. ¦ Each nation gets 2 coins. ¦ Cada nación recibe 2 monedas.
 Briganti sulla strada ¦ Bandits on the road ¦ Bandidos en el camino
 Giochi in onore degli dei ¦ Games for the gods ¦ Juegos en honor de los dioses
 Raccolto scarso ¦ Poor harvest ¦ Mala cosecha
@@ -61,10 +61,10 @@ Morsi e selle nuove ¦ New bits and saddles ¦ Bocados y sillas nuevos
 +1 dado alla cavalleria pesante ¦ +1 die for heavy cavalry ¦ +1 dado a la caballería pesada
 Forni più grandi ¦ Larger furnaces ¦ Hornos más grandes
 Miniere d’argento ¦ Silver mines ¦ Minas de plata
-+2 denaro a round ¦ +2 silver per round ¦ +2 de dinero por ronda
++2 monete a round ¦ +2 coins per round ¦ +2 monedas por ronda
 # Doti e obiettivi
 Carica degli elefanti: +2 dadi quando attacca con almeno 1 elefante. ¦ Elephant charge: +2 dice when attacking with at least 1 elephant. ¦ Carga de los elefantes: +2 dados cuando ataca con al menos 1 elefante.
-Argento di Castulo: 1 denaro in più a round. ¦ Castulo silver: 1 extra silver per round. ¦ Plata de Cástulo: 1 de dinero más por ronda.
+Argento di Castulo: 1 moneta in più a round. ¦ Castulo silver: 1 extra coin per round. ¦ Plata de Cástulo: 1 moneda más por ronda.
 Furia gallica: +2 dadi quando attacca con almeno 4 fanterie. ¦ Gallic fury: +2 dice when attacking with at least 4 infantry. ¦ Furia gala: +2 dados cuando ataca con al menos 4 infanterías.
 furia gallica ¦ Gallic fury ¦ furia gala
 Il corvo: +2 dadi nelle battaglie navali. ¦ The corvus: +2 dice in naval battles. ¦ El corvus: +2 dados en las batallas navales.
@@ -86,7 +86,7 @@ Elefanti dall’Atlante ¦ Elephants from the Atlas ¦ Elefantes del Atlas
 Il porto rotondo ¦ The round harbour ¦ El puerto redondo
 2 triremi arrivano subito nel Canale d’Africa o nel Mare di Numidia, se non ci sono navi nemiche. ¦ 2 triremes arrive at once in the African Channel or the Numidian Sea, if there are no enemy ships. ¦ 2 trirremes llegan enseguida al Canal de África o al Mar de Numidia, si no hay naves enemigas.
 Il tributo delle città ¦ Tribute of the cities ¦ El tributo de las ciudades
-Ricevi subito 4 denaro e 2 provviste. ¦ You get 4 silver and 2 supplies at once. ¦ Recibes enseguida 4 de dinero y 2 suministros.
+Ricevi subito 4 monete e 2 provviste. ¦ You get 4 coins and 2 supplies at once. ¦ Recibes enseguida 4 monedas y 2 suministros.
 Patto con Filippo V ¦ Pact with Philip V ¦ Pacto con Filipo V
 La Macedonia, se è ancora neutrale, entra in guerra con il suo esercito accanto a Cartagine. ¦ Macedonia, if still neutral, enters the war with its army beside Carthage. ¦ Macedonia, si aún es neutral, entra en guerra con su ejército junto a Cartago.
 Le macchine di Archimede ¦ The machines of Archimedes ¦ Las máquinas de Arquímedes
@@ -111,7 +111,7 @@ Scegli un territorio nemico confinante con il tuo: chi lo difende perde 1 fanter
 Arrivano i Gesati ¦ Here come the Gaesatae ¦ Llegan los gesatas
 3 fanterie arrivano subito in Insubria, a Felsina o nella Valle del Rodano. ¦ 3 infantry arrive at once in Insubria, Felsina or the Rhône Valley. ¦ 3 infanterías llegan enseguida a Insubria, a Felsina o al Valle del Ródano.
 Collane d’oro ¦ Golden torcs ¦ Torques de oro
-Ricevi subito 2 denaro, 1 ferro e 2 provviste. ¦ You get 2 silver, 1 iron and 2 supplies at once. ¦ Recibes enseguida 2 de dinero, 1 de hierro y 2 suministros.
+Ricevi subito 2 monete, 1 ferro e 2 provviste. ¦ You get 2 coins, 1 iron and 2 supplies at once. ¦ Recibes enseguida 2 monedas, 1 de hierro y 2 suministros.
 Scorreria oltre il fiume ¦ Raid across the river ¦ Correría al otro lado del río
 Dopo la tua prima conquista del round, la cavalleria pesante superstite occupa anche un territorio vicino rimasto senza difensori. ¦ After your first conquest of the round, your surviving heavy cavalry also occupies an undefended territory nearby. ¦ Tras tu primera conquista de la ronda, la caballería pesada superviviente ocupa también un territorio vecino sin defensores.
 Guide per Annibale ¦ Guides for Hannibal ¦ Guías para Aníbal
@@ -125,7 +125,7 @@ La fiducia degli Italici torna al massimo e ricevi 2 provviste. ¦ The Italians�
 La spada di Roma ¦ The sword of Rome ¦ La espada de Roma
 +4 dadi quando attacchi Capua, Taranto, Siracusa o l’Apulia. ¦ +4 dice when you attack Capua, Tarentum, Syracuse or Apulia. ¦ +4 dados cuando atacas Capua, Tarento, Siracusa o Apulia.
 I cittadini prestano l’argento ¦ The citizens lend their silver ¦ Los ciudadanos prestan su plata
-Ricevi subito 2 denaro, 2 ferro e 1 provvista. ¦ You get 2 silver, 2 iron and 1 supply at once. ¦ Recibes enseguida 2 de dinero, 2 de hierro y 1 suministro.
+Ricevi subito 2 monete, 2 ferro e 1 provvista. ¦ You get 2 coins, 2 iron and 1 supply at once. ¦ Recibes enseguida 2 monedas, 2 de hierro y 1 suministro.
 I territori romani che il nemico conquista in questo round non gli rendono nulla per 2 round. ¦ Roman territories the enemy conquers this round yield them nothing for 2 rounds. ¦ Los territorios romanos que el enemigo conquista en esta ronda no le dan nada durante 2 rondas.
 # Carte degli Scipioni
 Bassa marea nella laguna ¦ Low tide in the lagoon ¦ Marea baja en la laguna

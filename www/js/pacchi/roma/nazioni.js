@@ -16,7 +16,7 @@ export default {
  schieramenti:{Cartagine:'',Roma:''},
  doti:{
   QCA:[v('Carica degli elefanti: +2 dadi quando attacca con almeno 1 elefante.','atk',{u:'htk',m:1,d:2})],
-  QBA:[v('Argento di Castulo: 1 denaro in più a round.','res',{v:[1,0,0]})],
+  QBA:[v('Argento di Castulo: 1 moneta in più a round.','res',{v:[1,0,0]})],
   QGA:[v('Furia gallica: +2 dadi quando attacca con almeno 4 fanterie.','atk',{u:'inf',m:4,d:2})],
   QRO:[v('Il corvo: +2 dadi nelle battaglie navali.','sea',{d:2})],
   QSC:[v('Leva in Etruria: nei round pari, 1 fanteria gratuita in Etruria.','inf',{r:'rcetr',m:1})]},

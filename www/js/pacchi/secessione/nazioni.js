@@ -16,7 +16,7 @@ export default {
   tra:V('Vaporetti','vaporetto','vaporetti','ognuno porta 2 fanterie, oppure 1 fanteria e 1 mezzo pesante','vaporetto'),dd:V('Cannoniere','cannoniera','cannoniere','veloci da costruire, buone in ogni flotta','piroscafo'),
   cr:V('Monitori','monitore','monitori','','monitor'),bb:V('Navi corazzate','nave corazzata','navi corazzate','','corazzata6')},
  doti:{
-  TPO:[v('Officine del Nord: 1 denaro, 1 ferro e 1 provvista in più a ogni round.','res',{v:[1,1,1]})],
+  TPO:[v('Officine del Nord: 1 moneta, 1 ferro e 1 provvista in più a ogni round.','res',{v:[1,1,1]})],
   TOV:[v('Cannoni in prima fila: +2 dadi quando attacca con almeno 2 cannoni.','atk',{u:'art',m:2,d:2})],
   TVI:[v('Linee interne: +2 dadi quando difende Manassas, la Valle dello Shenandoah o Richmond.','def',{r:['cwman','cwshe','cwric'],d:2})],
   TTE:[v('Cavalcate lontane: +2 dadi quando attacca con almeno 2 cavallerie.','atk',{u:'mec',m:2,d:2})]},

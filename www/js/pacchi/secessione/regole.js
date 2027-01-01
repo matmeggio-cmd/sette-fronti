@@ -23,7 +23,7 @@ export default ({R,IDS,NAT,ORDER,U,E,na,rg,Up})=>{
   rotta(g,n,m){const s=NAT[n].s;if(FIUME.includes(m))return s==='AX'?3:2;const p=Object.keys(PORTI).filter(i=>PORTI[i]===m&&sudista(g,i)).length;if(!p)return 0;const mie=navi(g,m,'AX');return s==='AX'?(mie&&!E.cnt(E.units(g,m,n),'N')?1:4+p*2):p},
   // schermo
   note(g,i){const o=[];
-   if(PORTI[i]&&lato(g,i)==='AL')o.push(['Il blocco navale',chiusoAlMare(g,i)?'porto chiuso dalle navi dell’Unione. Non arriva nulla dal mare.':'porto aperto, rende 1 denaro e 1 ferro a round. Una nave da guerra dell’Unione al largo lo chiude.']);
+   if(PORTI[i]&&lato(g,i)==='AL')o.push(['Il blocco navale',chiusoAlMare(g,i)?'porto chiuso dalle navi dell’Unione. Non arriva nulla dal mare.':'porto aperto, rende 1 moneta e 1 ferro a round. Una nave da guerra dell’Unione al largo lo chiude.']);
    if(!R[i].sea&&rive(g,i).length){const s=sponda(g,i);o.push(['Il Mississippi',s==='AX'?'le navi dell’Unione controllano il fiume. Qui l’Unione lancia 2 dadi in più.':s?'le navi confederate controllano il fiume. Qui la Confederazione lancia 2 dadi in più.':'nessuno controlla il fiume. Chi ci riesce lancia qui 2 dadi in più.'])}
    if(OVEST.includes(i)&&lato(g,i)==='AL')o.push(['Oltre il fiume',tagliato(g)?'tagliato fuori. Non rende nulla e non riceve truppe nuove.':'resta collegato finché la Confederazione tiene Memphis, Vicksburg o New Orleans.']);
    if(KY.includes(i)&&neutro(g,i))o.push(['Kentucky neutrale','chi invade una metà spinge l’altra verso il nemico, con 3 fanterie in più. Se nessuno lo tocca, al round 4 si unisce all’Unione.']);

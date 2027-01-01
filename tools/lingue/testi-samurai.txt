@@ -51,7 +51,7 @@ Grande castello preso {0@}: 1 punto d’onore all’Esercito dell’Ovest. ¦ Gr
 Le lettere di Ieyasu convincono molti signori: 1 punto d’onore all’Esercito dell’Est. ¦ Ieyasu’s letters win over many lords: 1 honor point to the Eastern Army. ¦ Las cartas de Ieyasu convencen a muchos señores: 1 punto de honor para el Ejército del Este.
 # Eventi e tecnologie
 Buon raccolto ¦ Good harvest ¦ Buena cosecha
-Ogni clan vende il riso in più e riceve 2 denaro. ¦ Every clan sells its spare rice and receives 2 silver. ¦ Cada clan vende el arroz que le sobra y recibe 2 de dinero.
+Ogni clan vende il riso in più e riceve 2 monete. ¦ Every clan sells its spare rice and receives 2 coins. ¦ Cada clan vende el arroz que le sobra y recibe 2 monedas.
 Leghe di contadini ¦ Peasant leagues ¦ Ligas campesinas
 Cerimonia del tè ¦ Tea ceremony ¦ Ceremonia del té
 Il clan più provato riceve 2 medaglie. ¦ The hardest-pressed clan receives 2 medals. ¦ El clan más castigado recibe 2 medallas.
@@ -64,7 +64,7 @@ Corazze a prova di palla ¦ Bulletproof armor ¦ Corazas a prueba de bala
 Fonderie di quartiere ¦ Neighborhood foundries ¦ Fundiciones de barrio
 Nuove miniere d’argento ¦ New silver mines ¦ Nuevas minas de plata
 # Doti dei clan
-Il tesoro di Osaka: 1 denaro e 1 provvista in più a ogni round. ¦ The treasure of Osaka: 1 extra silver and 1 extra supply every round. ¦ El tesoro de Osaka: 1 de dinero y 1 suministro más en cada ronda.
+Il tesoro di Osaka: 1 moneta e 1 provvista in più a ogni round. ¦ The treasure of Osaka: 1 extra coin and 1 extra supply every round. ¦ El tesoro de Osaka: 1 moneda y 1 suministro más en cada ronda.
 Signori del Mare Interno: +2 dadi nelle battaglie navali. ¦ Lords of the Inland Sea: +2 dice in naval battles. ¦ Señores del Mar Interior: +2 dados en las batallas navales.
 Signori del Mare Interno ¦ Lords of the Inland Sea ¦ Señores del Mar Interior
 Tiratori di Satsuma: +2 dadi quando difendono con almeno 2 reparti con armi da fuoco. ¦ Marksmen of Satsuma: +2 dice when they defend with at least 2 firearms companies. ¦ Tiradores de Satsuma: +2 dados cuando defienden con al menos 2 compañías con armas de fuego.
@@ -83,7 +83,7 @@ Conto aperto con gli Uesugi: Aizu ¦ A score to settle with the Uesugi: Aizu ¦ 
 Il nord unito: Dewa, Echigo e Hitachi ¦ The north united: Dewa, Echigo and Hitachi ¦ El norte unido: Dewa, Echigo y Hitachi
 # Carte
 Le casse di Hideyoshi ¦ Hideyoshi’s Coffers ¦ Las arcas de Hideyoshi
-Ricevi subito 3 denaro, 2 ferro e 1 provvista. ¦ Receive 3 silver, 2 iron and 1 supply at once. ¦ Recibes enseguida 3 de dinero, 2 de hierro y 1 suministro.
+Ricevi subito 3 monete, 2 ferro e 1 provvista. ¦ Receive 3 coins, 2 iron and 1 supply at once. ¦ Recibes enseguida 3 monedas, 2 de hierro y 1 suministro.
 In nome di Hideyori ¦ In the Name of Hideyori ¦ En nombre de Hideyori
 3 reparti di ashigaru arrivano subito in un tuo territorio. ¦ 3 ashigaru companies arrive at once in one of your territories. ¦ 3 compañías de ashigaru llegan enseguida a uno de tus territorios.
 Otani dalla portantina ¦ Otani from His Palanquin ¦ Otani desde el palanquín
@@ -95,7 +95,7 @@ Sei monete sulla bandiera ¦ Six Coins on the Banner ¦ Seis monedas en la bande
 Vele dei Murakami ¦ Sails of the Murakami ¦ Velas de los Murakami
 Tre frecce non si spezzano ¦ Three Arrows Don’t Break ¦ Tres flechas no se rompen
 Argento di Iwami ¦ Iwami Silver ¦ Plata de Iwami
-Ricevi subito 4 denaro. Serve Izumo in mano all’Esercito dell’Ovest. ¦ Receive 4 silver at once. The Western Army must hold Izumo. ¦ Recibes enseguida 4 de dinero. Izumo debe estar en manos del Ejército del Oeste.
+Ricevi subito 4 monete. Serve Izumo in mano all’Esercito dell’Ovest. ¦ Receive 4 coins at once. The Western Army must hold Izumo. ¦ Recibes enseguida 4 monedas. Izumo debe estar en manos del Ejército del Oeste.
 Fuochi nella rada ¦ Fires in the Anchorage ¦ Fuegos en la rada
 Affondi la nave nemica meno preziosa nel Mare Interno, nel Canale di Kii o nel Mare di Genkai. ¦ You sink the least valuable enemy ship in the Inland Sea, the Kii Channel or the Genkai Sea. ¦ Hundes el barco enemigo menos valioso en el Mar Interior, el Canal de Kii o el Mar de Genkai.
 I mantici di Izumo ¦ The Bellows of Izumo ¦ Los fuelles de Izumo
@@ -109,7 +109,7 @@ Dritti in mezzo al nemico ¦ Straight Through the Enemy ¦ Directos por en medio
 Samurai di campagna ¦ Country Samurai ¦ Samuráis de campo
 1 reparto di ashigaru nasce subito in ognuno dei tuoi 2 territori più esposti. ¦ 1 ashigaru company appears at once in each of your 2 most exposed territories. ¦ 1 compañía de ashigaru nace enseguida en cada uno de tus 2 territorios más expuestos.
 Giunche dalle Ryukyu ¦ Junks from the Ryukyus ¦ Juncos de las Ryukyu
-Ricevi subito 2 denaro e 2 provviste. ¦ Receive 2 silver and 2 supplies at once. ¦ Recibes enseguida 2 de dinero y 2 suministros.
+Ricevi subito 2 monete e 2 provviste. ¦ Receive 2 coins and 2 supplies at once. ¦ Recibes enseguida 2 monedas y 2 suministros.
 Granai vuoti a Satsuma ¦ Empty Granaries in Satsuma ¦ Graneros vacíos en Satsuma
 I territori degli Shimazu che il nemico conquista in questo round non gli rendono nulla per 2 round. ¦ Shimazu territories the enemy captures this round give them nothing for 2 rounds. ¦ Los territorios de los Shimazu que el enemigo conquista en esta ronda no le dan nada durante 2 rondas.
 Aspettare che il cuculo canti ¦ Waiting for the Cuckoo to Sing ¦ Esperar a que cante el cuco

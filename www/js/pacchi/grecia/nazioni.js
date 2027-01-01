@@ -16,7 +16,7 @@ export default {
   YAT:[v('Rematori del Pireo: +2 dadi nelle battaglie navali.','sea',{d:2})],
   YDE:[v('Gente di mare: +2 dadi quando attacca con uno sbarco.','lan',{d:2})],
   YSP:[v('Addestrati da bambini: +2 dadi quando attacca con almeno 4 fanterie.','atk',{u:'inf',m:4,d:2})],
-  YCO:[v('Pedaggi dell’Istmo: 1 denaro in più a round.','res',{v:[1,0,0]})],
+  YCO:[v('Pedaggi dell’Istmo: 1 moneta in più a round.','res',{v:[1,0,0]})],
   YTE:[v('Righe profonde: +2 dadi quando difende con almeno 4 fanterie.','def',{u:'inf',m:4,d:2})]},
  insegne:({O})=>Object.fromEntries(Object.entries({
   // ramo d’ulivo con le bacche
