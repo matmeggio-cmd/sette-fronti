@@ -1,7 +1,7 @@
 // Teatro, schieramento, obiettivi e vantaggio della partita in una sera.
 const W=(n,d)=>[n,d],AX=['APL','AKA'],AL=['AIS','ANO'];
 export default {
- teatro:{n:'Guerra d’inverno',ord:['APL','AIS','AKA','ANO'],no:['bb','cv','tac','par'],dal:{htk:4},inv:{who:AL,foto:'wfsuo'},res:'AX',col:['#3c6474','#22404c'],terra:'#8f9a94',
+ teatro:{n:'Guerra d’inverno',ord:['APL','AIS','AKA','ANO'],no:['bb','cv','tac','par'],dal:{htk:4},inv:{who:AL,foto:'wfsuo'},res:'AX',neve:1,col:['#3c6474','#22404c'],terra:'#8f9a94',
   ev:{calmo:W('Neve che cade','Nessun effetto particolare.'),inverno:W('Quaranta sotto zero','In ogni battaglia di terra l’Unione Sovietica lancia 3 dadi in meno.'),tempesta:W('Mare di lastre','Nessuna incursione sui convogli in questo round.'),nebbia:W('Notte polare','Gli aerei possono muoversi di una sola regione.'),oro:W('Cisterne dalla ferrovia','Ogni nazione riceve 2 petrolio.'),partigiani:W('Pattuglie sugli sci','Le ferrovie di un territorio in mano sovietica sono fuori uso per questo round.'),fervore:W('Posta dal fronte','La nazione più provata riceve 2 medaglie.'),sciopero:W('Pane gelato','Ogni nazione perde 1 provvista.')},
   tech:{jet:W('Motori al caldo','+1 dado ai caccia'),sub:null,hvb:null,raz:W('Tiro preparato','+1 dado all’artiglieria'),pan:W('Carri dipinti di bianco','+1 dado ai carri armati'),ind:W('Turni di notte','1 unità in più per ogni fabbrica'),syn:W('Legna al posto della benzina','+2 petrolio a round')}},
  quadro:[620,930,860],
