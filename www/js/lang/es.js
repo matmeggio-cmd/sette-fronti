@@ -353,6 +353,7 @@ s:{
  "Il più è lasciare le cose meglio di come erano.": "Lo importante es dejar las cosas mejor de como estaban.",
  "Abbiamo perso la gente prima del terreno.": "Perdimos a la gente antes que el terreno.",
  "Deplorevole. E nemmeno ben organizzato.": "Deplorable. Y ni siquiera bien organizado.",
+ "Greggio dal Borneo": "Crudo de Borneo",
  "Prima di tutto Jinzhou": "Ante todo, Jinzhou",
  "+4 dadi quando attacchi Jinzhou, Shenyang o Changchun.": "+4 dados cuando atacas Jinzhou, Shenyang o Changchun.",
  "Carriole di grano": "Carretillas de grano",

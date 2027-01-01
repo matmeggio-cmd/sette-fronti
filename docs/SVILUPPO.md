@@ -550,6 +550,20 @@ Guerra a pacchetto (`www/js/pacchi/prussia/`, id `prussia`, era ed epoca `imperi
 - Figure nuove dell'era, usabili da tutti: `krupp` (cannone d'acciaio con serventi in elmo chiodato) e `bavaro` (fante azzurro con l'elmo a cresta).
 - Prove: `test/regole-prussia.test.mjs`.
 
+## Asia 1948
+
+Guerra a pacchetto (`www/js/pacchi/asia48/`, id `asia48`, epoca `gf`, senza `era`: mezzi e figure degli anni Quaranta con `vesteDi:'ww'`): 42 territori, 10 mari, 5 nazioni, 30 carte. Blocco rivoluzionario (Cina comunista, Viet Minh e insorti) contro Blocco occidentale (Cina nazionalista, Francia, Gran Bretagna). Siam e Birmania sono neutrali; Corea, Filippine e India restano sullo sfondo. Ferrovie vere. `tools/teatri/asia48.mjs` usa una conica con tre lenti leggere e taglia le province di oggi con `PARTI`; rigenerare la mappa richiede circa due minuti e mezzo.
+
+- Guarnigioni isolate: un territorio nazionalista di terraferma che non raggiunge più Pechino, Nanchino, Chongqing o Canton passa dopo un round intero alla Cina comunista con metà delle truppe. Lo salvano le truppe alleate oppure il ponte aereo: ogni aereo nazionalista fuori dalle città isolate ne rifornisce una entro 2 regioni.
+- Basi nelle campagne: i territori rivoluzionari senza città chiave crescono fino al livello 3. Ogni livello dà 1 dado a chi difende; al livello 3 arriva 1 fanteria nei round pari. Un attacco respinto toglie un livello, la conquista li toglie tutti.
+- Moneta e isola: a inizio round la Cina nazionalista perde metà delle risorse. Caduta Nanchino il governo va a Taiwan: 2 di ogni risorsa a round e fronte interno che non scende oltre la zona 3, finché tiene l’isola.
+- Quanto scattano, in media per partita IA contro IA (40 partite senza regole aggiuntive, prima dell’ultimo ritocco a mappa e rinforzi): moneta 5, basi 3, ponte aereo 1,5, cambio di parte 0,6–0,8, governo a Taiwan 0,8.
+- Vittoria: 20 città chiave i rivoluzionari, 30 gli occidentali. Dopo 10 round i rivoluzionari vincono con almeno 17, altrimenti vince il Blocco occidentale.
+- Equilibrio IA contro IA, vittorie rivoluzionarie su 200 partite per caso, con 0, 2, 2b, 4 e tutte le regole: dadi con i numeri 51, 53, 46, 57, 53% (città) e 50, 58, 44, 55, 52% (capitali); dadi colorati 51, 49, 47, 47, 54% e 48, 44, 48, 50, 45%. Nessuna partita senza vincitore; durata media 8,9–9,9 round. Il comando supremo (`cmd`) favorisce i rivoluzionari: i rinforzi `bid` ne tengono conto.
+- Partita in una sera: base 17 e 18 (`cmd` +4), dalla regressione su 700 partite per tipo di dadi. Con 0, 1, 2 e 7 regole i rivoluzionari vincono il 41–48% (numeri) e il 45–63% (colorati) di 200 partite.
+- Nessuna figura nuova: fanti diversi per elmo e colore. I profili delle città in battaglia (`lm`) sono quelli esistenti di `scene.js`.
+- Prove: `test/regole-asia48.test.mjs`.
+
 ## Futuro: I mondi del Faro
 
 Guerra a pacchetto `pianeti` (`www/js/pacchi/pianeti/`, era `futuro`, anno 2300): 38 territori su 9 mondi, 6 zone di spazio al posto dei mari, 4 popoli, 24 carte. Patto dell'Eclisse (Consorzio, Murmuri) contro Lega del Faro (Coloni, Nomadi); la Lanterna, stazione intorno a una stella morta, è neutrale e vale una città chiave.

@@ -2,7 +2,7 @@
 const W=(n,d)=>[n,d],AX=['MPL','MVM'],AL=['MNA','MFR','MUK'];
 export default {
  teatro:{n:'Asia 1948',ord:['MPL','MNA','MVM','MFR','MUK'],no:['htk','bb','ss'],inv:null,res:'AL',col:['#3a6a70','#20454f'],terra:'#8c8a6a',
-  ev:{calmo:W('Risaie tranquille','Nessun effetto particolare.'),inverno:null,tempesta:W('Tifone','Nessuna incursione sui convogli in questo round.'),nebbia:W('Monsone','Gli aerei volano una regione in meno per questo round.'),partigiani:W('Binari divelti','Le ferrovie di un territorio occupato sono ferme per questo round.'),fervore:W('Lettere dal villaggio','La nazione più provata riceve 2 medaglie.'),sciopero:W('Piena del fiume','Ogni nazione perde 1 provvista.')},
+  ev:{calmo:W('Risaie tranquille','Nessun effetto particolare.'),inverno:null,tempesta:W('Tifone','Nessuna incursione sui convogli in questo round.'),oro:W('Greggio dal Borneo','Ogni nazione riceve 2 petrolio.'),nebbia:W('Monsone','Gli aerei volano una regione in meno per questo round.'),partigiani:W('Binari divelti','Le ferrovie di un territorio occupato sono ferme per questo round.'),fervore:W('Lettere dal villaggio','La nazione più provata riceve 2 medaglie.'),sciopero:W('Piena del fiume','Ogni nazione perde 1 provvista.')},
   tech:{jet:null,sub:null,hvb:null}},
  quadro:[880,990,1000],
  scen:({setup,all,some,held})=>({
