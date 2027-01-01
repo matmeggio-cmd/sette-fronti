@@ -306,3 +306,4 @@ ordine bloccato dal nemico ¦ order blocked by the enemy ¦ orden bloqueada por 
 trasporti bloccati da navi nemiche ¦ transports blocked by enemy ships ¦ transportes bloqueados por barcos enemigos
 rotta chiusa ¦ route closed ¦ ruta cerrada
 flotta bloccata dal nemico ¦ fleet blocked by the enemy ¦ flota bloqueada por el enemigo
+qui non passa la ferrovia ¦ no railway runs through here ¦ por aquí no pasa el ferrocarril
