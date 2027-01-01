@@ -1,2 +1,2 @@
 // Generato da tools/sw.mjs: non modificare a mano
-export const VERSIONE='6ee8caba7d12';
+export const VERSIONE='0011e6575c13';

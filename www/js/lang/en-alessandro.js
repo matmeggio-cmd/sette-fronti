@@ -294,6 +294,7 @@ export default {
   "Dove combatte Alessandro la Macedonia lancia 3 dadi in più. Se perde, resta ferito per un round.": "Where Alexander fights, Macedonia rolls 3 extra dice. If he loses, he is wounded for a round.",
   "7 grandi città nascondono un tesoro per chi le strappa al nemico.": "7 great cities hide a treasure for whoever takes them from the enemy.",
   "Ogni porto tolto ai Persiani indebolisce la loro flotta.": "Every port taken from the Persians weakens their fleet.",
+  "Ellesponto": "Hellespont",
   "Nessun evento in questo round.": "No event this round.",
   "Le strade di un territorio occupato sono chiuse per questo round.": "The roads of one occupied territory are closed this round.",
   "1 unità in più per ogni fucina": "1 extra unit for each forge",

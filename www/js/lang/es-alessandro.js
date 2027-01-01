@@ -294,6 +294,7 @@ export default {
   "Dove combatte Alessandro la Macedonia lancia 3 dadi in più. Se perde, resta ferito per un round.": "Donde combate Alejandro, Macedonia lanza 3 dados más. Si pierde, queda herido una ronda.",
   "7 grandi città nascondono un tesoro per chi le strappa al nemico.": "7 grandes ciudades esconden un tesoro para quien se las quite al enemigo.",
   "Ogni porto tolto ai Persiani indebolisce la loro flotta.": "Cada puerto que pierden los persas debilita su flota.",
+  "Ellesponto": "Helesponto",
   "Nessun evento in questo round.": "Ningún evento en esta ronda.",
   "Le strade di un territorio occupato sono chiuse per questo round.": "Los caminos de un territorio ocupado están cerrados en esta ronda.",
   "1 unità in più per ogni fucina": "1 unidad más por cada fragua",

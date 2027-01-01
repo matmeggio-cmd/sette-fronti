@@ -236,7 +236,7 @@ export default {
   "Ricevi subito 4 provviste e 1 moneta.": "Recibe enseguida 4 de provisiones y 1 moneda.",
   "Fermi sulla collina": "Firmes en la colina",
   "Edoardo di York": "Eduardo de York",
-  "Conte di March, poi re": "Conde de March, luego rey",
+  "Conte di March e poi re": "Conde de March y luego rey",
   "Aveva 13 anni quando scoppiò la guerra. A 18 vinse a Towton e diventò re Edoardo IV. Alto più di un metro e novanta, non perse mai una battaglia.": "Tenía 13 años cuando estalló la guerra. Con 18 venció en Towton y se convirtió en el rey Eduardo IV. Medía más de un metro noventa y nunca perdió una batalla.",
   "Statura da re": "Estatura de rey",
   "Cerca la grande battaglia e la vuole subito.": "Busca la gran batalla y la quiere ya.",

@@ -130,6 +130,7 @@ export default {
  },
  "s": {
   "+3 dadi quando difendi con almeno 2 squadroni di cavalleria.": "+3 dados cuando defiendes con al menos 2 escuadrones de caballería.",
+  "Ellesponto": "Helesponto",
   "Nessun evento in questo round.": "Ningún evento en esta ronda.",
   "Le strade di un territorio occupato sono chiuse per questo round.": "Los caminos de un territorio ocupado están cerrados en esta ronda.",
   "1 unità in più per ogni fucina": "1 unidad más por cada fragua",

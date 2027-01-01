@@ -3481,6 +3481,7 @@ s:{
  "Le loro abilità e l’andamento delle partite sono immaginari.": "Sus habilidades y el curso de las partidas son imaginarios.",
  "Le frasi sono scritte per il gioco: alcune riecheggiano parole loro attribuite.": "Las frases se escribieron para el juego: algunas evocan palabras que se les atribuyen.",
  "Programma": "Programa",
+ "Ponte aereo su Berlino": "Puente aéreo a Berlín",
  "Rullo compressore": "Apisonadora",
  "Ha conquistato {0#} territori.": "Conquistó {0} territorios.",
  "Turista di lusso": "Turista de lujo",

@@ -130,6 +130,7 @@ export default {
  },
  "s": {
   "+3 dadi quando difendi con almeno 2 squadroni di cavalleria.": "+3 dice when you defend with at least 2 cavalry squadrons.",
+  "Ellesponto": "Hellespont",
   "Nessun evento in questo round.": "No event this round.",
   "Le strade di un territorio occupato sono chiuse per questo round.": "The roads of one occupied territory are closed this round.",
   "1 unità in più per ogni fucina": "1 extra unit for each forge",

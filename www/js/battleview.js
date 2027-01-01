@@ -1,6 +1,6 @@
 // Vista di una battaglia già iniziata: la stessa per chi gioca, per gli altri telefoni e per il tabellone.
 // Contiene solo dati visibili a tutti: le posture non ci sono.
-import {NAT,R,SIDE,U,un1} from './data.js';import {roundel} from './art.js';import {svg} from './mapview.js';import {face,who} from './people.js';import {tray,trayHtml} from './dice.js';import {mount} from './scene.js';import {sfx} from './sound.js';import {vibra,agio} from './agio.js';
+import {NAT,R,SIDE,U,un1} from './data.js';import {roundel} from './art.js';import {T} from './i18n.js';import {svg} from './mapview.js';import {face,who} from './people.js';import {tray,trayHtml} from './dice.js';import {mount} from './scene.js';import {sfx} from './sound.js';import {vibra,agio} from './agio.js';
 export const model=(b,start,now,d6)=>({reg:b.reg,sea:b.sea?1:0,att:b.att,d6:d6?1:0,snow:0,s:start,m:now,c:Object.fromEntries(['AX','AL'].map(q=>[q,[...new Set(b.B[q].map(x=>x.n))]])),title:'',dice:[],hit:'',by:''});
 // chi comanda: ritratto e nome di ogni nazione impegnata
 export const heads=(L,alt)=>{L=L.filter(n=>NAT[n]);return L.length&&L[0]!=='NEU'?`<div class="hds">${L.map(n=>`<div>${face(n)}<span><b>${who(n)}</b><small>${NAT[n].n}</small></span></div>`).join('')}</div>`:`<small>${alt}</small>`};
@@ -12,7 +12,7 @@ const hitHtml=m=>`${m.by?`<b>${m.by}</b>${m.hit?': ':''}`:''}${m.hit}`;
 const bets=m=>m.bets?.length?`<p class="bets"><span>Pronostici</span>${m.bets.slice(0,8).map(([p,q,k])=>`<i class="${q==='AX'?'AX':'AL'} ${k===1?'ok':k===0?'ko':''}"><b translate="no">${p}</b> ${SIDE[q]||''}</i>`).join('')}</p>`:'';
 // campo di battaglia a tutta larghezza: comandanti e forze in alto, scena e dadi insieme. Il tabellone usa la versione compatta
 const tot=o=>Object.values(o||{}).reduce((a,b)=>a+b,0),forze=(m,q)=>tot(m.m[q])+tot(m.r?.[q]);
-const lato=(m,q)=>{const L=m.c[q].filter(n=>NAT[n]&&n!=='NEU'),n=forze(m,q),s=Math.max(1,tot(m.s[q]));return`<div class="ql ${q}"><div class="fcz">${L.slice(0,3).map(face).join('')||`<b class="nf">${R[m.reg].n[0]}</b>`}</div><b class="nm">${L[0]?who(L[0]):R[m.reg].n}</b><div class="fz"><i style="width:${n/s*100}%"></i></div><small><b>${n}</b></small></div>`};
+const lato=(m,q)=>{const L=m.c[q].filter(n=>NAT[n]&&n!=='NEU'),n=forze(m,q),s=Math.max(1,tot(m.s[q]));return`<div class="ql ${q}"><div class="fcz">${L.slice(0,3).map(face).join('')||`<b class="nf">${T(R[m.reg].n)[0]}</b>`}</div><b class="nm">${L[0]?who(L[0]):R[m.reg].n}</b><div class="fz"><i style="width:${n/s*100}%"></i></div><small><b>${n}</b></small></div>`};
 // un nome lungo («Gloucestershire») si stringe invece di spezzarsi sui telefoni
 const corpo=n=>{const k=Math.max(...n.split(' ').map(x=>x.length));return k>13?` style="font-size:min(calc(28px*var(--tx,1)),calc((100vw - 224px)/${(k*.48).toFixed(1)}))"`:''};
 export const campo=(m,sub,tr='',cl='',rg=0)=>`<div class="cmp${cl}"${rg?` style="--rg:${rg}"`:''}><canvas class="scn" aria-hidden="true"></canvas><div class="hud">${lato(m,'AX')}<div class="ttl"><h2${corpo(R[m.reg].n)}>${R[m.reg].n}</h2><small>${sub}</small></div>${lato(m,'AL')}</div>${tr}</div>`;

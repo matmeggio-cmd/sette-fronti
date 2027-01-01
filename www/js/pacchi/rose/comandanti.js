@@ -1,7 +1,7 @@
 // Chi comanda le cinque casate: note storiche, carattere e ritratto. Abilità e battute sono inventate.
 export default {
  chi:{
-  EYO:['Edoardo di York','Conte di March, poi re','Aveva 13 anni quando scoppiò la guerra. A 18 vinse a Towton e diventò re Edoardo IV. Alto più di un metro e novanta, non perse mai una battaglia.'],
+  EYO:['Edoardo di York','Conte di March e poi re','Aveva 13 anni quando scoppiò la guerra. A 18 vinse a Towton e diventò re Edoardo IV. Alto più di un metro e novanta, non perse mai una battaglia.'],
   EGL:['Riccardo di Gloucester','Signore del Nord','Fratello minore di Edoardo. A 18 anni combatté a Barnet e a Tewkesbury. Re dal 1483, cadde a Bosworth nel 1485. Le sue ossa furono ritrovate nel 2012.'],
   ELA:['Margherita d’Angiò','Regina d’Inghilterra','Moglie di Enrico VI. Il re era spesso malato, così fu lei a guidare il partito di Lancaster. Sconfitta a Tewkesbury nel 1471, morì in Francia.'],
   ETU:['Jasper Tudor','Conte di Pembroke','Fratellastro di Enrico VI. Combatté dal 1455 al 1487, quasi sempre in fuga. Crebbe il nipote Enrico e lo aiutò a diventare re.'],

@@ -236,7 +236,7 @@ export default {
   "Ricevi subito 4 provviste e 1 moneta.": "Receive 4 supplies and 1 coin at once.",
   "Fermi sulla collina": "Standing on the hill",
   "Edoardo di York": "Edward of York",
-  "Conte di March, poi re": "Earl of March, then king",
+  "Conte di March e poi re": "Earl of March and later king",
   "Aveva 13 anni quando scoppiò la guerra. A 18 vinse a Towton e diventò re Edoardo IV. Alto più di un metro e novanta, non perse mai una battaglia.": "He was 13 when the war broke out. At 18 he won at Towton and became King Edward IV. Over 1.90 meters tall, he never lost a battle.",
   "Statura da re": "Royal stature",
   "Cerca la grande battaglia e la vuole subito.": "He seeks the great battle and wants it now.",

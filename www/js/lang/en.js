@@ -3481,6 +3481,7 @@ s:{
  "Le loro abilità e l’andamento delle partite sono immaginari.": "Their abilities and the course of the games are imaginary.",
  "Le frasi sono scritte per il gioco: alcune riecheggiano parole loro attribuite.": "Their lines were written for the game: some echo words attributed to them.",
  "Programma": "Software",
+ "Ponte aereo su Berlino": "Berlin Airlift",
  "Rullo compressore": "Steamroller",
  "Ha conquistato {0#} territori.": "Conquered {0} territories.",
  "Turista di lusso": "Luxury tourist",
