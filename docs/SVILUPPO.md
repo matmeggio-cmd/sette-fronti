@@ -447,6 +447,21 @@ Pacchetto `www/js/pacchi/alessandro/` (id `alessandro`, era `antica`, epoca `ant
 - Partita in una sera: 700 partite per tipo di dadi, base 20 e 21, nessuna correzione; la puntata per «tutte le regole» lì non vale. A controllo, 100 partite per caso: la Macedonia vince il 46 e il 46% (dadi con i numeri, senza regole e con tutte), il 53 e il 52% (colorati).
 - Prove: `test/regole-alessandro.test.mjs`.
 
+## Atene contro Sparta: la Grecia del 431 a.C.
+
+Pacchetto `www/js/pacchi/grecia/` (id `grecia`, era `antica`, epoca `antichita`): 42 territori, 11 mari, 5 nazioni, 30 carte. Lega del Peloponneso (Sparta, Corinto, Tebe) contro Lega di Delo (Atene, alleati delle isole). La mappa (`tools/teatri/grecia.mjs`, `FINI=1`) va dalla Sicilia orientale alla Propontide; la Sicilia è avvicinata nell'angolo in basso a sinistra. Epidamno è `isl:2`. Neutrali: Argo, Etolia, Epiro, Macedonia, Melo e le tre terre del Gran Re (Dascilio, Sardi, Caria).
+
+- Lunghe Mura (`fuoriTiro`): la Lega del Peloponneso non può attaccare Atene. All'inizio di ogni round si guarda il Golfo Saronico: se ci sono navi nemiche, e non meno di quelle della Lega di Delo, `g.sp.ass` vale 1 e per quel round la città si può attaccare.
+- Strada del grano: `GRANO` (Bisanzio, Ellesponto) e `ROTTA` (Propontide, Mare di Tracia, Egeo, Golfo Saronico). Se un anello è rotto Atene riceve 2 stress, altrimenti 3 provviste. `rotto(g)` dice dove.
+- Oro del Gran Re: dal round 3 chi ha meno navi da guerra riceve 3 denaro e 1 trireme (`CANTIERI`: dove approda). Chi conquista una terra persiana lo perde per sempre (`g.sp.off`).
+- IA: `rotta` manda le flotte nel Golfo Saronico e sulla via del grano, `foga` spinge su Atene solo sotto assedio, `presidio` tiene Atene e gli Stretti, `preda` lascia Melo alla Lega di Delo.
+- Quante volte scattano, 40 partite tra IA (dadi con i numeri, città, nessuna regola): assedi 16, round di fame 37 contro 359 di pane, oro 277 volte al Peloponneso e 14 ad Atene.
+- Vittoria: 12 città chiave il Peloponneso, 16 la Lega di Delo; dopo 10 round conta chi ha guadagnato di più. Con «capitali»: Atene, oppure due tra Bisanzio, Anfipoli, Corcira e Lesbo; Sparta, oppure due tra Corinto, Tebe, Siracusa e Megara.
+- Equilibrio tra IA, vittorie del Peloponneso su 200 partite per caso, con 0, 2, 2b, 4 e tutte le regole: dadi con i numeri 55, 46, 48, 52, 56% (città) e 56, 48, 54, 52, 46% (capitali); dadi colorati 47, 44, 49, 57, 46% e 45, 48, 55, 54, 50%. Nessuna partita senza vincitore, durata media 8,8–9,8 round. I cinque casi più lontani dal 50%, rifatti con 600 partite: tra 45 e 56%. Attenzione: poche fanterie in Eubea o in Attica spostano il risultato di 20 punti; per ritoccare usare la Tessaglia.
+- Partita in una sera: 700 partite per tipo di dadi, base −6 e −4. A controllo il Peloponneso vince il 50% (dadi con i numeri) e il 49% (colorati) senza regole, 100 partite; il 52 e il 47% con tutte, 200 partite.
+- Figure nuove dell'era, utili anche ad altre guerre antiche: `spartano`, `peltasta`, `trirpes`. In `fondali.js` il monumento `monte` ha il portale solo nella scena `giappone`.
+- Prove: `test/regole-grecia.test.mjs`.
+
 ## Giappone dei samurai: 1600
 
 Pacchetto `www/js/pacchi/samurai/` (id `samurai`, era `medio`, epoca `medioevo`): 40 province e 11 mari, 5 clan, 30 carte. Esercito dell'Ovest (Toyotomi, Mori, Shimazu) contro Esercito dell'Est (Tokugawa, Date). La mappa nasce da `tools/teatri/samurai.mjs` con `FINI=1`: la proiezione segue l'arco del Giappone e lo raddrizza, e una lente allarga la zona fra Omi e Owari. Le province sono semplificate: Ueda è staccata da Shinano, Kaga comprende Noto ed Etchu, Mino comprende Hida.
@@ -504,6 +519,23 @@ Guerra a pacchetto (`www/js/pacchi/secessione/`, id `secessione`, era ed epoca `
 - Figure nuove dell'era, usabili da tutti: `batteria` (batteria a cavallo) e `cannone6` (cannone con i serventi in kepì), in `imperi-figure.js`.
 - Prove: `test/regole-secessione.test.mjs`.
 
+## Guerra civile russa: 1919
+
+Guerra a pacchetto (`www/js/pacchi/russia/`, id `russia`, epoca `gg`, senza `era`): 42 territori, 8 mari, 37 città chiave, 5 nazioni, 30 carte. Rossi (Armata Rossa di Mosca, Guardie di Pietrogrado) contro Bianchi (Armate del Sud, Armata di Siberia) e Polonia. È il primo pacchetto moderno: le vesti che non ridefinisce sono quelle della Grande Guerra (`vesteDi:'gg'`). Mancano aereo tattico, bombardiere, paracadutisti, portaerei e corazzate.
+
+- Mappa: `tools/teatri/russia.mjs`, confini di oggi (`FINI=1`) riuniti in regioni storiche. La proiezione si stringe a est di 56° e a nord di 60°, così la Siberia non diventa enorme. Le province dei paesi in gioco rimaste fuori stanno in `Resto`, terra morta.
+- Tono: la descrizione, le note dei comandanti e le regole ricordano fame, tifo, ostaggi, gas a Tambov e pogrom. Stemmi: stella, stella e ancora, tricolore, croce di sant'Andrea, aquila. Nei titoli del giornale i Bianchi sono «antibolscevichi»: «bandiera bianca» voleva dire resa.
+- Treni blindati: quattro linee (`LINEE`). In battaglia, ogni treno amico nella stazione prima o dopo sulla stessa linea dà 1 dado, fino a 3. Non aiuta se la stazione è contesa o la ferrovia è sabotata.
+- Rivolte contadine: dal round 2, in ogni schieramento una delle 12 `CAMPAGNE` rimasta vuota diventa neutrale con 2 fanterie. L'IA lascia una guarnigione con il gancio facoltativo `guarnigione(g,n,i)`.
+- Cambiare bandiera: tra eserciti russi, chi vince a terra arruola 1 fanteria ogni 3 perse dal nemico, fino a 2. La Polonia è esclusa.
+- Territori neutrali: Guljaj-Pole (Machno), Transcaucasia, Estonia e Lettonia.
+- Quanto scattano, in 160 partite dell'IA: almeno una rivolta in 149, in media 5,4 a partita; almeno un cambio di bandiera in tutte, in media 8,5 fanterie; a fine round i treni aiutano in media in 5,6 territori; Guljaj-Pole viene occupata in 106.
+- Vittoria: 22 città chiave i Rossi, 23 i Bianchi; oppure due città tra Omsk, Ekaterinodar e Varsavia contro Mosca, o Pietrogrado e Caricyn. Durata massima 10 round.
+- Equilibrio IA contro IA, vittorie dei Rossi su 200 partite per caso, con 0, 2, 2b, 4 e tutte le regole: dadi con i numeri 46, 43, 46, 50, 47% (città) e 50, 48, 49, 55, 52% (capitali); dadi colorati 44, 45, 52, 56, 49% e 50, 55, 55, 55, 47%. Partite senza vincitore: 0; durata media 5,8–9,7 round. I rinforzi iniziali sono in `bid`. Il caso più sensibile è quello dei dadi colorati a capitali con eventi e comandanti: una fanteria in più o in meno a Mosca sposta circa 14 punti.
+- Partita in una sera: 700 partite per tipo di dadi, base −11 e −8 (il vantaggio va ai Rossi); con i dadi colorati le correzioni misurate sono state ridotte, perché con tutte le regole i Rossi scendevano al 38%. A controllo, 200 partite per caso: i Rossi vincono il 53 e il 45% (dadi con i numeri, senza regole e con tutte), il 51 e il 46% (colorati).
+- Figure nuove, usabili da ogni guerra moderna, in `www/js/ere/rivoluzione.js` (non è un'epoca, porta solo disegni): `cavcivile`, `lanciere`, `tacanka`, `trenoblind`, `kronstadt`; copricapi `budenov`, `papacha`, `rogat` da mettere in `el`. In `scene.js` quattro orizzonti da mettere in `lm`: `rus`, `sta`, `gug`, `pol`.
+- Prove: `test/regole-russia.test.mjs`.
+
 ## Guerra franco-prussiana: 1870
 
 Guerra a pacchetto (`www/js/pacchi/prussia/`, id `prussia`, era ed epoca `imperi`): 40 territori, 5 mari, 4 nazioni, 24 carte. Alleanza tedesca (Prussia, Stati del Sud) contro Francia (Armata del Reno, Armata della Loira). Belgio, Lussemburgo e Svizzera sono neutrali e chiusi: stanno sullo sfondo. Ferrovie vere, 87 tratte. In `tools/teatri/prussia.mjs` la lente `LENTE` ingrandisce la Lorena; `PARTI` taglia i Länder di oggi.
@@ -533,6 +565,21 @@ Guerra a pacchetto `pianeti` (`www/js/pacchi/pianeti/`, era `futuro`, anno 2300)
 - Equilibrio IA contro IA, vittorie del Patto su 200 partite per caso, con 0, 2, 2b, 4 e tutte le regole: dadi con i numeri 49, 53, 50, 49, 53% (città) e 45, 47, 49, 50, 54% (capitali); dadi colorati 48, 51, 54, 47, 47% e 48, 51, 53, 47, 48%. Su altri 200 semi, mai usati per la taratura, i casi rimisurati stanno tra 43 e 54%. Nessuna partita senza vincitore.
 - Partita in una sera: 700 partite per tipo di dado, Patto al 50% dopo la correzione.
 - Prove: `test/regole-pianeti.test.mjs`.
+
+## Guerra delle due rose: 1455
+
+Guerra a pacchetto (`www/js/pacchi/rose/`, id `rose`, era `medio`, epoca `medioevo`): 37 territori (36 contee e terre vicine più il Lothian scozzese) e 8 mari, 5 casate, 30 carte. Casa di Lancaster (Lancaster, Tudor, Percy) contro Casa di York (York, Gloucester). È pensata più corta delle altre: 8 round al massimo. La mappa nasce da `tools/teatri/rose.mjs` con `FINI=1`, da province vere, con una lente sul Sud-Est; il Richmondshire è staccato dallo Yorkshire e Calais dal Pas-de-Calais. Lancaster è lo schieramento `AX` e York `AL`: così i colori dei pannelli (rosso e blu) seguono le casate.
+
+- Il re prigioniero (`g.sp.re`, all'inizio nell'Oxfordshire): dal round 2 segue l'esercito più numeroso tra il suo territorio e quelli amici vicini, contando solo i territori di confine. Chi lo tiene riceve 2 denaro e 2 provviste e lancia 2 dadi in più dove si trova.
+- Incoronazione (`fine`, `g.sp.cor`, in ogni modalità): si conta dal round 3 e servono 4 round di fila, quindi mai prima della fine del round 6. York: re e Londra. Lancaster: re e Londra, oppure re, Shropshire e Northamptonshire, i due castelli degli York. Con la sola Londra Lancaster non ci arrivava quasi mai. L'IA cerca i territori che le mancano (`cerca`) e, quando il nemico ha tutto, attacca quei territori o il re con più rischio (`posta`, `foga`).
+- Warwick, creatore di re: sta con chi non ha il re e dal round 2 sbarca 2 reparti di fanti a round, 3 se il suo schieramento tiene Calais: nel Kent per York, nel Devon per Lancaster. Porto nemico o sotto attacco: nessuno sbarco. La carta «In ginocchio ad Angers» lo lega a Lancaster per 2 round (`g.sp.pat`).
+- Nobili alla finestra: Stanley (Cheshire), Grey (Bedfordshire) e Mowbray (Norfolk) sono neutrali; passano a chi vince una battaglia confinante contro almeno 4 unità di terra. Se attaccati, passano al nemico. Il Lothian resta neutrale e fermo.
+- IA: `pregio`, `peso` e `verso` la mandano verso il re e Londra; `presidio` tiene truppe a Londra e nel porto di Warwick.
+- In campo, su 60 partite tra IA per tipo di dadi: il re è catturato 0,6 volte a partita (0,4 con i dadi colorati), i nobili che scelgono sono 2,2 e 1,3, Warwick sbarca 16 e 19 reparti.
+- Vittoria: 15 città chiave su 19 Lancaster, 12 York; oppure Londra e Ludlow (Lancaster), Coventry e York (York); oppure l'incoronazione; dopo 8 round vince chi ha guadagnato più valore strategico.
+- Equilibrio, vittorie di Lancaster su 200 partite per caso, con 0, 2 (eventi e comandanti), 2 (tecnologie e unità), 4 e tutte le regole: dadi con i numeri 51, 55, 45, 55, 53% (città) e 50, 54, 46, 55, 57% (capitali); dadi colorati 53, 54, 55, 48, 53% e 53, 55, 55, 48, 53%. Incoronazioni (Lancaster+York), negli stessi casi: 8+14, 11+15, 8+14, 11+14, 6+17% e 11+19, 11+19, 12+19, 13+16, 14+21%; 5+11, 6+9, 9+11, 6+14, 8+8% e 6+13, 6+11, 9+12, 6+15, 9+14%. Nessuna partita senza vincitore; durata media 6,3–7,9 round. È una guerra sensibile: un reparto in più nel Northamptonshire fa partire l'assalto al re al primo round e sposta fino a 15 punti. Per questo `bid` rinforza York lontano da lì (Suffolk, Herefordshire, Cumberland).
+- Partita in una sera: 700 partite per tipo di dadi, base 4 e −5. Finisce prima del round 6, quindi senza incoronazioni.
+- Prove: `test/regole-rose.test.mjs`.
 
 ## Scelte di «Nuova partita»
 

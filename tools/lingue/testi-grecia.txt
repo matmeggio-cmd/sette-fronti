@@ -1,0 +1,215 @@
+# Atene contro Sparta
+Atene contro Sparta ¦ Athens against Sparta ¦ Atenas contra Esparta
+431 a.C.: Atene ha le navi e l’argento delle isole. Sparta ha i soldati migliori della Grecia. Nessuna delle due sa combattere la guerra dell’altra. ¦ 431 BC: Athens has the ships and the silver of the islands. Sparta has the best soldiers in Greece. Neither knows how to fight the other’s war. ¦ 431 a. C.: Atenas tiene las naves y la plata de las islas. Esparta tiene los mejores soldados de Grecia. Ninguna de las dos sabe luchar la guerra de la otra.
+Lega del Peloponneso: Atene, oppure due territori tra Bisanzio, Anfipoli, Corcira e Lesbo. Lega di Delo: Sparta, oppure due territori tra Corinto, Tebe, Siracusa e Megara. ¦ Peloponnesian League: Athens, or two territories among Byzantium, Amphipolis, Corcyra and Lesbos. Delian League: Sparta, or two territories among Corinth, Thebes, Syracuse and Megara. ¦ Liga del Peloponeso: Atenas, o dos territorios entre Bizancio, Anfípolis, Córcira y Lesbos. Liga de Delos: Esparta, o dos territorios entre Corinto, Tebas, Siracusa y Mégara.
+Le Lunghe Mura: finché la flotta ateniese controlla il Golfo Saronico, nessuno può attaccare Atene. Se all’inizio del round la flotta nemica nel golfo è almeno pari alla sua, le mura sono sotto assedio e per quel round la città si può attaccare. ¦ The Long Walls: while the Athenian fleet controls the Saronic Gulf, nobody can attack Athens. If at the start of the round the enemy fleet in the gulf is at least equal to hers, the walls are under siege and for that round the city can be attacked. ¦ Los Muros Largos: mientras la flota ateniense controle el Golfo Sarónico, nadie puede atacar Atenas. Si al empezar la ronda la flota enemiga en el golfo es al menos igual a la suya, los muros están asediados y durante esa ronda la ciudad se puede atacar.
+La strada del grano: il pane di Atene arriva dal Mar Nero. Se a inizio round Bisanzio ed Ellesponto sono della Lega di Delo e in nessun mare fino al Pireo la flotta nemica è almeno pari alla sua, Atene riceve 3 provviste. Altrimenti riceve 2 punti di stress. ¦ The grain route: the bread of Athens comes from the Black Sea. If at the start of the round Byzantium and the Hellespont belong to the Delian League, and in no sea as far as Piraeus is the enemy fleet at least equal to its own, Athens gains 3 supplies. Otherwise she gains 2 stress points. ¦ La ruta del grano: el pan de Atenas llega del Mar Negro. Si al empezar la ronda Bizancio y el Helesponto son de la Liga de Delos y en ningún mar hasta el Pireo la flota enemiga es al menos igual a la suya, Atenas recibe 3 suministros. Si no, recibe 2 puntos de estrés.
+L’oro del Gran Re: dal round 3 la Persia paga chi è più debole sul mare. Lo schieramento con meno navi da guerra riceve 3 denaro e 1 trireme. Ma chi conquista una terra persiana perde per sempre questo aiuto. ¦ The Great King’s gold: from round 3 Persia pays whoever is weaker at sea. The side with fewer warships gains 3 silver and 1 trireme. But whoever conquers a Persian land loses this help for good. ¦ El oro del Gran Rey: desde la ronda 3 Persia paga a quien es más débil en el mar. El bando con menos naves de guerra recibe 3 de dinero y 1 trirreme. Pero quien conquista una tierra persa pierde para siempre esta ayuda.
+Tregua dei Giochi ¦ Truce of the Games ¦ Tregua de los Juegos
+Buona annata d’olio ¦ A good year for oil ¦ Buen año de aceite
+Banditi nei passi ¦ Bandits in the passes ¦ Bandidos en los pasos
+L’oracolo di Delfi ¦ The oracle of Delphi ¦ El oráculo de Delfos
+Olivi tagliati ¦ Felled olive trees ¦ Olivos talados
+Tettoie di cuoio ¦ Leather roofs ¦ Techos de cuero
++1 dado agli arieti ¦ +1 die for battering rams ¦ +1 dado a los arietes
+Cavalli di Tessaglia ¦ Horses of Thessaly ¦ Caballos de Tesalia
+Botteghe più grandi ¦ Bigger workshops ¦ Talleres más grandes
+Tasse di guerra ¦ War taxes ¦ Impuestos de guerra
+Arieti ¦ Battering rams ¦ Arietes
+Opliti scelti ¦ Picked hoplites ¦ Hoplitas escogidos
+Peltasti ¦ Peltasts ¦ Peltastas
+Triremi pesanti ¦ Heavy triremes ¦ Trirremes pesados
+# Regole sul campo
+Lunghe Mura ¦ Long Walls ¦ Muros Largos
+la flotta tiene il Golfo Saronico: la città non si può attaccare. ¦ the fleet holds the Saronic Gulf: the city cannot be attacked. ¦ la flota controla el Golfo Sarónico: la ciudad no se puede atacar.
+sotto assedio: per questo round la città si può attaccare. ¦ under siege: for this round the city can be attacked. ¦ bajo asedio: durante esta ronda la ciudad se puede atacar.
+Il mare di Atene ¦ The sea of Athens ¦ El mar de Atenas
+se a inizio round qui la flotta del Peloponneso è almeno pari, le Lunghe Mura non proteggono più la città. ¦ if at the start of a round the Peloponnesian fleet here is at least equal, the Long Walls no longer protect the city. ¦ si al empezar una ronda la flota del Peloponeso aquí es al menos igual, los Muros Largos ya no protegen la ciudad.
+Strada del grano ¦ Grain route ¦ Ruta del grano
+da qui passa il pane di Atene: 3 provviste a round. ¦ the bread of Athens passes through here: 3 supplies per round. ¦ por aquí pasa el pan de Atenas: 3 suministros por ronda.
+qui è interrotta: a inizio round Atene riceve 2 punti di stress. ¦ it is cut here: at the start of the round Athens gains 2 stress points. ¦ aquí está cortada: al empezar la ronda Atenas recibe 2 puntos de estrés.
+Terra del Gran Re ¦ Land of the Great King ¦ Tierra del Gran Rey
+chi la conquista perde per sempre l’oro persiano. ¦ whoever conquers it loses the Persian gold for good. ¦ quien la conquista pierde para siempre el oro persa.
+Atene è caduta. ¦ Athens has fallen. ¦ Atenas ha caído.
+Atene non si può attaccare. ¦ Athens cannot be attacked. ¦ Atenas no se puede atacar.
+Atene è sotto assedio. ¦ Athens is under siege. ¦ Atenas está asediada.
+non serve più. ¦ no longer matters. ¦ ya no importa.
+interrotta {0@}. ¦ cut {0:in}. ¦ cortada {0:in}.
+aperta fino al Pireo. ¦ open as far as Piraeus. ¦ abierta hasta el Pireo.
+Oro del Gran Re ¦ The Great King’s gold ¦ Oro del Gran Rey
+dal round 3 va alla Lega del Peloponneso, che ha meno navi da guerra. ¦ from round 3 it goes to the Peloponnesian League, which has fewer warships. ¦ desde la ronda 3 va a la Liga del Peloponeso, que tiene menos naves de guerra.
+dal round 3 va alla Lega di Delo, che ha meno navi da guerra. ¦ from round 3 it goes to the Delian League, which has fewer warships. ¦ desde la ronda 3 va a la Liga de Delos, que tiene menos naves de guerra.
+il prossimo va alla Lega del Peloponneso, che ha meno navi da guerra. ¦ the next goes to the Peloponnesian League, which has fewer warships. ¦ el próximo va a la Liga del Peloponeso, que tiene menos naves de guerra.
+il prossimo va alla Lega di Delo, che ha meno navi da guerra. ¦ the next goes to the Delian League, which has fewer warships. ¦ el próximo va a la Liga de Delos, que tiene menos naves de guerra.
+per ora non va a nessuno. ¦ for now it goes to nobody. ¦ por ahora no va a nadie.
+Il grano del Mar Nero arriva al Pireo: 3 provviste. ¦ The Black Sea grain reaches Piraeus: 3 supplies. ¦ El grano del Mar Negro llega al Pireo: 3 suministros.
+La strada del grano è chiusa {0@}: Atene ha fame, +2 stress. ¦ The grain route is closed {0:in}: Athens goes hungry, +2 stress. ¦ La ruta del grano está cerrada {0:in}: Atenas pasa hambre, +2 de estrés.
+L’oro del Gran Re: {0} riceve 3 denaro e 1 trireme. ¦ The Great King’s gold: {0} gains 3 silver and 1 trireme. ¦ El oro del Gran Rey: {0} recibe 3 de dinero y 1 trirreme.
+L’oro del Gran Re: {0} riceve 3 denaro. ¦ The Great King’s gold: {0} gains 3 silver. ¦ El oro del Gran Rey: {0} recibe 3 de dinero.
+La flotta nemica è davanti al Pireo: le Lunghe Mura sono sotto assedio. ¦ The enemy fleet lies off Piraeus: the Long Walls are under siege. ¦ La flota enemiga está frente al Pireo: los Muros Largos están asediados.
+Il Golfo Saronico è libero: le Lunghe Mura proteggono di nuovo Atene. ¦ The Saronic Gulf is clear: the Long Walls protect Athens again. ¦ El Golfo Sarónico está libre: los Muros Largos vuelven a proteger Atenas.
+{0} ha preso una terra del Gran Re: niente più oro persiano per il suo schieramento. ¦ {0} has taken a land of the Great King: no more Persian gold for that side. ¦ {0} ha tomado una tierra del Gran Rey: se acabó el oro persa para su bando.
+# Notizie dal Fronte
+Bandiera ateniese {0} ¦ Athenian flag over {0:n} ¦ Bandera ateniense {0:in}
+{0} in mano ateniese ¦ {0} in Athenian hands ¦ {0}, en manos atenienses
+in mano ateniese ¦ in Athenian hands ¦ en manos atenienses
+Bandiera della Lega di Delo {0} ¦ Delian League flag over {0:n} ¦ Bandera de la Liga de Delos {0:in}
+{0} in mano alla Lega di Delo ¦ {0} in Delian League hands ¦ {0}, en manos de la Liga de Delos
+in mano alla Lega di Delo ¦ in Delian League hands ¦ en manos de la Liga de Delos
+Bandiera spartana {0} ¦ Spartan flag over {0:n} ¦ Bandera espartana {0:in}
+{0} in mano spartana ¦ {0} in Spartan hands ¦ {0}, en manos espartanas
+in mano spartana ¦ in Spartan hands ¦ en manos espartanas
+Bandiera corinzia {0} ¦ Corinthian flag over {0:n} ¦ Bandera corintia {0:in}
+{0} in mano corinzia ¦ {0} in Corinthian hands ¦ {0}, en manos corintias
+in mano corinzia ¦ in Corinthian hands ¦ en manos corintias
+Bandiera tebana {0} ¦ Theban flag over {0:n} ¦ Bandera tebana {0:in}
+{0} in mano tebana ¦ {0} in Theban hands ¦ {0}, en manos tebanas
+in mano tebana ¦ in Theban hands ¦ en manos tebanas
+# Doti e obiettivi
+Rematori del Pireo: +2 dadi nelle battaglie navali. ¦ Rowers of Piraeus: +2 dice in naval battles. ¦ Remeros del Pireo: +2 dados en las batallas navales.
+Gente di mare: +2 dadi quando attacca con uno sbarco. ¦ Sea people: +2 dice when attacking with a landing. ¦ Gente de mar: +2 dados cuando ataca con un desembarco.
+Addestrati da bambini: +2 dadi quando attacca con almeno 4 fanterie. ¦ Trained from childhood: +2 dice when attacking with at least 4 infantry. ¦ Entrenados desde niños: +2 dados cuando ataca con al menos 4 infanterías.
+Pedaggi dell’Istmo: 1 denaro in più a round. ¦ Tolls of the Isthmus: 1 extra silver per round. ¦ Peajes del Istmo: 1 de dinero más por ronda.
+Righe profonde: +2 dadi quando difende con almeno 4 fanterie. ¦ Deep ranks: +2 dice when defending with at least 4 infantry. ¦ Filas profundas: +2 dados cuando defiende con al menos 4 infanterías.
+Liberare i Greci: Anfipoli o Lesbo ¦ Free the Greeks: Amphipolis or Lesbos ¦ Liberar a los griegos: Anfípolis o Lesbos
+Chiudere Atene in casa: Attica ed Eubea ¦ Pen Athens in: Attica and Euboea ¦ Encerrar a Atenas en casa: el Ática y Eubea
+Le colonie ribelli: Corcira o Epidamno ¦ The rebel colonies: Corcyra or Epidamnus ¦ Las colonias rebeldes: Córcira o Epidamno
+Padroni del golfo: Naupatto e Acarnania ¦ Masters of the gulf: Naupactus and Acarnania ¦ Dueños del golfo: Naupacto y Acarnania
+I vicini scomodi: Attica o Eubea ¦ Awkward neighbours: Attica or Euboea ¦ Vecinos incómodos: el Ática o Eubea
+La pianura dei cavalli: Tessaglia ¦ The plain of horses: Thessaly ¦ La llanura de los caballos: Tesalia
+La spedizione in Sicilia: Siracusa ¦ The Sicilian expedition: Syracuse ¦ La expedición a Sicilia: Siracusa
+Una porta sull’Istmo: Megara o Corinto ¦ A door to the Isthmus: Megara or Corinth ¦ Una puerta al Istmo: Mégara o Corinto
+Punire Potidea ¦ Punish Potidaea ¦ Castigar a Potidea
+Basi attorno a Sparta: Messenia o Melo ¦ Bases around Sparta: Messenia or Melos ¦ Bases en torno a Esparta: Mesenia o Melos
+# Carte di Atene
+Tutti dentro le mura ¦ Everyone inside the walls ¦ Todos dentro de los muros
++4 dadi quando difendi Atene o l’Attica. ¦ +4 dice when you defend Athens or Attica. ¦ +4 dados cuando defiendes Atenas o el Ática.
+Il tributo delle isole ¦ Tribute of the islands ¦ El tributo de las islas
+Ricevi subito 1 denaro per ogni isola tra Lesbo, Chio, Samo, Nasso, Rodi e Lemno in mano al tuo schieramento. ¦ Gain at once 1 silver for each island among Lesbos, Chios, Samos, Naxos, Rhodes and Lemnos held by your side. ¦ Recibe enseguida 1 de dinero por cada isla entre Lesbos, Quíos, Samos, Naxos, Rodas y Lemnos en manos de tu bando.
+Un forte a Pilo ¦ A fort at Pylos ¦ Un fuerte en Pilos
+Gli iloti scappano dai padroni: Sparta perde 1 fanteria in Messenia, se c’è, e riceve 2 punti di stress. ¦ The helots flee their masters: Sparta loses 1 infantry in Messenia, if there is one, and gains 2 stress points. ¦ Los ilotas huyen de sus amos: Esparta pierde 1 infantería en Mesenia, si la hay, y recibe 2 puntos de estrés.
+Gli iloti fuggono a Pilo: per Sparta 1 fanteria in meno e 2 punti di stress. ¦ The helots flee to Pylos: 1 infantry fewer and 2 stress points for Sparta. ¦ Los ilotas huyen a Pilos: 1 infantería menos y 2 puntos de estrés para Esparta.
+Gli iloti fuggono a Pilo: per Sparta 2 punti di stress. ¦ The helots flee to Pylos: 2 stress points for Sparta. ¦ Los ilotas huyen a Pilos: 2 puntos de estrés para Esparta.
+I remi di Formione ¦ Phormio’s oars ¦ Los remos de Formión
++4 dadi nelle battaglie navali in cui non hai più navi del nemico. ¦ +4 dice in naval battles where you do not have more ships than the enemy. ¦ +4 dados en las batallas navales en que no tienes más naves que el enemigo.
+Coloni sulle isole ¦ Settlers on the islands ¦ Colonos en las islas
+2 fanterie arrivano subito in Eubea, a Naupatto o a Corcira. ¦ 2 infantry arrive at once in Euboea, Naupactus or Corcyra. ¦ 2 infanterías llegan enseguida a Eubea, a Naupacto o a Córcira.
+Alleanza con Argo ¦ Alliance with Argos ¦ Alianza con Argos
+Argo, se è ancora neutrale, entra in guerra con il suo esercito accanto ad Atene. Si gioca dal round 3. ¦ Argos, if still neutral, enters the war with its army beside Athens. Playable from round 3. ¦ Argos, si aún es neutral, entra en guerra con su ejército junto a Atenas. Se juega desde la ronda 3.
+Argo entra in guerra accanto ad Atene. ¦ Argos enters the war beside Athens. ¦ Argos entra en guerra junto a Atenas.
+# Carte della Lega di Delo
+Frombolieri di Rodi ¦ Slingers of Rhodes ¦ Honderos de Rodas
++3 dadi nelle battaglie di terra in cui hai almeno 1 reparto di peltasti. ¦ +3 dice in land battles where you have at least 1 peltast unit. ¦ +3 dados en las batallas de tierra en que tienes al menos 1 unidad de peltastas.
+Le navi del grano ¦ The grain ships ¦ Las naves del grano
+Ricevi subito 1 denaro e 4 provviste. ¦ Gain at once 1 silver and 4 supplies. ¦ Recibe enseguida 1 de dinero y 4 suministros.
+La festa di Delo ¦ The festival of Delos ¦ La fiesta de Delos
+Le navi di Chio ¦ The ships of Chios ¦ Las naves de Quíos
+2 triremi arrivano subito nel Mare Egeo, nel Mare di Tracia o nel Mare Icario, se non ci sono navi nemiche. ¦ 2 triremes arrive at once in the Aegean Sea, the Thracian Sea or the Icarian Sea, if there are no enemy ships. ¦ 2 trirremes llegan enseguida al Mar Egeo, al Mar de Tracia o al Mar de Icaria, si no hay naves enemigas.
+Fuochi sulle torri ¦ Fires on the towers ¦ Fuegos en las torres
+Alba sulla spiaggia ¦ Dawn on the beach ¦ Amanecer en la playa
++3 dadi quando attacchi un territorio con uno sbarco. ¦ +3 dice when you attack a territory with a landing. ¦ +3 dados cuando atacas un territorio con un desembarco.
+# Carte di Sparta
+Al passo dei flauti ¦ In step with the flutes ¦ Al paso de las flautas
++3 dadi quando attacchi con almeno 1 reparto di opliti scelti. ¦ +3 dice when you attack with at least 1 picked hoplite unit. ¦ +3 dados cuando atacas con al menos 1 unidad de hoplitas escogidos.
+Settecento iloti armati ¦ Seven hundred armed helots ¦ Setecientos ilotas armados
+3 fanterie arrivano subito a Sparta, in Messenia o in Arcadia. ¦ 3 infantry arrive at once in Sparta, Messenia or Arcadia. ¦ 3 infanterías llegan enseguida a Esparta, a Mesenia o a Arcadia.
+La marcia di Brasida ¦ The march of Brasidas ¦ La marcha de Brásidas
+Fino a 3 fanterie passano subito da Sparta a Potidea, ad Ambracia, in Focide o a Megara, se sono in mano al tuo schieramento. ¦ Up to 3 infantry move at once from Sparta to Potidaea, Ambracia, Phocis or Megara, if your side holds them. ¦ Hasta 3 infanterías pasan enseguida de Esparta a Potidea, a Ambracia, a Fócida o a Mégara, si están en manos de tu bando.
+La peste ad Atene ¦ The plague in Athens ¦ La peste en Atenas
+La città è piena di profughi: Atene perde fino a 2 fanterie nella capitale e riceve 2 punti di stress. ¦ The city is full of refugees: Athens loses up to 2 infantry in the capital and gains 2 stress points. ¦ La ciudad está llena de refugiados: Atenas pierde hasta 2 infanterías en la capital y recibe 2 puntos de estrés.
+La peste entra ad Atene: 2 fanterie in meno e 2 punti di stress. ¦ The plague enters Athens: 2 infantry fewer and 2 stress points. ¦ La peste entra en Atenas: 2 infanterías menos y 2 puntos de estrés.
+La peste entra ad Atene: 1 fanteria in meno e 2 punti di stress. ¦ The plague enters Athens: 1 infantry fewer and 2 stress points. ¦ La peste entra en Atenas: 1 infantería menos y 2 puntos de estrés.
+La peste entra ad Atene: 2 punti di stress. ¦ The plague enters Athens: 2 stress points. ¦ La peste entra en Atenas: 2 puntos de estrés.
+Un forte a Decelea ¦ A fort at Decelea ¦ Un fuerte en Decelia
+Un nemico a tua scelta perde fino a 3 denaro e 1 ferro. ¦ An enemy of your choice loses up to 3 silver and 1 iron. ¦ Un enemigo a tu elección pierde hasta 3 de dinero y 1 de hierro.
+Il messaggio sul bastone ¦ The message on the staff ¦ El mensaje en el bastón
+# Carte di Corinto
+Nuovi cantieri ¦ New shipyards ¦ Nuevos astilleros
+Navi sopra l’Istmo ¦ Ships across the Isthmus ¦ Naves sobre el Istmo
+Fino a 3 tue navi da guerra passano subito a terra dal Golfo di Corinto al Golfo Saronico, o al contrario. Serve Corinto. ¦ Up to 3 of your warships are hauled at once overland from the Gulf of Corinth to the Saronic Gulf, or the other way. You need Corinth. ¦ Hasta 3 de tus naves de guerra pasan enseguida por tierra del Golfo de Corinto al Golfo Sarónico, o al revés. Hace falta Corinto.
+Corinto trascina 1 nave sopra l’Istmo. ¦ Corinth hauls 1 ship across the Isthmus. ¦ Corinto arrastra 1 nave sobre el Istmo.
+Corinto trascina {0#} navi sopra l’Istmo. ¦ Corinth hauls {0} ships across the Isthmus. ¦ Corinto arrastra {0} naves sobre el Istmo.
+I cavalieri di Siracusa ¦ The horsemen of Syracuse ¦ Los jinetes de Siracusa
+2 squadroni di cavalleria leggera arrivano subito a Siracusa, a Corinto o ad Ambracia. ¦ 2 light cavalry squadrons arrive at once in Syracuse, Corinth or Ambracia. ¦ 2 escuadrones de caballería ligera llegan enseguida a Siracusa, a Corinto o a Ambracia.
+Prue rinforzate ¦ Reinforced prows ¦ Proas reforzadas
++4 dadi nelle battaglie navali in cui hai almeno 1 trireme pesante. ¦ +4 dice in naval battles where you have at least 1 heavy trireme. ¦ +4 dados en las batallas navales en que tienes al menos 1 trirreme pesado.
+Un trofeo sull’Istmo ¦ A trophy on the Isthmus ¦ Un trofeo en el Istmo
+L’oro dei santuari ¦ Gold of the sanctuaries ¦ El oro de los santuarios
+Ricevi subito 2 denaro, più 1 per Delfi e 1 per Olimpia, se la Focide e l’Elide sono in mano al tuo schieramento. ¦ Gain at once 2 silver, plus 1 for Delphi and 1 for Olympia, if your side holds Phocis and Elis. ¦ Recibe enseguida 2 de dinero, más 1 por Delfos y 1 por Olimpia, si Fócida y Élide están en manos de tu bando.
+# Carte di Tebe
+Venticinque file di scudi ¦ Twenty-five rows of shields ¦ Veinticinco filas de escudos
+Il tubo che soffia fuoco ¦ The fire-blowing tube ¦ El tubo que sopla fuego
++4 dadi quando attacchi un territorio difeso da mura. ¦ +4 dice when you attack a territory defended by walls. ¦ +4 dados cuando atacas un territorio defendido por murallas.
+Notte di pioggia a Platea ¦ Rainy night at Plataea ¦ Noche de lluvia en Platea
+I cavalli della Beozia ¦ The horses of Boeotia ¦ Los caballos de Beocia
+Dietro la collina ¦ Behind the hill ¦ Detrás de la colina
+Undici capi per la Beozia ¦ Eleven leaders for Boeotia ¦ Once jefes para Beocia
+# Comandanti
+Pericle ¦ Pericles ¦ Pericles
+Stratego di Atene ¦ General of Athens ¦ Estratego de Atenas
+Nel 431 a.C. fece entrare i contadini dell’Attica dentro le Lunghe Mura e affidò la guerra alle navi. Morì nel 429 a.C., durante la peste. ¦ In 431 BC he brought the farmers of Attica inside the Long Walls and trusted the war to the ships. He died in 429 BC, during the plague. ¦ En 431 a. C. metió a los campesinos del Ática dentro de los Muros Largos y confió la guerra a las naves. Murió en 429 a. C., durante la peste.
+Pazienza dietro le mura ¦ Patience behind the walls ¦ Paciencia tras los muros
++2 dadi quando difende un territorio con almeno 1 cinta di mura ¦ +2 dice when defending a territory with at least 1 ring of walls ¦ +2 dados cuando defiende un territorio con al menos 1 cinturón de murallas
+Non accetta battaglie a terra: aspetta, e colpisce dal mare. ¦ He refuses battle on land: he waits, and strikes from the sea. ¦ No acepta batallas en tierra: espera, y golpea desde el mar.
+Lasciate i campi. Gli uomini valgono più degli olivi. ¦ Leave the fields. Men are worth more than olive trees. ¦ Dejad los campos. Los hombres valen más que los olivos.
+Ora tornate alle navi, senza inseguire nessuno. ¦ Now back to the ships, and chase nobody. ¦ Ahora volved a las naves, sin perseguir a nadie.
+Un discorso breve, stavolta: bravi. ¦ A short speech this time: well done. ¦ Un discurso breve, esta vez: bravo.
+Gli alberi tagliati ricrescono. ¦ Trees that are cut down grow back. ¦ Los árboles talados vuelven a crecer.
+Temo i nostri errori più dei loro piani. ¦ I fear our mistakes more than their plans. ¦ Temo más nuestros errores que sus planes.
+La città è ancora la scuola di tutta la Grecia. ¦ The city is still the school of all Greece. ¦ La ciudad sigue siendo la escuela de toda Grecia.
+Avevo previsto tutto, tranne la sfortuna. ¦ I had foreseen everything, except bad luck. ¦ Lo había previsto todo, menos la mala suerte.
+Hai firmato nel marmo e cancellato con il dito. ¦ You signed in marble and wiped it away with a finger. ¦ Firmaste en mármol y lo borraste con el dedo.
+Formione ¦ Phormio ¦ Formión
+Ammiraglio ateniese ¦ Athenian admiral ¦ Almirante ateniense
+Nel 429 a.C. teneva la base di Naupatto con venti triremi. Vinse due battaglie contro flotte molto più grandi. ¦ In 429 BC he held the base at Naupactus with twenty triremes. He won two battles against much larger fleets. ¦ En 429 a. C. defendía la base de Naupacto con veinte trirremes. Ganó dos batallas contra flotas mucho mayores.
+Il vento del mattino ¦ The morning wind ¦ El viento de la mañana
++2 dadi nelle battaglie navali con almeno 2 triremi ¦ +2 dice in naval battles with at least 2 triremes ¦ +2 dados en las batallas navales con al menos 2 trirremes
+Gira attorno al nemico e aspetta che si metta in disordine. ¦ He circles the enemy and waits for him to fall into disorder. ¦ Da vueltas al enemigo y espera a que se desordene.
+Loro hanno più navi. Noi sappiamo remare. ¦ They have more ships. We know how to row. ¦ Ellos tienen más naves. Nosotros sabemos remar.
+Hanno sbattuto i remi tra loro. Il vento ha fatto il resto. ¦ They tangled their own oars. The wind did the rest. ¦ Chocaron remo contra remo. El viento hizo el resto.
+Raccogliete i naufraghi, poi si cena. ¦ Pick up the shipwrecked, then we eat. ¦ Recoged a los náufragos, y luego a cenar.
+Oggi il golfo era troppo stretto. ¦ Today the gulf was too narrow. ¦ Hoy el golfo era demasiado estrecho.
+Rimettete i remi in acqua. Si ricomincia. ¦ Oars back in the water. We start again. ¦ Los remos al agua otra vez. Volvemos a empezar.
+Venti navi bastano, se nessuno parla durante la manovra. ¦ Twenty ships are enough, if nobody talks during the manoeuvre. ¦ Veinte naves bastan, si nadie habla durante la maniobra.
+Ci hanno chiuso contro la riva. Lì non si vira. ¦ They pinned us against the shore. There is no turning there. ¦ Nos encerraron contra la orilla. Allí no se puede virar.
+I patti del porto si rispettano anche al largo. ¦ Pacts made in harbour hold at sea too. ¦ Los pactos del puerto se respetan también mar adentro.
+Brasida ¦ Brasidas ¦ Brásidas
+Comandante spartano ¦ Spartan commander ¦ Comandante espartano
+Nel 424 a.C. attraversò la Grecia con un piccolo esercito e convinse Anfipoli ad aprirgli le porte. Morì difendendola, nel 422 a.C. ¦ In 424 BC he crossed Greece with a small army and persuaded Amphipolis to open its gates to him. He died defending it, in 422 BC. ¦ En 424 a. C. cruzó Grecia con un pequeño ejército y convenció a Anfípolis de abrirle las puertas. Murió defendiéndola, en 422 a. C.
+Pochi e veloci ¦ Few and fast ¦ Pocos y rápidos
++2 dadi quando attacca con non più di 4 unità di terra ¦ +2 dice when attacking with no more than 4 land units ¦ +2 dados cuando ataca con no más de 4 unidades de tierra
+Marcia lontano da casa e arriva dove nessuno lo aspetta. ¦ He marches far from home and turns up where nobody expects him. ¦ Marcha lejos de casa y llega donde nadie lo espera.
+Guardate le loro lance: tremano. Andiamo. ¦ Look at their spears: they are shaking. Let’s go. ¦ Mirad sus lanzas: tiemblan. Vamos.
+Aprite le porte: resterete liberi. ¦ Open the gates: you will stay free. ¦ Abrid las puertas: seguiréis libres.
+Bene. Prima di sera saremo più a nord. ¦ Good. Before evening we shall be further north. ¦ Bien. Antes de la noche estaremos más al norte.
+Per uno Spartano parlo troppo. Oggi sto zitto. ¦ For a Spartan I talk too much. Today I keep quiet. ¦ Para ser espartano hablo demasiado. Hoy me callo.
+Lo scudo l’ho perso, la strada no. ¦ I lost my shield, not my way. ¦ Perdí el escudo, el camino no.
+Le città mi hanno aperto le porte. Bastava chiedere. ¦ The cities opened their gates to me. I only had to ask. ¦ Las ciudades me abrieron las puertas. Bastaba con pedirlo.
+Ho chiesto rinforzi a Sparta. Aspetto ancora. ¦ I asked Sparta for reinforcements. I am still waiting. ¦ Pedí refuerzos a Esparta. Sigo esperando.
+Avevi giurato davanti agli dei. Loro ricordano. ¦ You swore before the gods. They remember. ¦ Lo juraste ante los dioses. Ellos recuerdan.
+Aristeo ¦ Aristeus ¦ Aristeo
+Generale di Corinto ¦ General of Corinth ¦ General de Corinto
+Nel 432 a.C. portò duemila uomini in aiuto a Potidea. Nel 430 a.C. fu catturato in Tracia, mentre andava a chiedere aiuto alla Persia. ¦ In 432 BC he brought two thousand men to help Potidaea. In 430 BC he was captured in Thrace, on his way to ask Persia for help. ¦ En 432 a. C. llevó dos mil hombres en ayuda de Potidea. En 430 a. C. fue capturado en Tracia, cuando iba a pedir ayuda a Persia.
+Volontari per amicizia ¦ Volunteers out of friendship ¦ Voluntarios por amistad
+Cerca sempre un amico con cui dividere la battaglia. ¦ He always looks for a friend to share the battle with. ¦ Siempre busca un amigo con quien compartir la batalla.
+Potidea è nostra figlia. Una figlia non si lascia sola. ¦ Potidaea is our daughter. You do not leave a daughter alone. ¦ Potidea es hija nuestra. A una hija no se la deja sola.
+Mandate la notizia a Sparta, che si svegli. ¦ Send the news to Sparta, and wake her up. ¦ Mandad la noticia a Esparta, a ver si despierta.
+Metà del merito è vostro. Metà del conto anche. ¦ Half the credit is yours. So is half the bill. ¦ La mitad del mérito es vuestra. La mitad de la cuenta también.
+Siamo tornati lungo la scogliera, sotto le frecce. ¦ We came back along the breakwater, under the arrows. ¦ Volvimos por la escollera, bajo las flechas.
+Serve altro oro. So a chi chiederlo. ¦ We need more gold. I know whom to ask. ¦ Hace falta más oro. Sé a quién pedirlo.
+Corinto può di nuovo vendere vasi a tutti. ¦ Corinth can sell vases to everyone again. ¦ Corinto puede volver a vender vasijas a todos.
+Mi hanno preso sulla strada per la Persia. ¦ They caught me on the road to Persia. ¦ Me atraparon camino de Persia.
+Tra mercanti la parola vale più dell’argento. ¦ Among merchants a word is worth more than silver. ¦ Entre mercaderes la palabra vale más que la plata.
+Pagonda ¦ Pagondas ¦ Pagondas
+Capo dell’esercito beota ¦ Leader of the Boeotian army ¦ Jefe del ejército beocio
+Nel 424 a.C. vinse gli Ateniesi a Delio. Mise i Tebani su venticinque file e nascose la cavalleria dietro una collina. ¦ In 424 BC he beat the Athenians at Delium. He drew up the Thebans twenty-five deep and hid the cavalry behind a hill. ¦ En 424 a. C. venció a los atenienses en Delio. Formó a los tebanos en veinticinco filas y escondió la caballería detrás de una colina.
++2 dadi quando combatte con almeno 2 squadroni di cavalleria ¦ +2 dice when fighting with at least 2 cavalry squadrons ¦ +2 dados cuando combate con al menos 2 escuadrones de caballería
+Sceglie bene il terreno e tiene nascosta una riserva. ¦ He picks his ground well and keeps a reserve hidden. ¦ Elige bien el terreno y guarda una reserva escondida.
+Il confine è qui. Chi lo passa mi trova. ¦ The border is here. Whoever crosses it will find me. ¦ La frontera está aquí. Quien la cruce me encontrará.
+Hanno visto spuntare i cavalli e sono scappati. ¦ They saw the horses appear and ran. ¦ Vieron aparecer los caballos y huyeron.
+Venticinque file. Lo dicevo io. ¦ Twenty-five rows. I told you so. ¦ Veinticinco filas. Ya lo decía yo.
+La prossima collina la scelgo più alta. ¦ Next time I shall pick a higher hill. ¦ La próxima colina la elijo más alta.
+Troppa pianura, oggi. ¦ Too much open plain today. ¦ Demasiada llanura, hoy.
+I vicini adesso bussano, prima di entrare. ¦ The neighbours now knock before they come in. ¦ Ahora los vecinos llaman antes de entrar.
+Ho guardato solo davanti. Il pericolo era di lato. ¦ I only looked ahead. The danger was to the side. ¦ Solo miré al frente. El peligro estaba al lado.
+Eravamo vicini di casa. Adesso siamo solo vicini. ¦ We were good neighbours. Now we only live nearby. ¦ Éramos buenos vecinos. Ahora solo vivimos cerca.

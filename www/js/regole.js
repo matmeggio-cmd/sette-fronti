@@ -23,6 +23,8 @@ export const ponteAereo=g=>{const s=sacca(g);return!!s?.size&&al(g,'SGE')&&PISTE
 // dadi in meno per chi difende un territorio chiuso: 1 per ogni round di accerchiamento, uno solo se il ponte aereo funziona
 export const fame=(g,i)=>chiuso(g,i)?Math.min(ponteAereo(g)?1:MAXG,g.sp?.sac?.[i]||0):0;
 // città che la Germania non deve svuotare: quota della forza nemica vicina che l'IA trattiene
+// unità che l'IA lascia comunque in un territorio lontano dal fronte
+export const guarnigione=(g,n,i)=>pk()?.guarnigione?.(g,n,i)||0;
 export const presidio=(n,i)=>pk()?.presidio?.(n,i)||MAP.th==='st'&&(n==='SGE'?{jcen:.85,jfab:.85,jkal:.5}[i]:0)||0;
 // quanto cambia la sacca se un territorio passa di mano: aiuta l'IA a chiudere e a riaprire l'accerchiamento
 export const pregio=(g,i)=>{if(pk())return pk().pregio?.(g,i)||0;if(MAP.th==='al'||MAP.th==='si')return strada(g,i);if(MAP.th!=='st')return 0;const k=asse(g),j=IDS.indexOf(i),h=k.slice(0,j)+(k[j]==='1'?'0':'1')+k.slice(j+1);return Math.min(40,Math.abs(stacco(h).size-stacco(k).size)*5)};
