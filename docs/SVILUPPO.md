@@ -682,6 +682,23 @@ La battaglia usa tutto lo schermo: `campo()` in `battleview.js` mette scena, rit
 - `map.attesa` evita di disegnare la mappa prima che ci sia una partita da mostrare: all'avvio è un disegno intero in meno.
 - Prova: `node test/tasti.mjs`.
 
+## Che cosa si carica quando
+Fino al menu si scaricano motore, interfaccia, mappa del mondo e, di ogni guerra, solo i dati del menu. Il resto passa da `www/js/carica.js`.
+
+| Quando | Che cosa |
+|---|---|
+| Avvio | codice, `mapdata.js`, `pacchi/<id>/{index,nazioni,guerra}.js` (`PACCHI`), `ere/<era>.js`, `lang/<lingua>.js` se non è italiano |
+| Dopo il menu | `anteprime.js` (mappe semplificate e ritratti per scegliere la guerra), poi il service worker con tutto il codice, le mappe e le immagini |
+| Quando si apre una guerra | mappa e rilievo (`mappe/<id>.js`, `-terra.js`), anche per le guerre vecchie con una mappa propria; per i pacchetti comandanti, carte, scene, regole, `lang/<lingua>-<id>.js` e, la prima volta, le figure delle epoche (`ere/figure.js`) |
+| Al primo ascolto | musica e rumori delle altre epoche; poi restano in memoria. Senza rete e mai ascoltati: la guerra si gioca senza la loro musica |
+
+- **Regola**: prima di `setScenario`, `newGame`, `migrate` o di mostrare un volto si aspetta `apri(scenario)` di `modes.js` (o `carica(teatro)`). Se manca, `teatro()` dà l'errore «Guerra non ancora caricata». In `ui.js` si usa `pronti(…)`: dopo un quarto di secondo mostra «Carico la guerra…», se la rete manca offre «Riprova».
+- **Tabelle**: chi ne ha una da riempire (carte, volti, indole, figure, lingue) si iscrive con `quando(f)`; `f` riceve anche le guerre già arrivate. Non si legge `PACCHI[k].chi` o `.carte` al momento dell'importazione.
+- **Strade coperte**: nuova partita, «Continua», partite salvate, file importato (`SV.scenariNelFile` prima di `SV.leggi`, che altrimenti scarterebbe la partita), comandanti, rivincita, sala. In rete ospite e TV passano da `inFila`: i messaggi aspettano la guerra e poi si applicano nello stesso ordine; finché non arriva si riprova da soli.
+- **Versioni**: `versione.js` è scritto da `tools/sw.mjs`. Prima di aprire una guerra la pagina lo rilegge: se il sito è cambiato si ricarica una volta, così non si mescolano file vecchi e nuovi. Con il service worker attivo i file vengono tutti dalla stessa memoria e non succede mai.
+- **File generati** da `npm run -s sw`: `pacchi.js`, `lang/*`, `anteprime.js`, `versione.js`, `sw.js`. Non si correggono a mano.
+- **Prove**: `test/pigra.test.mjs` (ogni guerra da sola è identica a tutte insieme; nulla di pesante all'avvio) e `node test/avvio-freddo.mjs [cartella] [parti]` (15 guerre a freddo, salvataggi, file, rete con mappa in ritardo, guasti, versione nuova, lingue, comandanti, senza rete). `test/avvio.mjs` è l'aiuto comune delle altre prove. Le prove senza browser importano `test/tutto.mjs` per prima cosa.
+
 ## Avviso di versione nuova
 
 `pwa.js` segue il service worker: quando una versione nuova è scaricata e aspetta, il menu mostra in alto «C'è una versione nuova» con «Aggiorna ora» e «Più tardi». Compare solo nel menu, mai durante una partita. «Aggiorna ora» manda `subentra` al service worker, che subentra solo se il gioco è aperto in una finestra sola; altrimenti risponde `altre` e il menu chiede di chiudere le altre. Al ritorno nell'app il controllo si ripete, al massimo ogni mezz'ora. Chi ha una versione più vecchia dell'avviso non può vederlo: per quella volta chiude il gioco del tutto e lo riapre. Prova: `node test/nuova.mjs [cartella] [lingua] [p=320x568]`.

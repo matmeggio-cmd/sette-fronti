@@ -27,6 +27,15 @@ Le regole, i costi, i dadi e le guerre esistenti non cambiano mai. Un pacchetto 
 | `quadro` | `[x,y,larghezza]` del riquadro nella miniatura del menu | `QU` in `casa.js` |
 | `musica`, `lessico` | facoltativi: codice della musica e parole a schermo, se diversi dall'era | `js/ere/*.js` |
 
+### Leggero e pesante
+
+All'avvio si scaricano soltanto `index.js`, `nazioni.js` e `guerra.js` di ogni guerra: servono al menu. Mappa, `carta`, `comandanti.js`, `carte.js`, `scene.js` e `regole.js` arrivano quando la guerra si apre (vedi docs/SVILUPPO.md, «Che cosa si carica quando»). Perciò:
+
+- `index.js` resta nella forma degli altri: importazioni in cima e un solo `export default {…}` con `mappa, carta, ...comandanti, carte, scene, regole` per nome. `tools/pacchi.mjs` lo legge come testo per dividere le due parti, e si ferma se non lo capisce.
+- `nazioni.js` e `guerra.js` non importano le parti pesanti né disegni: ogni KB lì pesa sull'avvio di tutti.
+- I testi di `testi-<id>.txt` vanno in un file di lingua caricato con la guerra. Ci pensa `tools/lingue.mjs`; quelli visibili nel menu e le frasi con segnaposto restano nel file comune. Una parola composta dal codice e usata da più guerre si scrive in `testi-comuni.txt`.
+- Ogni prova nuova comincia con `import './tutto.mjs';` prima delle altre importazioni del gioco, altrimenti `setScenario` dice «Guerra non ancora caricata». `GUERRA=<id>` carica soltanto quella.
+
 ### Ganci di `regole` (tutti facoltativi)
 
 `inizio(g)` stato iniziale dentro `g.sp`; `ordini(g,n)` ordini in più o in meno; `round(g)` a inizio round; `bonus(g,b,give,h)` dadi in battaglia, `give(lato,dadi,motivo)`; `dopo(g,b)` fine battaglia; `preso(g,i,nuovo,vecchio)`; `fine(g)` → `{w,why}` o niente; `chiuso(g,i)` territorio isolato (se il pacco ha una nota per quel territorio, è la nota a spiegarlo); `fuoriTiro(g,n,i)` dove non si può andare; `pista`, `volo`, `magra`, `oltremare`, `freddo`; `gallerie(g,n,i)` → territori lontani dove le truppe di terra possono sbucare da `i` (anche nemici), `largaGalleria` unità al massimo per ordine (4). L'IA li usa da sola; `preda(g,n,i)` → vero se l'IA può invadere il territorio neutrale `i`. **Senza questo gancio l'IA non attacca mai un neutrale**.
@@ -90,7 +99,7 @@ Un territorio di terraferma dove non passano strade (un valico) si segna con `is
 
 1. `V=1 node tools/mappe.mjs <id>`: nessuna isolata, nessun centro fuori, adiacenze guardate una per una; poi `node tools/rails.mjs <id>`; la mappa è stata **vista** a schermo intero e da telefono.
 2. Dai 26 ai 45 territori di terra, 2–5 nazioni, almeno due modi diversi di vincere per ciascun lato, terreno e distanze che danno scelte vere.
-3. `SOLO=<id> node --test test/pacchi.test.mjs` passa; le prove di teatri, carte e lingue passano; `test/regole-<id>.test.mjs` prova ogni regola speciale.
+3. `SOLO=<id> node --test test/pacchi.test.mjs` passa; `node --test test/pigra.test.mjs` e `GUERRA=<id> node tools/frasi-mancanti.mjs <id> en` (e `es`) confermano che non manca nulla quando la guerra si carica da sola; le prove di teatri, carte e lingue passano; `test/regole-<id>.test.mjs` prova ogni regola speciale.
 4. Equilibrio IA contro IA con `node test/sim.mjs 200 <dcol|d6> <vc|cap> <id> <regole>`: tra 42 e 58% per lato con zero, due, quattro e tutte le regole, dadi `d6` e `dcol`, vittoria `vc` e `cap`; `nessuno` sotto il 5%. Si corregge con schieramento, ordini, rendite e `bid`, mai con le regole generali.
 5. `SOLO=<id> node test/teatri.mjs <cartella>` senza errori in it-IT, en-GB ed es-ES, e le immagini **guardate**: niente testi tagliati, figure giuste, nomi leggibili.
 6. Testi originali e storicamente esatti, brevi e semplici. Nessun simbolo nazista. Nessun nome, mappa, testo o numero preso da altri giochi, nessun mondo di proprietà altrui.
