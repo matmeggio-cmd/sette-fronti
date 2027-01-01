@@ -18,7 +18,7 @@ export default ({R,IDS,NAT,ORDER,U,E,rg,uq,Up,lontano})=>{
    // nella foresta combatte solo la testa della colonna: le altre unità restano sulla strada, senza dadi e senza perdite
    if(FORESTA.includes(i)){const T=b.B.AX.filter(x=>U[x.t].k==='L').sort((x,y)=>U[y.t].v-U[x.t].v),via=new Set(T.slice(testa(g)));if(via.size){b.B.AX=b.B.AX.filter(x=>!via.has(x));give('AL',CODA,'colonna spezzata')}}
    if(sulGhiaccio(g,i,b.att))give(b.att,-SCOPERTI,'allo scoperto sul ghiaccio')},
-  dopo(g,b){const i=b.reg;if(b.sea||b.att!=='AX'||!muro(g,i)||cannoni(b)<CANNONI)return;g.sp.lin[i]--;E.log(g,muro(g,i)?`Breccia nella linea Mannerheim ${rg(i,'a')}: ora chi difende lancia ${muro(g,i)===1?'1 dado':muro(g,i)+' dadi'} in più.`:`La linea Mannerheim è distrutta ${rg(i,'a')}.`,i)},
+  dopo(g,b){const i=b.reg;if(b.notes.some(t=>/colonna spezzata/.test(t)))g.sp.nc=(g.sp.nc||0)+1;if(b.notes.some(t=>/sul ghiaccio/.test(t)))g.sp.ng=(g.sp.ng||0)+1;if(b.sea||b.att!=='AX'||!muro(g,i)||cannoni(b)<CANNONI)return;g.sp.lin[i]--;E.log(g,muro(g,i)?`Breccia nella linea Mannerheim ${rg(i,'a')}: ora chi difende lancia ${muro(g,i)===1?'1 dado':muro(g,i)+' dadi'} in più.`:`La linea Mannerheim è distrutta ${rg(i,'a')}.`,i)},
   preso(g,i,n){if(!LINEA.includes(i)||NAT[n].s!=='AX'||!g.sp.lin?.[i])return;g.sp.lin[i]=0;E.log(g,`La linea Mannerheim è distrutta ${rg(i,'a')}.`,i)},
   largaGalleria:POSTI,
   gallerie:(g,n,i)=>gelato(g)?oltre(i):[],
@@ -38,5 +38,5 @@ export default ({R,IDS,NAT,ORDER,U,E,rg,uq,Up,lontano})=>{
    return o},
   stato(g){const C=FORESTA.filter(i=>coda(g,i)>0);return[
    ['Linea Mannerheim',LINEA.map(i=>`${R[i].n} ${lato(g,i)==='AX'?0:muro(g,i)}`).join(', ')+'. Sono i dadi in più per chi la difende.'],
-   ['Colonne nella foresta',C.length?`troppo lunghe ${C.map(i=>rg(i,'a')).join(', ')}.`:'nessuna colonna sovietica è troppo lunga.'],
+   ['Colonne nella foresta',C.length>1?`${C.length} colonne sono troppo lunghe.`:C.length?`troppo lunga ${rg(C[0],'a')}.`:'nessuna colonna sovietica è troppo lunga.'],
    ['Strade di ghiaccio',gelato(g)?'aperte: Terijoki e Viipuri, Summa e Kotka, Rautu e Käkisalmi, Salmi e Sortavala.':`si aprono al round ${GELO}.`]]}}};
