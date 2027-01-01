@@ -159,7 +159,7 @@ Le mura di Bamburgh ¦ The walls of Bamburgh ¦ Las murallas de Bamburgh
 Razzia di confine ¦ Border raid ¦ Correría en la frontera
 Un territorio nemico confinante con il tuo perde 1 reparto di fanti. Deve averne almeno 2. ¦ An enemy territory next to yours loses 1 billmen company. It must have at least 2. ¦ Un territorio enemigo vecino al tuyo pierde 1 compañía de alabarderos. Debe tener al menos 2.
 Lana e carbone ¦ Wool and coal ¦ Lana y carbón
-Ricevi subito 1 denaro e 4 provviste. ¦ Receive 1 money and 4 supplies at once. ¦ Recibe enseguida 1 de dinero y 4 de provisiones.
+Ricevi subito 4 provviste e 1 denaro. ¦ Receive 4 supplies and 1 money at once. ¦ Recibe enseguida 4 de provisiones y 1 de dinero.
 Fermi sulla collina ¦ Standing on the hill ¦ Firmes en la colina
 # Comandanti: York
 Edoardo di York ¦ Edward of York ¦ Eduardo de York

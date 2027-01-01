@@ -447,6 +447,21 @@ Pacchetto `www/js/pacchi/alessandro/` (id `alessandro`, era `antica`, epoca `ant
 - Partita in una sera: 700 partite per tipo di dadi, base 20 e 21, nessuna correzione; la puntata per «tutte le regole» lì non vale. A controllo, 100 partite per caso: la Macedonia vince il 46 e il 46% (dadi con i numeri, senza regole e con tutte), il 53 e il 52% (colorati).
 - Prove: `test/regole-alessandro.test.mjs`.
 
+## Atene contro Sparta: la Grecia del 431 a.C.
+
+Pacchetto `www/js/pacchi/grecia/` (id `grecia`, era `antica`, epoca `antichita`): 42 territori, 11 mari, 5 nazioni, 30 carte. Lega del Peloponneso (Sparta, Corinto, Tebe) contro Lega di Delo (Atene, alleati delle isole). La mappa (`tools/teatri/grecia.mjs`, `FINI=1`) va dalla Sicilia orientale alla Propontide; la Sicilia è avvicinata nell'angolo in basso a sinistra. Epidamno è `isl:2`. Neutrali: Argo, Etolia, Epiro, Macedonia, Melo e le tre terre del Gran Re (Dascilio, Sardi, Caria).
+
+- Lunghe Mura (`fuoriTiro`): la Lega del Peloponneso non può attaccare Atene. All'inizio di ogni round si guarda il Golfo Saronico: se ci sono navi nemiche, e non meno di quelle della Lega di Delo, `g.sp.ass` vale 1 e per quel round la città si può attaccare.
+- Strada del grano: `GRANO` (Bisanzio, Ellesponto) e `ROTTA` (Propontide, Mare di Tracia, Egeo, Golfo Saronico). Se un anello è rotto Atene riceve 2 stress, altrimenti 3 provviste. `rotto(g)` dice dove.
+- Oro del Gran Re: dal round 3 chi ha meno navi da guerra riceve 3 denaro e 1 trireme (`CANTIERI`: dove approda). Chi conquista una terra persiana lo perde per sempre (`g.sp.off`).
+- IA: `rotta` manda le flotte nel Golfo Saronico e sulla via del grano, `foga` spinge su Atene solo sotto assedio, `presidio` tiene Atene e gli Stretti, `preda` lascia Melo alla Lega di Delo.
+- Quante volte scattano, 40 partite tra IA (dadi con i numeri, città, nessuna regola): assedi 16, round di fame 37 contro 359 di pane, oro 277 volte al Peloponneso e 14 ad Atene.
+- Vittoria: 12 città chiave il Peloponneso, 16 la Lega di Delo; dopo 10 round conta chi ha guadagnato di più. Con «capitali»: Atene, oppure due tra Bisanzio, Anfipoli, Corcira e Lesbo; Sparta, oppure due tra Corinto, Tebe, Siracusa e Megara.
+- Equilibrio tra IA, vittorie del Peloponneso su 200 partite per caso, con 0, 2, 2b, 4 e tutte le regole: dadi con i numeri 55, 46, 48, 52, 56% (città) e 56, 48, 54, 52, 46% (capitali); dadi colorati 47, 44, 49, 57, 46% e 45, 48, 55, 54, 50%. Nessuna partita senza vincitore, durata media 8,8–9,8 round. I cinque casi più lontani dal 50%, rifatti con 600 partite: tra 45 e 56%. Attenzione: poche fanterie in Eubea o in Attica spostano il risultato di 20 punti; per ritoccare usare la Tessaglia.
+- Partita in una sera: 700 partite per tipo di dadi, base −6 e −4. A controllo il Peloponneso vince il 50% (dadi con i numeri) e il 49% (colorati) senza regole, 100 partite; il 52 e il 47% con tutte, 200 partite.
+- Figure nuove dell'era, utili anche ad altre guerre antiche: `spartano`, `peltasta`, `trirpes`. In `fondali.js` il monumento `monte` ha il portale solo nella scena `giappone`.
+- Prove: `test/regole-grecia.test.mjs`.
+
 ## Giappone dei samurai: 1600
 
 Pacchetto `www/js/pacchi/samurai/` (id `samurai`, era `medio`, epoca `medioevo`): 40 province e 11 mari, 5 clan, 30 carte. Esercito dell'Ovest (Toyotomi, Mori, Shimazu) contro Esercito dell'Est (Tokugawa, Date). La mappa nasce da `tools/teatri/samurai.mjs` con `FINI=1`: la proiezione segue l'arco del Giappone e lo raddrizza, e una lente allarga la zona fra Omi e Owari. Le province sono semplificate: Ueda è staccata da Shinano, Kaga comprende Noto ed Etchu, Mino comprende Hida.
@@ -503,6 +518,20 @@ Guerra a pacchetto (`www/js/pacchi/secessione/`, id `secessione`, era ed epoca `
 - Partita in una sera: 700 partite per tipo di dadi, base 18 e 23.
 - Figure nuove dell'era, usabili da tutti: `batteria` (batteria a cavallo) e `cannone6` (cannone con i serventi in kepì), in `imperi-figure.js`.
 - Prove: `test/regole-secessione.test.mjs`.
+
+## Guerra franco-prussiana: 1870
+
+Guerra a pacchetto (`www/js/pacchi/prussia/`, id `prussia`, era ed epoca `imperi`): 40 territori, 5 mari, 4 nazioni, 24 carte. Alleanza tedesca (Prussia, Stati del Sud) contro Francia (Armata del Reno, Armata della Loira). Belgio, Lussemburgo e Svizzera sono neutrali e chiusi: stanno sullo sfondo. Ferrovie vere, 87 tratte. In `tools/teatri/prussia.mjs` la lente `LENTE` ingrandisce la Lorena; `PARTI` taglia i Länder di oggi.
+
+- Fortezze (`FORTI`: Parigi, Metz, Belfort): +4 dadi a chi le difende. Con almeno 3 territori vicini nemici sono assediate: `chiuso`, e 2 unità di terra si arrendono a ogni round. Le ridotte non si arrendono e la fame non cambia il padrone.
+- Nodi ferroviari (`NODI`, 6): 1 fanteria nei round pari a chi li tiene, se collegati a una capitale dello schieramento. Nel primo round 2 ordini in meno alle nazioni francesi.
+- Repubblica: alla seconda città perduta tra Strasburgo, Metz, Sedan e Parigi (`g.sp.rep`), 3 fanterie a Tours, a Lione e a Lilla se ancora francesi, e fino a 6 stress in meno.
+- Quanto scattano, 40 partite per caso (dadi con i numeri e tutte le regole / dadi colorati / capitali con i numeri): Metz assediata 85, 88, 100%; Belfort 33, 58, 22%; Parigi 15, 20, 45%; Repubblica 88, 95, 93%. L'IA tedesca nelle partite a città passa spesso a sud, verso Digione e Lione, invece di chiudere Parigi.
+- Vittoria: 25 città chiave i tedeschi, 23 i francesi; oppure Metz, Strasburgo e una tra Parigi e Orléans contro Francoforte e Colonia. Dopo 10 round i tedeschi vincono con almeno 24 città, altrimenti vince la Francia.
+- Equilibrio IA contro IA, vittorie tedesche su 200 partite per caso, con 0, 2, 2b, 4 e tutte le regole: dadi con i numeri 54, 55, 51, 56, 54% (città) e 50, 52, 48, 54, 54% (capitali); dadi colorati 44, 51, 54, 45, 52% e 56, 48, 50, 52, 54%. Nessuna partita senza vincitore; durata media 9,2–9,8 round. I rinforzi `bid` a Strasburgo e nel Baden sono molto sensibili: poche unità spostano il risultato di decine di punti. Meglio Châlons, Treviri e Francoforte.
+- Partita in una sera: base 19 e 12 (`cmd` +3), ritoccata dopo la regressione su 700 partite. Con 0, 1, 2 e 7 regole i tedeschi vincono il 44–58% di 200 partite.
+- Figure nuove dell'era, usabili da tutti: `krupp` (cannone d'acciaio con serventi in elmo chiodato) e `bavaro` (fante azzurro con l'elmo a cresta).
+- Prove: `test/regole-prussia.test.mjs`.
 
 ## Futuro: I mondi del Faro
 

@@ -18,12 +18,12 @@ let lexD=null;const rilex=()=>{const m=lexD?.[lang];lex=m?{m,re:new RegExp('(?<!
   if(lex&&globalThis.document)watch()};
 const chiave=()=>lang+lexk;
 const PREP=['','di','a','da','in','su','con','per'],SI=PARTI;
-const Up=s=>s.replace(/\p{L}/u,c=>c.toUpperCase()),Lo=s=>/^\p{Lu}{2}|^\p{Lu}-/u.test(s)?s:s[0].toLowerCase()+s.slice(1),esc=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+const Up=s=>s.replace(/^[^\p{L}\d]*\p{L}/u,c=>c.toUpperCase()),Lo=s=>/^\p{Lu}{2}|^\p{Lu}-/u.test(s)?s:s[0].toLowerCase()+s.slice(1),esc=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
 function build(D){X=D;mem=new Map();ent={};un={};low={};P=[];
   // popoli al plurale dei pacchi («gli Elfi conquistano»): nelle traduzioni [captures|capture] sceglie la seconda forma quando il soggetto {0} è uno di loro
   PL=new Set(ORDER.filter(n=>Object.values(PACCHI).some(p=>p.naz[n])&&/^(i|gli|le)$/.test(NAT[n].a)&&/^(the (?!United )|los |las )/.test(D.nat[n])).map(n=>na(n).toLowerCase()));
   const put=(it,to,p)=>{if(!(it in ent))ent[it]=[to,p]};
-  for(const i of IDS){put(R[i].n,D.reg[i],'bare');if(R[i].vc)put(R[i].vc,D.vc[i]||D.reg[i],'bare')}for(const n of ORDER)put(NAT[n].n,D.nat[n],'bare');for(const s in SI)put(s,D.side[s],'bare');put('Neutrale',D.neutral,'bare');
+  for(const i of IDS){put(R[i].n,D.reg[i],'bare');if(R[i].vc)put(R[i].vc,D.vc[i]||D.vc[R[i].vc]||D.reg[i],'bare')}for(const n of ORDER)put(NAT[n].n,D.nat[n],'bare');for(const s in SI)put(s,D.side[s],'bare');put('Neutrale',D.neutral,'bare');
   for(const p of PREP){for(const n of[...ORDER,'NEU'])put(na(n,p),n==='NEU'?D.neutrals:D.nat[n],p);for(const i of IDS)put(rg(i,p),D.reg[i],p);for(const s in SI)put(uni(SI[s],p,s),D.side[s],p)}
   for(const k in VESTI)for(const t in VESTI[k]){const v=VESTI[k][t],q=D.veste[k][t];un[v[1]]=un[v[2]]=q;low[v[0].toLowerCase()]=Up(q[1]);low[v[1].toLowerCase()]??=Up(q[0])}
   for(const t in BU){un[BU[t][0]]=un[BU[t][1]]=D.unit[t];low[BU[t][2].toLowerCase()]=Up(D.unit[t][1]);low[BU[t][0].toLowerCase()]??=Up(D.unit[t][0])}

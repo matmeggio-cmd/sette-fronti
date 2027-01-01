@@ -33,6 +33,6 @@ P('EPE',{
  rslance:{t:'Lance da oltre il Tweed',d:'2 squadroni di cavalleggeri arrivano subito nel Northumberland, a Durham o nel Cumberland.',...rin(['rsnth','rsdur','rscum'],'mec',2)},
  rsbambu:{t:'Le mura di Bamburgh',d:'+4 dadi quando difendi il Northumberland o Durham.',...dif(4,qui(['rsnth','rsdur']))},
  rsrazzi:{t:'Razzia di confine',d:'Un territorio nemico confinante con il tuo perde 1 reparto di fanti. Deve averne almeno 2.',...trappola},
- rslana:{t:'Lana e carbone',d:'Ricevi subito 1 denaro e 4 provviste.',...dono([1,0,4])},
+ rslana:{t:'Lana e carbone',d:'Ricevi subito 4 provviste e 1 denaro.',...dono([1,0,4])},
  rsferma:{t:'Fermi sulla collina',d:'Perdi subito fino a 4 punti di stress.',...calma(4)}});
 return C};
