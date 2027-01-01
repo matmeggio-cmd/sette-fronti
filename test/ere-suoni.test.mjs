@@ -1,4 +1,5 @@
 // Epoche: musiche con la loro durata, suoni che esistono, icone, sfondi e armi per ogni figura; le guerre moderne non cambiano
+import './tutto.mjs';
 import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';
 import {ERE} from '../www/js/ere.js';import {TEATRI,VESTI} from '../www/js/teatri.js';import {U,NAT} from '../www/js/data.js';import {PACCHI} from '../www/js/pacchi.js';
 import * as E from '../www/js/epoca.js';import {LEN,FX,FXE} from '../www/js/cues.js';import {setScenario} from '../www/js/modes.js';

@@ -1,3 +1,4 @@
+import './tutto.mjs';
 import test from 'node:test';import assert from 'node:assert/strict';
 import * as E from '../www/js/engine.js';import * as A from '../www/js/ai.js';import {ORDER,NAT} from '../www/js/data.js';import {viewFor,applyPlan,applyOps,spyList} from '../www/js/view.js';import {Hub,Link,hello,dec,enc,pack,unpack} from '../www/js/net.js';import {playRound} from './sim.mjs';
 const all={units:1,adv:1,obj:1,ev:1,tech:1,nuc:1,alc:1},game=(o={})=>E.newGame({human:['GER','USSR','UK'],seed:7,mods:all,...o});

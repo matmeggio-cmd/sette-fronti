@@ -1,3 +1,4 @@
+import './tutto.mjs';
 import test from 'node:test';import assert from 'node:assert/strict';
 import {metallo,MED,GRADI,grado,registra,fila,pulita,vuota,mostrina} from '../www/js/carriera.js';import {medaglia2} from '../www/js/premi/medaglie.js';import {SCEN} from '../www/js/modes.js';import {ORDER} from '../www/js/data.js';
 const G=(o={})=>({cfg:{scen:'1942',lv:'norm',...o.cfg},round:9,trad:[],log:[],...o,});

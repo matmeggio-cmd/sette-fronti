@@ -1,3 +1,4 @@
+import './tutto.mjs';
 import test from 'node:test';import assert from 'node:assert/strict';
 import {motore} from '../www/js/tattica/regole.js';import {pensatore} from '../www/js/tattica/ia.js';import * as B from '../www/js/tattica/iwojima.js';import {esporta,leggi} from '../www/js/salva.js';import {N,usa,manca} from '../www/js/tattica/lingua.js';import {TUTTI} from '../www/js/tattica/capi.js';
 const E=motore(B),I=pensatore(E),{G}=E,mare=i=>B.TERRA[B.T[i]].x,pt=n=>B.PUNTI.find(p=>p.n===n).i,nn=(g,t)=>g.u.find(u=>u.n.includes(t)),solo=(g,...q)=>{g.u=q},metti=(g,u,i)=>{u.x=i;g.own[i]=u.s};

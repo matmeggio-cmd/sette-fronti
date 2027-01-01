@@ -1,3 +1,4 @@
+import './tutto.mjs';
 import test from 'node:test';import assert from 'node:assert/strict';
 import {setScenario} from '../www/js/modes.js';
 import * as E from '../www/js/engine.js';import {R,IDS,U,DIE,MAP,ORDER} from '../www/js/data.js';

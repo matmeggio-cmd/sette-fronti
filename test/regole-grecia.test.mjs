@@ -1,4 +1,5 @@
 // Le regole di Atene contro Sparta, una prova per ciascuna.
+import './tutto.mjs';
 import test from 'node:test';import assert from 'node:assert/strict';import * as E from '../www/js/engine.js';import {CARTE} from '../www/js/carte.js';import {SCEN} from '../www/js/modes.js';import {playRound} from './sim.mjs';import {noteDi,statoDi} from '../www/js/regole.js';
 const nuova=(o={})=>E.newGame({human:[],scen:'grecia',combat:'d6',victory:'vc',seed:5,...o}),ROTTA=['gcpro','gctra','gcege','gcsrn'];
 const mari=(g,o={})=>{for(const i in g.reg)if(['gcion','gcsic','gcgco','gclac','gcsrn','gcmir','gcege','gctra','gcica','gcpro','gcpon'].includes(i))g.reg[i].u={};for(const i in o)for(const [n,k] of Object.entries(o[i]))E.add(g,i,n,'dd',k);return g};

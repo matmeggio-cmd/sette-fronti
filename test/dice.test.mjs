@@ -1,3 +1,4 @@
+import './tutto.mjs';
 import test from 'node:test';import assert from 'node:assert/strict';
 import {simulate,facesOf,radius,clampV} from '../www/js/dice.js';import {tidy,setNames,who,WHO} from '../www/js/people.js';
 test('dadi: si fermano nel vassoio, senza sovrapporsi, uguali su ogni schermo',()=>{for(const n of[1,6,13,30])for(const [a,b] of[[900,-300],[-1400,500],[50,1200],[-200,-200]]){const F=facesOf({dice:Array.from({length:n},(_,j)=>['YBGRKW'[j%6],0])}),v=[a,b,180,140],s=simulate('t'+n+a,F,v),P=s.B.map(q=>q.f.at(-1));assert.ok(s.T<3.6,'dura '+s.T);

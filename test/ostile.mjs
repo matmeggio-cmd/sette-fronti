@@ -1,4 +1,5 @@
 // Risposte ostili o rotte da un altro dispositivo: niente eccezioni, stato valido, oggetti di base intatti. Uso: node test/ostile.mjs
+import './tutto.mjs';
 const B='../';const E=await import(B+'www/js/engine.js'),{playRound,check}=await import(B+'test/sim.mjs'),V=await import(B+'www/js/view.js'),{R,NAT,U,IDS,ORDER}=await import(B+'www/js/data.js'),{dec,enc}=await import(B+'www/js/net.js'),T=await import(B+'www/js/trofei.js'),G=await import(B+'www/js/gesti.js'),C=await import(B+'www/js/chat.js'),CA=await import(B+'www/js/carte.js');
 let q=7;const rn=()=>(q=q*48271%2147483647)/2147483647,p=a=>a[Math.floor(rn()*a.length)];const strani=['__proto__','constructor','toString','',null,undefined,0,-1,1e9,1.5,NaN,{},[],[[]],{a:1},'GER','USSR','ucr','xx',true,'hasOwnProperty'];
 const quasi=()=>rn()<.45?p(strani):rn()<.4?p(IDS):rn()<.5?p(ORDER):p(Object.keys(U));const obj=()=>{const o={};for(let k=0;k<3;k++)o[String(quasi())]=rn()<.6?Math.floor(rn()*9):quasi();return o};

@@ -1,4 +1,5 @@
 // Le regole della guerra franco-prussiana, una prova per ciascuna.
+import './tutto.mjs';
 import test from 'node:test';import assert from 'node:assert/strict';import * as E from '../www/js/engine.js';import {CARTE} from '../www/js/carte.js';import {playRound} from './sim.mjs';import {R} from '../www/js/data.js';
 import {noteDi,statoDi,chiuso} from '../www/js/regole.js';
 const nuova=(o={})=>E.newGame({human:[],scen:'prussia',combat:'d6',victory:'vc',seed:5,...o}),vuota=g=>{for(const i in g.reg)g.reg[i].u={};return g};

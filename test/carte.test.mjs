@@ -1,3 +1,4 @@
+import './tutto.mjs';
 import {PACCHI} from '../www/js/pacchi.js';import test from 'node:test';import assert from 'node:assert/strict';
 import * as E from '../www/js/engine.js';import * as A from '../www/js/ai.js';import * as C from '../www/js/carte.js';import {viewFor,applyPlan} from '../www/js/view.js';import {TEATRI} from '../www/js/teatri.js';import {SCEN,MODS,EVENTS} from '../www/js/modes.js';import {R,IDS,NAT,ORDER} from '../www/js/data.js';import {playRound,check} from './sim.mjs';
 const G=(o={})=>{const g=E.newGame({human:[],combat:'d6',victory:'vc',seed:5,...o,mods:{crt:1,units:1,...o.mods}});E.phaseEconomy(g);return g};

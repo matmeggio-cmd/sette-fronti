@@ -1,4 +1,5 @@
 // Le regole di Asia 1948, una prova per ciascuna.
+import './tutto.mjs';
 import test from 'node:test';import assert from 'node:assert/strict';import * as E from '../www/js/engine.js';import {CARTE} from '../www/js/carte.js';import {playRound} from './sim.mjs';import {R,IDS} from '../www/js/data.js';import {pk,noteDi,statoDi} from '../www/js/regole.js';
 const nuova=(o={})=>E.newGame({scen:'asia48',combat:'d6',victory:'vc',human:[],seed:3,mods:{},...o}),round=g=>{E.phaseEconomy(g);g.round++;g.phase=1},senzaAerei=g=>{for(const i of IDS)for(const t of['ftr','bmb','tac'])E.add(g,i,'MNA',t,-(E.units(g,i,'MNA')[t]||0))},diario=(g,x)=>g.log.filter(l=>x.test(l.t)).length;
 test('una guarnigione isolata cambia parte dopo un round intero, con metà delle truppe',()=>{const g=nuova();senzaAerei(g);assert.deepEqual(pk().isolate(g),['aschg']);round(g);assert.equal(g.reg.aschg.own,'MNA');E.phaseEconomy(g);assert.equal(g.reg.aschg.own,'MPL');assert.equal(E.units(g,'aschg','MPL').inf,2);assert.equal(E.cnt(E.units(g,'aschg','MNA')),0);assert.equal(diario(g,/cambia parte/),1)});

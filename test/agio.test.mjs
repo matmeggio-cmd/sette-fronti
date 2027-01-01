@@ -1,3 +1,4 @@
+import './tutto.mjs';
 import test from 'node:test';import assert from 'node:assert/strict';
 import * as E from '../www/js/engine.js';import {SCEN,MODS,SERA,seraH,durata,setScenario} from '../www/js/modes.js';import {NAT,ORDER,IDS,R} from '../www/js/data.js';import {playRound} from './sim.mjs';import {viewFor} from '../www/js/view.js';
 import * as S from '../www/js/salva.js';import * as P from '../www/js/percorso.js';import {agio,setCb,CALDI,FREDDI} from '../www/js/agio.js';import '../www/js/sfide.js';

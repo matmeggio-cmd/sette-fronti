@@ -1,4 +1,5 @@
 // Atterraggio: territorio amico, portaerei con posto, altrimenti aerei perduti. E l'avviso prima di confermare
+import './tutto.mjs';
 import test from 'node:test';import assert from 'node:assert/strict';
 import * as E from '../www/js/engine.js';import {IDS,R,NAT} from '../www/js/data.js';import {viewFor} from '../www/js/view.js';
 const nuova=()=>{const g=E.newGame({human:['USA'],scen:'1942',combat:'d6',victory:'cap',seed:5});for(const i of IDS)g.reg[i].u={};g.phase=2;return g};

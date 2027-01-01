@@ -1,4 +1,5 @@
 // Ogni guerra-pacchetto rispetta il contratto di docs/PACCHI.md. Una sola: SOLO=roma node --test test/pacchi.test.mjs
+import './tutto.mjs';
 import test from 'node:test';import assert from 'node:assert/strict';
 import {PACCHI} from '../www/js/pacchi.js';import {ERE} from '../www/js/ere.js';import * as E from '../www/js/engine.js';import {playRound} from './sim.mjs';
 import {MAPPE,R,IDS,NAT,ORDER,U,TYPES,veste} from '../www/js/data.js';import {SCEN,OBJ,MODS,EPOCHE,SERA,setScenario} from '../www/js/modes.js';import {TEATRI} from '../www/js/teatri.js';import {CHI,CAR} from '../www/js/comandanti.js';import * as PP from '../www/js/people.js';

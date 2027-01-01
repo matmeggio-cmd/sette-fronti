@@ -1,4 +1,5 @@
 // Chi ospita non si prende i risultati degli invitati: ogni dispositivo registra solo le proprie nazioni.
+import './tutto.mjs';
 import test from 'node:test';import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';
 import {registra} from '../www/js/carriera.js';
 const ui=readFileSync(new URL('../www/js/ui.js',import.meta.url),'utf8');

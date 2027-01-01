@@ -1,4 +1,5 @@
 // le scelte di «Nuova partita»: si salvano a ogni tocco, mappa per mappa, e un file estraneo non le può rompere
+import './tutto.mjs';
 import test from 'node:test';import assert from 'node:assert/strict';
 import {pulite,segna,riporta,vale} from '../www/js/scelte.js';import {SCEN} from '../www/js/modes.js';import * as SV from '../www/js/salva.js';
 const base={human:['GER'],combat:'d6',dv:1,victory:'vc',hot:false,speed:1,scen:'1942',mods:{cmd:1,pat:1},lv:'norm'};

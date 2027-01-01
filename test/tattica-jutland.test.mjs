@@ -1,4 +1,5 @@
 // Jutland 1916: linea di fila e T, visibilità che cambia, notte e siluri, mine, rientro in porto
+import './tutto.mjs';
 import test from 'node:test';import assert from 'node:assert/strict';
 import * as J from '../www/js/tattica/jutland.js';import {flotta} from '../www/js/tattica/flotta.js';import {squadra} from '../www/js/tattica/iaflotta.js';import {N,usa,manca} from '../www/js/tattica/lingua.js';import {TUTTI} from '../www/js/tattica/capi.js';import {esporta,leggi} from '../www/js/salva.js';
 const E=flotta(J),IA=squadra(E),{G}=E,{T,H}=J,nav=(g,n)=>g.u.find(u=>u.n===n),voce=(l,n)=>l.find(x=>x[0]===n)?.[1];

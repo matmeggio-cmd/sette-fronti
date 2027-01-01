@@ -1,7 +1,9 @@
 // Lingue. Il gioco ragiona e salva in italiano; qui si traduce solo ciò che appare a schermo.
 // Così diario, messaggi e partite in locale restano comuni e ogni dispositivo può usare la propria lingua.
-import {R,NAT,U,na,rg,uq,uni,PARTI,MAP,TH,onMap} from './data.js';import {PACCHI} from './pacchi.js';import {ERE} from './ere.js';import {VESTI} from './teatri.js';
-const IDS=Object.keys(R),ORDER=Object.keys(NAT).filter(n=>n!=='NEU');
+import {R,NAT,U,na,rg,uq,uni,PARTI,MAP,MAPPE,TH,onMap} from './data.js';import {insieme,quando,caricate,TUTTE} from './carica.js';import {PACCHI} from './pacchi.js';import {ERE} from './ere.js';import {VESTI} from './teatri.js';
+// luoghi delle mappe già caricate, sempre nello stesso ordine
+const luoghi=()=>['ww',...TUTTE].filter(k=>MAPPE[k]).flatMap(k=>Object.keys(MAPPE[k].reg));
+const ORDER=Object.keys(NAT).filter(n=>n!=='NEU');
 export const LANGS={it:'Italiano',en:'English',es:'Español'};
 const KEY='settefronti.lingua';
 const load=()=>{try{return localStorage.getItem(KEY)}catch{return null}};
@@ -23,15 +25,16 @@ const Up=s=>s.replace(/^[^\p{L}\d]*\p{L}/u,c=>c.toUpperCase()),Lo=s=>/^\p{Lu}{2}
 const arma=s=>/^escuadr(ón|ones) de jinetes$/i.test(s)?'caballería':/^infanterías$/i.test(s)?'infantería':s.match(/^(.*(?:cavalry|infantry|artillery)) \w+$/i)?.[1]||s.match(/^\S+ de ((?:caballería|infantería|artillería).*)$/i)?.[1]||s;
 // due guerre possono dare lo stesso nome italiano a unità diverse («nave corazzata»): valgono le traduzioni della guerra aperta
 function abiti(k){for(const t in VESTI[k]){const v=VESTI[k][t],q=X.veste[k]?.[t];if(!q)continue;un[v[1]]=un[v[2]]=q;low[v[0].toLowerCase()]=Up(arma(q[1]));low[v[0].toLowerCase()+'\u200b']=Up(arma(q[0]));if(v[1].toLowerCase()!==v[0].toLowerCase())low[v[1].toLowerCase()]=Up(q[0])}mem.clear()}
-function build(D){X=D;mem=new Map();ent={};un={};low={};P=[];
+const fatti=new Map(); // regole di traduzione già preparate, per non rifarle a ogni guerra che si apre
+function build(D){const IDS=luoghi();if(D.lg!==X?.lg)fatti.clear();X=D;mem=new Map();ent={};un={};low={};P=[];
   // popoli al plurale dei pacchi («gli Elfi conquistano»): nelle traduzioni [captures|capture] sceglie la seconda forma quando il soggetto {0} è uno di loro
   PL=new Set(ORDER.filter(n=>Object.values(PACCHI).some(p=>p.naz[n])&&/^(i|gli|le)$/.test(NAT[n].a)&&/^(the (?!United )|los |las )/.test(D.nat[n])).map(n=>na(n).toLowerCase()));
   const put=(it,to,p)=>{if(!(it in ent))ent[it]=[to,p]};
   for(const i of IDS){put(R[i].n,D.reg[i],'bare');if(R[i].vc)put(R[i].vc,D.vc[i]||D.vc[R[i].vc]||D.reg[i],'bare')}for(const n of ORDER)put(NAT[n].n,D.nat[n],'bare');for(const s in SI)put(s,D.side[s],'bare');put('Neutrale',D.neutral,'bare');
   for(const p of PREP){for(const n of[...ORDER,'NEU'])put(na(n,p),n==='NEU'?D.neutrals:D.nat[n],p);for(const i of IDS)put(rg(i,p),D.reg[i],p);for(const s in SI)put(uni(SI[s],p,s),D.side[s],p)}
-  for(const k in VESTI)for(const t in VESTI[k]){const v=VESTI[k][t],q=D.veste[k][t];un[v[1]]=un[v[2]]=q;low[v[0].toLowerCase()]=Up(arma(q[1]));low[v[1].toLowerCase()]??=Up(q[0])}
+  for(const k in VESTI)for(const t in VESTI[k]){const v=VESTI[k][t],q=D.veste[k]?.[t];if(!q)continue;un[v[1]]=un[v[2]]=q;low[v[0].toLowerCase()]=Up(arma(q[1]));low[v[1].toLowerCase()]??=Up(q[0])}
   for(const t in BU){un[BU[t][0]]=un[BU[t][1]]=D.unit[t];low[BU[t][2].toLowerCase()]=Up(D.unit[t][1]);low[BU[t][2].toLowerCase()+'\u200b']=Up(D.unit[t][0]);low[BU[t][0].toLowerCase()]??=Up(D.unit[t][0])}
-  for(const k in D.s){if(/[{[]/.test(k)){const id=[];const re=esc(k).replace(/\\\[(.+?)\\\]/g,(_,x)=>'(?:'+x.replace(/\\\|/g,'|')+')').replace(/\\\{(\d)(#|@|\\\*)?\\\}/g,(_,j,f)=>{id.push([+j,f?.at(-1)]);return f==='#'?'([+−-]?\\d+(?:[.,]\\d+)?)':f==='@'?'((?:(?:da|ne|a|su|de)(?:l|i|gli|lla|lle|llo) |(?:da|ne|a|su|de)ll’|(?:da|in|a|di|su) ).+?)':'(.+?)'});const Rx=x=>new RegExp('^'+x+'$','siu');P.push({re:Rx(re),alt:id.some(x=>x[1]==='@')&&re.includes('(.+?)')?re:0,id,to:D.s[k],w:k.replace(/\{.*?\}|\|.*?\]/g,'').length})}else low[k.toLowerCase()]=D.s[k]}
+  for(const k in D.s){if(/[{[]/.test(k)){if(fatti.has(k)){P.push(fatti.get(k));continue}const id=[];const re=esc(k).replace(/\\\[(.+?)\\\]/g,(_,x)=>'(?:'+x.replace(/\\\|/g,'|')+')').replace(/\\\{(\d)(#|@|\\\*)?\\\}/g,(_,j,f)=>{id.push([+j,f?.at(-1)]);return f==='#'?'([+−-]?\\d+(?:[.,]\\d+)?)':f==='@'?'((?:(?:da|ne|a|su|de)(?:l|i|gli|lla|lle|llo) |(?:da|ne|a|su|de)ll’|(?:da|in|a|di|su) ).+?)':'(.+?)'});const Rx=x=>new RegExp('^'+x+'$','siu');const q={re:Rx(re),alt:id.some(x=>x[1]==='@')&&re.includes('(.+?)')?re:0,id,to:D.s[k],w:k.replace(/\{.*?\}|\|.*?\]/g,'').length};fatti.set(k,q);P.push(q)}else low[k.toLowerCase()]=D.s[k]}
   const PQ='((?:(?:da|ne|a|su|de)(?:l|i|gli|lla|lle|llo) |(?:da|ne|a|su|de)ll’|(?:da|in|a|di|su) ).+?)',FAM=['da','ne','de','a','su'].map(x=>`((?:${x}(?:l|i|gli|lla|lle|llo) |${x}ll’|${x==='ne'?'in':x==='de'?'di':x} ).+?)`);
   // i nomi possono contenere preposizioni («caccia a reazione», «Altopiano dei Bolovens»): se la prima divisione non torna si provano le altre
   Alt=q=>q.alt?q.res||(q.res=[q.alt.replaceAll('(.+?)','(.+)'),...FAM.flatMap(f=>[q.alt.replaceAll(PQ,f),q.alt.replaceAll(PQ,f).replaceAll('(.+?)','(.+)')]),...(q.alt.split(PQ).length>2?FAM.map(f=>q.alt.replace(PQ,()=>f).replaceAll(PQ,()=>FAM[0])):[])].map(x=>new RegExp('^'+x+'$','su'))):[];
@@ -63,6 +66,12 @@ function walk(e){if(e.nodeType===3)return node(e);if(e.nodeType!==1||keep(e))ret
 let ob=null;
 function watch(){if(ob)return;ob=new MutationObserver(L=>{if(lang==='it'&&!lex)return;for(const m of L){if(m.type==='childList')for(const n of m.addedNodes)n.isConnected&&walk(n);else if(m.type==='characterData')node(m.target);else attr(m.target,m.attributeName)}ob.takeRecords()});ob.observe(document.documentElement,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:ATT})}
 const subs=[];export const onLang=f=>subs.push(f);
-export async function setLang(l,save=true){if(!LANGS[l])return;const D=l==='it'?null:(await import(`./lang/${l}.js`)).default;if(D)build(D);lang=l;rilex();if(save)try{localStorage.setItem(KEY,l)}catch{}if(globalThis.document){document.documentElement.lang=l;watch();walk(document.body);ob.takeRecords()}for(const f of subs)f(l)}
+// i testi di ogni guerra a pacchetto stanno in un file loro, che arriva insieme alla guerra
+const testi={};let comuni=null,chiesta=0;
+const testo=async(l,k)=>{if(PACCHI[k])testi[l+k]??=(await import(`./lang/${l}-${k}.js`)).default};
+const unisci=(D,l)=>{const o={...D,lg:l};for(const k of TUTTE){const q=caricate().includes(k)&&testi[l+k];if(q)for(const x of['s','reg','vc','veste'])o[x]={...o[x],...q[x]}}return o};
+insieme(k=>lang==='it'?null:testo(lang,k));
+quando(k=>{if(lang==='it'||!PACCHI[k])return;const l=lang,f=()=>{if(lang===l&&comuni)build(unisci(comuni,l))};if(testi[l+k])f();else testo(l,k).then(()=>{f();if(globalThis.document)walk(document.body)},()=>{})});
+export async function setLang(l,save=true){if(!LANGS[l])return;const io=++chiesta;if(l!=='it'){const D=(await import(`./lang/${l}.js`)).default;for(let m;(m=caricate().filter(k=>PACCHI[k]&&!testi[l+k])).length;)await Promise.all(m.map(k=>testo(l,k)));if(io!==chiesta)return;comuni=D;build(unisci(D,l))}lang=l;rilex();if(save)try{localStorage.setItem(KEY,l)}catch{}if(globalThis.document){document.documentElement.lang=l;watch();walk(document.body);ob.takeRecords()}for(const f of subs)f(l)}
 if(globalThis.addEventListener)addEventListener('storage',e=>{if(e.key===KEY&&LANGS[e.newValue]&&e.newValue!==lang)setLang(e.newValue,false)});
 onMap(()=>{if(X)abiti(MAP.th);const e=TH().era,q=PACCHI[MAP.th];setLessico(q?.lessico?MAP.th:e,q?.lessico||ERE[e]?.lessico)});

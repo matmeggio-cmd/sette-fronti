@@ -1,3 +1,4 @@
+import './tutto.mjs';
 import test from 'node:test';import assert from 'node:assert/strict';
 import {motore} from '../www/js/tattica/regole.js';import {pensatore} from '../www/js/tattica/ia.js';import * as BERLINO from '../www/js/tattica/berlino.js';import * as ARDENNE from '../www/js/tattica/ardenne.js';import * as GALLIPOLI from '../www/js/tattica/gallipoli.js';import * as MIDWAY from '../www/js/tattica/midway.js';import * as KIPPUR from '../www/js/tattica/kippur.js';import {marina} from '../www/js/tattica/mare.js';import {ammiraglio} from '../www/js/tattica/iamare.js';
 const E=motore(BERLINO),{passo}=pensatore(E),{PERCORSI,FIUMI}=BERLINO,A=motore(ARDENNE),IA=pensatore(A),GP=motore(GALLIPOLI),IG=pensatore(GP),MW=marina(MIDWAY),IM=ammiraglio(MW),KP=motore(KIPPUR),IK=pensatore(KP);

@@ -1,5 +1,6 @@
 // Quanto dura una partita: round, battaglie, lanci e ordini per scenario, misurati su partite complete IA contro IA.
 // I minuti sono una STIMA: ritmo delle persone (PASSO) per quantità misurate. Uso: node test/durata.mjs [partite] [vittoria] [scenari]
+import './tutto.mjs';
 import * as E from '../www/js/engine.js';import {SCEN} from '../www/js/modes.js';import {playRound} from './sim.mjs';
 // secondi ipotizzati al tavolo: [svelti, normali]
 export const PASSO={piano:[120,240],prod:[40,90],batt:[9,16],lancio:[2.5,4],fase:[45,75]};

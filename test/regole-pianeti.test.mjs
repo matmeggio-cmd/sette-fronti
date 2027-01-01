@@ -1,4 +1,5 @@
 // Le regole dei mondi del Faro, una prova per ciascuna.
+import './tutto.mjs';
 import test from 'node:test';import assert from 'node:assert/strict';import * as E from '../www/js/engine.js';import {CARTE} from '../www/js/carte.js';import {playRound} from './sim.mjs';
 import {noteDi,statoDi,pk} from '../www/js/regole.js';
 const nuova=(o={})=>E.newGame({human:[],scen:'pianeti',combat:'d6',victory:'vc',seed:5,...o}),pronta=(round=1,o)=>{const g=nuova(o);g.round=round;E.phaseEconomy(g);E.turnOrder(g);E.launchCarriers(g);for(const i in g.reg)g.reg[i].u={};return g};

@@ -1,4 +1,5 @@
 // Mosse casuali ma lecite in ogni scenario e combinazione di regole, con controlli di coerenza a ogni passo. Uso: node test/stress.mjs [partite] [seme]
+import './tutto.mjs';
 import * as E from '../www/js/engine.js';import * as A from '../www/js/ai.js';import * as V_ from '../www/js/trasporti.js';import {ORDER,IDS,R,U,RES,NAT} from '../www/js/data.js';import {SCEN,MODS,ALC,NUC,TECH,inPlay} from '../www/js/modes.js';
 import {viewFor,applyPlan,applyOps,OPS} from '../www/js/view.js';import {front} from '../www/js/paper.js';import {check} from './sim.mjs';
 let q=+process.argv[3]||1;const rn=()=>{q=(q*1103515245+12345)&0x7fffffff;return q/0x7fffffff},pick=l=>l[Math.floor(rn()*l.length)],bad={};let ctx='';

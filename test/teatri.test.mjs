@@ -1,4 +1,5 @@
 // Teatri nuovi: dati coerenti, regole proprie e ritorno alla mappa del mondo.
+import './tutto.mjs';
 import test from 'node:test';import assert from 'node:assert/strict';
 import * as E from '../www/js/engine.js';import {playRound} from './sim.mjs';
 import {MAPPE,MAP,R,IDS,NAT,ORDER,VC,U} from '../www/js/data.js';import {SCEN,OBJ,MODS,setScenario} from '../www/js/modes.js';import {TEATRI,DOTI} from '../www/js/teatri.js';

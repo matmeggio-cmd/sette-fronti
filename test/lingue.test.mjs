@@ -1,3 +1,4 @@
+import './tutto.mjs';
 import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';
 import {T,setLang,LANGS} from '../www/js/i18n.js';import {make,rows} from '../tools/lingue.mjs';
 import * as E from '../www/js/engine.js';import {playRound} from './sim.mjs';import {SCEN,MODS,setScenario} from '../www/js/modes.js';import {IDS,R,NAT,ORDER,U,rg} from '../www/js/data.js';

@@ -1,4 +1,5 @@
 // Trofei, gesti, orologio e riconnessioni: tutto ciò che riguarda i giocatori, senza browser.
+import './tutto.mjs';
 import test from 'node:test';import assert from 'node:assert/strict';
 import * as E from '../www/js/engine.js';import * as A from '../www/js/ai.js';import {NAT,ORDER} from '../www/js/data.js';import * as T from '../www/js/trofei.js';import {GESTI,buono} from '../www/js/gesti.js';import {Hub,Link,dec,enc,hello} from '../www/js/net.js';import {viewFor} from '../www/js/view.js';
 const L=[{id:'a',p:'Anna',ns:['GER']},{id:'b',p:'Bruno',ns:['USSR']},{id:'c',p:'Carla',ns:['UK']}],nuova=(o={})=>E.newGame({human:['GER','USSR','UK'],seed:3,scen:'1942',...o});

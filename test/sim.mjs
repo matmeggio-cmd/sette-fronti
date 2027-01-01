@@ -1,4 +1,5 @@
 // Partite complete IA contro IA con controllo degli invarianti. Uso: node test/sim.mjs [partite] [dcol|d6] [cap|vc|lim]
+import './tutto.mjs';
 import * as E from '../www/js/engine.js';import * as A from '../www/js/ai.js';import {ORDER,IDS,R,U,RES,NAT} from '../www/js/data.js';
 export function check(g){for(const i of IDS)for(const n in g.reg[i].u)for(const t in g.reg[i].u[n]){const c=g.reg[i].u[n][t];if(!(c>0&&Number.isInteger(c)))throw Error(`conteggio ${i} ${n} ${t} ${c}`);if(U[t].k==='N'&&!R[i].sea)throw Error('nave a terra '+i);if(t==='cf')throw Error('cf residuo')}
   for(const n of ORDER)for(const r of[...RES,'stress','medals','zone'])if(!(g.nat[n][r]>=0))throw Error(`${n} ${r}=${g.nat[n][r]}`)}

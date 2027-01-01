@@ -1,4 +1,5 @@
 // Dati per i punti di partenza della serata breve. Uso: for s in 1942 1939 …; do node tools/serata.mjs $s d6 1400 1; done > dati.txt; python3 tools/serata.py dati.txt
+import '../test/tutto.mjs';
 import * as E from '../www/js/engine.js';import {SERA,mods4} from '../www/js/modes.js';import {playRound} from '../test/sim.mjs';
 const [,,scen,combat,N,off]=process.argv;const K=['units','adv','crt','ev','obj','tech','alc','nuc','cmd','pat'];SERA.h={};SERA.b={};
 let q=(+off+1)*48271;const rn=()=>(q=q*48271%2147483647)/2147483647;

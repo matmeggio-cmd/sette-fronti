@@ -1,3 +1,4 @@
+import './tutto.mjs';
 import test from 'node:test';import assert from 'node:assert/strict';
 import * as E from '../www/js/engine.js';import * as V from '../www/js/trasporti.js';import {IDS,R,U} from '../www/js/data.js';import {SCEN,setScenario} from '../www/js/modes.js';import {playRound} from './sim.mjs';
 const vuoto=(o={})=>{const g=E.newGame({human:[],seed:5,combat:'d6',...o});for(const i of IDS)g.reg[i].u={};g.log=[];return g};

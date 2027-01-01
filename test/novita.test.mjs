@@ -1,3 +1,4 @@
+import './tutto.mjs';
 import test from 'node:test';import assert from 'node:assert/strict';
 import * as E from '../www/js/engine.js';import * as A from '../www/js/ai.js';import * as P from '../www/js/patti.js';import * as F from '../www/js/sfide.js';import {IND} from '../www/js/indole.js';import {viewFor,applyPlan} from '../www/js/view.js';import {create as tut,lucky} from '../www/js/tutorial.js';import {words,front} from '../www/js/paper.js';import {SCEN} from '../www/js/modes.js';import {ORDER,R,NAT,U} from '../www/js/data.js';import {playRound} from './sim.mjs';
 const G=(o={})=>E.newGame({human:['GER','UK'],combat:'d6',victory:'vc',seed:5,mods:{pat:1,cmd:1},...o});

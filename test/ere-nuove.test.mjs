@@ -1,4 +1,5 @@
 // Figure delle epoche Fantasy e Futuro: ogni chiave di base ha disegno, riquadro e icona; niente numeri rotti
+import './tutto.mjs';
 import test from 'node:test';import assert from 'node:assert/strict';
 import {ERE} from '../www/js/ere.js';import {FIGURE,shapes,mix} from '../www/js/units.js';import {ICONE,RIQ,BASE} from '../www/js/vesti.js';import {ART,NATO} from '../www/js/art.js';import {NAT} from '../www/js/data.js';import {mimetizza,MIMETICHE} from '../www/js/premi/aspetti.js';
 const I='#17201f',c='#7f9d4b',p={n:'ITA',L:mix(c,'#ffffff',.4),M:c,D:mix(c,I,.36),X:mix(c,I,.62),K:'#262b2a',G:'#59605e',H:'#8f9794',W:'#7d5231',w:'#53351f',S:'#e8b48c',s:'#bd7d56',sL:'#c0c8c0',sM:'#8a948a',sD:'#5a645a',sX:'#3a443a'};

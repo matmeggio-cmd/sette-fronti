@@ -1,4 +1,5 @@
 // Figure e icone di antichità, Medioevo e Ottocento: ogni chiave è disegnata, sta nel suo riquadro e ha un'icona diversa dalle altre
+import './tutto.mjs';
 import test from 'node:test';import assert from 'node:assert/strict';
 import {ERE} from '../www/js/ere.js';import {FIGURE,shapes,box,vst} from '../www/js/units.js';import {ICONE,RIQ,BASE,NUDE} from '../www/js/vesti.js';import {NAT} from '../www/js/data.js';import {mimetica,addosso} from '../www/js/premi/addosso.js';
 // punti del contorno: curve per campioni, archi di mezzo giro con il loro estremo
