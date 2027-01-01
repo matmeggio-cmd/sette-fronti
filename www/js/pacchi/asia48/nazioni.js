@@ -6,7 +6,7 @@ export default {
   MVM:{n:'Viet Minh e insorti',a:'i',c:'#dcbb3d',th:8,cap:'asvib',max:6,mil:1,el:'cono',ag:'degli insorti',no:'bmb tac par mar ss dd cr cv bb htk arm mec bun ftr tra',mx:{inf:4,art:1.6}},
   MNA:{n:'Cina nazionalista',a:'la',c:'#4f7fb0',th:10,cap:'asnan',el:'USA',ag:'nazionalista',no:'ss cv bb htk',mx:{inf:7,art:2,arm:1,mec:.5,ftr:.8,bmb:.3,bun:.8,dd:.2}},
   MFR:{n:'Francia',a:'la',c:'#8a7fc4',th:8,cap:'assai',max:7,el:'USA',ag:'francese',no:'bb ss htk',mx:{inf:5,art:2,arm:.8,mec:.8,par:1.4,ftr:.7,bun:.8,dd:.2}},
-  MUK:{n:'Commonwealth',a:'il',c:'#c9ae7a',th:8,cap:'asmal',max:6,el:'UK',ag:'del Commonwealth',no:'bb ss htk',mx:{inf:5,art:1.6,mec:.8,mar:1,ftr:.7,cr:.3,dd:.4}}},
+  MUK:{n:'Gran Bretagna',a:'la',c:'#c9ae7a',th:8,cap:'asmal',max:6,el:'UK',ag:'britannica',no:'bb ss htk',mx:{inf:5,art:1.6,mec:.8,mar:1,ftr:.7,cr:.3,dd:.4}}},
  // chi manca è una città o non vuole l’articolo
  arti:{la:'asbir asmal',il:'assui asfuz asvib aspah asbor assia',lo:'asreh asyim askun',i:'asdab asyom','l’':'asann'},
  nel:'assui asfuz asvib aspah asbor assia asreh asyim askun asdab asyom',

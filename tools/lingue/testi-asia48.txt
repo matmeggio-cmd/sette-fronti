@@ -203,6 +203,3 @@ in mano nazionalista ¦ in Nationalist hands ¦ en manos nacionalistas
 Bandiera degli insorti su {0} ¦ Insurgent flag over {0:n} ¦ Bandera de los insurgentes {0:in}
 {0} in mano ai Viet Minh e insorti ¦ {0} in insurgent hands ¦ {0}, en manos de los insurgentes
 in mano ai Viet Minh e insorti ¦ in insurgent hands ¦ en manos de los insurgentes
-Bandiera del Commonwealth su {0} ¦ Commonwealth flag over {0:n} ¦ Bandera de la Commonwealth {0:in}
-{0} in mano al Commonwealth ¦ {0} in Commonwealth hands ¦ {0}, en manos de la Commonwealth
-in mano al Commonwealth ¦ in Commonwealth hands ¦ en manos de la Commonwealth
