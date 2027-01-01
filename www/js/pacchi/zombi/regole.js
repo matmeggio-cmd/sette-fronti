@@ -4,6 +4,8 @@ export default ({R,IDS,NAT,U,ORDER,E,na,rg,Up})=>{
  const lato=(g,i)=>g.reg[i].own==='NEU'?null:NAT[g.reg[i].own].s,prov=(g,i)=>g.sp.prov?.[i]||0,calmo=(g,i)=>!E.embattled(g,i);
  const eco=(g,i)=>g.sp.eco?.[i]===g.round,tenuti=(g,s)=>LAB.filter(i=>lato(g,i)===s).length,piene=g=>LAB.reduce((a,i)=>a+prov(g,i),0),pronta=g=>LAB.every(i=>prov(g,i)>=PIENO);
  const zitti=g=>g.sp.zitti===g.round,forti=l=>l.filter(x=>RUMORE.has(x.t)).length;
+ // con i dadi con i numeri le partite sono più corte: l’IA dei vivi corre ai laboratori e li tiene
+ const cerca=g=>g.cfg.combat==='d6';
  // territori di terra a 2 passi esatti
  const DUE={},due=i=>DUE[i]||=(()=>{const a=R[i].adj.filter(j=>!R[j].sea);return[...new Set(a.flatMap(j=>R[j].adj))].filter(j=>j!==i&&!R[j].sea&&!a.includes(j))})();
  const terra=d=>Object.entries(d||{}).reduce((s,[t,k])=>s+(U[t].k==='L'&&t!=='bun'?k:0),0);
@@ -29,12 +31,12 @@ export default ({R,IDS,NAT,U,ORDER,E,na,rg,Up})=>{
   gallerie:(g,n,i)=>NAT[n].s==='AX'?due(i).filter(j=>eco(g,j)):[],
   fine:g=>g.round>=CURA&&pronta(g)?{w:'AL',why:'la cura è pronta in tutti e 3 i laboratori'}:null,
   // IA
-  pregio:(g,i)=>LAB.includes(i)?lato(g,i)==='AL'&&prov(g,i)||prov(g,i)<PIENO?14:6:0,
+  pregio:(g,i)=>!LAB.includes(i)?0:cerca(g)?lato(g,i)==='AL'?prov(g,i)?8:10:prov(g,i)<PIENO?18:8:lato(g,i)==='AL'&&prov(g,i)||prov(g,i)<PIENO?14:6,
   peso:(g,n,i)=>0,
   preda:(g,n,i)=>i==='zbser'||i==='zbbiv',
   presidio:(n,i)=>LAB.includes(i)?.5:0,
-  foga:()=>1,
-  verso:(g,n,i)=>R[i].adj.some(j=>LAB.includes(j)&&lato(g,j)!==NAT[n].s)?2:0,
+  foga:(g,n,i)=>cerca(g)&&NAT[n].s==='AL'&&LAB.includes(i)?.7:1,
+  verso:(g,n,i)=>cerca(g)&&NAT[n].s==='AL'&&LAB.includes(i)&&lato(g,i)==='AL'?40:R[i].adj.some(j=>LAB.includes(j)&&lato(g,j)!==NAT[n].s)?2:0,
   // schermo
   note(g,i){const o=[];
    if(LAB.includes(i)){const s=lato(g,i);o.push(['Laboratorio',`provette da parte: ${prov(g,i)} su 2. `+(s==='AL'?prov(g,i)>=PIENO?'È al completo: ora va difeso.':'A ogni inizio round ne arriva 1, se qui non si combatte.':s==='AX'?'A ogni inizio round ne va persa 1.':'Aspetta che qualcuno lo riapra.')])}

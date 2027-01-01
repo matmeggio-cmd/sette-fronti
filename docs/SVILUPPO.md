@@ -603,14 +603,14 @@ Guerra a pacchetto `zombi` (`www/js/pacchi/zombi/`, era `futuro`, anno 2040): un
 - Chi cade si rialza (`dopo`): ogni 3 unità di terra perse dai vivi, barricate escluse, 1 gruppo passa agli infetti rimasti, al massimo 2 per battaglia. Se i vivi eliminano lì almeno 3 infetti e tengono un laboratorio, 1 gruppo guarisce. Con 1 gruppo ogni 2 perdite gli infetti vincevano oltre il 90% delle partite.
 - Il rumore (`g.sp.eco[territorio]=round`): con almeno 3 unità rumorose dei vivi (`art`, `arm`, `htk`, `ftr`, `tac`) il territorio rimbomba nel round dopo. Gli infetti ci arrivano da 2 territori, fino a 4 unità (`gallerie`, `largaGalleria`), con 2 dadi in più. I vivi che attaccano senza unità rumorose hanno 2 dadi in più. La carta «Tutti in pantofole» lo spegne per un round (`g.sp.zitti`).
 - La cura (`g.sp.prov`, `fine`): Ospedale Grande, Serra Sperimentale e Acquario mettono da parte 1 provetta a round, massimo 2, e ne perdono 1 in mano agli infetti. Con 6 provette, dal round 6, vincono i vivi.
-- IA: `pregio` dà valore ai laboratori; gli infetti li cercano finché non sono pieni o se possono svuotarli.
+- IA: `pregio` dà valore ai laboratori; gli infetti li cercano finché non sono pieni o se possono svuotarli. Con i dadi con i numeri le partite sono più corte: lì (`cerca`) i vivi corrono ai laboratori con meno prudenza e ci tengono più truppe.
 - In campo, 200 partite tra IA: 29-43 battaglie a partita, 9-13 gruppi rialzati, 6-7 guariti, circa 9 territori che rimbombano.
 - Unità: i nomi (gruppi, lanciatori, staffette, pesi massimi…) valgono per vivi e infetti; le figure cambiano con `fig`. Le Comunità hanno il trattore (`trattore` in `ere/futuro-infetti.js`).
-- Vittoria: 10 città chiave su 13; oppure Bivio Rosso, Mercati Generali e Diga del Lago (Brusio), Bivio Rosso, Stazione Grande e Segheria (Rete); oppure la cura; al più 10 round.
-- Equilibrio IA contro IA, vittorie del Brusio su 200 partite per caso, con 0, 2, 2b, 4 e tutte le regole: dadi con i numeri 53, 55, 50, 56, 47% (città) e 53, 57, 49, 57, 50% (capitali); dadi colorati 49, 52, 51, 47, 54% e 51, 53, 52, 48, 53%. Su altri 200 semi tutti i casi stanno tra 46 e 56%. Nessuna partita senza vincitore; durata media 6,1-6,5 round con i numeri, 7,8-8,1 con i colori.
-- Vittorie con la cura, stessi casi: 8, 8, 8, 6, 15% e 10, 10, 12, 7, 15%; dadi colorati 13, 14, 13, 12, 14% e 14, 15, 12, 12, 14%.
+- Vittoria: 10 città chiave su 13 il Brusio, 11 la Rete; oppure Bivio Rosso, Mercati Generali e Diga del Lago (Brusio), Bivio Rosso, Stazione Grande e Segheria (Rete); oppure la cura; al più 10 round.
+- Equilibrio IA contro IA, vittorie del Brusio su 200 partite per caso, con 0, 2, 2b, 4 e tutte le regole: dadi con i numeri 56, 53, 46, 50, 50% (città) e 58, 55, 47, 55, 53% (capitali); dadi colorati 49, 52, 51, 47, 54% e 51, 53, 52, 48, 53%. Nessuna partita senza vincitore; durata media 5,9–6,9 round con i numeri, 7,8–8,3 con i colori.
+- Vittorie con la cura, stessi casi: 15, 17, 17, 20, 21% e 12, 9, 12, 15, 15%; dadi colorati 17, 19, 18, 17, 16% e 14, 15, 12, 12, 14%. Prima di portare la soglia della Rete da 10 a 11 città erano 8, 8, 8, 6, 15% e 10, 10, 12, 7, 15% con i numeri: spesso i vivi vincevano per città con tutte le provette già pronte.
 - È una guerra sensibile: con i dadi colorati e 4 regole, un gruppo in più nella Torbiera porta il Brusio dal 44 al 72%. I rinforzi di `bid` vanno cambiati uno alla volta e rimisurati.
-- Partita in una sera: 700 partite per tipo di dado, base -1 e -5. Finisce prima del round 6, quindi senza cura.
+- Partita in una sera: 700 partite per tipo di dado, base -1 e -5; con i colorati resta solo la correzione per gli eventi. Con 0, 2, 4 e tutte le regole il Brusio vince il 54, 45, 52, 46% (numeri) e il 51, 46, 47, 53% (colorati) di 200 partite. Finisce prima del round 6, quindi senza cura.
 - Prove: `test/regole-zombi.test.mjs`.
 
 ## Guerra delle due rose: 1455
