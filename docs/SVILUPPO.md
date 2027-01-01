@@ -596,7 +596,7 @@ Guerra a pacchetto `pianeti` (`www/js/pacchi/pianeti/`, era `futuro`, anno 2300)
 - Battaglie: `teatro.suoli` dà a ogni mondo cielo, suolo e piante suoi.
 - Vittoria: 7 città chiave su 11, oppure Lanterna più Città Marea (Patto) o Fonderia Nove (Lega); al più 10 round. Con 8 città nessuno vinceva prima del tempo; con la Lanterna poco difesa (4 fanterie) finiva spesso al round 2.
 - Equilibrio IA contro IA, vittorie del Patto su 200 partite per caso, con 0, 2, 2b, 4 e tutte le regole: dadi con i numeri 49, 53, 50, 49, 53% (città) e 45, 47, 49, 50, 54% (capitali); dadi colorati 48, 51, 54, 47, 47% e 48, 51, 53, 47, 48%. Su altri 200 semi, mai usati per la taratura, i casi rimisurati stanno tra 43 e 54%. Nessuna partita senza vincitore.
-- Partita in una sera: 700 partite per tipo di dado, Patto al 50% dopo la correzione.
+- Partita in una sera: 700 partite per tipo di dado, Patto al 50% dopo la correzione. Rimisurata su 200 partite (0, 2, 2b, 4 e tutte le regole): 53, 52, 55, 46, 51% con i numeri e 56, 43, 52, 45, 44% con i colorati, dopo aver corretto l’ultimo caso (era 39%).
 - Prove: `test/regole-pianeti.test.mjs`.
 
 ## Futuro: L'isola del Brusio
