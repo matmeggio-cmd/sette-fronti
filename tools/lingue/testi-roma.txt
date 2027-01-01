@@ -9,7 +9,6 @@ Cavalleria pesante ¦ Heavy cavalry ¦ Caballería pesada
 Elefanti da guerra ¦ War elephants ¦ Elefantes de guerra
 Fanti di marina ¦ Marines ¦ Infantería de marina
 Mura ¦ Walls ¦ Murallas
-Navi da carico ¦ Cargo ships ¦ Naves de carga
 Triremi ¦ Triremes ¦ Trirremes
 Quinqueremi ¦ Quinqueremes ¦ Quinquerremes
 Navi ammiraglie ¦ Flagships ¦ Naves capitanas
@@ -18,7 +17,7 @@ veloci da costruire, buone in ogni flotta ¦ quick to build, useful in any fleet
 # Roma contro Cartagine
 Roma contro Cartagine ¦ Rome against Carthage ¦ Roma contra Cartago
 218 a.C.: Annibale è sulle Alpi con gli elefanti. Due famiglie, due città e un solo mare. ¦ 218 BC: Hannibal is in the Alps with his elephants. Two families, two cities and a single sea. ¦ 218 a. C.: Aníbal está en los Alpes con los elefantes. Dos familias, dos ciudades y un solo mar.
-Cartagine: Roma, oppure due città tra Piacenza, Arezzo, Capua, Taranto e Siracusa. Roma: Cartagine, oppure Nuova Cartagine, Sagunto e Cirta insieme. ¦ Carthage: Rome, or two cities among Placentia, Arretium, Capua, Tarentum and Syracuse. Rome: Carthage, or New Carthage, Saguntum and Cirta together. ¦ Cartago: Roma, o dos ciudades entre Placentia, Arrecio, Capua, Tarento y Siracusa. Roma: Cartago, o Cartago Nova, Sagunto y Cirta a la vez.
+Cartagine: Roma, oppure due città tra Piacenza, Arezzo (Etruria), Capua, Taranto e Siracusa. Roma: Cartagine, oppure Nuova Cartagine, Sagunto e Cirta insieme. ¦ Carthage: Rome, or two cities among Placentia, Arretium (Etruria), Capua, Tarentum and Syracuse. Rome: Carthage, or New Carthage, Saguntum and Cirta together. ¦ Cartago: Roma, o dos ciudades entre Placentia, Arrecio (Etruria), Capua, Tarento y Siracusa. Roma: Cartago, o Cartago Nova, Sagunto y Cirta a la vez.
 Le Alpi: non ci passano strade. A ogni nuovo round chi si trova lassù perde nella neve 1 unità ogni 3. Ma chi attacca scendendo dalle Alpi lancia 3 dadi in più. ¦ The Alps: no roads cross them. Each new round, whoever is up there loses 1 unit in every 3 to the snow. But those who attack down from the Alps roll 3 extra dice. ¦ Los Alpes: no los cruza ningún camino. En cada nueva ronda, quien está allí arriba pierde en la nieve 1 unidad de cada 3. Pero quien ataca bajando de los Alpes lanza 3 dados más.
 Alleati incerti: la fiducia degli Italici in Roma parte da 2 e può arrivare a 3. In Italia e in Sicilia ogni battaglia persa da Roma con almeno 2 unità la abbassa di 1, ogni battaglia vinta la rialza. A zero una città del sud passa ad Annibale. Chi ha almeno 4 unità di guarnigione resta fedele. ¦ Uncertain allies: the Italians’ trust in Rome starts at 2 and can rise to 3. In Italy and Sicily, each battle Rome loses with at least 2 units lowers it by 1, and each battle won raises it. At zero, a southern city goes over to Hannibal. A garrison of at least 4 units keeps a city loyal. ¦ Aliados inciertos: la confianza de los itálicos en Roma empieza en 2 y puede llegar a 3. En Italia y en Sicilia, cada batalla que Roma pierde con al menos 2 unidades la baja en 1, y cada batalla ganada la sube. A cero, una ciudad del sur se pasa a Aníbal. Con una guarnición de al menos 4 unidades, la ciudad sigue fiel.
 Cavalleria numida: chi controlla Cirta lancia 2 dadi in più nelle battaglie di terra in cui ha più cavalleria del nemico. ¦ Numidian cavalry: whoever holds Cirta rolls 2 extra dice in land battles where they have more cavalry than the enemy. ¦ Caballería númida: quien controla Cirta lanza 2 dados más en las batallas de tierra en las que tiene más caballería que el enemigo.
@@ -67,7 +66,9 @@ Miniere d’argento ¦ Silver mines ¦ Minas de plata
 Carica degli elefanti: +2 dadi quando attacca con almeno 1 elefante. ¦ Elephant charge: +2 dice when attacking with at least 1 elephant. ¦ Carga de los elefantes: +2 dados cuando ataca con al menos 1 elefante.
 Argento di Castulo: 1 denaro in più a round. ¦ Castulo silver: 1 extra silver per round. ¦ Plata de Cástulo: 1 de dinero más por ronda.
 Furia gallica: +2 dadi quando attacca con almeno 4 fanterie. ¦ Gallic fury: +2 dice when attacking with at least 4 infantry. ¦ Furia gala: +2 dados cuando ataca con al menos 4 infanterías.
+furia gallica ¦ Gallic fury ¦ furia gala
 Il corvo: +2 dadi nelle battaglie navali. ¦ The corvus: +2 dice in naval battles. ¦ El corvus: +2 dados en las batallas navales.
+Il corvo ¦ The corvus ¦ El corvus
 Leva in Etruria: nei round pari, 1 fanteria gratuita in Etruria. ¦ Etruscan levy: in even rounds, 1 free infantry in Etruria. ¦ Leva en Etruria: en las rondas pares, 1 infantería gratis en Etruria.
 Le isole perdute: Sardegna o Lilibeo ¦ The lost islands: Sardinia or Lilybaeum ¦ Las islas perdidas: Cerdeña o Lilibeo
 La città di Archimede: Siracusa ¦ The city of Archimedes: Syracuse ¦ La ciudad de Arquímedes: Siracusa

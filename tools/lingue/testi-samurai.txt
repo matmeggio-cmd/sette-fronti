@@ -1,7 +1,7 @@
 # Giappone dei samurai
 Giappone dei samurai ¦ Japan of the Samurai ¦ Japón de los samuráis
 Autunno 1600. Due eserciti di samurai si contendono il Giappone, e qualche signore non ha ancora deciso da che parte stare. ¦ Autumn 1600. Two samurai armies are fighting over Japan, and some lords have not yet decided whose side they are on. ¦ Otoño de 1600. Dos ejércitos de samuráis se disputan Japón, y algún señor todavía no ha decidido de qué lado está.
-Esercito dell’Ovest: Kiyosu e Edo. Esercito dell’Est: Sawayama e Osaka. ¦ Western Army: Kiyosu and Edo. Eastern Army: Sawayama and Osaka. ¦ Ejército del Oeste: Kiyosu y Edo. Ejército del Este: Sawayama y Osaka.
+Esercito dell’Ovest: Kiyosu (Owari) ed Edo (Musashi). Esercito dell’Est: Sawayama (Omi) e Osaka (Settsu). ¦ Western Army: Kiyosu (Owari) and Edo (Musashi). Eastern Army: Sawayama (Omi) and Osaka (Settsu). ¦ Ejército del Oeste: Kiyosu (Owari) y Edo (Musashi). Ejército del Este: Sawayama (Omi) y Osaka (Settsu).
 # Era: nomi comuni alle guerre del Medioevo
 Medioevo e samurai ¦ Middle Ages and samurai ¦ Edad Media y samuráis
 Navi lunghe, castelli e cavalieri. ¦ Longships, castles and knights. ¦ Barcos largos, castillos y caballeros.
@@ -66,6 +66,7 @@ Nuove miniere d’argento ¦ New silver mines ¦ Nuevas minas de plata
 # Doti dei clan
 Il tesoro di Osaka: 1 denaro e 1 provvista in più a ogni round. ¦ The treasure of Osaka: 1 extra silver and 1 extra supply every round. ¦ El tesoro de Osaka: 1 de dinero y 1 suministro más en cada ronda.
 Signori del Mare Interno: +2 dadi nelle battaglie navali. ¦ Lords of the Inland Sea: +2 dice in naval battles. ¦ Señores del Mar Interior: +2 dados en las batallas navales.
+Signori del Mare Interno ¦ Lords of the Inland Sea ¦ Señores del Mar Interior
 Tiratori di Satsuma: +2 dadi quando difendono con almeno 2 reparti con armi da fuoco. ¦ Marksmen of Satsuma: +2 dice when they defend with at least 2 firearms companies. ¦ Tiradores de Satsuma: +2 dados cuando defienden con al menos 2 compañías con armas de fuego.
 Veterani di Mikawa: +2 dadi quando attaccano con almeno 3 reparti di samurai. ¦ Veterans of Mikawa: +2 dice when they attack with at least 3 samurai companies. ¦ Veteranos de Mikawa: +2 dados cuando atacan con al menos 3 compañías de samuráis.
 Cavalli del nord: +2 dadi quando attaccano con almeno 2 squadroni di cavalieri. ¦ Horses of the north: +2 dice when they attack with at least 2 cavalry squadrons. ¦ Caballos del norte: +2 dados cuando atacan con al menos 2 escuadrones de jinetes.

@@ -67,6 +67,7 @@ Bandiera tebana {0} ¦ Theban flag over {0:n} ¦ Bandera tebana {0:in}
 in mano tebana ¦ in Theban hands ¦ en manos tebanas
 # Doti e obiettivi
 Rematori del Pireo: +2 dadi nelle battaglie navali. ¦ Rowers of Piraeus: +2 dice in naval battles. ¦ Remeros del Pireo: +2 dados en las batallas navales.
+Rematori del Pireo ¦ Rowers of Piraeus ¦ Remeros del Pireo
 Gente di mare: +2 dadi quando attacca con uno sbarco. ¦ Sea people: +2 dice when attacking with a landing. ¦ Gente de mar: +2 dados cuando ataca con un desembarco.
 Addestrati da bambini: +2 dadi quando attacca con almeno 4 fanterie. ¦ Trained from childhood: +2 dice when attacking with at least 4 infantry. ¦ Entrenados desde niños: +2 dados cuando ataca con al menos 4 infanterías.
 Pedaggi dell’Istmo: 1 denaro in più a round. ¦ Tolls of the Isthmus: 1 extra silver per round. ¦ Peajes del Istmo: 1 de dinero más por ronda.
@@ -213,3 +214,4 @@ Troppa pianura, oggi. ¦ Too much open plain today. ¦ Demasiada llanura, hoy.
 I vicini adesso bussano, prima di entrare. ¦ The neighbours now knock before they come in. ¦ Ahora los vecinos llaman antes de entrar.
 Ho guardato solo davanti. Il pericolo era di lato. ¦ I only looked ahead. The danger was to the side. ¦ Solo miré al frente. El peligro estaba al lado.
 Eravamo vicini di casa. Adesso siamo solo vicini. ¦ We were good neighbours. Now we only live nearby. ¦ Éramos buenos vecinos. Ahora solo vivimos cerca.
+Bosforo ¦ Bosporus ¦ Bósforo

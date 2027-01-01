@@ -193,6 +193,8 @@ Nel 1953 divenne presidente degli Stati Uniti. ¦ In 1953 he became President of
 I comandanti ¦ The commanders ¦ Los comandantes
 Il tuo comandante ¦ Your commander ¦ Tu comandante
 Ogni nazione è guidata da un comandante storico. ¦ Every nation is led by a historical commander. ¦ Cada nación está dirigida por un comandante histórico.
+Ogni nazione è guidata da un personaggio inventato. ¦ Every nation is led by an invented character. ¦ Cada nación está dirigida por un personaje inventado.
+La tua nazione è guidata da un personaggio inventato. ¦ Your nation is led by an invented character. ¦ Tu nación está dirigida por un personaje inventado.
 La tua nazione è guidata da un comandante storico. ¦ Your nation is led by a historical commander. ¦ Tu nación está dirigida por un comandante histórico.
 Se vuoi puoi cambiargli nome: lo vedranno tutti i giocatori. ¦ You can rename them if you like: all players will see it. ¦ Si quieres puedes cambiarle el nombre: lo verán todos los jugadores.
 Nome in partita ¦ Name in the game ¦ Nombre en la partida

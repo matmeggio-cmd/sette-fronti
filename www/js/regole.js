@@ -110,7 +110,7 @@ export function round(g){const s=S(g),k=MAP.th;pk()?.round?.(g);
   if(k==='gg'&&g.round>=6)for(const n of['WFR','WUK'])if(al(g,n))[1,1,2].forEach((v,j)=>g.nat[n][RES[j]]+=v)}
 // ---------- battaglie ----------
 export function bonus(g,b,give,h){const i=b.reg;pk()?.bonus?.(g,b,give,h);
-  if(has(g,'adv'))for(const q of['AX','AL'])for(const n of ORDER)if(h(q,n))for(const x of DOTI[n]||[]){const t=()=>x.t.split(':')[0].toLowerCase(),def=!b.sea&&b.att!==q,here=(!x.r||x.r.includes(i))&&(!x.w||R[i].w===n);
+  if(has(g,'adv'))for(const q of['AX','AL'])for(const n of ORDER)if(h(q,n))for(const x of DOTI[n]||[]){const t=()=>x.t[0].toLowerCase()+x.t.split(':')[0].slice(1),def=!b.sea&&b.att!==q,here=(!x.r||x.r.includes(i))&&(!x.w||R[i].w===n);
     if(x.k==='def'&&def&&here&&(!x.u||b.B[q].filter(y=>y.n===n&&y.t===x.u).length>=x.m)||x.k==='sea'&&b.sea&&here||x.k==='lan'&&!b.sea&&b.att===q&&g.landed[i]||x.k==='atk'&&!b.sea&&b.att===q&&b.B[q].filter(y=>y.n===n&&y.t===x.u).length>=x.m)give(q,x.d,t())}
   if(MAP.th==='gg'&&!b.sea&&trincee(g,i)&&b.B[b.att].filter(x=>x.t==='arm').length<2)give(E.foe(b.att),2,'trincee');
   if(MAP.th==='no'&&BATT.includes(i)&&b.att==='AL'&&g.landed[i])give('AL',-4,'batterie costiere');
