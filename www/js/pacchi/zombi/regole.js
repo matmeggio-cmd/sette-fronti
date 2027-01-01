@@ -13,8 +13,8 @@ export default ({R,IDS,NAT,U,ORDER,E,na,rg,Up})=>{
   inizio:()=>({prov:{zbosp:0,zbser:0,zbacq:0},eco:{}}),
   round(g){
    const su=[],giu=[];if(g.round>1)for(const i of LAB){const s=lato(g,i);if(!s||!calmo(g,i))continue;if(s==='AL'&&prov(g,i)<PIENO){g.sp.prov[i]=prov(g,i)+1;su.push(i)}else if(s==='AX'&&prov(g,i)>0){g.sp.prov[i]--;giu.push(i)}}
-   for(const i of su)E.log(g,`La cura: una provetta nuova ${rg(i,'in')}. Ora sono ${piene(g)} su 6.`,i);
-   for(const i of giu)E.log(g,`La cura: ${rg(i,'in')} va persa una provetta. Ora sono ${piene(g)} su 6.`,i);
+   for(const i of su)E.log(g,`La cura: una provetta nuova ${rg(i,'in')}. In tutto: ${piene(g)} su 6.`,i);
+   for(const i of giu)E.log(g,`La cura: ${rg(i,'in')} va persa una provetta. In tutto: ${piene(g)} su 6.`,i);
    for(const i in g.sp.eco)if(g.sp.eco[i]<g.round)delete g.sp.eco[i];
    for(const i in g.sp.eco)E.log(g,`Il rumore rimbomba ${rg(i,'in')}: gli infetti si girano tutti da quella parte.`,i)},
   bonus(g,b,give){if(b.sea||!b.att)return;
@@ -37,10 +37,10 @@ export default ({R,IDS,NAT,U,ORDER,E,na,rg,Up})=>{
   verso:(g,n,i)=>R[i].adj.some(j=>LAB.includes(j)&&lato(g,j)!==NAT[n].s)?2:0,
   // schermo
   note(g,i){const o=[];
-   if(LAB.includes(i)){const s=lato(g,i);o.push(['Laboratorio',`${prov(g,i)} provette su 2. `+(s==='AL'?'A ogni inizio round ne arriva 1, se qui non si combatte.':s==='AX'?'A ogni inizio round ne va persa 1.':'Aspetta che qualcuno lo riapra.')])}
+   if(LAB.includes(i)){const s=lato(g,i);o.push(['Laboratorio',`provette da parte: ${prov(g,i)} su 2. `+(s==='AL'?prov(g,i)>=PIENO?'È al completo: ora va difeso.':'A ogni inizio round ne arriva 1, se qui non si combatte.':s==='AX'?'A ogni inizio round ne va persa 1.':'Aspetta che qualcuno lo riapra.')])}
    if(eco(g,i))o.push(['Rimbomba','in questo round gli infetti arrivano qui anche da 2 territori di distanza, e attaccano con 2 dadi in più.']);
    else if(g.sp.eco?.[i]>g.round)o.push(['Troppo rumore','nel prossimo round questo territorio attirerà gli infetti.']);
    return o},
   stato(g){const e=Object.keys(g.sp.eco||{}).filter(i=>eco(g,i));return[
    ['La cura',`${LAB.map(i=>`${R[i].n} ${prov(g,i)} su 2`).join(', ')}. ${pronta(g)?g.round<CURA?'Sarà pronta nel round 6.':'È pronta!':'Servono tutte, dal round 6.'}`],
-   ['Il rumore',e.length?`rimbomba ${e.map(i=>rg(i,'in')).join(', ')}.`:'per ora l’isola è silenziosa.']]}}};
+   ['Il rumore',e.length?`rimbomba ${e.slice(0,3).map(i=>rg(i,'in')).join(', ')}${e.length>3?' e altrove':''}.`:'per ora l’isola è silenziosa.']]}}};

@@ -6,9 +6,9 @@ export default {
   VBR:{n:'Branco',a:'il',c:'#6f8f3c',th:9,cap:'zbsel',el:'cap',ag:'del Branco',no:'bun par tac cr dd',mx:{inf:5.5,art:1.4,mec:2.4,arm:1.6,htk:.7,ftr:.8,mar:.3},fig:{inf:'infetto',mar:'infetto',mec:'corridore',art:'sputatore',arm:'mostro',htk:'bruto',ftr:'stormo'}},
   VSO:{n:'Soccorso',a:'il',c:'#d98032',th:7,cap:'zbcas',el:'cap',ag:'del Soccorso',no:'htk',mx:{inf:5,art:2.2,mec:1,arm:1.6,bun:.7,ftr:1,tac:.5,par:.6,mar:.3,dd:.5,cr:.4}},
   VCO:{n:'Comunità',a:'le',c:'#4f97a8',th:8,cap:'zbgin',el:'cap',ag:'delle Comunità',no:'htk par tac cr',mx:{inf:6,art:2,mec:1.8,arm:1,bun:.9,ftr:.7,mar:.5,dd:.4},fig:{inf:'superstite',mar:'superstite',ftr:'bip',arm:'trattore'}}},
- // chi manca non vuole l’articolo: Forte Ponente, Roccachiusa, Borgo Ginestra, Selvabruna, Lumera Centro…
- arti:{la:'zbdig zbscu zbcal zbser zbseg zbtor zbcav zbsta zbper',il:'zbfie zbrad zbpon zbmul zbmna zbbiv zbcam zbcor zbfar zbrif zbpor zblid',le:'zbvig zbter',i:'zbmer zbgra',lo:'zbzoo','l’':'zbosp zbiss zbsos zbaer zbacq'},
- nel:'zbiss zbvig zbser zbseg zbtor zbcam zbcav zbper zbgra zbsos',
+ // chi manca non vuole l’articolo e si dice con «a»: Forte Ponente, Roccachiusa, Ponte Lungo, Bivio Rosso, Selvabruna…
+ arti:{la:'zbdig zbscu zbcal zbser zbseg zbtor zbcav zbsta zbper',il:'zbfie zbmna zbcam zbrif',le:'zbvig zbter',i:'zbmer zbgra',lo:'zbzoo','l’':'zbosp zbiss zbsos zbaer zbacq'},
+ nel:'zbosp zbdig zbiss zbscu zbmer zbvig zbcal zbmna zbsos zbser zbseg zbcam zbtor zbcav zbter zbrif zbsta zbgra zbaer zbzoo zbper zbacq zbfie',
  schieramenti:{'Grande Brusio':'il','Rete dei Vivi':'la'},
  doti:{
   VFO:[v('Tutti in coda: nei round pari, 1 gruppo gratuito a Lumera Centro.','inf',{r:'zbcen',m:1})],
