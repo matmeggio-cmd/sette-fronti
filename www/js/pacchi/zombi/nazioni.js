@@ -5,7 +5,7 @@ export default {
   VFO:{n:'Folla',a:'la',c:'#8a5fb0',th:9,cap:'zbcen',el:'cap',ag:'della Folla',no:'bun par tac cr',mx:{inf:6.5,art:1.8,mec:1.4,arm:1,htk:.5,ftr:.7,mar:.8,dd:.2},fig:{inf:'infetto',mar:'infetto',mec:'corridore',art:'sputatore',arm:'mostro',htk:'bruto',ftr:'stormo'}},
   VBR:{n:'Branco',a:'il',c:'#6f8f3c',th:9,cap:'zbsel',el:'cap',ag:'del Branco',no:'bun par tac cr dd',mx:{inf:5.5,art:1.4,mec:2.4,arm:1.6,htk:.7,ftr:.8,mar:.3},fig:{inf:'infetto',mar:'infetto',mec:'corridore',art:'sputatore',arm:'mostro',htk:'bruto',ftr:'stormo'}},
   VSO:{n:'Soccorso',a:'il',c:'#d98032',th:7,cap:'zbcas',el:'cap',ag:'del Soccorso',no:'htk',mx:{inf:5,art:2.2,mec:1,arm:1.6,bun:.7,ftr:1,tac:.5,par:.6,mar:.3,dd:.5,cr:.4}},
-  VCO:{n:'Comunità',a:'le',c:'#4f97a8',th:8,cap:'zbgin',el:'cap',ag:'delle Comunità',no:'htk par tac cr',mx:{inf:6,art:2,mec:1.8,arm:1,bun:.9,ftr:.7,mar:.5,dd:.4},fig:{inf:'superstite',mar:'superstite',ftr:'bip'}}},
+  VCO:{n:'Comunità',a:'le',c:'#4f97a8',th:8,cap:'zbgin',el:'cap',ag:'delle Comunità',no:'htk par tac cr',mx:{inf:6,art:2,mec:1.8,arm:1,bun:.9,ftr:.7,mar:.5,dd:.4},fig:{inf:'superstite',mar:'superstite',ftr:'bip',arm:'trattore'}}},
  // chi manca non vuole l’articolo: Forte Ponente, Roccachiusa, Borgo Ginestra, Selvabruna, Lumera Centro…
  arti:{la:'zbdig zbscu zbcal zbser zbseg zbtor zbcav zbsta zbper',il:'zbfie zbrad zbpon zbmul zbmna zbbiv zbcam zbcor zbfar zbrif zbpor zblid',le:'zbvig zbter',i:'zbmer zbgra',lo:'zbzoo','l’':'zbosp zbiss zbsos zbaer zbacq'},
  nel:'zbiss zbvig zbser zbseg zbtor zbcam zbcav zbper zbgra zbsos',
