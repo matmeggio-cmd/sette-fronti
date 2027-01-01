@@ -19,5 +19,5 @@ export default {
  lessico:{it:{petrolio:'denaro',ferrovia:'strada',ferrovie:'strade',treno:'convoglio',treni:'convogli',fabbrica:'fucina',fabbriche:'fucine',binari:'percorsi'},
   en:{oil:'silver',railway:'road',railways:'roads',railroad:'road',railroads:'roads',rail:'road',train:'column',trains:'columns',factory:'forge',factories:'forges'},
   es:{'petróleo':'dinero',ferrocarril:'camino',ferrocarriles:'caminos','vía férrea':'calzada','vías férreas':'calzadas',tren:'convoy',trenes:'convoyes','fábrica':'fragua','fábricas':'fraguas'}},
- epoche:{antichita:{n:'Antichità',y:'431–146 a.C.',d:'Falangi, legioni ed elefanti.',c:'#a8553f'}},
+ epoche:{antichita:{n:'Antichità',y:'431–202 a.C.',d:'Falangi, legioni ed elefanti.',c:'#a8553f'}},
  ...disegni};
