@@ -2,7 +2,7 @@
 export default ({R,IDS,NAT,U,ORDER,E,na,rg,Up,lontano})=>{
  const nv=(n,s,p)=>NAT[n].a==='i'?p:s;
  const RE='XMA',SCORTA=2,CARICA=3,STRESS=2,CAPITALI=['aepel','aesar','aemen','aebab','aesus','aeper','aebat'],TESORO=6,TIENE=2,PORTI=['aeali','aecip','aetir'],PERSE=2,TERRE=IDS.filter(i=>!R[i].sea);
- const MED=['aeion','aeege','aecrt','aepon','aecpr','aeegi'],META=['aemen','aebab','aesus','aeper'],BERS=['aeate','aemit','aepel'];
+ const MED=['aeion','aeege','aecrt','aepon','aecpr','aeegi'],META=['aemen','aebab','aesus','aeper'],VIA=['aegor','aecil','aetap','aebab','aesus','aeper'],EST=['aegau','aeecb','aepar','aebat','aeprp','aeari','aeida'],BERS=['aeate','aemit','aepel'];
  const lato=(g,i)=>!g.reg[i].own||g.reg[i].own==='NEU'?null:NAT[g.reg[i].own].s,vicini=i=>R[i].adj.filter(j=>!R[j].sea);
  const truppe=(g,i,s)=>ORDER.reduce((k,n)=>k+(NAT[n].s===s?E.cnt(E.units(g,i,n),'L'):0),0),cav=(g,i)=>E.units(g,i,RE).arm||0,vivo=g=>!!g.nat[RE]?.alive;
  const ferito=g=>(g.sp.fer||0)>=g.round,re=g=>{if(!vivo(g)||ferito(g)||g.sp.usa===g.round)return null;const m=TERRE.reduce((a,i)=>cav(g,i)>cav(g,a)?i:a,TERRE[0]);return cav(g,m)>=SCORTA?m:null};
@@ -12,6 +12,8 @@ export default ({R,IDS,NAT,U,ORDER,E,na,rg,Up,lontano})=>{
  const resa=g=>{const p=prese(g);g.sp.resa={};for(const [i,s] of p)for(const j of vicini(i)){if(!cede(g,j,s))continue;const n=g.reg[i].own;for(const m of ORDER)if(NAT[m].s!==s)for(const [t,k] of Object.entries(E.units(g,j,m)))E.add(g,j,m,t,-k);g.reg[j].own=n;E.add(g,j,n,'inf',1);E.log(g,`Resa dopo la caduta ${rg(i,'di')}: ${na(n)} ${nv(n,'entra','entrano')} ${rg(j,'in')} senza battaglia.`,j)}};
  const flotta=g=>{if(g.round<2||porti(g))return;let k=PERSE,via=0;while(k--){const q=MED.flatMap(i=>ORDER.filter(n=>NAT[n].s==='AL').flatMap(n=>Object.entries(E.units(g,i,n)).filter(([t])=>U[t].k==='N').map(([t,c])=>[i,n,t,c]))).sort((a,b)=>b[3]-a[3]||U[a[2]].v-U[b[2]].v)[0];if(!q)break;E.add(g,q[0],q[1],q[2],-1);via++}
   if(via)E.log(g,`La flotta persiana non ha più porti: ${via===1?'1 nave torna':via+' navi tornano'} a casa.`,'aecpr')};
+ // la marcia della Lega: prima Babilonia, poi Susa e Persepoli, poi le satrapie dell’est
+ const mira=g=>{const v=L=>L.filter(i=>lato(g,i)==='AL'),a=v(['aebab']),b=v(['aesus','aeper','aeecb']);return a.length?a:b.length?b:v(['aebat','aeida']).length?v(['aebat','aeida']):META},vasta=g=>g.cfg.victory==='vc',tappa=(g,i)=>lato(g,i)==='AL'&&(VIA.includes(i)||lato(g,'aebab')==='AX'&&EST.includes(i));
  return{
   inizio:()=>({resa:{},tes:{}}),
   round(g){resa(g);flotta(g)},
@@ -22,11 +24,11 @@ export default ({R,IDS,NAT,U,ORDER,E,na,rg,Up,lontano})=>{
   preso(g,i,n,old){if(!CAPITALI.includes(i)||!old||old==='NEU'||NAT[old].s===NAT[n].s)return;(g.sp.resa??={})[i]=NAT[n].s;g.sp.tes??={};if(!g.sp.tes[i]){g.sp.tes[i]=1;g.nat[n].oil+=TESORO;E.log(g,`${Up(na(n))} ${nv(n,'apre','aprono')} il tesoro ${rg(i,'di')}: ${TESORO} denaro.`,i)}},
   // IA
   preda:(g,n,i)=>i==='aetax'&&n!=='XPE',
-  pregio:(g,i)=>(CAPITALI.includes(i)?6:0)+(PORTI.includes(i)?4:0)+(g.cfg.victory==='cap'&&(META.includes(i)||BERS.includes(i))?10:META.some(j=>R[i].adj.includes(j))?4:0),
+  pregio:(g,i)=>(CAPITALI.includes(i)?6:0)+(PORTI.includes(i)?4:0)+(g.cfg.victory==='cap'&&(META.includes(i)||BERS.includes(i))?10:META.some(j=>R[i].adj.includes(j))?4:0)+(vasta(g)&&tappa(g,i)?10:0),
   peso:(g,n,i)=>n===RE&&!ferito(g)&&[...vicini(i)].some(j=>cav(g,j)>=SCORTA)?-4:0,
   presidio:(n,i)=>PORTI.includes(i)&&NAT[n].s==='AL'?.4:['aeate','aepel'].includes(i)?.5:META.includes(i)&&NAT[n].s==='AL'?.4:0,
-  verso:(g,n,i)=>NAT[n].s==='AX'?Math.max(0,7-lontano(META,i))*(g.cfg.victory==='cap'?2:1):0,
-  foga:(g,n,i)=>NAT[n].s==='AX'?(g.cfg.victory==='cap'?lontano(META,i)<2?.75:.85:.9):1,
+  verso:(g,n,i)=>!vasta(g)?NAT[n].s==='AX'?Math.max(0,7-lontano(META,i))*(g.cfg.victory==='cap'?2:1):0:NAT[n].s==='AX'?Math.max(0,9-lontano(mira(g),i))*6:i==='aearm'?-25:i==='aetap'||i==='aebab'?12:0,
+  foga:(g,n,i)=>NAT[n].s==='AX'?(vasta(g)&&tappa(g,i)?.6:g.cfg.victory==='cap'?lontano(META,i)<2?.75:.85:.9):1,
   rotta:(g,n,j)=>NAT[n].s==='AL'&&(j==='aeege'||j==='aecpr')?2:0,
   // schermo
   note(g,i){const o=[],s=lato(g,i);
