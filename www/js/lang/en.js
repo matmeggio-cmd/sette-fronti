@@ -4165,6 +4165,7 @@ s:{
  "trasporti bloccati da navi nemiche": "transports blocked by enemy ships",
  "rotta chiusa": "route closed",
  "flotta bloccata dal nemico": "fleet blocked by the enemy",
+ "qui non passa la ferrovia": "no railway runs through here",
  "Trasporti": "Transports",
  "ognuno porta 2 fanterie, oppure 1 fanteria e 1 mezzo pesante": "each carries 2 infantry, or 1 infantry and 1 heavy unit",
  "Un ordine può muovere una sola categoria: terra, aria, navi da guerra o trasporti": "An order can move only one category: land, air, warships or transports",

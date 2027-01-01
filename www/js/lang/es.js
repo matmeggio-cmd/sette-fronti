@@ -4165,6 +4165,7 @@ s:{
  "trasporti bloccati da navi nemiche": "transportes bloqueados por barcos enemigos",
  "rotta chiusa": "ruta cerrada",
  "flotta bloccata dal nemico": "flota bloqueada por el enemigo",
+ "qui non passa la ferrovia": "por aquí no pasa el ferrocarril",
  "Trasporti": "Transportes",
  "ognuno porta 2 fanterie, oppure 1 fanteria e 1 mezzo pesante": "cada uno lleva 2 infanterías, o 1 infantería y 1 unidad pesada",
  "Un ordine può muovere una sola categoria: terra, aria, navi da guerra o trasporti": "Una orden solo puede mover una categoría: tierra, aire, buques de guerra o transportes",
