@@ -21,4 +21,4 @@ export default {
    LDE:[['La strada di Mosca: Char’kov e Orël-Kursk',g=>all(g,'AL',['rvcha','rvorl'])],['Il gomito del Volga: Caricyn',g=>held(g,'AL','rvcar')]],
    LKO:[['Fino al Volga: Kazan’ o Samara',g=>some(g,'AL',['rvkaz','rvsam'])],['La strada del nord: Vjatka e Vologda',g=>all(g,'AL',['rvvja','rvvol'])]],
    LPO:[['Confini a est: Minsk e Kiev',g=>all(g,'AL',['rvmin','rvkie'])],['Porta di Smolensk: Smolensk',g=>held(g,'AL','rvsmo')]]}}),
- sera:{d6:[-11,{ev:2,obj:4,tech:2,cmd:-3}],dcol:[-8,{adv:2,crt:2}]}};
+ sera:{d6:[-11,{ev:2,obj:1,tech:2,cmd:-3}],dcol:[-8,{adv:2,obj:5,crt:-1}]}};
