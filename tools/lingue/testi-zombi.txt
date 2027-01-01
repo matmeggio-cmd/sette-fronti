@@ -1,0 +1,202 @@
+# L’isola del Brusio
+L’isola del Brusio ¦ The Island of the Hum ¦ La isla del Zumbido
+Invasione di zombi sull’isola di Tramonda. I vivi cercano una cura, gli infetti cercano compagnia. ¦ Zombies invade the island of Tramonda. The living are looking for a cure, the infected are looking for company. ¦ Invasión de zombis en la isla de Tramonda. Los vivos buscan una cura, los infectados buscan compañía.
+Grande Brusio: Bivio Rosso, Mercati Generali e Diga del Lago. Rete dei Vivi: Bivio Rosso, Stazione Grande e Segheria. ¦ Great Hum: Red Junction, the Wholesale Market and the Lake Dam. Network of the Living: Red Junction, the Great Station and the Sawmill. ¦ Gran Zumbido: el Cruce Rojo, el Gran Mercado y la Presa del Lago. Red de los Vivos: el Cruce Rojo, la Gran Estación y el Aserradero.
+# Regole speciali
+Chi cade si rialza: ogni 3 unità di terra perse dai vivi in una battaglia, 1 gruppo si rialza con gli infetti rimasti, fino a 2 per battaglia. Se invece i vivi eliminano lì tutti gli infetti, almeno 3 unità, e tengono un laboratorio, 1 gruppo guarisce e passa con loro. ¦ The fallen get up: for every 3 land units the living lose in a battle, 1 group gets up on the side of the infected still there, up to 2 per battle. If instead the living clear out all the infected there, at least 3 units, and hold a laboratory, 1 group recovers and joins them. ¦ Quien cae se levanta: por cada 3 unidades de tierra que pierden los vivos en una batalla, 1 grupo se levanta con los infectados que quedan, hasta 2 por batalla. Si en cambio los vivos eliminan allí a todos los infectados, al menos 3 unidades, y conservan un laboratorio, 1 grupo se cura y se une a ellos.
+Il rumore: se i vivi combattono con almeno 3 unità rumorose, cioè lanciatori, pesi massimi, stormi o elicotteri, il territorio rimbomba. Nel round dopo gli infetti ci arrivano anche da 2 territori di distanza, fino a 4 unità per ordine, e lì attaccano con 2 dadi in più. Se i vivi attaccano senza unità rumorose vanno in punta di piedi: 2 dadi in più. ¦ Noise: if the living fight with at least 3 noisy units, meaning throwers, heavyweights, flocks or helicopters, the territory echoes. Next round the infected can reach it even from 2 territories away, up to 4 units per order, and attack there with 2 extra dice. If the living attack without noisy units they go on tiptoe: 2 extra dice. ¦ El ruido: si los vivos combaten con al menos 3 unidades ruidosas, es decir, lanzadores, pesos pesados, bandadas o helicópteros, el territorio retumba. En la ronda siguiente los infectados llegan allí incluso desde 2 territorios de distancia, hasta 4 unidades por orden, y atacan con 2 dados más. Si los vivos atacan sin unidades ruidosas van de puntillas: 2 dados más.
+La cura: a inizio round ogni laboratorio tranquillo in mano ai vivi mette da parte 1 provetta, fino a 2. In mano agli infetti ne perde 1. Con 2 provette in tutti e 3 i laboratori, dal round 6, la Rete dei Vivi vince. I laboratori sono Ospedale Grande, Serra Sperimentale e Acquario. ¦ The cure: at the start of each round every quiet laboratory held by the living stores 1 vial, up to 2. Held by the infected, it loses 1. With 2 vials in all 3 laboratories, from round 6, the Network of the Living wins. The laboratories are the Great Hospital, the Test Greenhouse and the Aquarium. ¦ La cura: al inicio de cada ronda, cada laboratorio tranquilo en manos de los vivos guarda 1 probeta, hasta 2. En manos de los infectados pierde 1. Con 2 probetas en los 3 laboratorios, desde la ronda 6, la Red de los Vivos gana. Los laboratorios son el Gran Hospital, el Invernadero Experimental y el Acuario.
+attirati dal rumore ¦ drawn by the noise ¦ atraídos por el ruido
+in punta di piedi ¦ on tiptoe ¦ de puntillas
+provette da parte: {0#} su 2. A ogni inizio round ne arriva 1, se qui non si combatte. ¦ vials stored: {0} of 2. 1 more arrives at the start of each round, if there is no fighting here. ¦ probetas guardadas: {0} de 2. Al inicio de cada ronda llega 1 más, si aquí no se combate.
+provette da parte: {0#} su 2. A ogni inizio round ne va persa 1. ¦ vials stored: {0} of 2. 1 is lost at the start of each round. ¦ probetas guardadas: {0} de 2. Al inicio de cada ronda se pierde 1.
+provette da parte: {0#} su 2. Aspetta che qualcuno lo riapra. ¦ vials stored: {0} of 2. It is waiting for someone to reopen it. ¦ probetas guardadas: {0} de 2. Espera a que alguien lo reabra.
+provette da parte: {0#} su 2. È al completo: ora va difeso. ¦ vials stored: {0} of 2. It is full: now it must be defended. ¦ probetas guardadas: {0} de 2. Está completo: ahora hay que defenderlo.
+Rimbomba ¦ Echoing ¦ Retumba
+in questo round gli infetti arrivano qui anche da 2 territori di distanza, e attaccano con 2 dadi in più. ¦ this round the infected can get here even from 2 territories away, and attack with 2 extra dice. ¦ en esta ronda los infectados llegan aquí incluso desde 2 territorios de distancia, y atacan con 2 dados más.
+Troppo rumore ¦ Too much noise ¦ Demasiado ruido
+nel prossimo round questo territorio attirerà gli infetti. ¦ next round this territory will draw the infected. ¦ en la próxima ronda este territorio atraerá a los infectados.
+La cura ¦ The cure ¦ La cura
+Il rumore ¦ Noise ¦ El ruido
+Ospedale Grande {0#} su 2, Serra Sperimentale {1#} su 2, Acquario {2#} su 2. Servono tutte, dal round 6. ¦ Great Hospital {0} of 2, Test Greenhouse {1} of 2, Aquarium {2} of 2. All are needed, from round 6. ¦ Gran Hospital {0} de 2, Invernadero Experimental {1} de 2, Acuario {2} de 2. Hacen falta todas, desde la ronda 6.
+Ospedale Grande {0#} su 2, Serra Sperimentale {1#} su 2, Acquario {2#} su 2. Sarà pronta nel round 6. ¦ Great Hospital {0} of 2, Test Greenhouse {1} of 2, Aquarium {2} of 2. It will be ready in round 6. ¦ Gran Hospital {0} de 2, Invernadero Experimental {1} de 2, Acuario {2} de 2. Estará lista en la ronda 6.
+Ospedale Grande {0#} su 2, Serra Sperimentale {1#} su 2, Acquario {2#} su 2. È pronta! ¦ Great Hospital {0} of 2, Test Greenhouse {1} of 2, Aquarium {2} of 2. It’s ready! ¦ Gran Hospital {0} de 2, Invernadero Experimental {1} de 2, Acuario {2} de 2. ¡Está lista!
+per ora l’isola è silenziosa. ¦ the island is quiet for now. ¦ por ahora la isla está en silencio.
+rimbomba {0@}. ¦ echoing {0:in}. ¦ retumba {0:in}.
+rimbomba {0@}, {1@}. ¦ echoing {0:in}, {1:in}. ¦ retumba {0:in}, {1:in}.
+rimbomba {0@}, {1@}, {2@}. ¦ echoing {0:in}, {1:in}, {2:in}. ¦ retumba {0:in}, {1:in}, {2:in}.
+rimbomba {0@}, {1@}, {2@} e altrove. ¦ echoing {0:in}, {1:in}, {2:in} and elsewhere. ¦ retumba {0:in}, {1:in}, {2:in} y en otros lugares.
+La cura: una provetta nuova {0@}. In tutto: {1#} su 6. ¦ The cure: a new vial {0:in}. In all: {1} of 6. ¦ La cura: una probeta nueva {0:in}. En total: {1} de 6.
+La cura: {0@} va persa una provetta. In tutto: {1#} su 6. ¦ The cure: a vial is lost {0:in}. In all: {1} of 6. ¦ La cura: se pierde una probeta {0:in}. En total: {1} de 6.
+Il rumore rimbomba {0@}: gli infetti si girano tutti da quella parte. ¦ The noise echoes {0:in}: the infected all turn that way. ¦ El ruido retumba {0:in}: los infectados se giran todos hacia allí.
+Chi cade si rialza {0@}: 1 gruppo passa con gli infetti. ¦ The fallen get up {0:in}: 1 group joins the infected. ¦ Quien cae se levanta {0:in}: 1 grupo se une a los infectados.
+Chi cade si rialza {0@}: 2 gruppi passano con gli infetti. ¦ The fallen get up {0:in}: 2 groups join the infected. ¦ Quien cae se levanta {0:in}: 2 grupos se unen a los infectados.
+Qualcuno guarisce {0@}: 1 gruppo torna con i vivi. ¦ Someone recovers {0:in}: 1 group comes back to the living. ¦ Alguien se cura {0:in}: 1 grupo vuelve con los vivos.
+la cura è pronta in tutti e 3 i laboratori ¦ the cure is ready in all 3 laboratories ¦ la cura está lista en los 3 laboratorios
+I clacson suonano tutti insieme {0@}. ¦ The horns all sound together {0:in}. ¦ Las bocinas suenan todas a la vez {0:in}.
+Una provetta in più {0@}. ¦ One more vial {0:in}. ¦ Una probeta más {0:in}.
+L’isola cammina in pantofole: per questo round il rumore non conta. ¦ The island walks in slippers: noise doesn’t count this round. ¦ La isla camina en zapatillas: en esta ronda el ruido no cuenta.
+# Unità
+Gruppi ¦ Groups ¦ Grupos
+Lanciatori ¦ Throwers ¦ Lanzadores
+Staffette ¦ Runner crews ¦ Cuadrillas veloces
+Pesi massimi ¦ Heavyweights ¦ Pesos pesados
+Bruti ¦ Brutes ¦ Brutos
+Nuotatori ¦ Swimmers ¦ Nadadores
+Squadre di elisoccorso ¦ Heli-rescue teams ¦ Equipos de helirrescate
+Barricate ¦ Barricades ¦ Barricadas
+Stormi ¦ Flocks ¦ Bandadas
+Stormi imbarcati ¦ Carried flocks ¦ Bandadas embarcadas
+Elicotteri pesanti ¦ Heavy helicopters ¦ Helicópteros pesados
+Aerocisterne ¦ Tanker planes ¦ Aviones cisterna
+Motovedette ¦ Patrol boats ¦ Patrulleras
+Mercantili armati ¦ Armed freighters ¦ Mercantes armados
+Batiscafi ¦ Bathyscaphes ¦ Batiscafos
+Navi piattaforma ¦ Platform ships ¦ Barcos plataforma
+Rompighiaccio ¦ Icebreakers ¦ Rompehielos
+rumorosi: attirano gli infetti ¦ noisy: they draw the infected ¦ ruidosos: atraen a los infectados
+veloci e a buon prezzo ¦ fast and cheap ¦ rápidas y baratas
+ognuno porta 2 gruppi, oppure 1 gruppo e 1 mezzo pesante ¦ each carries 2 groups, or 1 group and 1 heavy vehicle ¦ cada uno lleva 2 grupos, o 1 grupo y 1 vehículo pesado
+# Eventi e ricerche
+Silenzio strano ¦ A strange silence ¦ Un silencio extraño
+Nebbia sulla baia ¦ Fog over the bay ¦ Niebla en la bahía
+Chi vola può muoversi di una sola regione. ¦ Anything that flies can move only one region. ¦ Lo que vuela solo puede moverse una región.
+Autocisterna ritrovata ¦ A tanker truck turns up ¦ Aparece un camión cisterna
+Ogni nazione riceve 2 benzina. ¦ Every nation receives 2 fuel. ¦ Cada nación recibe 2 de gasolina.
+Auto in doppia fila ¦ Double-parked cars ¦ Coches en doble fila
+Una canzone alla radio ¦ A song on the radio ¦ Una canción en la radio
+Scatolette scadute ¦ Out-of-date tins ¦ Latas caducadas
+Motori truccati ¦ Souped-up engines ¦ Motores trucados
++1 dado agli stormi ¦ +1 die for flocks ¦ +1 dado a las bandadas
+Mira paziente ¦ Patient aim ¦ Puntería paciente
++1 dado ai lanciatori ¦ +1 die for throwers ¦ +1 dado a los lanzadores
+Fari da ricerca ¦ Searchlights ¦ Focos de búsqueda
++1 dado agli elicotteri pesanti ¦ +1 die for heavy helicopters ¦ +1 dado a los helicópteros pesados
+Paraurti rinforzati ¦ Reinforced bumpers ¦ Parachoques reforzados
++1 dado ai pesi massimi e ai bruti ¦ +1 die for heavyweights and brutes ¦ +1 dado a los pesos pesados y a los brutos
+Pompe di riserva ¦ Spare pumps ¦ Bombas de reserva
++2 benzina a round ¦ +2 fuel per round ¦ +2 de gasolina por ronda
+# Doti e obiettivi
+Tutti in coda: nei round pari, 1 gruppo gratuito a Lumera Centro. ¦ Everyone in line: on even rounds, 1 free group in Lumera Centre. ¦ Todos a la cola: en las rondas pares, 1 grupo gratis en Lumera Centro.
+Corsa nel sottobosco: +2 dadi quando attacca con almeno 2 staffette. ¦ Race through the undergrowth: +2 dice when attacking with at least 2 runner crews. ¦ Carrera por la maleza: +2 dados cuando ataca con al menos 2 cuadrillas veloces.
+Nastro giallo: +2 dadi quando difende con almeno 2 lanciatori. ¦ Yellow tape: +2 dice when defending with at least 2 throwers. ¦ Cinta amarilla: +2 dados cuando defiende con al menos 2 lanzadores.
+Porte sprangate: +2 dadi quando difende un territorio delle Comunità. ¦ Bolted doors: +2 dice when defending a territory of the Communities. ¦ Puertas atrancadas: +2 dados cuando defiende un territorio de las Comunidades.
+La fila si allunga: Mercati Generali ¦ The queue gets longer: the Wholesale Market ¦ La cola se alarga: el Gran Mercado
+Una gita al mare: Acquario e Cala Pescatori ¦ A day at the seaside: the Aquarium and Fishers’ Cove ¦ Una excursión al mar: el Acuario y la Cala de los Pescadores
+Il bosco avanza: Diga del Lago o Area di Sosta ¦ The woods move in: the Lake Dam or the Rest Area ¦ El bosque avanza: la Presa del Lago o el Área de Descanso
+Niente medicine amare: Serra Sperimentale e Ospedale Grande ¦ No bitter medicine: the Test Greenhouse and the Great Hospital ¦ Nada de medicinas amargas: el Invernadero Experimental y el Gran Hospital
+Sentieri sicuri: Campeggio dei Pini o Torbiera ¦ Safe trails: Pinewood Campsite or the Peat Bog ¦ Senderos seguros: el Camping de los Pinos o la Turbera
+Due laboratori al lavoro: Ospedale Grande e Serra Sperimentale ¦ Two laboratories at work: the Great Hospital and the Test Greenhouse ¦ Dos laboratorios en marcha: el Gran Hospital y el Invernadero Experimental
+Un tetto per tutti: Borgo Ginestra, Scuola Media, Mercati Generali e Area di Sosta ¦ A roof for everyone: Broomtown, the Middle School, the Wholesale Market and the Rest Area ¦ Un techo para todos: Villarretama, la Escuela, el Gran Mercado y el Área de Descanso
+Giostre di nuovo accese: Luna Park ¦ The rides light up again: the Funfair ¦ Las atracciones vuelven a encenderse: el Parque de Atracciones
+# Il Controllore
+Il Controllore ¦ The Conductor ¦ El Revisor
+Capo della Folla ¦ Head of the Crowd ¦ Jefe de la Multitud
+Controllava i biglietti sul tram 9 di Lumera. Il Brusio l’ha preso al capolinea, e da allora sale tutta la città. ¦ Used to check tickets on Lumera’s number 9 tram. The Hum struck at the last stop, and the whole city has been getting on ever since. ¦ Revisaba los billetes en el tranvía 9 de Lumera. El Zumbido llegó en la última parada, y desde entonces sube toda la ciudad.
+Tutti a bordo ¦ All aboard ¦ Todos a bordo
+Riempie le strade e spinge dove c’è posto. ¦ Fills the streets and pushes wherever there’s room. ¦ Llena las calles y empuja donde hay sitio.
+Bigliettiii… bigliettiii… ¦ Ticketsss… ticketsss… ¦ Billeteees… billeteees…
+Posto… occupato. ¦ Seat… taken. ¦ Asiento… ocupado.
+Avanti… c’è spazio in fondo. ¦ Move along… there’s room at the back. ¦ Pasen… hay sitio al fondo.
+Prossima… fermata. ¦ Next… stop. ¦ Próxima… parada.
+Corsa… sospesa. ¦ Service… suspended. ¦ Servicio… suspendido.
+Capolinea. Si scende… si resta. ¦ Last stop. Everyone off… everyone stays. ¦ Última parada. Se bajan… y se quedan.
+Il mio… turno… è finito? ¦ Is my… shift… over? ¦ ¿Ha acabado… mi… turno?
+Senza biglietto… si paga doppio. ¦ No ticket… you pay double. ¦ Sin billete… se paga el doble.
+In fila, senza spingere ¦ In line, no pushing ¦ En fila y sin empujar
+3 gruppi arrivano subito in un tuo territorio. ¦ 3 groups arrive at once in one of your territories. ¦ 3 grupos llegan enseguida a un territorio tuyo.
+L’ultimo tram della notte ¦ The last tram of the night ¦ El último tranvía de la noche
+2 staffette arrivano subito a Lumera Centro, alla Stazione Grande o nella Periferia. ¦ 2 runner crews arrive at once in Lumera Centre, at the Great Station or in the Outskirts. ¦ 2 cuadrillas veloces llegan enseguida a Lumera Centro, a la Gran Estación o a las Afueras.
+Concerto di clacson ¦ Concerto for car horns ¦ Concierto de bocinas
+Scegli un territorio nemico confinante con il tuo: nel prossimo round rimbomba, e attira gli infetti anche da lontano. ¦ Choose an enemy territory bordering yours: next round it echoes, and draws the infected even from afar. ¦ Elige un territorio enemigo que limite con el tuyo: en la próxima ronda retumba y atrae a los infectados incluso desde lejos.
+Biglietto, prego ¦ Tickets, please ¦ Billete, por favor
+Un nemico a tua scelta perde fino a 2 benzina e 1 provvista. ¦ An enemy of your choice loses up to 2 fuel and 1 supply. ¦ Un enemigo a tu elección pierde hasta 2 de gasolina y 1 de provisiones.
+Ora di punta ¦ Rush hour ¦ Hora punta
++3 dadi quando attacchi con almeno 4 gruppi. ¦ +3 dice when you attack with at least 4 groups. ¦ +3 dados cuando atacas con al menos 4 grupos.
+Saldi di fine mondo ¦ End-of-the-world sale ¦ Rebajas del fin del mundo
+# Nonna Muschio
+Nonna Muschio ¦ Granny Moss ¦ Abuela Musgo
+Custode di Selvabruna ¦ Keeper of Brownwood ¦ Guardiana de Selvaparda
+Era la guardaparco più anziana dell’isola. Non ha lasciato il bosco: è il bosco che le è cresciuto addosso. ¦ She was the oldest park ranger on the island. She never left the woods: the woods grew over her. ¦ Era la guardabosques más veterana de la isla. No dejó el bosque: fue el bosque el que le creció encima.
+Passi nel muschio ¦ Footsteps in the moss ¦ Pasos en el musgo
+Sbuca a piccoli gruppi e sparisce tra i pini. ¦ Pops up in small groups and vanishes among the pines. ¦ Aparece en grupos pequeños y desaparece entre los pinos.
+Il bosco… ha fame… di compagnia. ¦ The woods… are hungry… for company. ¦ El bosque… tiene hambre… de compañía.
+Qui… crescerà… l’erba. ¦ Grass… will grow… here. ¦ Aquí… crecerá… la hierba.
+Restate… fa fresco. ¦ Stay… it’s nice and cool. ¦ Quedaos… se está fresquito.
+Le foglie… cadono. Poi… tornano. ¦ Leaves… fall. Then… they come back. ¦ Las hojas… caen. Luego… vuelven.
+Shhh… si dorme… in piedi. ¦ Shhh… we sleep… standing up. ¦ Chsss… se duerme… de pie.
+Ora è tutto… bosco. ¦ Now it’s all… woods. ¦ Ahora es todo… bosque.
+Che silenzio… che pace. ¦ So quiet… so peaceful. ¦ Qué silencio… qué paz.
+Chi calpesta… i fiori… se lo ricorda. ¦ Step on… the flowers… and you’ll remember it. ¦ Quien pisa… las flores… se acuerda.
+Un ululato solo ¦ A single howl ¦ Un solo aullido
+Il sentiero si richiude ¦ The trail closes behind you ¦ El sendero se cierra
++4 dadi quando difendi Selvabruna, la Segheria o la Torbiera. ¦ +4 dice when you defend Brownwood, the Sawmill or the Peat Bog. ¦ +4 dados cuando defiendes Selvaparda, el Aserradero o la Turbera.
+Il guardaparco è cresciuto ¦ The ranger has grown ¦ El guardabosques ha crecido
+1 bruto arriva subito a Selvabruna, nella Segheria o nel Campeggio dei Pini. ¦ 1 brute arrives at once in Brownwood, at the Sawmill or at Pinewood Campsite. ¦ 1 bruto llega enseguida a Selvaparda, al Aserradero o al Camping de los Pinos.
+Lucciole sbagliate ¦ The wrong fireflies ¦ Luciérnagas equivocadas
+Scegli un territorio nemico entro 2 regioni da un tuo stormo: chi lo difende lancia 2 dadi in meno, per questo round. ¦ Choose an enemy territory within 2 regions of one of your flocks: its defenders roll 2 fewer dice this round. ¦ Elige un territorio enemigo a 2 regiones como máximo de una bandada tuya: quien lo defiende lanza 2 dados menos en esta ronda.
+Pioggia di pigne ¦ A rain of pine cones ¦ Lluvia de piñas
++3 dadi quando difendi un territorio con almeno 1 lanciatore. ¦ +3 dice when you defend a territory with at least 1 thrower. ¦ +3 dados cuando defiendes un territorio con al menos 1 lanzador.
+Mezz’ora di letargo ¦ Half an hour of hibernation ¦ Media hora de hibernación
+# Elio Sarti
+Elio Sarti ¦ Elio Sarti ¦ Elio Sarti
+Capitano del Soccorso ¦ Captain of the Rescue ¦ Capitán del Rescate
+Medico di bordo sull’ultimo traghetto. Doveva restare a Tramonda due giorni, e ha disdetto il ritorno. ¦ Ship’s doctor on the last ferry. Meant to stay in Tramonda for two days, then cancelled the trip home. ¦ Médico de a bordo en el último transbordador. Iba a quedarse en Tramonda dos días y anuló la vuelta.
+Nessuno indietro ¦ No one left behind ¦ Nadie se queda atrás
+Tiene le posizioni e protegge i laboratori. ¦ Holds positions and protects the laboratories. ¦ Mantiene las posiciones y protege los laboratorios.
+Piano, in silenzio e tutti insieme. Torniamo a casa tutti. ¦ Slowly, quietly and all together. We’re all going home. ¦ Despacio, en silencio y todos juntos. Volvemos todos a casa.
+Aprite le finestre, arriva aria buona. ¦ Open the windows, here comes fresh air. ¦ Abrid las ventanas, llega aire fresco.
+Zona sicura. Contate i presenti. ¦ Area secure. Take a headcount. ¦ Zona segura. Contad a los presentes.
+Chi è rimasto fuori? Si torna a prenderlo. ¦ Who’s still out there? We’re going back for them. ¦ ¿Quién se ha quedado fuera? Volvemos a buscarlo.
+Arretriamo. La cura viene prima. ¦ We’re falling back. The cure comes first. ¦ Retrocedemos. La cura es lo primero.
+Spegnete le sirene. Stanotte si dorme. ¦ Turn off the sirens. Tonight we sleep. ¦ Apagad las sirenas. Esta noche se duerme.
+Io resto qui. Qualcuno dovrà pur svegliarli. ¦ I’m staying here. Someone has to wake them up. ¦ Yo me quedo aquí. Alguien tendrá que despertarlos.
+Mi serviva un alleato, non una ricaduta. ¦ I needed an ally, not a relapse. ¦ Necesitaba un aliado, no una recaída.
+Sirene spiegate ¦ Sirens blaring ¦ A toda sirena
+Oltre il nastro non si passa ¦ No one crosses the tape ¦ La cinta no se cruza
++3 dadi quando difendi un territorio con almeno 1 barricata. ¦ +3 dice when you defend a territory with at least 1 barricade. ¦ +3 dados cuando defiendes un territorio con al menos 1 barricada.
+La provetta di scorta ¦ The spare vial ¦ La probeta de reserva
+Scegli un laboratorio in mano alla Rete dei Vivi, dove non si combatte: mette da parte subito 1 provetta. ¦ Choose a laboratory held by the Network of the Living, with no fighting in it: it stores 1 vial at once. ¦ Elige un laboratorio en manos de la Red de los Vivos donde no se combata: guarda 1 probeta enseguida.
+Pale sopra i tetti ¦ Rotors over the rooftops ¦ Hélices sobre los tejados
++3 dadi quando attacchi con almeno 1 squadra di elisoccorso o 1 elicottero pesante. ¦ +3 dice when you attack with at least 1 heli-rescue team or 1 heavy helicopter. ¦ +3 dados cuando atacas con al menos 1 equipo de helirrescate o 1 helicóptero pesado.
+La colonna degli aiuti ¦ The aid convoy ¦ El convoy de ayuda
+Un alleato a tua scelta riceve 1 benzina, 2 ferro e 1 provvista. ¦ An ally of your choice receives 1 fuel, 2 iron and 1 supply. ¦ Un aliado a tu elección recibe 1 de gasolina, 2 de hierro y 1 de provisiones.
+Idranti a tutta forza ¦ Hydrants at full blast ¦ Bocas de riego a toda presión
+Un territorio nemico confinante con il tuo perde 1 gruppo. Deve averne almeno 2. ¦ An enemy territory bordering yours loses 1 group. It must have at least 2. ¦ Un territorio enemigo que limita con el tuyo pierde 1 grupo. Debe tener al menos 2.
+# Zia Delfina
+Zia Delfina ¦ Auntie Delfina ¦ Tía Delfina
+Voce delle Comunità ¦ Voice of the Communities ¦ Voz de las Comunidades
+Bidella per quarant’anni. Dice che gli infetti sono più ordinati di una terza media all’intervallo. ¦ A school caretaker for forty years. She says the infected are tidier than a class of teenagers at break time. ¦ Conserje de escuela durante cuarenta años. Dice que los infectados son más ordenados que una clase de adolescentes en el recreo.
+Silenzio in corridoio ¦ Silence in the corridor ¦ Silencio en el pasillo
+Difende le sue porte e riparte con pazienza. ¦ Defends her doors and starts again, patiently. ¦ Defiende sus puertas y vuelve a empezar con paciencia.
+Nessuno corre nei corridoi. Nemmeno voi laggiù. ¦ No running in the corridors. That means you down there too. ¦ Nadie corre por los pasillos. Vosotros, los del fondo, tampoco.
+Pulitevi i piedi, che ho appena lavato. ¦ Wipe your feet, I’ve just mopped. ¦ Limpiaos los pies, que acabo de fregar.
+Qui c’era un gran disordine. ¦ What a mess this place was. ¦ Aquí había un gran desorden.
+Suona la campanella, tutti fuori. ¦ There goes the bell, everybody out. ¦ Suena el timbre, todos fuera.
+Prendo nota. Poi faccio i conti. ¦ I’m taking notes. We’ll settle up later. ¦ Tomo nota. Luego ajustaremos cuentas.
+Brave, bravi. Domani però si rimette a posto. ¦ Well done, all of you. But tomorrow we tidy up. ¦ Muy bien todos. Pero mañana se recoge.
+Le chiavi sono sotto lo zerbino. Trattatela bene. ¦ The keys are under the doormat. Take good care of the place. ¦ Las llaves están bajo el felpudo. Cuidadla bien.
+Questa la scrivo sul registro. ¦ This is going in the school register. ¦ Esto lo apunto en el parte.
+Il sugo della domenica ¦ Sunday sauce ¦ La salsa del domingo
+Conserve in cantina ¦ Preserves in the cellar ¦ Conservas en el sótano
+Ricevi subito 1 benzina e 4 provviste. ¦ Receive 1 fuel and 4 supplies at once. ¦ Recibes enseguida 1 de gasolina y 4 de provisiones.
+Tutti in pantofole ¦ Everyone in slippers ¦ Todos en zapatillas
+In questo round gli infetti non hanno dadi in più dove il rumore rimbomba, e il rumore che fai non li attira. ¦ This round the infected get no extra dice where noise echoes, and the noise you make doesn’t draw them. ¦ En esta ronda los infectados no tienen dados extra donde el ruido retumba, y el ruido que haces no los atrae.
+Trattori in prima fila ¦ Tractors in the front row ¦ Tractores en primera fila
++3 dadi quando attacchi con almeno 1 peso massimo. ¦ +3 dice when you attack with at least 1 heavyweight. ¦ +3 dados cuando atacas con al menos 1 peso pesado.
+Il cane di guardia ¦ The guard dog ¦ El perro guardián
+1 gruppo nasce subito in ognuno dei tuoi 2 territori più esposti. ¦ 1 group appears at once in each of your 2 most exposed territories. ¦ 1 grupo aparece enseguida en cada uno de tus 2 territorios más expuestos.
+Il passaparola ¦ Word of mouth ¦ El boca a boca
+# Notizie dal Fronte
+Bandiera della Folla su {0} ¦ Crowd flag over {0:n} ¦ Bandera de la Multitud {0:in}
+{0} in mano alla Folla ¦ {0} in the Crowd’s hands ¦ {0}, en manos de la Multitud
+in mano alla Folla ¦ in the Crowd’s hands ¦ en manos de la Multitud
+Bandiera del Branco su {0} ¦ Pack flag over {0:n} ¦ Bandera de la Manada {0:in}
+{0} in mano al Branco ¦ {0} in the Pack’s hands ¦ {0}, en manos de la Manada
+in mano al Branco ¦ in the Pack’s hands ¦ en manos de la Manada
+Bandiera del Soccorso su {0} ¦ Rescue flag over {0:n} ¦ Bandera del Rescate {0:in}
+{0} in mano al Soccorso ¦ {0} in Rescue hands ¦ {0}, en manos del Rescate
+in mano al Soccorso ¦ in Rescue hands ¦ en manos del Rescate
+Bandiera delle Comunità su {0} ¦ Community flag over {0:n} ¦ Bandera de las Comunidades {0:in}
+{0} in mano alle Comunità ¦ {0} in the Communities’ hands ¦ {0}, en manos de las Comunidades
+in mano alle Comunità ¦ in the Communities’ hands ¦ en manos de las Comunidades

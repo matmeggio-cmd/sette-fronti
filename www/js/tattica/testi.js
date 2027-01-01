@@ -819,7 +819,6 @@ Nimega ¦ Nijmegen ¦ Nimega
 Kleve ¦ Kleve ¦ Cléveris
 {0} settembre ¦ {0} September ¦ {0} de septiembre
 {0}ª riserva: truppe da aliante ¦ Reserve {0}: glider troops ¦ Reserva {0}: tropas de planeadores
-{0}ª riserva: genieri ¦ Reserve {0}: engineers ¦ Reserva {0}: ingenieros
 {0}ª riserva: cannoni da {1} ¦ Reserve {0}: {1} mm guns ¦ Reserva {0}: cañones de {1}
 Truppe da aliante ¦ Glider troops ¦ Tropas de planeadores
 Genieri ¦ Engineers ¦ Ingenieros
@@ -882,4 +881,266 @@ Ponte di Son ¦ Son bridge ¦ Puente de Son
 Ponte di Gennep ¦ Gennep bridge ¦ Puente de Gennep
 Ponte di Helmond ¦ Helmond bridge ¦ Puente de Helmond
 Ponte di Best ¦ Best bridge ¦ Puente de Best
+Cominciamo. Tocca la nave con l’anello giallo. ¦ Let’s begin. Tap the ship with the yellow ring. ¦ Empecemos. Toca el barco con el anillo amarillo.
+{0}: posato ¦ {0}: laid ¦ {0}: colocado
+{0} urta una mina: −{1} ¦ {0} hits a mine: −{1} ¦ {0} choca con una mina: −{1}
+{0}: passa fra le mine senza danni ¦ {0}: passes through the mines unharmed ¦ {0}: pasa entre las minas sin daños
+{0}: in porto, {1} punti ¦ {0}: in port, {1} points ¦ {0}: en puerto, {1} puntos
+Una nave nemica ¦ An enemy ship ¦ Un barco enemigo
+Jutland 1916 ¦ Jutland 1916 ¦ Jutlandia 1916
+Mappa dello Jutland a esagoni ¦ Hex map of Jutland ¦ Mapa hexagonal de Jutlandia
+Le due flotte più grandi del mondo nella foschia del Mare del Nord. Poi scende la notte. Scegli da che parte stare. ¦ The two largest fleets in the world in the haze of the North Sea. Then night falls. Choose your side. ¦ Las dos flotas más grandes del mundo en la bruma del mar del Norte. Luego cae la noche. Elige tu bando.
+Colpisce e poi torna a casa, attraverso i campi minati ¦ Strikes, then heads home through the minefields ¦ Golpea y luego vuelve a casa, entre los campos de minas
+Ha più navi e deve tagliare la strada di casa al nemico ¦ Has more ships and must cut off the enemy’s way home ¦ Tiene más barcos y debe cortar al enemigo el camino a casa
+britannici ¦ British ¦ británicos
+Punti tedeschi: {0} su {1} ¦ German points: {0} of {1} ¦ Puntos alemanes: {0} de {1}
+Tedeschi <b>{0}</b> su {1} ¦ Germans <b>{0}</b> of {1} ¦ Alemanes <b>{0}</b> de {1}
+Cerca il nemico: tocca Dirigibile, poi una zona di mare chiara. ¦ Look for the enemy: tap Airship, then a light area of sea. ¦ Busca al enemigo: toca Dirigible y luego una zona clara del mar.
+Cerca il nemico: tocca Idrovolante, poi una zona di mare chiara. ¦ Look for the enemy: tap Seaplane, then a light area of sea. ¦ Busca al enemigo: toca Hidroavión y luego una zona clara del mar.
+Tieni tre grandi navi in fila: un filo d’oro le unisce. Sparano meglio di lato, ma sono deboli di punta. Quando hai finito, tocca Fine turno. ¦ Keep three big ships in a row: a golden thread joins them. They fire better to the side but are weak at the ends. When you are done, tap End turn. ¦ Mantén tres grandes barcos en fila: un hilo dorado los une. Disparan mejor de costado, pero son débiles de punta. Cuando acabes, toca Fin del turno.
+Hai rifornimenti da spendere: tocca Riserve, scegli la squadra e la casella dove farla arrivare. ¦ You have supplies to spend: tap Reserves, choose the squadron and the hex where it arrives. ¦ Tienes suministros que gastar: toca Reservas, elige la escuadra y la casilla donde llegará.
+La barra in alto conta i tuoi punti: navi britanniche affondate e grandi navi riportate a casa. Te ne servono {0}. Le regole sono nel menu ≡. ¦ The bar at the top counts your points: British ships sunk and big ships brought home. You need {0}. The rules are in the ≡ menu. ¦ La barra de arriba cuenta tus puntos: barcos británicos hundidos y grandes barcos devueltos a casa. Necesitas {0}. Las reglas están en el menú ≡.
+La barra in alto conta i punti tedeschi: fermali prima che arrivino a {0}. Le regole sono nel menu ≡. ¦ The bar at the top counts German points: stop them before they reach {0}. The rules are in the ≡ menu. ¦ La barra de arriba cuenta los puntos alemanes: detenlos antes de que lleguen a {0}. Las reglas están en el menú ≡.
+Aria chiara ¦ Clear air ¦ Aire claro
+Foschia ¦ Haze ¦ Bruma
+Tramonto ¦ Sunset ¦ Ocaso
+Notte ¦ Night ¦ Noche
+Alba ¦ Dawn ¦ Alba
+Poi: aria chiara ¦ Next: clear air ¦ Luego: aire claro
+Poi: foschia ¦ Next: haze ¦ Luego: bruma
+Poi: nebbia ¦ Next: fog ¦ Luego: niebla
+Poi: tramonto ¦ Next: sunset ¦ Luego: ocaso
+Poi: notte ¦ Next: night ¦ Luego: noche
+Poi: alba ¦ Next: dawn ¦ Luego: alba
+{0}: aria chiara, si vede fino a 4 caselle ¦ {0}: clear air, you can see up to 4 hexes ¦ {0}: aire claro, se ve hasta 4 casillas
+{0}: foschia, si vede fino a 3 caselle ¦ {0}: haze, you can see up to 3 hexes ¦ {0}: bruma, se ve hasta 3 casillas
+{0}: nebbia, si vede fino a 2 caselle ¦ {0}: fog, you can see up to 2 hexes ¦ {0}: niebla, se ve hasta 2 casillas
+{0}: il sole tramonta, poi viene la notte ¦ {0}: the sun is setting, then comes the night ¦ {0}: se pone el sol, luego llega la noche
+{0}: notte, i siluri valgono più dei cannoni ¦ {0}: night, torpedoes are worth more than guns ¦ {0}: noche, los torpedos valen más que los cañones
+{0}: prima luce, si vede fino a 2 caselle ¦ {0}: first light, you can see up to 2 hexes ¦ {0}: primera luz, se ve hasta 2 casillas
+La flotta tedesca ha raggiunto {0} punti: {1}. Grandi navi tornate a casa: {2}. ¦ The German fleet has reached {0} points: {1}. Big ships back home: {2}. ¦ La flota alemana ha alcanzado {0} puntos: {1}. Grandes barcos de vuelta en casa: {2}.
+La Grand Fleet tiene il mare. I tedeschi si fermano a {0} punti su {1}. Grandi navi tornate a casa: {2}. ¦ The Grand Fleet holds the sea. The Germans stop at {0} points of {1}. Big ships back home: {2}. ¦ La Grand Fleet domina el mar. Los alemanes se quedan en {0} puntos de {1}. Grandes barcos de vuelta en casa: {2}.
+Forza perduta: tedeschi <b>{0}</b>, britannici <b>{1}</b>. ¦ Strength lost: Germans <b>{0}</b>, British <b>{1}</b>. ¦ Fuerza perdida: alemanes <b>{0}</b>, británicos <b>{1}</b>.
+I tedeschi vincono con <b>{0} punti</b> entro {1} turni. Una corazzata vale <b>3</b>, un incrociatore da battaglia <b>2</b>: contano le navi britanniche affondate e le navi tedesche rientrate a casa. Se non ci arrivano, vincono i britannici. ¦ The Germans win with <b>{0} points</b> within {1} turns. A battleship is worth <b>3</b>, a battlecruiser <b>2</b>: British ships sunk and German ships back home both count. If they fall short, the British win. ¦ Los alemanes ganan con <b>{0} puntos</b> en {1} turnos. Un acorazado vale <b>3</b>, un crucero de batalla <b>2</b>: cuentan los barcos británicos hundidos y los barcos alemanes que vuelven a casa. Si no llegan, ganan los británicos.
+<b>Linea di fila.</b> Tre o più grandi navi in fila dritta sono unite da un filo d’oro: lanciano 2 dadi in più contro chi sta di lato. ¦ <b>Line astern.</b> Three or more big ships in a straight row are joined by a golden thread: they roll 2 more dice against targets to the side. ¦ <b>Línea de fila.</b> Tres o más grandes barcos en fila recta quedan unidos por un hilo dorado: lanzan 2 dados más contra quien está de costado.
+<b>Taglio della T.</b> Chi attacca una linea dalla punta lancia 2 dadi in più, e la linea risponde con 2 in meno. ¦ <b>Crossing the T.</b> Whoever attacks a line from its end rolls 2 more dice, and the line answers with 2 fewer. ¦ <b>Cruzar la T.</b> Quien ataca una línea por la punta lanza 2 dados más, y la línea responde con 2 menos.
+<b>Si vede ogni turno in modo diverso:</b> 4 caselle con aria chiara, 3 con la foschia, 2 con la nebbia, 1 di notte. In alto leggi il tempo di adesso e quello del prossimo turno. ¦ <b>Visibility changes every turn:</b> 4 hexes in clear air, 3 in haze, 2 in fog, 1 at night. At the top you can read the weather now and for the next turn. ¦ <b>La visibilidad cambia cada turno:</b> 4 casillas con aire claro, 3 con bruma, 2 con niebla, 1 de noche. Arriba lees el tiempo de ahora y el del próximo turno.
+<b>Di notte</b> i cannoni perdono 3 dadi e i siluri ne guadagnano 3. Con la luce i cacciatorpediniere perdono 3 dadi contro le grandi navi. ¦ <b>At night</b> guns lose 3 dice and torpedoes gain 3. In daylight destroyers lose 3 dice against big ships. ¦ <b>De noche</b> los cañones pierden 3 dados y los torpedos ganan 3. Con luz los destructores pierden 3 dados contra los grandes barcos.
+<b>Ritorno a casa.</b> Una grande nave tedesca che entra nelle acque tedesche lascia la battaglia e porta i suoi punti. I britannici lì non entrano. ¦ <b>The way home.</b> A big German ship that enters German waters leaves the battle and scores its points. The British cannot go in there. ¦ <b>Vuelta a casa.</b> Un gran barco alemán que entra en aguas alemanas deja la batalla y da sus puntos. Los británicos no pueden entrar allí.
+<b>Campi minati.</b> Chi entra in un campo minato si ferma e lancia 5 dadi: ogni 3 o meno toglie 1 di forza. I canali dragati sono sicuri: uno è a Horns Rev, l’altro alla foce dell’Ems. ¦ <b>Minefields.</b> Whoever enters a minefield stops and rolls 5 dice: each 3 or less removes 1 strength. The swept channels are safe: one is at Horns Rev, the other at the mouth of the Ems. ¦ <b>Campos de minas.</b> Quien entra en un campo de minas se detiene y lanza 5 dados: cada 3 o menos quita 1 de fuerza. Los canales dragados son seguros: uno está en Horns Rev, el otro en la desembocadura del Ems.
+<b>Fumo.</b> Un cacciatorpediniere accanto a una grande nave la copre: con la luce chi la attacca lancia 2 dadi in meno, con due cacciatorpediniere 3. ¦ <b>Smoke.</b> A destroyer next to a big ship covers it: in daylight whoever attacks it rolls 2 fewer dice, or 3 fewer with two destroyers. ¦ <b>Humo.</b> Un destructor junto a un gran barco lo cubre: con luz quien lo ataca lanza 2 dados menos, con dos destructores 3.
+<b>Cannoni lontani.</b> Le grandi navi sparano fino a 4 caselle, se vedono il nemico. Dopo 2 caselle perdono 1 dado per casella. La corazza delle grandi navi toglie {0} dadi ai cannoni. ¦ <b>Long-range guns.</b> Big ships fire up to 4 hexes, if they can see the enemy. Beyond 2 hexes they lose 1 die per hex. The armour of big ships takes {0} dice from guns. ¦ <b>Cañones de largo alcance.</b> Los grandes barcos disparan hasta 4 casillas, si ven al enemigo. Más allá de 2 casillas pierden 1 dado por casilla. El blindaje de los grandes barcos quita {0} dados a los cañones.
+<b>Incrociatori da battaglia britannici.</b> Veloci ma fragili: le munizioni sono esposte, e le grandi navi che li attaccano lanciano 2 dadi in più. ¦ <b>British battlecruisers.</b> Fast but fragile: their ammunition is exposed, and big ships attacking them roll 2 more dice. ¦ <b>Cruceros de batalla británicos.</b> Rápidos pero frágiles: su munición está expuesta, y los grandes barcos que los atacan lanzan 2 dados más.
+<b>Chi cerca dal cielo.</b> Il dirigibile tedesco arriva dappertutto, l’idrovolante britannico fino a 6 caselle dagli incrociatori. Con la nebbia e di notte non volano. ¦ <b>Eyes in the sky.</b> The German airship can go anywhere, the British seaplane up to 6 hexes from the cruisers. They do not fly in fog or at night. ¦ <b>Ojos en el cielo.</b> El dirigible alemán llega a todas partes, el hidroavión británico hasta 6 casillas de los cruceros. Con niebla y de noche no vuelan.
+<b>Le riserve le scegli tu.</b> Le squadre tedesche escono da Wilhelmshaven, quelle britanniche arrivano da Scapa Flow e da Rosyth, sul bordo della mappa. Agiscono dal turno dopo. I britannici possono anche posare fino a {0} campi minati. ¦ <b>You choose the reserves.</b> German squadrons come out of Wilhelmshaven, British ones arrive from Scapa Flow and Rosyth, on the edge of the map. They act from the following turn. The British can also lay up to {0} minefields. ¦ <b>Las reservas las eliges tú.</b> Las escuadras alemanas salen de Wilhelmshaven, las británicas llegan de Scapa Flow y de Rosyth, por el borde del mapa. Actúan desde el turno siguiente. Los británicos también pueden colocar hasta {0} campos de minas.
+<b>Riparazioni.</b> Una nave che non muove, non attacca e non ha nemici accanto recupera 1 di forza. ¦ <b>Repairs.</b> A ship that does not move, does not attack and has no enemies next to it recovers 1 strength. ¦ <b>Reparaciones.</b> Un barco que no se mueve, no ataca y no tiene enemigos al lado recupera 1 de fuerza.
+Acqua bassa: passano solo incrociatori leggeri e cacciatorpediniere. ¦ Shallow water: only light cruisers and destroyers can pass. ¦ Aguas poco profundas: solo pasan cruceros ligeros y destructores.
+Chi entra si ferma e lancia 5 dadi: ogni 3 o meno toglie 1 di forza. ¦ Whoever enters stops and rolls 5 dice: each 3 or less removes 1 strength. ¦ Quien entra se detiene y lanza 5 dados: cada 3 o menos quita 1 de fuerza.
+Passaggio sicuro fra le mine, verso casa. ¦ Safe passage through the mines, towards home. ¦ Paso seguro entre las minas, hacia casa.
+Le grandi navi tedesche che arrivano qui sono in salvo e portano punti. I britannici non entrano. ¦ Big German ships that get here are safe and score points. The British cannot enter. ¦ Los grandes barcos alemanes que llegan aquí están a salvo y dan puntos. Los británicos no entran.
+Le navi non passano. ¦ Ships cannot pass. ¦ Los barcos no pasan.
+Campo minato posato dai britannici. Chi entra si ferma e lancia 5 dadi. ¦ Minefield laid by the British. Whoever enters stops and rolls 5 dice. ¦ Campo de minas colocado por los británicos. Quien entra se detiene y lanza 5 dados.
+Dirigibile: {0} ¦ Airship: {0} ¦ Dirigible: {0}
+Idrovolante: {0} ¦ Seaplane: {0} ¦ Hidroavión: {0}
+Non si vola ¦ No flying ¦ No se vuela
+Dirigibile: usato ¦ Airship: used ¦ Dirigible: usado
+Idrovolante: usato ¦ Seaplane: used ¦ Hidroavión: usado
+Dirigibile in volo… ¦ Airship in flight… ¦ Dirigible en vuelo…
+Idrovolante in volo… ¦ Seaplane in flight… ¦ Hidroavión en vuelo…
+Troppo lontano per l’idrovolante ¦ Too far for the seaplane ¦ Demasiado lejos para el hidroavión
+Il dirigibile nemico ti ha avvistato ¦ The enemy airship has sighted you ¦ El dirigible enemigo te ha avistado
+L’idrovolante nemico ti ha avvistato ¦ The enemy seaplane has sighted you ¦ El hidroavión enemigo te ha avistado
+<b>Dirigibile.</b> Tocca una zona di mare chiara: scopre tutto entro 2 caselle. ¦ <b>Airship.</b> Tap a light area of sea: it reveals everything within 2 hexes. ¦ <b>Dirigible.</b> Toca una zona clara del mar: descubre todo a 2 casillas.
+<b>Idrovolante.</b> Tocca una zona di mare chiara, entro 6 caselle da un incrociatore: scopre tutto entro 2 caselle. ¦ <b>Seaplane.</b> Tap a light area of sea, within 6 hexes of a cruiser: it reveals everything within 2 hexes. ¦ <b>Hidroavión.</b> Toca una zona clara del mar, a 6 casillas como máximo de un crucero: descubre todo a 2 casillas.
+Grandi navi <b>{0}</b> ¦ Big ships <b>{0}</b> ¦ Grandes <b>{0}</b>
+Navi leggere <b>{0}</b> ¦ Light ships <b>{0}</b> ¦ Ligeros <b>{0}</b>
+Un dado colpisce con quel numero o meno, contro grandi navi e contro navi leggere. Quello che non spendi resta per il prossimo turno. ¦ A die hits on that number or less, against big ships and against light ships. What you do not spend stays for the next turn. ¦ Un dado acierta con ese número o menos, contra grandes barcos y contra barcos ligeros. Lo que no gastes queda para el próximo turno.
+Tocca una casella evidenziata, entro 2 caselle da una tua nave leggera. Il campo minato vale per tutti, anche per le tue navi. ¦ Tap a highlighted hex, within 2 hexes of one of your light ships. The minefield affects everyone, your own ships too. ¦ Toca una casilla resaltada, a 2 casillas como máximo de un barco ligero tuyo. El campo de minas afecta a todos, también a tus barcos.
+Tocca una casella evidenziata vicino ai canali: la squadra esce dal porto e agisce dal prossimo turno. ¦ Tap a highlighted hex near the channels: the squadron leaves port and acts from next turn. ¦ Toca una casilla resaltada cerca de los canales: la escuadra sale del puerto y actúa desde el próximo turno.
+Tocca una casella evidenziata sul bordo: la squadra arriva lì e agisce dal prossimo turno. ¦ Tap a highlighted hex on the edge: the squadron arrives there and acts from next turn. ¦ Toca una casilla resaltada del borde: la escuadra llega allí y actúa desde el próximo turno.
+I cannoni più grossi, fino a 4 caselle. In fila con altre due grandi navi spara meglio. ¦ The biggest guns, up to 4 hexes. It fires better in a row with two other big ships. ¦ Los cañones más grandes, hasta 4 casillas. En fila con otros dos grandes barcos dispara mejor.
+Cannoni da corazzata e più velocità, ma meno corazza. Quelli britannici esplodono più facilmente. ¦ Battleship guns and more speed, but less armour. The British ones blow up more easily. ¦ Cañones de acorazado y más velocidad, pero menos blindaje. Los británicos explotan con más facilidad.
+Lenta e superata. Non porta punti, ma può fare da scudo e allungare la linea. ¦ Slow and outdated. It scores no points, but it can act as a shield and extend the line. ¦ Lento y anticuado. No da puntos, pero puede servir de escudo y alargar la línea.
+Veloci: vedono una casella più lontano. Quelli britannici lanciano l’idrovolante e posano mine. ¦ Fast: they see one hex farther. The British ones launch the seaplane and lay mines. ¦ Rápidos: ven una casilla más lejos. Los británicos lanzan el hidroavión y colocan minas.
+Siluri da vicino, terribili di notte. Accanto a una grande nave la coprono con il fumo. ¦ Close-range torpedoes, terrible at night. Next to a big ship they cover it with smoke. ¦ Torpedos de cerca, terribles de noche. Junto a un gran barco lo cubren con humo.
+Si avvicina e lancia i siluri: le grandi navi non possono rispondere. Le navi leggere sì. ¦ It closes in and fires torpedoes: big ships cannot answer. Light ships can. ¦ Se acerca y lanza torpedos: los grandes barcos no pueden responder. Los ligeros sí.
+Ferma chi ci entra e può danneggiarlo. Chiude una strada verso casa. ¦ Stops whoever enters and can damage them. It closes off a way home. ¦ Detiene a quien entra y puede dañarlo. Cierra un camino a casa.
+König ¦ König ¦ König
+Kaiser ¦ Kaiser ¦ Kaiser
+Friedrich der Große ¦ Friedrich der Große ¦ Friedrich der Große
+Ostfriesland ¦ Ostfriesland ¦ Ostfriesland
+Westfalen ¦ Westfalen ¦ Westfalen
+Deutschland ¦ Deutschland ¦ Deutschland
+Lützow ¦ Lützow ¦ Lützow
+Seydlitz ¦ Seydlitz ¦ Seydlitz
+Derfflinger ¦ Derfflinger ¦ Derfflinger
+Frankfurt ¦ Frankfurt ¦ Frankfurt
+Stettin ¦ Stettin ¦ Stettin
+Flottiglia della Rostock ¦ Rostock’s flotilla ¦ Flotilla del Rostock
+Flottiglia della Regensburg ¦ Regensburg’s flotilla ¦ Flotilla del Regensburg
+U-Boot ¦ U-boat ¦ Submarino alemán
+King George V ¦ King George V ¦ King George V
+Orion ¦ Orion ¦ Orion
+Iron Duke ¦ Iron Duke ¦ Iron Duke
+Benbow ¦ Benbow ¦ Benbow
+Colossus ¦ Colossus ¦ Colossus
+Warspite ¦ Warspite ¦ Warspite
+Lion ¦ Lion ¦ Lion
+Princess Royal ¦ Princess Royal ¦ Princess Royal
+Invincible ¦ Invincible ¦ Invincible
+Galatea ¦ Galatea ¦ Galatea
+Southampton ¦ Southampton ¦ Southampton
+Flottiglia della Tipperary ¦ Tipperary’s flotilla ¦ Flotilla del Tipperary
+Flottiglia della Castor ¦ Castor’s flotilla ¦ Flotilla del Castor
+Sommergibile E{0} ¦ Submarine E{0} ¦ Submarino E{0}
+Banco di sabbia ¦ Sandbank ¦ Banco de arena
+Campo minato ¦ Minefield ¦ Campo de minas
+Canale dragato ¦ Swept channel ¦ Canal dragado
+Acque tedesche ¦ German waters ¦ Aguas alemanas
+Terra ¦ Land ¦ Tierra
+Horns Rev ¦ Horns Reef ¦ Horns Rev
+Banco dello Jutland ¦ Jutland Bank ¦ Banco de Jutlandia
+Banco dei Pescatori ¦ Great Fisher Bank ¦ Banco de los Pescadores
+Banco Dogger ¦ Dogger Bank ¦ Banco Dogger
+Helgoland ¦ Heligoland ¦ Heligoland
+Wilhelmshaven ¦ Wilhelmshaven ¦ Wilhelmshaven
+Skagerrak ¦ Skagerrak ¦ Skagerrak
+Canale dell’Ems ¦ Ems Channel ¦ Canal del Ems
+{0} maggio, ore {1} ¦ May {0}, {1}:00 ¦ {0} de mayo, {1} h
+{0}° giugno, mezzanotte ¦ June {0}, midnight ¦ {0} de junio, medianoche
+{0}° giugno, ore {1} ¦ June {0}, {1}:00 ¦ {0} de junio, {1} h
+{0}ª riserva: incrociatori leggeri ¦ Reserve {0}: light cruisers ¦ Reserva {0}: cruceros ligeros
+{0}ª riserva: vecchie corazzate ¦ Reserve {0}: old battleships ¦ Reserva {0}: acorazados antiguos
+{0}ª riserva: incrociatori da battaglia ¦ Reserve {0}: battlecruisers ¦ Reserva {0}: cruceros de batalla
+{0}ª riserva: campo minato ¦ Reserve {0}: minefield ¦ Reserva {0}: campo de minas
+Corazzate ¦ Battleships ¦ Acorazados
+Incrociatori da battaglia ¦ Battlecruisers ¦ Cruceros de batalla
+Vecchie corazzate ¦ Old battleships ¦ Acorazados antiguos
+Incrociatori leggeri ¦ Light cruisers ¦ Cruceros ligeros
+Reinhard Scheer ¦ Reinhard Scheer ¦ Reinhard Scheer
+Flotta d’alto mare tedesca ¦ German High Seas Fleet ¦ Flota alemana de alta mar
+Virata di bordo ¦ Battle turn ¦ Viraje de combate
+le sue grandi navi non si fermano accanto al nemico ¦ his big ships do not have to stop next to the enemy ¦ sus grandes barcos no se detienen junto al enemigo
+John Jellicoe ¦ John Jellicoe ¦ John Jellicoe
+Grand Fleet britannica ¦ British Grand Fleet ¦ Grand Fleet británica
+Linea di battaglia ¦ Line of battle ¦ Línea de batalla
+le grandi navi in linea di fila lanciano {0} dado in più ¦ big ships in line astern roll {0} extra die ¦ los grandes barcos en línea de fila lanzan {0} dado más
+Corazza ¦ Armour ¦ Blindaje
+Tiro lungo ¦ Long range ¦ Tiro largo
+Siluri di notte ¦ Torpedoes at night ¦ Torpedos de noche
+Buio ¦ Darkness ¦ Oscuridad
+Siluri con la luce ¦ Torpedoes in daylight ¦ Torpedos con luz
+Cortina di fumo ¦ Smoke screen ¦ Cortina de humo
+Cortine di fumo ¦ Smoke screens ¦ Cortinas de humo
+Linea di fila ¦ Line astern ¦ Línea de fila
+Taglio della T ¦ Crossing the T ¦ Cruce de la T
+Munizioni esposte ¦ Exposed ammunition ¦ Munición expuesta
+Cannoni pronti ¦ Guns ready ¦ Cañones listos
+Di punta ¦ End on ¦ De punta
+Jellicoe: linea di battaglia ¦ Jellicoe: line of battle ¦ Jellicoe: línea de batalla
+MARE DEL NORD ¦ NORTH SEA ¦ MAR DEL NORTE
+DANIMARCA ¦ DENMARK ¦ DINAMARCA
+GERMANIA ¦ GERMANY ¦ ALEMANIA
+da Scapa Flow ¦ from Scapa Flow ¦ desde Scapa Flow
+da Rosyth ¦ from Rosyth ¦ desde Rosyth
+Gallerie ¦ Tunnels ¦ Túneles
+Ingresso chiuso per sempre: {0} ¦ Entrance sealed for good: {0} ¦ Entrada cerrada para siempre: {0}
+{0}: esce dalle gallerie ¦ {0}: comes out of the tunnels ¦ {0}: sale de los túneles
+Iwo Jima 1945 ¦ Iwo Jima 1945 ¦ Iwo Jima 1945
+Mappa di Iwo Jima a esagoni ¦ Hex map of Iwo Jima ¦ Mapa hexagonal de Iwo Jima
+Un’isola di cenere nera e chilometri di gallerie. Sopra avanzano i marines, sotto resiste la guarnigione. Scegli da che parte stare. ¦ An island of black ash and miles of tunnels. The Marines advance above, the garrison holds out below. Choose your side. ¦ Una isla de ceniza negra y kilómetros de túneles. Arriba avanzan los marines, abajo resiste la guarnición. Elige tu bando.
+Sbarca con carri e genieri, e chiude le gallerie una per una ¦ Lands with tanks and engineers, and seals the tunnels one by one ¦ Desembarca con tanques e ingenieros, y cierra los túneles uno a uno
+Resiste sotto terra e riappare dove il nemico non guarda ¦ Holds out underground and reappears where the enemy isn’t looking ¦ Resiste bajo tierra y reaparece donde el enemigo no mira
+marines ¦ Marines ¦ marines
+Punti dei marines: {0} su {1}. Forza perduta: {2} su {3} ¦ Marine points: {0} of {1}. Strength lost: {2} of {3} ¦ Puntos de los marines: {0} de {1}. Fuerza perdida: {2} de {3}
+Punti <b>{0}/{1}</b>, perdite <b>{2}/{3}</b> ¦ Points <b>{0}/{1}</b>, losses <b>{2}/{3}</b> ¦ Puntos <b>{0}/{1}</b>, bajas <b>{2}/{3}</b>
+La barra in alto segna i punti dei marines e la forza che hanno perduto: con {0} punti vincono loro, con {1} perdite vince la guarnigione. Gli ingressi con il bordo giallo sono gallerie aperte. Tutte le regole sono nel menu ≡. ¦ The bar at the top shows the Marines’ points and the strength they have lost: with {0} points they win, with {1} losses the garrison wins. Entrances with a yellow rim are open tunnels. All the rules are in the ≡ menu. ¦ La barra de arriba marca los puntos de los marines y la fuerza que han perdido: con {0} puntos ganan ellos, con {1} bajas gana la guarnición. Las entradas con borde amarillo son túneles abiertos. Todas las reglas están en el menú ≡.
+Navi: {0} colpi ¦ Ships: {0} salvos ¦ Barcos: {0} salvas
+Ingressi chiusi: {0}/{1} ¦ Entrances sealed: {0}/{1} ¦ Entradas cerradas: {0}/{1}
+{0}: i marines sono a terra, la cenere cede sotto i cingoli ¦ {0}: the Marines are ashore, the ash gives way under the tracks ¦ {0}: los marines están en tierra, la ceniza cede bajo las orugas
+{0}: si combatte sopra e sotto l’isola ¦ {0}: fighting above and below the island ¦ {0}: se combate encima y debajo de la isla
+I marines tengono {0} punti su {1}: l’isola è in mano loro, {2}. ¦ The Marines hold {0} of {1} points: the island is in their hands, {2}. ¦ Los marines tienen {0} de {1} puntos: la isla está en sus manos, {2}.
+Le perdite dei marines sono troppo alte e l’assalto si ferma: {0}. La guarnigione tiene ancora l’isola. ¦ Marine losses are too high and the assault stops: {0}. The garrison still holds the island. ¦ Las bajas de los marines son demasiado altas y el asalto se detiene: {0}. La guarnición aún conserva la isla.
+La guarnigione ha resistito fino al {0}. Punti dei marines: {1} su {2}. ¦ The garrison held out until {0}. Marine points: {1} of {2}. ¦ La guarnición resistió hasta el {0}. Puntos de los marines: {1} de {2}.
+Forza perduta: marines <b>{0}</b>, giapponesi <b>{1}</b>. ¦ Strength lost: Marines <b>{0}</b>, Japanese <b>{1}</b>. ¦ Fuerza perdida: marines <b>{0}</b>, japoneses <b>{1}</b>.
+I marines vincono se alla fine di un loro turno tengono <b>{0} punti su {1}</b>, entro il {2}. I giapponesi vincono se resistono fino ad allora, oppure se i marines perdono <b>{3} di forza</b> in tutto. ¦ The Marines win if at the end of one of their turns they hold <b>{0} of {1} points</b>, by {2}. The Japanese win if they hold out until then, or if the Marines lose <b>{3} strength</b> in all. ¦ Los marines ganan si al final de uno de sus turnos tienen <b>{0} de {1} puntos</b>, antes del {2}. Los japoneses ganan si resisten hasta entonces, o si los marines pierden <b>{3} de fuerza</b> en total.
+<b>Cenere nera.</b> Sulle spiagge i cingoli affondano: un corazzato che parte dalla cenere si sposta di una casella sola. Le riserve americane sbarcano sulle spiagge tenute, una per spiaggia a turno, anche accanto al nemico. ¦ <b>Black ash.</b> Tracks sink on the beaches: a tank that starts on ash moves only one hex. American reserves land on the beaches they hold, one per beach each turn, even next to the enemy. ¦ <b>Ceniza negra.</b> En las playas las orugas se hunden: un tanque que sale de la ceniza avanza una sola casilla. Las reservas americanas desembarcan en las playas que controlan, una por playa y turno, también junto al enemigo.
+<b>Gallerie.</b> Gli ingressi hanno il bordo giallo. Un fante giapponese che sta su un ingresso aperto può uscire da un altro, se è libero, anche alle spalle dei marines, e poi attaccare. Al massimo {0} passaggi a turno. ¦ <b>Tunnels.</b> Entrances have a yellow rim. Japanese infantry on an open entrance can come out of another one, if it is free, even behind the Marines, and then attack. At most {0} passages per turn. ¦ <b>Túneles.</b> Las entradas tienen el borde amarillo. Una infantería japonesa que está en una entrada abierta puede salir por otra, si está libre, incluso detrás de los marines, y luego atacar. Como máximo {0} pasos por turno.
+<b>Chiudere gli ingressi.</b> Genieri o corazzati americani che finiscono il turno su un ingresso lo chiudono per sempre. Gli altri reparti lo tengono solo finché restano lì. Dagli ingressi aperti passano anche i rifornimenti giapponesi. ¦ <b>Sealing entrances.</b> American engineers or tanks that end the turn on an entrance seal it for good. Other units only hold it while they stay there. Japanese supplies also come through open entrances. ¦ <b>Cerrar las entradas.</b> Los ingenieros o tanques americanos que acaban el turno en una entrada la cierran para siempre. Las demás unidades solo la controlan mientras siguen allí. Por las entradas abiertas pasan también los suministros japoneses.
+<b>Casematte.</b> Non si muovono. La fanteria che le attacca lancia 2 dadi in meno. I genieri ne lanciano 3 in più contro casematte, ingressi, alture e roccaforti. ¦ <b>Bunkers.</b> They don’t move. Infantry attacking them rolls 2 fewer dice. Engineers roll 3 more against bunkers, entrances, heights and strongholds. ¦ <b>Búnkeres.</b> No se mueven. La infantería que los ataca tira 2 dados menos. Los ingenieros tiran 3 más contra búnkeres, entradas, alturas y bastiones.
+<b>Colpi contati.</b> Le navi hanno {0} bombardamenti per tutta la battaglia, al massimo 2 a turno. ¦ <b>Counted salvos.</b> The ships have {0} bombardments for the whole battle, at most 2 per turn. ¦ <b>Salvas contadas.</b> Los barcos tienen {0} bombardeos para toda la batalla, como máximo 2 por turno.
+<b>Nessuna resa.</b> I reparti giapponesi tagliati fuori sono più deboli, ma non si arrendono. Il Suribachi ha scorte proprie: il tratto di galleria che doveva raggiungerlo non fu mai finito. ¦ <b>No surrender.</b> Japanese units that are cut off are weaker, but they don’t surrender. Suribachi has its own stores: the tunnel meant to reach it was never finished. ¦ <b>Sin rendición.</b> Las unidades japonesas aisladas son más débiles, pero no se rinden. El Suribachi tiene reservas propias: el tramo de túnel que debía llegar hasta él nunca se terminó.
+Ingresso chiuso: da qui non passa più nessuno. ¦ Sealed entrance: nobody gets through here any more. ¦ Entrada cerrada: por aquí ya no pasa nadie.
+Ingresso delle gallerie: lo chiudono per sempre genieri o corazzati americani, se finiscono qui il turno. ¦ Tunnel entrance: American engineers or tanks seal it for good if they end the turn here. ¦ Entrada de los túneles: los ingenieros o tanques americanos la cierran para siempre si acaban aquí el turno.
+Spiaggia: i marines possono far sbarcare qui le riserve. I corazzati si muovono di una casella. ¦ Beach: the Marines can land reserves here. Tanks move one hex. ¦ Playa: los marines pueden desembarcar aquí las reservas. Los tanques avanzan una casilla.
+Se finisce qui il turno, chiude l’ingresso per sempre. ¦ If it ends the turn here, it seals the entrance for good. ¦ Si acaba aquí el turno, cierra la entrada para siempre.
+Tocca l’ingresso da cui farlo uscire. Dopo può ancora attaccare. Resta 1 passaggio in questo turno. ¦ Tap the entrance where it should come out. It can still attack afterwards. 1 passage left this turn. ¦ Toca la entrada por la que debe salir. Después aún puede atacar. Queda 1 paso en este turno.
+Tocca l’ingresso da cui farlo uscire. Dopo può ancora attaccare. Restano {0} passaggi in questo turno. ¦ Tap the entrance where it should come out. It can still attack afterwards. {0} passages left this turn. ¦ Toca la entrada por la que debe salir. Después aún puede atacar. Quedan {0} pasos en este turno.
+Lanciafiamme ed esplosivi: 3 dadi in più contro casematte, ingressi, alture e roccaforti. Chiudono le gallerie. ¦ Flamethrowers and explosives: 3 more dice against bunkers, entrances, heights and strongholds. They seal the tunnels. ¦ Lanzallamas y explosivos: 3 dados más contra búnkeres, entradas, alturas y bastiones. Cierran los túneles.
+Veloci, ma non sulla cenere. In campo aperto lanciano 3 dadi in più. ¦ Fast, but not on the ash. On open ground they roll 3 more dice. ¦ Rápidos, pero no sobre la ceniza. En campo abierto tiran 3 dados más.
+Veloci, ma non sulla cenere. In campo aperto lanciano 3 dadi in più. Chiudono gli ingressi delle gallerie. ¦ Fast, but not on the ash. On open ground they roll 3 more dice. They seal tunnel entrances. ¦ Rápidos, pero no sobre la ceniza. En campo abierto tiran 3 dados más. Cierran las entradas de los túneles.
+Cemento e roccia: non si muove. Genieri e corazzati la affrontano meglio della fanteria. ¦ Concrete and rock: it doesn’t move. Engineers and tanks handle it better than infantry. ¦ Hormigón y roca: no se mueve. Los ingenieros y los tanques lo afrontan mejor que la infantería.
+I rinforzi sbarcano sulle spiagge che tieni, uno per spiaggia a turno. Quello che non spendi resta per il prossimo turno. ¦ Reinforcements land on the beaches you hold, one per beach each turn. What you don’t spend stays for next turn. ¦ Los refuerzos desembarcan en las playas que controlas, uno por playa y turno. Lo que no gastas queda para el próximo turno.
+Dal mare non arriva più nulla: le poche riserve escono dalle gallerie. Le casematte restano dove le metti. ¦ Nothing comes by sea any more: your few reserves come out of the tunnels. Bunkers stay where you put them. ¦ Por mar ya no llega nada: las pocas reservas salen de los túneles. Los búnkeres se quedan donde los pones.
+<b>Bombardamento navale.</b> Tocca un nemico in rosso. I colpi sono contati per tutta la battaglia. ¦ <b>Naval bombardment.</b> Tap an enemy in red. The salvos are counted for the whole battle. ¦ <b>Bombardeo naval.</b> Toca un enemigo en rojo. Las salvas están contadas para toda la batalla.
+Le casematte non si muovono. ¦ Bunkers don’t move. ¦ Los búnkeres no se mueven.
+{0}° Marines ¦ Marines, regiment {0} ¦ {0}.º de Marines
+Genieri della 5ª Divisione ¦ 5th Division engineers ¦ Ingenieros de la 5.ª División
+Genieri della 4ª Divisione ¦ 4th Division engineers ¦ Ingenieros de la 4.ª División
+4° Battaglione corazzato ¦ 4th Tank Battalion ¦ 4.º Batallón de tanques
+{0}° Battaglione ¦ Battalion {0} ¦ {0}.º Batallón
+Casematte del Suribachi ¦ Suribachi bunkers ¦ Búnkeres del Suribachi
+Casematte di Chidori ¦ Chidori bunkers ¦ Búnkeres de Chidori
+145° Reggimento ¦ 145th Regiment ¦ 145.º Regimiento
+Casematte di Motoyama ¦ Motoyama bunkers ¦ Búnkeres de Motoyama
+Artiglieria di Kaido ¦ Kaido’s artillery ¦ Artillería de Kaido
+2ª Brigata mista ¦ 2nd Mixed Brigade ¦ 2.ª Brigada mixta
+Casematte di Minami ¦ Minami bunkers ¦ Búnkeres de Minami
+26° Reggimento corazzato ¦ 26th Tank Regiment ¦ 26.º Regimiento de tanques
+17° Reggimento misto ¦ 17th Mixed Regiment ¦ 17.º Regimiento mixto
+Mortai della guarnigione ¦ Garrison mortars ¦ Morteros de la guarnición
+Comando di Kuribayashi ¦ Kuribayashi’s headquarters ¦ Cuartel general de Kuribayashi
+Cenere nera ¦ Black ash ¦ Ceniza negra
+Pista d’atterraggio ¦ Airstrip ¦ Pista de aterrizaje
+Fumarole di zolfo ¦ Sulphur vents ¦ Fumarolas de azufre
+Rocce ¦ Rocks ¦ Rocas
+Villaggio in rovina ¦ Ruined village ¦ Aldea en ruinas
+Roccaforte nella roccia ¦ Rock stronghold ¦ Bastión en la roca
+Kita ¦ Kita ¦ Kita
+Monte Suribachi ¦ Mount Suribachi ¦ Monte Suribachi
+Aeroporto {0} ¦ Airfield {0} ¦ Aeródromo {0}
+Quota {0} ¦ Hill {0} ¦ Cota {0}
+Minami ¦ Minami ¦ Minami
+La Cava ¦ The Quarry ¦ La Cantera
+Tachiiwa ¦ Tachiiwa ¦ Tachiiwa
+Nishi ¦ Nishi ¦ Nishi
+Motoyama ¦ Motoyama ¦ Motoyama
+Punta Kitano ¦ Kitano Point ¦ Punta Kitano
+{0} febbraio ¦ {0} February ¦ {0} de febrero
+{0} marzo ¦ {0} March ¦ {0} de marzo
+Spiaggia Verde ¦ Green Beach ¦ Playa Verde
+Spiaggia Rossa ¦ Red Beach ¦ Playa Roja
+Spiaggia Gialla ¦ Yellow Beach ¦ Playa Amarilla
+Spiaggia Blu ¦ Blue Beach ¦ Playa Azul
+{0}ª riserva: marines ¦ Reserve {0}: Marines ¦ {0}.ª reserva: marines
+{0}ª riserva: genieri ¦ Reserve {0}: engineers ¦ {0}.ª reserva: ingenieros
+{0}ª riserva: casematte ¦ Reserve {0}: bunkers ¦ {0}.ª reserva: búnkeres
+{0}ª riserva: mortai ¦ Reserve {0}: mortars ¦ {0}.ª reserva: morteros
+Genieri d’assalto ¦ Assault engineers ¦ Ingenieros de asalto
+Casematte ¦ Bunkers ¦ Búnkeres
+Harry Schmidt ¦ Harry Schmidt ¦ Harry Schmidt
+Marines degli Stati Uniti ¦ United States Marines ¦ Marines de los Estados Unidos
+Carri e fanti insieme ¦ Tanks and infantry together ¦ Tanques e infantería juntos
+la fanteria lancia 2 dadi in più quando attacca con un corazzato accanto ¦ infantry rolls 2 more dice when it attacks with a tank next to it ¦ la infantería tira 2 dados más cuando ataca con un tanque al lado
+Tadamichi Kuribayashi ¦ Tadamichi Kuribayashi ¦ Tadamichi Kuribayashi
+Guarnigione giapponese ¦ Japanese garrison ¦ Guarnición japonesa
+Aspettare, poi colpire ¦ Wait, then strike ¦ Esperar y luego golpear
+2 dadi in più quando attacca chi sta sulla cenere nera delle spiagge ¦ 2 more dice when attacking units on the black ash of the beaches ¦ 2 dados más cuando ataca a quien está en la ceniza negra de las playas
+Lanciafiamme e cariche ¦ Flamethrowers and charges ¦ Lanzallamas y cargas
+Casamatta ¦ Bunker ¦ Búnker
+Schmidt: carri e fanti insieme ¦ Schmidt: tanks and infantry ¦ Schmidt: tanques e infantería
+Kuribayashi: fuoco sulle spiagge ¦ Kuribayashi: fire on the beaches ¦ Kuribayashi: fuego sobre las playas
+OCEANO PACIFICO ¦ PACIFIC OCEAN ¦ OCÉANO PACÍFICO
+1 km ¦ 1 km ¦ 1 km
+Le spiagge che tieni sono piene: sposta prima i reparti verso l’interno, poi fai sbarcare i rinforzi. ¦ The beaches you hold are full: move your units inland first, then land the reinforcements. ¦ Las playas que controlas están llenas: mueve antes las unidades hacia el interior y luego desembarca los refuerzos.
 `;

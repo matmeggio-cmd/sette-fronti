@@ -38,7 +38,7 @@ export const TROFEI={
   epoche:['Tre epoche','Vinci una battaglia in ogni epoca del menu.',['sfondo','ottone'],c=>[S_(EPOCHE).filter(e=>EP(e).some(k=>c.w[k])).length,n_(EPOCHE)]],
   atlante:['Giro d’orizzonte','Vinci su 6 mappe diverse, a esagoni o no.',['cornice','alloro'],c=>[fra(c,OGNI()),6]],
   deserto:['Dal deserto all’isola','Vinci a El Alamein e in Sicilia.',['mimetica','deserto'],c=>[fra(c,['alamein','sicilia']),2]],
-  trincee:['Fango e filo spinato','Vinci le tre battaglie della Grande Guerra.',['dadi','pietra'],c=>[fra(c,['1914','caporetto','gallipoli']),3]],
+  trincee:['Fango e filo spinato','Vinci tre battaglie della Grande Guerra.',['dadi','pietra'],c=>[fra(c,['1914','caporetto','gallipoli','jutland']),3]],
   est:['Dal Volga alla Sprea','Vinci Fronte orientale, Stalingrado e Berlino.',['mimetica','inverno'],c=>[fra(c,['east','stalingrado','berlino']),3]],
   blocchi:['Oltre la cortina','Vinci 3 battaglie dell’epoca Guerra fredda.',['dadi','acciaio'],c=>[fra(c,EP(EPOCHE.gf)),3]],
   misura:['Senza sprechi','Vinci 4 partite in cui la tua parte perde meno del nemico.',['dadi','avorio'],c=>[c.k.mp,4]],
@@ -54,7 +54,7 @@ export const TROFEI={
   linea:['Linea rossa','Vinci la guerra fredda del 1962 con l’allarme atomico a 4 o 5.',['titolo','filo'],c=>[c.lr,1],{se:1}]};
 export const vinti=c=>Object.keys(TROFEI).filter(k=>{const[a,b]=TROFEI[k][3](c);return a>=b});
 // ---------- metalli: 0 non vinta, 1 bronzo, 2 argento, 3 oro ----------
-export const SC={giungla:'viet',parallelo:'corea',trincea:'1914',disgelo:'fredda',spiaggia:'normandia',vulcano:'sicilia',sabbia:'alamein',isole:'falkland',argine:'caporetto',tenaglia:'stalingrado',macerie:'berlino',nebbia:'ardenne',alture:'gallipoli',ponte:'midway',duefronti:'kippur',corridoio:'arnhem'};
+export const SC={giungla:'viet',parallelo:'corea',trincea:'1914',disgelo:'fredda',spiaggia:'normandia',vulcano:'sicilia',sabbia:'alamein',isole:'falkland',argine:'caporetto',tenaglia:'stalingrado',macerie:'berlino',nebbia:'ardenne',alture:'gallipoli',ponte:'midway',duefronti:'kippur',corridoio:'arnhem',fila:'jutland',sottoterra:'iwojima'};
 const mondi=()=>Object.keys(SCEN).filter(k=>!SCEN[k].sfida),SOGLIE={vittoria:[c=>c.v,()=>[1,10,25],'vittorie'],mondo:[c=>fra(c,mondi()),()=>[6,12,mondi().length],'scenari'],maestro:[c=>Math.max(liv(c,3),c.hard?1:0),()=>[1,3,6],'battaglie'],tre:[(c,r)=>S_(r).filter(x=>x.st===3).length,()=>[1,5,15],'sfide'],veterano:[(c,r)=>S_(r).filter(x=>x.st).length,()=>[15,30,60],'sfide'],
   sette:[c=>Object.keys(c.n).filter(n=>ha(NAT,n)).length,()=>[7,15,25],'nazioni']};
 export const UNICHE=['battesimo','fronti','lampo','parola','doppio','rivincita','compagnia','settimana'];
