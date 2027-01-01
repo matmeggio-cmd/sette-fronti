@@ -1,6 +1,6 @@
 # Vichinghi, 865
 Vichinghi ¦ Vikings ¦ Vikingos
-Anno 865. La Grande Armata sbarca in Inghilterra. Le navi lunghe risalgono i fiumi, e i re devono scegliere: combattere o pagare. ¦ The year 865. The Great Army lands in England. Longships row up the rivers, and kings must choose: fight or pay. ¦ Año 865. El Gran Ejército desembarca en Inglaterra. Las naves largas remontan los ríos, y los reyes deben elegir: luchar o pagar.
+Dall’865 le navi lunghe non vengono più solo a saccheggiare: vogliono restare. Cinquant’anni di storia in una guerra sola, con i capi di due generazioni. ¦ From 865 the longships no longer come just to raid: they want to stay. Fifty years of history in a single war, with the leaders of two generations. ¦ Desde 865 las naves largas ya no vienen solo a saquear: quieren quedarse. Cincuenta años de historia en una sola guerra, con los jefes de dos generaciones.
 Popoli del Nord: York (Deira) e Londra. Regni d’Occidente: Thetford (Anglia orientale), Hedeby e Jelling (Jutland). ¦ Northern Peoples: York (Deira) and London. Western Kingdoms: Thetford (East Anglia), Hedeby and Jelling (Jutland). ¦ Pueblos del Norte: York (Deira) y Londres. Reinos de Occidente: Thetford (Anglia Oriental), Hedeby y Jelling (Jutlandia).
 # Vittoria con un numero di città diverso per schieramento
 Su {0#} città chiave, a fine round ne servono {1#} ({2}) o {3#} ({4}) per vincere. ¦ Of {0} key cities, {1} ({2}) or {3} ({4}) are needed at the end of a round to win. ¦ De {0} ciudades clave, al final de la ronda hacen falta {1} ({2}) o {3} ({4}) para ganar.
@@ -173,7 +173,7 @@ Troppa terra, poco mare. ¦ Too much land, too little sea. ¦ Demasiada tierra, 
 Ti avevo offerto idromele. Ridammi il corno. ¦ I offered you mead. Give me back the horn. ¦ Te ofrecí hidromiel. Devuélveme el cuerno.
 Alfredo il Grande ¦ Alfred the Great ¦ Alfredo el Grande
 Re del Wessex ¦ King of Wessex ¦ Rey de Wessex
-Nascosto nelle paludi di Athelney, tornò e vinse a Edington nell’878. Costruì borghi fortificati e navi, e fece tradurre libri in inglese. ¦ Hidden in the marshes of Athelney, he came back and won at Edington in 878. He built fortified towns and ships, and had books translated into English. ¦ Escondido en los pantanos de Athelney, volvió y venció en Edington en 878. Construyó villas fortificadas y barcos, e hizo traducir libros al inglés.
+Re dall’871. Nascosto nelle paludi di Athelney, tornò e vinse a Edington nell’878. Costruì borghi fortificati e navi, e fece tradurre libri in inglese. ¦ King from 871. Hidden in the marshes of Athelney, he came back and won at Edington in 878. He built fortified towns and ships, and had books translated into English. ¦ Rey desde 871. Escondido en los pantanos de Athelney, volvió y venció en Edington en 878. Construyó villas fortificadas y barcos, e hizo traducir libros al inglés.
 Ritorno dalle paludi ¦ Back from the Marshes ¦ Regreso de los pantanos
 +2 dadi quando difende con meno unità del nemico ¦ +2 dice when defending with fewer units than the enemy ¦ +2 dados cuando defiende con menos unidades que el enemigo
 Cede poco, si riprende e contrattacca. ¦ Yields little, recovers and strikes back. ¦ Cede poco, se recupera y contraataca.
@@ -187,7 +187,7 @@ Il libro resta aperto a metà. ¦ The book lies open, half read. ¦ El libro se 
 Avevi giurato sull’anello. Ricordo ogni parola. ¦ You swore on the ring. I remember every word. ¦ Juraste sobre el anillo. Recuerdo cada palabra.
 Etelfleda ¦ Æthelflæd ¦ Etelfleda
 Signora dei Merciani ¦ Lady of the Mercians ¦ Señora de los mercianos
-Figlia di Alfredo. Governò la Mercia da sola dal 911 e la difese con una catena di fortezze. Nel 917 prese Derby ai Danesi. ¦ Alfred’s daughter. She ruled Mercia alone from 911 and defended it with a chain of fortresses. In 917 she took Derby from the Danes. ¦ Hija de Alfredo. Gobernó Mercia sola desde 911 y la defendió con una cadena de fortalezas. En 917 tomó Derby a los Daneses.
+Figlia di Alfredo, nacque verso l’870: qui combatte accanto al padre. Governò la Mercia da sola dal 911 e la difese con una catena di fortezze. Nel 917 prese Derby ai Danesi. ¦ Alfred’s daughter, born around 870: here she fights beside her father. She ruled Mercia alone from 911 and defended it with a chain of fortresses. In 917 she took Derby from the Danes. ¦ Hija de Alfredo, nació hacia 870: aquí lucha junto a su padre. Gobernó Mercia sola desde 911 y la defendió con una cadena de fortalezas. En 917 tomó Derby a los Daneses.
 Catena di fortezze ¦ Chain of Fortresses ¦ Cadena de fortalezas
 Fortifica, aspetta e avanza un passo per volta. ¦ Fortifies, waits and advances one step at a time. ¦ Fortifica, espera y avanza paso a paso.
 Le porte sono chiuse. Le mie, almeno. ¦ The gates are shut. Mine, at least. ¦ Las puertas están cerradas. Las mías, al menos.
