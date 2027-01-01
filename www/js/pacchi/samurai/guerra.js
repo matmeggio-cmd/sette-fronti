@@ -23,4 +23,4 @@ export default {
    JSH:[['Tutta Kyushu: Higo e Bungo',g=>all(g,'AX',['sjhig','sjbun'])],['Mercanti di Hakata: Hizen e Chikuzen',g=>all(g,'AX',['sjhiz','sjchi'])]],
    JTO:[['Fino a Sekigahara: Mino',g=>held(g,'AL','sjmin')],['La via dei monti: Ueda e Shinano',g=>all(g,'AL',['sjued','sjshn'])]],
    JDA:[['Conto aperto con gli Uesugi: Aizu',g=>held(g,'AL','sjaiz')],['Il nord unito: Dewa, Echigo e Hitachi',g=>all(g,'AL',['sjdew','sjego','sjhit'])]]}}),
- sera:{d6:[-1,{ev:-2,tech:-2,cmd:4}],dcol:[-3,{tech:-1,cmd:3,crt:1}]}};
+ sera:{d6:[0,{tech:-2,cmd:2,crt:2}],dcol:[-4,{units:2,cmd:2,crt:-1}]}};

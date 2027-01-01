@@ -23,4 +23,4 @@ export default {
    ZAU:[['Di nuovo a Milano: Lombardia-Piemonte',g=>held(g,'AL','npmil')],['Rivincita sul Danubio: Baviera-Svevia',g=>held(g,'AL','npbav')]],
    ZRU:[['Lo zar sul Danubio: Valacchia-Moldavia e Rumelia',g=>all(g,'AL',['npval','npcos'])],['I cosacchi sul Reno: Alsazia-Renania o Olanda',g=>some(g,'AL',['npren','npola'])]],
    ZPR:[['Il premio promesso: Hannover',g=>held(g,'AL','nphan')],['La battaglia delle nazioni: Sassonia e Boemia',g=>all(g,'AL',['npsas','npboe'])]]}}),
- sera:{d6:[18,{adv:-2,crt:-4,ev:4,cmd:2}],dcol:[6,{crt:-3,obj:-3,tech:3,cmd:-6}]}};
+ sera:{d6:[18,{adv:-2,crt:-4,ev:4,cmd:2}],dcol:[3,{crt:-2,obj:2,tech:2,cmd:-4}]}};

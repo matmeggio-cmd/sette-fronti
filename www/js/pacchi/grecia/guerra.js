@@ -25,4 +25,4 @@ export default {
    YTE:[['I vicini scomodi: Attica o Eubea',g=>some(g,'AX',['gcatt','gceub'])],['La pianura dei cavalli: Tessaglia',g=>held(g,'AX','gctes')]],
    YAT:[['La spedizione in Sicilia: Siracusa',g=>held(g,'AL','gcsir')],['Una porta sull’Istmo: Megara o Corinto',g=>some(g,'AL',['gcmeg','gccor'])]],
    YDE:[['Punire Potidea',g=>held(g,'AL','gcpot')],['Basi attorno a Sparta: Messenia o Melo',g=>some(g,'AL',['gcmes','gcmel'])]]}}},
- sera:{d6:[-6,{crt:4,ev:-2}],dcol:[-4,{}]}};
+ sera:{d6:[-6,{crt:5,ev:-2,cmd:-1}],dcol:[-4,{}]}};

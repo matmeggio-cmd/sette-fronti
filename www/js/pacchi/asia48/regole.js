@@ -1,6 +1,6 @@
 // Le tre regole: guarnigioni isolate e ponte aereo, basi nelle campagne, moneta che si scioglie e governo a Taiwan.
 export default ({R,IDS,NAT,ORDER,E,rg,lontano})=>{
- const NODI=['asnan','asbei','aschq','ascan'],LIMITE=2,VOLO=2,MAXB=3,LEVA=[2,2,2],TETTO=3,PARTENZA={asyim:2,asvib:0,asdab:2,asngh:2,aspah:2,asyom:2,asreh:1,asjil:1},META={AX:['asbei','asnan','ashan'],AL:['asshi','asyan','asvib']};
+ const NODI=['asnan','asbei','aschq','ascan'],LIMITE=2,VOLO=2,MAXB=3,LEVA=[2,2,2],TETTO=3,PARTENZA={asyim:2,asvib:0,asdab:2,asngh:2,aspah:2,asyom:2,asreh:1,asjil:1},SUD=['ashan','aslao','asann','asbir','asmal'],META={AX:['asbei','asnan','ashan'],AL:['asshi','asyan','asvib']};
  const lato=(g,i)=>NAT[g.reg[i].own]?.s||null,terra=IDS.filter(i=>!R[i].sea),CINA=terra.filter(i=>!R[i].isl&&(R[i].w==='MNA'||R[i].w==='MPL'));
  // territori cinesi dell’Occidente senza una strada amica fino a Pechino, Nanchino, Chongqing o Canton
  const memo=new Map(),chiave=g=>terra.map(i=>lato(g,i)==='AL'?1:0).join(''),taglio=k=>{let v=memo.get(k);if(!v){if(memo.size>4000)memo.clear();const p=new Set(terra.filter((i,j)=>k[j]==='1')),c=new Set(NODI.filter(i=>p.has(i))),q=[...c];while(q.length)for(const j of R[q.pop()].adj)if(p.has(j)&&!c.has(j)){c.add(j);q.push(j)}memo.set(k,v=new Set(CINA.filter(i=>p.has(i)&&!c.has(i))))}return v};
@@ -31,13 +31,13 @@ export default ({R,IDS,NAT,ORDER,E,rg,lontano})=>{
   isolate,ponte,base,resa,taiwan,
   // IA
   preda:(g,n,i)=>n==='MVM'&&i==='asbir'&&g.round>2,
-  pregio(g,i){let v=0;if(CINA.includes(i)){const k=chiave(g),j=terra.indexOf(i),h=k.slice(0,j)+(k[j]==='1'?'0':'1')+k.slice(j+1);v+=Math.min(14,Math.abs(taglio(h).size-taglio(k).size)*4)}if(base(g,i)>1)v+=3;if(g.cfg.victory==='cap'&&lato(g,i)&&META[E.foe(lato(g,i))].includes(i))v+=12;return v},
+  pregio(g,i){let v=0;if(CINA.includes(i)){const k=chiave(g),j=terra.indexOf(i),h=k.slice(0,j)+(k[j]==='1'?'0':'1')+k.slice(j+1);v+=Math.min(14,Math.abs(taglio(h).size-taglio(k).size)*4)}if(base(g,i)>1)v+=3;if(SUD.includes(i)&&lato(g,i)==='AL')v+=i==='ashan'?12:6;if(g.cfg.victory==='cap'&&lato(g,i)&&META[E.foe(lato(g,i))].includes(i))v+=12;return v},
   // una guarnigione che cederà al round dopo non va assalita: aspettare costa meno
   cauto:(g,n,i)=>NAT[n].s==='AX'&&g.sp.iso?.[i]===1&&g.reg[i].own==='MNA'&&soli(g,i)&&isolate(g).includes(i)&&!ponte(g).has(i),
   peso:(g,n,i)=>NAT[n].s==='AL'?base(g,i)*1.2:0,
   presidio:(n,i)=>NAT[n].cap===i?.5:META[E.foe(NAT[n].s)].includes(i)?.4:0,
-  verso(g,n,i){const s=NAT[n].s,m=META[s].filter(j=>lato(g,j)!==s);return m.length?Math.max(0,6-lontano(m,i))*(g.cfg.victory==='cap'?2:.7):0},
-  foga:(g,n,i)=>n==='MVM'||n==='MUK'?.85:1,
+  verso(g,n,i){if(n==='MNA'&&(i==='aslao'||i==='ashan'))return -60;if(n==='MVM'&&R[i].adj.includes('ashan')&&lato(g,'ashan')==='AL')return 12;const s=NAT[n].s,m=META[s].filter(j=>lato(g,j)!==s);return m.length?Math.max(0,6-lontano(m,i))*(g.cfg.victory==='cap'?2:.7):0},
+  foga:(g,n,i)=>n==='MVM'?SUD.includes(i)?.65:.85:n==='MFR'?.85:n==='MUK'?.75:1,
   // schermo
   note(g,i){const o=[];
    if(g.reg[i].own==='MNA'&&isolate(g).includes(i)){const p=ponte(g).has(i);o.push(['Guarnigione isolata',p?'nessuna strada amica porta a Pechino, Nanchino, Chongqing o Canton, ma un aereo nazionalista la rifornisce: per ora resiste.':!soli(g,i)?'nessuna strada amica porta a Pechino, Nanchino, Chongqing o Canton. Le truppe alleate presenti le impediscono di cambiare parte.':`nessuna strada amica porta a Pechino, Nanchino, Chongqing o Canton. ${g.sp.iso[i]?'All’inizio del prossimo round':'Tra 2 round'} passa al nemico, se non arriva una strada o un aereo.`])}

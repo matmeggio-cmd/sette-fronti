@@ -22,4 +22,4 @@ export default {
    FUO:[['Il golfo è nostro: Mezzaluna e Tende Nere',g=>all(g,'AL',['fymez','fyten'])],['La città libera: Mezzaluna',g=>held(g,'AL','fymez')]],
    FOR:[['Zanne sul fiume: Guado Vecchio o Torrechiara',g=>some(g,'AX',['fygua','fytor'])],['Il mercato brucia: Mezzaluna',g=>held(g,'AX','fymez')]],
    FOM:[['Il gelo scende dai monti: Passo del Corno o Porta di Rame',g=>some(g,'AX',['fycor','fyram'])],['Il re del drago: Monte Sopito e Miniera Vuota',g=>all(g,'AX',['fysop','fymin'])]]}}),
- sera:{d6:[4,{adv:2,crt:2,obj:-2,cmd:-2}],dcol:[11,{}]}};
+ sera:{d6:[4,{cmd:4,tech:1,ev:1}],dcol:[11,{tech:-1,units:-1}]}};
