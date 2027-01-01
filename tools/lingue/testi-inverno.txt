@@ -57,8 +57,6 @@ Carri dipinti di bianco ¦ Tanks painted white ¦ Tanques pintados de blanco
 Legna al posto della benzina ¦ Wood instead of gasoline ¦ Leña en vez de gasolina
 # Unità e doti
 Sciatori ¦ Ski troops ¦ Esquiadores
-Fortini ¦ Bunkers ¦ Fortines
-Navi corazzate ¦ Armored ships ¦ Buques acorazados
 Fanteria di marina ¦ Naval infantry ¦ Infantería de marina
 Sisu: +2 dadi quando difende i propri territori originari. ¦ Sisu: +2 dice when defending its own original territories. ¦ Sisu: +2 dados cuando defiende sus propios territorios originales.
 Sci ai piedi: +2 dadi quando attacca con almeno 2 reparti di sciatori. ¦ Skis on: +2 dice when attacking with at least 2 ski troop units. ¦ Con los esquís puestos: +2 dados cuando ataca con al menos 2 unidades de esquiadores.
@@ -141,6 +139,7 @@ Cinque ore di luce ¦ Five hours of daylight ¦ Cinco horas de luz
 +4 dadi quando attacchi con almeno 1 reparto di sciatori. ¦ +4 dice when you attack with at least 1 ski troop unit. ¦ +4 dados cuando atacas con al menos 1 unidad de esquiadores.
 Un giorno di granate ¦ A day of shelling ¦ Un día de granadas
 Un settore della linea Mannerheim perde subito 2 dadi. ¦ A sector of the Mannerheim Line loses 2 dice at once. ¦ Un sector de la línea Mannerheim pierde enseguida 2 dados.
+Trecentomila granate {0@}: ora chi difende non lancia più dadi in più. ¦ Three hundred thousand shells {0:on}: the defender no longer rolls extra dice. ¦ Trescientas mil granadas {0:on}: ahora quien defiende ya no lanza dados de más.
 Trecentomila granate {0@}: ora chi difende lancia 1 dado in più. ¦ Three hundred thousand shells {0:on}: the defender now rolls 1 extra die. ¦ Trescientas mil granadas {0:on}: ahora quien defiende lanza 1 dado más.
 Trecentomila granate {0@}: ora chi difende lancia {1#} dadi in più. ¦ Three hundred thousand shells {0:on}: the defender now rolls {1} extra dice. ¦ Trescientas mil granadas {0:on}: ahora quien defiende lanza {1} dados más.
 Slitte dietro i carri ¦ Sleds behind the tanks ¦ Trineos tras los tanques
