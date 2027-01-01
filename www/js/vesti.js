@@ -1,5 +1,5 @@
 // Figure delle unità nei teatri nuovi: elicotteri, jet, dirigibili, cavalleria… Stesse convenzioni di units.js. Tutto disegnato per questo gioco.
-import {ERE} from './ere.js';
+import {ERE} from './ere.js';import {quandoEre} from './carica.js';
 const C=(x,y,r)=>`M${x-r} ${y}a${r} ${r} 0 1 0 ${2*r} 0a${r} ${r} 0 1 0 ${-2*r} 0Z`;
 // icone 24×24 per le pedine sulla mappa
 export const ICONE={
@@ -45,10 +45,9 @@ const vecchie=({bar,o,bx,rnd,run,kneel,helm,face,wheels,track})=>({
   controcarro:p=>[...kneel(neve(p),cappuccio,()=>[]).map(q=>[q[0],q[1],[.92,0,0,.92,-30,0]]),[bar(-4,-10,-34,-1,3.600),p.X],[bar(-4,-11,-33,-2.600,1.300),p.M],[bar(2,-21,50,-27,3),p.K],[bar(2,-22,50,-28,1),p.H],[bar(47,-26.600,54,-27.500,5),p.K],[bar(-12,-19,8,-21.800,6),p.X],['M4-35L12-37L16-8L7-7Z',p.D],['M4-35L8-36L11-7.500L7-7Z',p.L],[o(2,-9,9),p.K],[o(2,-9,6.400),p.M],[o(1.400,-9.600,5),p.L],[o(2,-9,2.200),p.K]],
   sot:p=>[['M-58-16L-50-16L-44-4L-54-3Z',p.sD],['M-60-2C-50-9-34-11-14-11H34C48-11 58-7 62-1C58 3 50 4 40 4H-44Z',p.sX],['M-60-2C-50-9-34-11-14-11H34C48-11 58-7 62-1L58 .500H-54Z',p.sM],['M-46-7C-36-10-28-11-14-11H34C44-11 52-9 56-6L30-8H-14Z',p.sL],['M4-11L7-27H24L28-11Z',p.sD],['M4-11L7-27H14V-11Z',p.sL],['M2-21H12V-18.500H2Z',p.sX],[bar(12,-27,12,-36,1.500),p.K],[bar(17,-27,17,-33,1.400),p.K],...rnd(p.n,-22,-4.500,3)]});
 // le figure delle altre epoche stanno in js/ere
-for(const e of Object.values(ERE)){Object.assign(ICONE,e.icone);Object.assign(BASE,e.base);Object.assign(RIQ,e.riq)}
 // ere senza mimetica: tuniche, cavalli e vele restano come sono
-export const NUDE=new Set(Object.values(ERE).flatMap(e=>e.senzaMimetica?Object.keys(e.riq):[]));
-export const figure=K=>Object.assign(vecchie(K),...Object.values(ERE).map(e=>e.figure?.(K)||{}));
+export const NUDE=new Set();
+export const figure=vecchie,nuove=K=>Object.assign({},...Object.values(ERE).map(e=>e.figure?.(K)||{}));
 // elmi e copricapi dei soldati
 export const elmo=(p,x,y,k)=>{const q=(d,f)=>[d.replace(/(-?[\d.]+),(-?[\d.]+)/g,(_,a,b)=>`${(+a+x).toFixed(1)} ${(+b+y).toFixed(1)}`),f];return{
   sole:[q('M-10.5,2L-6,-1C-6,-10 7,-10 7,-1L12,2Z',p.D),q('M-10.5,2L-6,-1C-6,-6 -3,-8 1,-7.8C-2,-5 -2,-2 -2,2Z',p.L)],
@@ -56,4 +55,5 @@ export const elmo=(p,x,y,k)=>{const q=(d,f)=>[d.replace(/(-?[\d.]+),(-?[\d.]+)/g
   cap:[q('M-7,1C-10,-6 -4,-9 1,-9C7,-9 10,-6 8,-1L7,1.5Z',p.D),q('M-7,1C-10,-6 -4,-9 1,-8.8C-2,-6 -3,-2 -2.500,1.2Z',p.L),q('M4,0L12,2L6,3.5Z',p.K)],
   chiodo:[q('M-0.4,-8L0.6,-14L1.6,-8Z','#e5c25a'),q('M-7.5,2.5C-8,-10 8,-10 7.5,0L11,2H-2L-4,3Z','#23292b'),q('M-7.5,2.5C-8,-5 -4,-8 0,-7.8C-3,-4 -3,0 -3.500,2.500Z','#56626a')],
   fez:[q('M-6,1L-5,-9.5H5.5L7,1Z','#8c1d15'),q('M-6,1L-5,-9.5H0L-0.5,1Z','#c9402f'),q('M2,-9.5L-8,-6L-8.5,-2L-6.5,-2L-6.5,-5Z',p.K)]}[k]||ELMI[k]?.(p,q,x,y)};
-const ELMI=Object.assign({},...Object.values(ERE).map(e=>e.elmi||{}));
+const ELMI={};
+quandoEre(()=>{for(const e of Object.values(ERE)){Object.assign(ICONE,e.icone);Object.assign(BASE,e.base);Object.assign(RIQ,e.riq);Object.assign(ELMI,e.elmi);if(e.senzaMimetica)for(const t in e.riq)NUDE.add(t)}});

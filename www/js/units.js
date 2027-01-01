@@ -1,6 +1,6 @@
 // Unità illustrate, viste di lato e rivolte a destra, nello stesso stile dei ritratti: piani di colore, luce da sinistra.
 // Coordinate: suolo o linea di galleggiamento a y=0, misure in unità comuni a tutte le figure. Ogni figura è una lista [tracciato, colore].
-import {NAT,teatroDi,veste} from './data.js';import {figure as nuove,RIQ,elmo,NUDE} from './vesti.js';import {ROUND} from './art.js';import {mimetizza} from './premi/aspetti.js';import {mimetica} from './premi/addosso.js';
+import {NAT,teatroDi,veste} from './data.js';import {figure,nuove,RIQ,elmo,NUDE} from './vesti.js';import {quandoEre} from './carica.js';import {ROUND} from './art.js';import {mimetizza} from './premi/aspetti.js';import {mimetica} from './premi/addosso.js';
 const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),out=a=>'#'+a.map(v=>Math.round(Math.max(0,Math.min(255,v))).toString(16).padStart(2,'0')).join('');
 export const mix=(a,b,k)=>{const x=hex(a),y=hex(b);return out(x.map((v,i)=>v+(y[i]-v)*k))};
 const INK='#17201f',o=(x,y,r)=>`M${x-r} ${y}a${r} ${r} 0 1 0 ${2*r} 0a${r} ${r} 0 1 0 ${-2*r} 0Z`,bx=(x,y,w,h)=>`M${x} ${y}h${w}v${h}h${-w}Z`,bar=(x1,y1,x2,y2,w)=>{const l=Math.hypot(x2-x1,y2-y1),a=-(y2-y1)/l*w/2,b=(x2-x1)/l*w/2,f=v=>v.toFixed(1);return`M${f(x1+a)} ${f(y1+b)}L${f(x2+a)} ${f(y2+b)}L${f(x2-a)} ${f(y2-b)}L${f(x1-a)} ${f(y1-b)}Z`};
@@ -65,7 +65,7 @@ Object.assign(U_,{
 // nave da trasporto: scafo mercantile, casse sul ponte e fanti alla murata
 U_.tra=p=>[...hull(p,72,12,9),...blk(p,-44,-12,26,10),...win(-41,-18.500,5),...blk(p,-41,-22,18,8),...mast(p,-26,-30,16),...fun(p,-37,-30,10,14),[bar(0,-12,0,-40,2),p.sX],[bar(0,-38,16,-22,1.4),p.sX],[bar(0,-38,-14,-22,1.4),p.sX],[bar(34,-12,34,-38,2),p.sX],[bar(34,-36,48,-21,1.4),p.sX],
   [bx(4,-21,13,9),p.W],[bx(4,-21,13,2.4),p.w],[bx(18,-19,10,7),p.w],[bx(18,-19,10,2),p.W],...[-10,-3,40,47].flatMap(x=>[...face(p,x,-19).map(q=>[q[0],q[1]]),...helm(p,x,-21)]),[`M-72-12L4-12.500L34-14L70-21L68-11L34-7H-70Z`,p.sM],[`M-72-12L4-12.500L34-14L72-21L71-18.500L34-11.800L4-10.400H-71Z`,p.sL],...flg(p,-69,-12)];
-Object.assign(U_,nuove({bar,o,bx,rnd,run,kneel,helm,face,wheels,track,hull,blk,fun,tur,mast,win,flg,rifle,U_}));
+const K_={bar,o,bx,rnd,run,kneel,helm,face,wheels,track,hull,blk,fun,tur,mast,win,flg,rifle,U_};Object.assign(U_,figure(K_));
 export const FIGURE=U_;
 const EXT={};export const vst=(t,n)=>{const v=NAT[n]?.fig?.[t]||veste(t,teatroDi(n));if(v===t&&/^(inf|mar)2$/.test(t)){const b=vst(t.slice(0,3),n);if(b+'2'!==t)return U_[b+'2']?b+'2':b}return v},box=(t,n)=>BOX[vst(t,n)]||BOX.inf;
 const nuda=(t,n)=>EXT[t+n+vst(t,n)]=EXT[t+n+vst(t,n)]||(U_[vst(t,n)]||U_.inf)(pal(n));
@@ -73,6 +73,7 @@ const nuda=(t,n)=>EXT[t+n+vst(t,n)]=EXT[t+n+vst(t,n)]||(U_[vst(t,n)]||U_.inf)(pa
 export const tuta=n=>mimetica(n),shapes=(t,n,senza)=>{const m=senza||NUDE.has(vst(t,n))?'':tuta(n);if(!m)return nuda(t,n);const k=m+t+n+vst(t,n)+NAT[n].c;return EXT[k]=EXT[k]||mimetizza(nuda(t,n),m,vst(t,n))};
 // riquadro di ogni figura, per ritagliare le carte
 const BOX={...RIQ,tra:[-86,-50,162,56],inf:[-32,-72,64,74],inf2:[-30,-64,70,66],mar2:[-32,-72,64,74],mar:[-36,-72,72,78],sce:[-32,-72,64,74],par:[-40,-130,80,132],gen:[-52,-60,98,62],bun:[-58,-48,118,50],mec:[-50,-56,98,58],art:[-62,-60,116,62],arm:[-50,-52,108,54],htk:[-64,-58,136,60],tdk:[-50,-46,116,48],ftr:[-46,-24,92,46],cf:[-46,-24,92,46],tac:[-50,-26,98,52],bmb:[-66,-32,126,64],b29:[-76,-40,146,76],esc:[-52,-42,94,48],dd:[-70,-48,130,54],cr:[-82,-58,154,64],bb:[-94,-72,178,78],shb:[-108,-88,206,94],cv:[-98,-64,188,70],ss:[-56,-42,116,48]};
+quandoEre(()=>{Object.assign(U_,nuove(K_));for(const k in RIQ)BOX[k]??=RIQ[k];for(const k in EXT)delete EXT[k]});
 const P=new Map(),p2=d=>{let q=P.get(d);if(!q)P.set(d,q=new Path2D(d));return q};
 export function paint(c,L){for(const [d,f,m] of L){c.fillStyle=f;if(m){c.save();c.transform(...m);c.fill(p2(d));c.restore()}else c.fill(p2(d))}}
 export const pic=(t,n)=>{const [x,y,w,h]=box(t,n);return`<svg class="pic" viewBox="${x} ${y} ${w} ${h}" aria-hidden="true">${shapes(t,n).map(([d,f,m])=>`<path d="${d}" fill="${f}"${m?` transform="matrix(${m})"`:''}/>`).join('')}</svg>`};

@@ -1,5 +1,5 @@
 // Pedine sagomate, simboli NATO, coccarde e rilievi: tutto disegnato per questo gioco.
-import {MAP,NAT,veste} from './data.js';import {ICONE,BASE} from './vesti.js';import {PACCHI} from './pacchi.js';
+import {MAP,NAT,veste} from './data.js';import {ICONE,BASE} from './vesti.js';import {PACCHI} from './pacchi.js';import {quandoEre} from './carica.js';
 const w=(x,y,r)=>`M${x-r} ${y}a${r} ${r} 0 1 0 ${2*r} 0a${r} ${r} 0 1 0 ${-2*r} 0Z`;
 const MAN='M8.6 5.6C8.6 1.9 15 1.9 15 5.6H16.2V6.7H14.6V8.4H9.8V6.7H7.6V5.6ZM8.2 9.2H15.2L17 12.4L21.8 9.6L22.5 10.8L15.6 15.2L15 14.8';
 export const ART={
@@ -30,7 +30,7 @@ export const NATO={inf:'M2 5H22V19H2ZM2 5L22 19M22 5L2 19',art:'M2 5H22V19H2ZM12
   ftr:'M12 2L13.5 9L22 13V15L13.5 13.5L13 19L16 21V22H8V21L11 19L10.5 13.5L2 15V13L10.5 9Z',tac:'M12 2L14 9L22 11V14L14 13.5L13 19L16 21V22H8V21L11 19L10 13.5L2 14V11L10 9ZM6 8V12M18 8V12',bmb:'M12 2L14 8L23 11V14L14 13V18L17 21V22H7V21L10 18V13L1 14V11L10 8ZM6 14V17M18 14V17',ss:'M2 14Q12 9 22 14Q12 19 2 14ZM10 11V7H14V11',dd:'M2 13H22L20 17H4ZM9 13V10H13V13',cr:'M2 13H22L19 18H5ZM8 13V9H15V13M11 9V5',cv:'M1 11H23L20 18H4ZM14 11V6H18V11',bb:'M1 13H23L20 19H4ZM7 13V9H17V13M10 9V4H13V9M2 11H6M18 11H22'};
 NATO.b29=NATO.bmb+'M9 3H15';
 Object.assign(NATO,{sce:NATO.inf+'M12 1V4M9 2.500H15',tdk:NATO.inf.slice(0,13)+'M2 19L12 6L22 19',gen:NATO.inf.slice(0,13)+'M2 5V23M8 12H16M12 8V16',esc:'M4 13H20L18 17H6ZM10 13V9H13V13',shb:NATO.bb+'M2 21H22'});
-NATO.tra='M1 12H23L20 19H4ZM6 12V7H10V12M14 12V9H20V12';NATO.cf=NATO.ftr;Object.assign(ART,ICONE);for(const k in BASE)NATO[k]=NATO[BASE[k]];
+NATO.tra='M1 12H23L20 19H4ZM6 12V7H10V12M14 12V9H20V12';NATO.cf=NATO.ftr;const nuove=()=>{Object.assign(ART,ICONE);for(const k in BASE)NATO[k]=NATO[BASE[k]]};nuove();quandoEre(nuove);
 // icona di un'unità nel teatro in uso
 export const vesti=t=>{const v=veste(t);return ART[v]?v:t};
 export const style={nato:false};

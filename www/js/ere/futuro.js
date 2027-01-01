@@ -1,5 +1,4 @@
 // Futuro: guerra tra pianeti e città assediate dagli infetti.
-import disegni from './futuro-figure.js';
 const V=(n,s,p,h,f)=>[n,s,p,h,f];
 export default {
  vesti:{inf:V('Fanteria spaziale','squadra di fanteria spaziale','squadre di fanteria spaziale','','spaziale'),
@@ -18,5 +17,4 @@ export default {
  base:{spaziale:'inf',alieno:'inf',plasma:'art',drone:'mec',antigrav:'arm',mech:'htk',capsula:'par',scudo:'bun',stellare:'ftr',stellarebis:'tac',orbitale:'bmb',navetta:'tra',fantasma:'ss',corvettas:'dd',incrociatores:'cr',portacaccia:'cv',corazzatas:'bb',
   infetto:'inf',corridore:'mec',bruto:'htk',sputatore:'art',mostro:'arm',stormo:'ftr',superstite:'inf',barricata:'bun',furgone:'mec',trattore:'arm'},
  lessico:{it:{petrolio:'plasma',ferrovia:'navetta',ferrovie:'navette'},en:{oil:'plasma',railway:'shuttle',railways:'shuttles',railroad:'shuttle',railroads:'shuttles'},es:{'petróleo':'plasma',ferrocarril:'enlace',ferrocarriles:'enlaces'}},
- epoche:{futuro:{n:'Futuro',y:'Domani e oltre',d:'Pianeti in guerra e città assediate.',c:'#1f6f7a'}},
- ...disegni};
+ epoche:{futuro:{n:'Futuro',y:'Domani e oltre',d:'Pianeti in guerra e città assediate.',c:'#1f6f7a'}}};

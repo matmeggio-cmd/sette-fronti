@@ -1,7 +1,7 @@
 // Carte nazionali: un mazzo di sei carte per nazione, sette per l'Unione Sovietica se c'è il Giappone. Si gioca una carta coperta insieme agli ordini; si svelano in ordine di turno.
 // Qui ci sono solo le regole: il disegno delle carte è in mazzo.js. La mano (N.mano), il mazzo (N.mz) e la scelta (N.card) sono segreti;
 // g.car contiene le carte svelate in questo round ed è pubblico.
-import {R,IDS,NAT,RES,U,na,nv,rg,uq,Up,lst} from './data.js';import * as E from './engine.js';import {has,inPlay} from './modes.js';import {freddo} from './regole.js';import altre from './carte2.js';import {betrays} from './patti.js';
+import {R,IDS,NAT,RES,U,na,nv,rg,uq,Up,lst} from './data.js';import * as E from './engine.js';import {has,inPlay} from './modes.js';import {freddo} from './regole.js';import altre,{attrezzi} from './carte2.js';import {quando} from './carica.js';import {betrays} from './patti.js';
 const S=n=>NAT[n].s,own=(g,i)=>g.reg[i].own,mine=(g,n,i)=>inPlay(g,i)&&own(g,i)===n,quiet=(g,i)=>!E.embattled(g,i),land=()=>IDS.filter(i=>!R[i].sea);
 const amico=(g,n,i)=>inPlay(g,i)&&E.friendlyTerr(g,n,i),nemico=(g,n,i)=>inPlay(g,i)&&!R[i].sea&&own(g,i)!=='NEU'&&S(own(g,i))!==S(n)&&!E.atPeace(g,own(g,i))&&!E.atPeace(g,n);
 const costa=i=>R[i].adj.some(j=>R[j].sea),miei=(g,n)=>land().filter(i=>mine(g,n,i)&&quiet(g,i)),num=(l,...t)=>l.filter(x=>t.includes(x.t)).length,terra=l=>l.filter(x=>U[x.t].k==='L');
@@ -84,8 +84,10 @@ export const CARTE={
   quota:{n:'USA',t:'Sopra le nuvole',d:'In questo round la contraerea non può abbattere i tuoi bombardieri, che fanno più danni alle fabbriche.'},
   caminetto:{n:'USA',t:'Discorso al caminetto',d:'Ricevi subito 2 medaglie.',do:medaglie},
   aiuti:{n:'USA',t:'Navi piene di aiuti',d:'Un alleato a tua scelta riceve 1 petrolio, 2 ferro e 1 provvista. La Cina non riceve petrolio.',...aiuti([1,2,1])}};
-Object.assign(CARTE,altre({na,nv,Up,lst,R,U,E,S,num,terra,mine,miei,costa,nemico,occupati,binari,dai,arriva,esposti,amico,rg,land,medaglie,portata,rivali,cifra:cifrato,taglio,fiacca,calma,distendi,spedisci,affonda,colpisci:{...colpisci,ia:'picchiata'},fabbrica,trappola,razzia,aiuti}));
+const K_={na,nv,Up,lst,R,U,E,S,num,terra,mine,miei,costa,nemico,occupati,binari,dai,arriva,esposti,amico,rg,land,medaglie,portata,rivali,cifra:cifrato,taglio,fiacca,calma,distendi,spedisci,affonda,colpisci:{...colpisci,ia:'picchiata'},fabbrica,trappola,razzia,aiuti};Object.assign(CARTE,altre(K_));
 export const MAZZI={};for(const k in CARTE)(MAZZI[CARTE[k].n]=MAZZI[CARTE[k].n]||[]).push(k);
+// i mazzi dei pacchi arrivano con la loro guerra
+quando((_,q)=>{if(!q.carte)return;const K=attrezzi(K_);q.carte(K);for(const k in K.C){CARTE[k]=K.C[k];(MAZZI[K.C[k].n]??=[]).push(k)}});
 export const INIZIO=2,OGNI=2;
 // carte che in uno scenario non avrebbero mai effetto: restano fuori dal mazzo
 const LUOGHI={siberia:['ura','kaz','sib','est'],golfo:GOLFO,maquis:EUROPA,incursori:['smeo','smee'],alpini:['ita','gre'],gallerie:PACIFICO,indie:ORIENTE,strada:['ind'],tigri:['cin'],ponte:['cin'],basi:PACIFICO};

@@ -1,6 +1,6 @@
 // Disegno delle battaglie singole, viste da vicino: spiagge, paludi, boschi, città. Ciò che è fermo si disegna una volta sola nella base; dal vivo restano confini, nomi, pedine e un po’ di fumo.
-import {MAP,R,IDS,NAT,TH,onMap} from './data.js';import {stile} from './epoca.js';import {strada as via} from './rail.js';import NO from './mappe/no-terra.js';import ST from './mappe/st-terra.js';import CP from './mappe/cp-terra.js';import FA from './mappe/fa-terra.js';import AL from './mappe/al-terra.js';import SI from './mappe/si-terra.js';import {T} from './i18n.js';import {PACCHI} from './pacchi.js';import {agio,trama} from './agio.js';import {sacca,pk} from './regole.js';import {cielo,torri} from './spazio.js';import {simboli,macchie} from './simboli.js';
-export const M=0,TERRE={no:NO,st:ST,cp:CP,fa:FA,al:AL,si:SI,...Object.fromEntries(Object.values(PACCHI).filter(q=>q.carta).map(q=>[q.id,q.carta]))},on=()=>!!TERRE[MAP.th];let TE=NO;
+import {MAP,R,IDS,NAT,TH,onMap} from './data.js';import {stile} from './epoca.js';import {strada as via} from './rail.js';import {T} from './i18n.js';import {quando} from './carica.js';import {agio,trama} from './agio.js';import {sacca,pk} from './regole.js';import {cielo,torri} from './spazio.js';import {simboli,macchie} from './simboli.js';
+export const M=0,TERRE={},on=()=>!!TERRE[MAP.th];let TE={};quando((k,d)=>{if(d.carta)TERRE[k]=d.carta});
 export const nc=n=>NAT[n].c;
 // la costa inglese sta sul bordo: la mappa può scendere sotto la barra in alto
 export const alto=()=>on()?TE.alto||0:0;

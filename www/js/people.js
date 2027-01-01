@@ -1,5 +1,5 @@
 // Comandanti: nome storico, ritratto disegnato in stile manifesto, nome scelto dal giocatore.
-import {NAT} from './data.js';import {CHI,ritratti} from './comandanti.js';import {VOLTI} from './volti.js';
+import {NAT} from './data.js';import {CHI,ritratti,attrezzi} from './comandanti.js';import {quando} from './carica.js';import {VOLTI} from './volti.js';
 export const WHO={
   USSR:['Georgij Žukov','Maresciallo','Nell’autunno del 1941 fermò i tedeschi alle porte di Mosca. Nel 1945 le sue armate conquistarono Berlino.'],
   GER:['Erwin Rommel','Feldmaresciallo','Alla testa dell’Afrikakorps si guadagnò il soprannome di «Volpe del deserto». Nel giugno 1942 prese Tobruk e fu promosso feldmaresciallo.'],
@@ -11,7 +11,9 @@ export const WHO={
 // ---------- nomi ----------
 export const tidy=s=>String(s??'').normalize('NFC').replace(/['`´]/g,'’').replace(/[^\p{L}\p{M}\p{N} .’-]/gu,'').replace(/\s+/g,' ').trim().slice(0,22).trim();
 let own={};
-export const setNames=o=>{own={};for(const n in o||{})if(WHO[n]&&tidy(o[n]))own[n]=tidy(o[n])};
+export const setNames=o=>{own={};for(const n in o||{})if(noto(n)&&tidy(o[n]))own[n]=tidy(o[n])};
+// anche le nazioni delle guerre non ancora caricate
+export const noto=n=>!!WHO[n]||n!=='NEU'&&n in NAT;
 export const who=n=>own[n]||WHO[n]?.[0]||NAT[n].n;
 // ---------- ritratti ----------
 const I='#17201f',p=(d,f,x='')=>`<path d="${d}" fill="${f}" ${x}/>`,l=(d,w=1.6,c=I)=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`,o=(x,y,r,f,s='')=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" ${s}/>`;
@@ -52,9 +54,11 @@ const ray=Array.from({length:12},(_,k)=>{const a=k*Math.PI/6,b=a+Math.PI/12,q=(z
 // solo la figura, senza lo sfondo a raggi
 // gli stessi attrezzi servono alla battaglia tattica, che ha comandanti solo suoi
 export const arnesi={p,l,o,star,bust,rib,cap,ray};
-export const busto=n=>`<svg viewBox="0 0 100 100">${F[n]}</svg>`;
+// altri: ritratti già pronti per il menu delle epoche (js/anteprime.js), finché la loro guerra non è caricata
+export const busto=(n,altri)=>`<svg viewBox="0 0 100 100">${F[n]||altri?.[n]||''}</svg>`;
 export const portrait=n=>`<rect width="100" height="100" fill="${NAT[n]?.c||{NIM:'#3f6f9c',KAM:'#b0643a',HRD:'#2f6a96',SCH:'#5c646b',JEL:'#2f5f8f',SMD:'#55743f',KUB:'#a8473a'}[n]||'#a8803f'}"/>${n==='KUB'?'':p(ray,'#fff3')}${p('M0 0H100V100H0Z','#0000001c')}<g stroke="#17201f" stroke-width="0">${F[n]}</g>`;
-if(globalThis.document){const d=document.createElement('div');d.innerHTML=`<svg width="0" height="0" style="position:absolute" aria-hidden="true">${Object.keys(F).map(n=>`<symbol id="fc-${n}" viewBox="0 0 100 100">${portrait(n)}</symbol>`).join('')}</svg>`;document.body.prepend(d.firstChild)}
+const simboli=L=>{if(!globalThis.document||!L.length)return;const d=document.createElement('div');d.innerHTML=`<svg width="0" height="0" style="position:absolute" aria-hidden="true">${L.map(n=>`<symbol id="fc-${n}" viewBox="0 0 100 100">${portrait(n)}</symbol>`).join('')}</svg>`;document.body.prepend(d.firstChild)};
+simboli(Object.keys(F));quando((_,q)=>{if(!q.chi)return;Object.assign(WHO,q.chi);const r=q.ritratti(attrezzi);Object.assign(F,r);simboli(Object.keys(r))});
 export const face=(n,c='')=>F[n]?`<svg class="face ${c}" viewBox="14 5 72 72" aria-hidden="true"><use href="#fc-${n}" width="100" height="100"/></svg>`:'';
 // solo la figura, senza fondo: per la copertina e i manifesti
 export const figure=n=>F[n];

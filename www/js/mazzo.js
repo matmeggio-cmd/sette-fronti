@@ -1,5 +1,5 @@
 // Il disegno delle carte nazionali: una scena diversa per ognuna, composta con le stesse unità che si vedono in battaglia.
-import {NAT} from './data.js';import {shapes,box} from './units.js';import {roundel} from './art.js';import {cielo} from './premi/addosso.js';import altre from './mazzo2.js';import {CARTE,nomeMeta} from './carte.js';
+import {NAT} from './data.js';import {shapes,box} from './units.js';import {roundel} from './art.js';import {cielo} from './premi/addosso.js';import altre,{pezzi} from './mazzo2.js';import {quando} from './carica.js';import {CARTE,nomeMeta} from './carte.js';
 const I='#13211f',p=(d,f,x='')=>`<path d="${d}" fill="${f}" ${x}/>`,ln=(d,c=I,w=2,x='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${x}/>`,o=(x,y,r,f)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}"/>`;
 // unità: x centro, y base, w larghezza; w negativa per specchiarla
 const u=(t,n,x,y,w)=>{const [bx,by,bw,bh]=box(t,n),k=Math.abs(w)/bw,s=w<0?-1:1;return`<g transform="translate(${x} ${y}) scale(${(s*k).toFixed(3)} ${k.toFixed(3)}) translate(${-(bx+bw/2)} ${-(by+bh)})">${shapes(t,n).map(([d,f,m])=>`<path d="${d}" fill="${f}"${m?` transform="matrix(${m})"`:''}/>`).join('')}</g>`};
@@ -64,7 +64,7 @@ const D={
   quota:n=>fondo('cielo',134,20)+u('b29',n,78,56,116)+[[20,90],[52,82],[86,92],[118,84],[148,92]].map(([x,y])=>o(x,y,17,'#fff')+o(x+13,y+5,13,'#f2f6f4')).join('')+[34,104].map(x=>o(x,88,3,I)+o(x+4,85,3,'#4d5f5b')).join(''),
   caminetto:n=>p('M0 0H160V104H0Z','#6b4433')+p('M16 104V30H92V104Z','#a8583e')+p('M10 24H98V34H10Z','#5a3a2a')+p('M30 104V58Q54 44 78 58V104Z',I)+boom(54,90,15)+p('M112 104V66H146V104Z','#7a5230')+o(129,80,9,'#e9cf7c')+ln('M122 96H136',I,2.4)+onde(129,46,'#ffd76a')+medaglia(129,48,7),
   aiuti:n=>fondo('mare',30,20)+p('M10 78H138L126 96H24Z','#51645c')+p('M96 78V62H122V78Z','#efe7cf')+p('M104 62V48H112V62Z','#c42d22')+fumo(108,42,5,'#4d5f5b88')+[18,34,50,66].map(x=>cassa(x,78,14)).join('')+[26,42,58].map(x=>cassa(x,67,14,'#d2a868')).join('')+u('ftr',n,140,42,-30)};
-Object.assign(D,altre({p,ln,o,u,boom,fumo,fab,albero,palma,neve,stelle,raggi,binari,cassa,medaglia,onde,mirino,isola,fondo,I,NAT}));
+const K_={p,ln,o,u,boom,fumo,fab,albero,palma,neve,stelle,raggi,binari,cassa,medaglia,onde,mirino,isola,fondo,I,NAT};Object.assign(D,altre(K_));quando((_,q)=>{if(q.scene){const s=q.scene(pezzi(K_));for(const k in s)D[k]??=s[k]}});
 const memo={};
 export const scena=k=>memo[k]=memo[k]||`<svg class="crt-s" viewBox="0 0 160 104" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${D[k](CARTE[k].n)}</svg>`;
 // carta intera; ex: testo in più sotto la regola

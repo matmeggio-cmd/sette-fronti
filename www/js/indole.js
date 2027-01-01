@@ -1,5 +1,5 @@
 // Carattere dei comandanti: un'abilità, un modo di giocare e qualche battuta (inventata) per ognuno.
-import {R,U} from './data.js';import {CAR} from './comandanti.js';
+import {R,U} from './data.js';import {CAR} from './comandanti.js';import {quando} from './carica.js';
 // f: quando l'abilità dà 2 dadi. x: {g,b,q,n,L schierati,en nemici,mio unità della nazione}
 // P: moltiplicatori dello stile dell'IA; b: probabilità, a ogni round, di tradire un patto segreto
 export const IND={
@@ -17,5 +17,6 @@ export const IND={
     i:'Venite pure avanti. Il paese è grande.',c:['La trappola si è chiusa.','Questa terra torna a casa.'],p:['Più avanzate, più siete lontani da casa.','Perdiamo una città, non la guerra.'],v:'Chi sa aspettare vince.',l:'Abbiamo ceduto troppo spazio.',t:'Le promesse rotte si ricordano a lungo.'},
   USA:{a:'Coalizione',d:'+2 dadi negli sbarchi e quando attacca insieme a un alleato',s:'Coordina gli alleati e prepara gli sbarchi.',P:{atk:1.05,need:1.05},b:.05,f:x=>x.att&&!x.b.sea&&(!!x.g.landed?.[x.b.reg]||x.L.some(u=>u.n!==x.n)),
     i:'Insieme siamo più forti. Vedrete.',c:['Testa di ponte sicura. Avanti gli altri.','Ottimo lavoro di squadra.'],p:['Ci riorganizziamo e torniamo.','Un porto perso, non la rotta.'],v:'Nessuno di noi ce l’avrebbe fatta da solo.',l:'La responsabilità della sconfitta è soltanto mia.',t:'Il mondo saprà che cosa vale la vostra firma.'},...CAR};
+quando((_,q)=>{if(q.carattere)for(const n in q.chi)IND[n]=CAR[n]});
 // nazioni il cui comandante dà il bonus nella battaglia: al massimo una per schieramento
 export function ability(g,b,q){const o=q==='AX'?'AL':'AX',L=b.B[q],en=b.B[o];for(const n of g.order){if(!IND[n])continue;const mio=L.filter(u=>u.n===n);if(mio.length&&IND[n].f({g,b,q,n,L,en,mio,att:b.att===q}))return n}return null}

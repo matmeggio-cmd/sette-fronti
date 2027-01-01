@@ -1,6 +1,6 @@
 // Carte nazionali degli altri teatri: Grande Guerra, Corea, Vietnam, Guerra fredda, Normandia, Caporetto, Falkland/Malvine, El Alamein, Stalingrado, Sicilia. Sei carte per nazione, coerenti con lo scenario.
 // Gli effetti comuni arrivano da carte.js (K); fx = effetto speciale già previsto dal motore; ia = come l'IA valuta la carta.
-import {freddo,SENT} from './regole.js';import {PACCHI} from './pacchi.js';
+import {freddo,SENT} from './regole.js';
 // attrezzi comuni a tutti i mazzi: anche i pacchi li usano. P(nazione,{carta}) aggiunge le carte a C
 export const attrezzi=K=>{const {R,U,E,S,num,terra,mine,miei,costa,nemico,occupati,binari,dai,arriva,esposti,amico,rg,land,taglio,fiacca,calma,distendi,spedisci,affonda,colpisci,fabbrica,trappola}=K;
 const C={},P=(n,o)=>{for(const k in o)C[k]={n,...o[k]}},qui=l=>x=>l.includes(x.i);
@@ -346,5 +346,4 @@ P('IUK',{
   cannonipiana:{t:'Cannoni sulla piana',d:DA.art3,...att(3,con(3,'art'))},
   daimalta:{t:'Decolli da Malta',d:'Scegli un territorio nemico entro 2 regioni da un tuo aereo: '+DA.mira,...mira(vicino(2,'ftr','bmb','tac'))},
   aranceto:{t:'Tè nell’aranceto',d:DA.dife,...dif(3,ally)}});
-for(const q in PACCHI)PACCHI[q].carte(Object.assign(attrezzi(K),{C,P}));
 return C};

@@ -1,5 +1,4 @@
 // Imperi e rivoluzioni: dai granatieri di Napoleone ai fucili prussiani.
-import disegni from './imperi-figure.js';
 const V=(n,s,p,h,f)=>[n,s,p,h,f];
 export default {
  vesti:{art:V('Cannoni','cannone','cannoni','','cannone'),inf:V('Fanteria di linea','battaglione di linea','battaglioni di linea','','fuciliere'),
@@ -17,5 +16,4 @@ export default {
  lessico:{it:{petrolio:'denaro',ferrovia:'strada',ferrovie:'strade',treno:'convoglio',treni:'convogli',binari:'percorsi'},
   en:{oil:'gold',railway:'road',railways:'roads',railroad:'road',railroads:'roads',rail:'road',train:'column',trains:'columns'},
   es:{'petróleo':'dinero',ferrocarril:'camino',ferrocarriles:'caminos','vía férrea':'calzada','vías férreas':'calzadas',tren:'convoy',trenes:'convoyes'}},
- epoche:{imperi:{n:'Imperi e rivoluzioni',y:'1805–1871',d:'Cannoni, baionette e vascelli.',c:'#33507a'}},
- ...disegni};
+ epoche:{imperi:{n:'Imperi e rivoluzioni',y:'1805–1871',d:'Cannoni, baionette e vascelli.',c:'#33507a'}}};

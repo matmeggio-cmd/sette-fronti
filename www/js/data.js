@@ -1,8 +1,9 @@
-import {MAP as MONDO} from './mapdata.js';import {RAIL,FERRY} from './raildata.js';import vn from './mappe/vn.js';import kr from './mappe/kr.js';import gg from './mappe/gg.js';import gf from './mappe/gf.js';import no from './mappe/no.js';import st from './mappe/st.js';import cp from './mappe/cp.js';import fa from './mappe/fa.js';import al from './mappe/al.js';import si from './mappe/si.js';import {NAZ,ARTI,NEL,VESTI,TEATRI} from './teatri.js';import {PACCHI} from './pacchi.js';
+import {MAP as MONDO} from './mapdata.js';import {RAIL,FERRY} from './raildata.js';import {quando} from './carica.js';import {NAZ,ARTI,NEL,VESTI,TEATRI} from './teatri.js';import {PACCHI} from './pacchi.js';
+// Le altre mappe arrivano quando si apre la loro guerra (js/carica.js).
 // MAP, IDS, ORDER e VC descrivono il teatro in uso e cambiano sul posto; R e NAT contengono tutti i teatri (gli id non si ripetono)
-export const MAPPE={ww:{...MONDO,th:'ww',wrap:1,rail:RAIL,ferry:FERRY},vn,kr,gg,gf,no,st,cp,fa,al,si,...Object.fromEntries(Object.entries(PACCHI).map(([k,q])=>[k,q.mappa]))};
+export const MAPPE={ww:{...MONDO,th:'ww',wrap:1,rail:RAIL,ferry:FERRY}};
 export const MAP={...MAPPE.ww};
-export const R=Object.assign({},...Object.values(MAPPE).map(m=>m.reg)), IDS=[...MAP.ids];
+export const R={...MAPPE.ww.reg}, IDS=[...MAP.ids];
 export const ORDER=[...TEATRI.ww.ord];
 export const NAT={
   GER:{n:'Germania',s:'AX',c:'#66707f',th:6,cap:'ger'}, ITA:{n:'Italia',s:'AX',c:'#7f9d4b',th:4,cap:'ita',max:6}, JAP:{n:'Giappone',s:'AX',c:'#d9772f',th:7,cap:'gia'},
@@ -80,8 +81,9 @@ export const strade=()=>TH().strade??['antica','medio','fantasy'].includes(TH().
 // teatro di una nazione e figura con cui vi appare un'unità
 const TN={};for(const k in TEATRI)for(const n of TEATRI[k].ord)TN[n]=k;
 export const teatroDi=n=>TN[n]||MAP.th,veste=(t,k=MAP.th)=>VESTI[k][t]?.[4]||t;
-export function teatro(k='ww'){if(MAP.th===k)return;const m=MAPPE[k];for(const x of Object.keys(MAP))delete MAP[x];Object.assign(MAP,m);const put=(a,l)=>a.splice(0,a.length,...l);put(IDS,m.ids);put(ORDER,TEATRI[k].ord);put(VC,IDS.filter(i=>R[i].vc));
+export function teatro(k='ww'){if(MAP.th===k)return;const m=MAPPE[k];if(!m)throw Error('Guerra non ancora caricata: '+k);for(const x of Object.keys(MAP))delete MAP[x];Object.assign(MAP,m);const put=(a,l)=>a.splice(0,a.length,...l);put(IDS,m.ids);put(ORDER,TEATRI[k].ord);put(VC,IDS.filter(i=>R[i].vc));
   for(const t in U){const b=UN[t],v=VESTI[k][t]||[];U[t].n=v[0]||b[0];SG[t]=v[1]||b[1];if(v[2]||b[2])PL[t]=v[2]||b[2];else delete PL[t];if(v[3]||b[3])HINT[t]=v[3]||b[3]}
   for(const f of subs)f()}
 // Tabelle senza eredità: una chiave come «constructor», arrivata da un altro dispositivo, non deve sembrare una voce valida
 for(const t of[R,NAT,U])Object.setPrototypeOf(t,null);
+quando((k,d)=>{MAPPE[k]=d.mappa;Object.assign(R,d.mappa.reg)});

@@ -1,5 +1,5 @@
 // Fantasy: un mondo nostro, con elfi, orchi, nani, uomini e draghi.
-import disegni from './fantasy-figure.js';import antica from './antica.js';
+import antica from './antica.js';
 const V=(n,s,p,h,f)=>[n,s,p,h,f],L=antica.lessico;
 export default {
  vesti:{inf:V('Fanteria','reparto di fanteria','reparti di fanteria','','umano'),
@@ -15,5 +15,4 @@ export default {
   cr:V('Galeoni','galeone','galeoni','','galeone')},
  base:{umano:'inf',elfo:'inf',nano:'inf',orco:'inf',scheletro:'inf',balista:'art',cannonenano:'art',cavfan:'mec',cervo:'mec',lupo:'mec',cinghiale:'arm',troll:'htk',golem:'htk',torre:'bun',grifone:'ftr',viverna:'tac',drago:'bmb',barcone:'tra',serpente:'ss',veliero:'dd',galeone:'cr'},
  lessico:{it:{...L.it,petrolio:'mana'},en:{...L.en,oil:'mana'},es:{...L.es,'petróleo':'maná'}},
- epoche:{fantasy:{n:'Fantasy',y:'Terre immaginarie',d:'Elfi, orchi, nani e draghi.',c:'#6b3f7a'}},
- ...disegni};
+ epoche:{fantasy:{n:'Fantasy',y:'Terre immaginarie',d:'Elfi, orchi, nani e draghi.',c:'#6b3f7a'}}};
