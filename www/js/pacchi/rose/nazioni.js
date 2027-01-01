@@ -21,7 +21,7 @@ export default {
  doti:{
   EYO:[v('Frecce di Towton: +2 dadi quando attacca con almeno 3 reparti di arcieri.','atk',{u:'art',m:3,d:2})],
   EGL:[v('Uomini delle valli: +2 dadi quando difende con almeno 4 reparti di fanti.','def',{u:'inf',m:4,d:2})],
-  ELA:[v('Rendite del ducato: 1 denaro e 1 provvista in più a ogni round.','res',{v:[1,0,1]})],
+  ELA:[v('Rendite del ducato: 1 moneta e 1 provvista in più a ogni round.','res',{v:[1,0,1]})],
   ETU:[v('Montagne del Galles: +2 dadi quando difendono Gwynedd, Powys o Pembroke.','def',{r:['rsgwy','rspow','rspem'],d:2})],
   EPE:[v('Cavalieri di frontiera: +2 dadi quando attaccano con almeno 2 squadroni di cavalleggeri.','atk',{u:'mec',m:2,d:2})]},
  // rosa bianca nel sole, cinghiale bianco, rosa rossa, drago rosso, mezzaluna

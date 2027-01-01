@@ -12,7 +12,7 @@ export default ({R,IDS,NAT,U,ORDER,E,na,rg,Up,lontano})=>{
  const debole=g=>{const a=flotta(g,'AX'),l=flotta(g,'AL'),s=a<l?'AX':l<a?'AL':null;return s&&!g.sp.off?.[s]?s:null};
  const pane=g=>{if(!g.nat.YAT.alive||lato(g,ATENE)!=='AL')return;const r=rotto(g);if(r){g.nat.YAT.stress+=FAME;E.log(g,`La strada del grano è chiusa ${rg(r,'in')}: Atene ha fame, +${FAME} stress.`,r)}else{g.nat.YAT.mat+=PANE;E.log(g,`Il grano del Mar Nero arriva al Pireo: ${PANE} provviste.`,ATENE)}};
  const oro=g=>{if(g.round<DAL)return;const s=debole(g);if(!s)return;const c=CANTIERI[s].find(([n,m,p])=>g.nat[n].alive&&p.some(i=>g.reg[i].own===n&&!E.embattled(g,i))&&!E.foes(g,m,n,'N')),n=c?c[0]:ORDER.find(n=>NAT[n].s===s&&g.nat[n].alive);if(!n)return;g.nat[n].oil+=PAGA;if(c)E.add(g,c[1],n,'dd',1);
-  E.log(g,`L’oro del Gran Re: ${na(n)} riceve ${PAGA} denaro${c?' e 1 trireme':''}.`,c?.[1])};
+  E.log(g,`L’oro del Gran Re: ${na(n)} riceve ${PAGA} monete${c?' e 1 trireme':''}.`,c?.[1])};
  return{
   inizio:()=>({ass:0,off:{}}),
   round(g){const p=g.sp.ass;g.sp.ass=lato(g,ATENE)==='AL'&&insidiata(g,GOLFO)?1:0;if(g.sp.ass!==p)E.log(g,g.sp.ass?'La flotta nemica è davanti al Pireo: le Lunghe Mura sono sotto assedio.':'Il Golfo Saronico è libero: le Lunghe Mura proteggono di nuovo Atene.',ATENE);pane(g);oro(g)},

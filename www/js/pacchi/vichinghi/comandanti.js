@@ -3,8 +3,8 @@ export default {
  chi:{
   BDA:['Ivar Senz’ossa','Capo della Grande Armata','Guidò la Grande Armata sbarcata in Inghilterra nell’865. Prese York e il regno di Northumbria. Nessuno sa con certezza da dove venga il suo soprannome.'],
   BNO:['Olaf il Bianco','Re di Dublino','Capo dei Vichinghi d’Irlanda. Nell’870, insieme a Ivar, prese Dumbarton dopo quattro mesi di assedio.'],
-  BWE:['Alfredo il Grande','Re del Wessex','Nascosto nelle paludi di Athelney, tornò e vinse a Edington nell’878. Costruì borghi fortificati e navi, e fece tradurre libri in inglese.'],
-  BAN:['Etelfleda','Signora dei Merciani','Figlia di Alfredo. Governò la Mercia da sola dal 911 e la difese con una catena di fortezze. Nel 917 prese Derby ai Danesi.'],
+  BWE:['Alfredo il Grande','Re del Wessex','Re dall’871. Nascosto nelle paludi di Athelney, tornò e vinse a Edington nell’878. Costruì borghi fortificati e navi, e fece tradurre libri in inglese.'],
+  BAN:['Etelfleda','Signora dei Merciani','Figlia di Alfredo, nacque verso l’870: qui combatte accanto al padre. Governò la Mercia da sola dal 911 e la difese con una catena di fortezze. Nel 917 prese Derby ai Danesi.'],
   BFR:['Carlo il Calvo','Re dei Franchi occidentali','Nipote di Carlo Magno. Pagò più volte i Vichinghi perché se ne andassero, e fece costruire ponti fortificati per chiudere i fiumi.']},
  carattere:({T,D,N,k})=>({
   BDA:k('Muro di scudi','+2 dadi quando attacca con almeno 6 unità','Tiene unita l’armata e punta alle città.',[1.02,1.02],.06,x=>T(x)&&x.mio.length>5,'Abbiamo portato le navi. E anche le famiglie.',['Qui si passa l’inverno.','Contate l’argento, poi le teste.'],['Il mare riporta sempre qualcuno a casa.','L’armata è grande. Domani lo sarà ancora.'],'York avrà un nuovo re, e parlerà danese.','I corvi, stavolta, hanno scelto male.','Un patto rotto pesa più di uno scudo bagnato.'),

@@ -14,14 +14,14 @@ P('TOV',{
  cwrotaie:{t:'Rotaie attorno agli alberi',d:'Un nemico a tua scelta perde fino a 2 ferro e 2 provviste.',...taglio([0,2,2])},
  cwassedio:{t:'Quarantasette giorni di assedio',d:'Scegli un territorio nemico confinante con il tuo: '+DA.mira,...mira((g,n,i)=>R[i].adj.some(j=>mine(g,n,j)))},
  cwmarcia:{t:'Marcia verso il mare',d:'Dopo la tua prima conquista del round, le batterie a cavallo e le Gatling superstiti occupano anche un territorio vicino rimasto senza difensori.',fx:'sfonda',ia:'sfonda'},
- cwgranai:{t:'Granai dell’Illinois',d:'Ricevi subito 1 denaro, 1 ferro e 4 provviste.',...dono([1,1,4])}});
+ cwgranai:{t:'Granai dell’Illinois',d:'Ricevi subito 1 moneta, 1 ferro e 4 provviste.',...dono([1,1,4])}});
 P('TVI',{
  cwmuro:{t:'Il muretto in fondo al prato',d:'+3 dadi quando difendi con almeno 3 fanterie.',...dif(3,con(3,'inf'))},
  cwfianco:{t:'Un sentiero nel bosco',d:'+3 dadi quando attacchi un territorio con non più di 4 tue unità di terra.',...att(3,pochi)},
  cwbinario:{t:'Rinforzi in treno',d:'Scegli un tuo territorio: se viene attaccato, prima della battaglia accorrono fino a 3 tue unità di terra dai territori vicini.',...cifra},
  cwpiastre:{t:'Piastre di ferro a Norfolk',d:'1 monitore scende in mare nella Baia di Chesapeake, se controlli Norfolk.',ia:'dono',se:(g,n)=>mine(g,n,'cwnor'),do:(g,n)=>arriva(g,'cwsch',n,'cr',1)},
  cwbattello:{t:'Otto uomini sott’acqua',d:'Scegli un mare tra Chesapeake, Hatteras e Charleston: affonda 1 nave nemica.',...affonda(['cwsch','cwsha','cwsca'])},
- cwcotone:{t:'Cotone in cambio di fucili',d:'Ricevi subito 1 denaro e 2 ferro, e altri 2 ferro se hai almeno un porto aperto.',ia:'dono',do:(g,n)=>dai(g,n,[1,Object.keys(PORTI).some(i=>mine(g,n,i)&&!E.embattled(g,i)&&!nemiche(g,PORTI[i]))?4:2,0])}});
+ cwcotone:{t:'Cotone in cambio di fucili',d:'Ricevi subito 1 moneta e 2 ferro, e altri 2 ferro se hai almeno un porto aperto.',ia:'dono',do:(g,n)=>dai(g,n,[1,Object.keys(PORTI).some(i=>mine(g,n,i)&&!E.embattled(g,i)&&!nemiche(g,PORTI[i]))?4:2,0])}});
 P('TTE',{
  cwpontebru:{t:'Il ponte che non c’è più',d:'Scegli un territorio nemico confinante con uno amico: '+DA.ferma,...K.sab(()=>1)},
  cwchicka:{t:'La nebbia sul torrente',d:'+4 dadi nelle battaglie nel Tennessee orientale o ad Atlanta.',...pari(4,qui(['cwcht','cwatl']))},

@@ -9,6 +9,9 @@ export default ({R,IDS,NAT,ORDER,U,E,rg,uq,Up,lontano})=>{
  const gelato=g=>g.round>=GELO,oltre=i=>PISTE.filter(p=>p.includes(i)).map(p=>p[0]===i?p[1]:p[0]);
  // chi attacca arriva solo dal ghiaccio: nessun suo ordine da un territorio confinante
  const sulGhiaccio=(g,i,q)=>{if(!gelato(g)||!oltre(i).length)return false;const O=ORDER.filter(n=>NAT[n].s===q).flatMap(n=>g.nat[n].orders||[]).filter(o=>o.to===i&&o.k==='L');return O.some(o=>oltre(i).includes(o.from))&&O.every(o=>oltre(i).includes(o.from))};
+ // chi passa sul ghiaccio non perde dadi se un altro ordine arriva da terra: l’IA prima attacca da terra, poi aggiunge il ghiaccio
+ const daGhiaccio=(g,i)=>gelato(g)&&oltre(i).some(j=>lato(g,j)==='AX');
+ const appoggio=(g,n,i)=>daGhiaccio(g,i)&&(g.nat[n].orders||[]).some(o=>o.to===i&&o.k==='L'&&R[i].adj.includes(o.from));
  const cannoni=b=>b.B.AX.filter(x=>x.t==='art').length;
  return{
   inizio:()=>({lin:Object.fromEntries(LINEA.map(i=>[i,MURO]))}),
@@ -25,7 +28,7 @@ export default ({R,IDS,NAT,ORDER,U,E,rg,uq,Up,lontano})=>{
   muro,coda,oltre,
   // IA
   pregio:(g,i)=>(LINEA.includes(i)?4:0)+(FORESTA.includes(i)&&lato(g,i)==='AL'?2:0)+(g.cfg.victory==='cap'&&META[E.foe(lato(g,i)||'AX')].includes(i)?10:0),
-  peso(g,n,i){const s=NAT[n].s;if(s==='AX')return muro(g,i)*1.4;const k=coda(g,i);return k?-k*2.4-3:0},
+  peso(g,n,i){const s=NAT[n].s;if(s==='AX')return muro(g,i)*1.4-(appoggio(g,n,i)?14:daGhiaccio(g,i)?5:0);const k=coda(g,i);return k?-k*2.4-3:0},
   presidio:(n,i)=>NAT[n].s==='AL'&&(LINEA.includes(i)||i==='wfvii')?.5:['wfhel','wfkak','wfsor'].includes(i)?.3:0,
   verso(g,n,i){const s=NAT[n].s,m=META[s].filter(j=>lato(g,j)!==s);return s==='AX'&&m.length?Math.max(0,7-lontano(m,i))*(g.cfg.victory==='cap'?1.5:1):0},
   foga:(g,n,i)=>NAT[n].s==='AX'&&LINEA.includes(i)?.85:1,

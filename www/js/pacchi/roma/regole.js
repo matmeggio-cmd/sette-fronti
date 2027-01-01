@@ -24,6 +24,9 @@ export default ({R,IDS,NAT,U,ORDER,E,na,rg})=>{
   peso:(g,n,i)=>vicini(ALPI).includes(i)&&E.cnt(E.units(g,ALPI,n),'L')>2?-3:0,
   presidio:(n,i)=>i===CIRTA&&NAT[n].s==='AX'?.5:NAT[n].s==='AL'&&['rccap','rctar','rcsir'].includes(i)?.5:0,
   verso:(g,n,i)=>i===ALPI?-20:NAT[n].s==='AX'&&ITALIA.includes(i)?5:0,
+  // Cartagine porta in Sicilia, Iberia e Italia le truppe ferme in Africa; Roma va a cercarla in casa
+  sbarchi:(g,n)=>n==='QCA'?{da:['rccar','rcuti','rchad','rclep','rczam'],mete:{rclil:14,rcsir:12,rcmes:8,rcsar:8,rcnov:6,rcsag:6,rctar:6},max:2,resta:6,riserva:.6,rischio:1,navi:1,flotta:30,pari:.8}
+   :n==='QRO'&&g.round>3?{da:['rclil','rcsir','rcmes','rccap','rcrom'],mete:{rccar:14,rcuti:16,rchad:14},max:2,resta:6,riserva:.5,rischio:1,navi:1,flotta:30,pari:1}:null,
   foga:(g,n,i)=>NAT[n].s!=='AX'?1:g.cfg.victory==='cap'&&META.includes(i)?(g.round>4?.75:.88):ITALIA.includes(i)&&fid(g)<2?.92:1,
   // schermo
   note(g,i){const o=[];

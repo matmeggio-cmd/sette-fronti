@@ -16,4 +16,4 @@ export default {
   vichingo:'inf',huscarl:'htk',sassone:'inf',cavnor:'mec',drakkar:'cr',snekkja:'dd',knarr:'tra',
   ashigaru:'inf',archibugiere:'art',cannonejp:'art',cavjap:'mec',samurai:'arm',guardiajp:'htk',castellojp:'bun',kobaya:'tra',sekibune:'dd',atakebune:'cr'},
  lessico:antica.lessico,
- epoche:{medioevo:{n:'Medioevo e samurai',y:'793–1615',d:'Navi lunghe, castelli e cavalieri.',c:'#5d6b3a'}}};
+ epoche:{medioevo:{n:'Medioevo e samurai',y:'865–1600',d:'Navi lunghe, castelli e cavalieri.',c:'#5d6b3a'}}};

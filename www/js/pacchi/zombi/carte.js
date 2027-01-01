@@ -11,8 +11,8 @@ P('VBR',{
  zbulul:{t:'Un ululato solo',d:'+3 dadi quando attacchi un territorio con non più di 4 tue unità di terra.',...att(3,pochi)},
  zbsent:{t:'Il sentiero si richiude',d:'+4 dadi quando difendi Selvabruna, la Segheria o la Torbiera.',...dif(4,qui(['zbsel','zbseg','zbtor']))},
  zbguar:{t:'Il guardaparco è cresciuto',d:'1 bruto arriva subito a Selvabruna, nella Segheria o nel Campeggio dei Pini.',...rin(['zbsel','zbseg','zbcam'],'htk',1)},
- zblucc:{t:'Lucciole sbagliate',d:'Scegli un territorio nemico entro 2 regioni da un tuo stormo: chi lo difende lancia 2 dadi in meno, per questo round.',...mira(vicino(2,'ftr'))},
- zbpign:{t:'Pioggia di pigne',d:'+3 dadi quando difendi un territorio con almeno 1 lanciatore.',...dif(3,con(1,'art'))},
+ zblucc:{t:'Lucciole sbagliate',d:'Scegli un territorio nemico entro 2 regioni da una tua squadra volante: chi lo difende lancia 2 dadi in meno, per questo round.',...mira(vicino(2,'ftr'))},
+ zbpign:{t:'Pioggia di pigne',d:'+3 dadi quando difendi un territorio con almeno 1 tiratore.',...dif(3,con(1,'art'))},
  zbleta:{t:'Mezz’ora di letargo',d:'Perdi subito fino a 4 punti di stress.',...calma(4)}});
 P('VSO',{
  zbsire:{t:'Sirene spiegate',d:'Scegli un tuo territorio: se viene attaccato, prima della battaglia accorrono fino a 3 tue unità di terra dai territori vicini.',...cifra},
@@ -25,7 +25,7 @@ P('VCO',{
  zbsugo:{t:'Il sugo della domenica',d:'Ricevi subito 2 medaglie.',...medaglie},
  zbcons:{t:'Conserve in cantina',d:'Ricevi subito 1 benzina e 4 provviste.',...dono([1,0,4])},
  zbpant:{t:'Tutti in pantofole',d:'In questo round gli infetti non hanno dadi in più dove il rumore rimbomba, e il rumore che fai non li attira.',ia:'caminetto',do:g=>{g.sp.zitti=g.round;return'L’isola cammina in pantofole: per questo round il rumore non conta.'}},
- zbtrat:{t:'Trattori in prima fila',d:'+3 dadi quando attacchi con almeno 1 peso massimo.',...att(3,con(1,'arm'))},
+ zbtrat:{t:'Trattori in prima fila',d:'+3 dadi quando attacchi con almeno 1 colosso.',...att(3,con(1,'arm'))},
  zbcane:{t:'Il cane di guardia',d:'1 gruppo nasce subito in ognuno dei tuoi 2 territori più esposti.',do:esposti},
  zbpass:{t:'Il passaparola',d:'+3 dadi quando difendi un territorio insieme a un alleato.',...dif(3,ally)}});
 return C};

@@ -12,7 +12,7 @@ Cavalieri del re ¦ King’s knights ¦ Caballeros del rey
 Picchieri mercenari ¦ Mercenary pikemen ¦ Piqueros mercenarios
 ognuna porta 2 reparti di fanti, oppure 1 di fanti e 1 squadrone ¦ each carries 2 billmen companies, or 1 company and 1 squadron ¦ cada una lleva 2 compañías de alabarderos, o 1 compañía y 1 escuadrón
 # Regole speciali
-Il re prigioniero: re Enrico segue l’esercito più forte tra il suo territorio e quelli amici vicini. Chi conquista il territorio dove si trova lo cattura. Chi ha il re riceve 2 denaro e 2 provviste a round, e lancia 2 dadi in più dove si trova lui. Dal round 3 conta l’incoronazione: chi tiene insieme il re e Londra alla fine di 4 round di fila vince la guerra. Alla Casa di Lancaster, al posto di Londra, bastano i due castelli degli York: Shropshire e Northamptonshire. ¦ The captive king: King Henry follows the strongest army among his own territory and the friendly ones next to it. Whoever conquers the territory he is in captures him. The side holding the king receives 2 money and 2 supplies per round, and rolls 2 extra dice where he is. From round 3 the coronation counts: whoever holds both the king and London at the end of 4 rounds in a row wins the war. Instead of London, the House of Lancaster can hold the two York castles: Shropshire and Northamptonshire. ¦ El rey prisionero: el rey Enrique sigue al ejército más fuerte entre su territorio y los amigos vecinos. Quien conquista el territorio donde está lo captura. Quien tiene al rey recibe 2 de dinero y 2 de provisiones por ronda, y lanza 2 dados más donde está él. Desde la ronda 3 cuenta la coronación: quien tiene a la vez al rey y Londres al final de 4 rondas seguidas gana la guerra. A la Casa de Lancaster, en lugar de Londres, le bastan los dos castillos de los York: Shropshire y Northamptonshire.
+Il re prigioniero: re Enrico segue l’esercito più forte tra il suo territorio e quelli amici vicini. Chi conquista il territorio dove si trova lo cattura. Chi ha il re riceve 2 monete e 2 provviste a round, e lancia 2 dadi in più dove si trova lui. Dal round 3 conta l’incoronazione: chi tiene insieme il re e Londra alla fine di 4 round di fila vince la guerra. Alla Casa di Lancaster, al posto di Londra, bastano i due castelli degli York: Shropshire e Northamptonshire. ¦ The captive king: King Henry follows the strongest army among his own territory and the friendly ones next to it. Whoever conquers the territory he is in captures him. The side holding the king receives 2 coins and 2 supplies per round, and rolls 2 extra dice where he is. From round 3 the coronation counts: whoever holds both the king and London at the end of 4 rounds in a row wins the war. Instead of London, the House of Lancaster can hold the two York castles: Shropshire and Northamptonshire. ¦ El rey prisionero: el rey Enrique sigue al ejército más fuerte entre su territorio y los amigos vecinos. Quien conquista el territorio donde está lo captura. Quien tiene al rey recibe 2 monedas y 2 de provisiones por ronda, y lanza 2 dados más donde está él. Desde la ronda 3 cuenta la coronación: quien tiene a la vez al rey y Londres al final de 4 rondas seguidas gana la guerra. A la Casa de Lancaster, en lugar de Londres, le bastan los dos castillos de los York: Shropshire y Northamptonshire.
 Warwick, il creatore di re: sta sempre con chi non ha il re. Dal round 2 manda ogni volta 2 reparti di fanti: nel Kent per York, nel Devon per Lancaster. Se il suo schieramento tiene Calais i reparti sono 3. Se il porto di arrivo è in mano nemica, non sbarca. ¦ Warwick the Kingmaker: he always sides with whoever does not have the king. From round 2 he sends 2 billmen companies each time: to Kent for York, to Devon for Lancaster. If his side holds Calais, the companies are 3. If the landing port is in enemy hands, he does not land. ¦ Warwick, el hacedor de reyes: siempre está con quien no tiene al rey. Desde la ronda 2 envía cada vez 2 compañías de alabarderos: a Kent para York, a Devon para Lancaster. Si su bando tiene Calais, las compañías son 3. Si el puerto de llegada está en manos enemigas, no desembarca.
 Nobili alla finestra: Stanley nel Cheshire, Grey nel Bedfordshire e Mowbray nel Norfolk aspettano di vedere chi vince. Se uno schieramento vince una battaglia contro almeno 4 unità di terra in un territorio confinante, il nobile si unisce a lui con le sue terre e le sue truppe. ¦ Nobles on the fence: Stanley in Cheshire, Grey in Bedfordshire and Mowbray in Norfolk wait to see who wins. If a side wins a battle against at least 4 land units in a neighboring territory, the noble joins it with his lands and his troops. ¦ Nobles a la espera: Stanley en Cheshire, Grey en Bedfordshire y Mowbray en Norfolk esperan a ver quién gana. Si un bando gana una batalla contra al menos 4 unidades de tierra en un territorio vecino, el noble se une a él con sus tierras y sus tropas.
 il re è con noi ¦ the king is with us ¦ el rey está con nosotros
@@ -56,7 +56,7 @@ La regina perdona Warwick: per 2 round sta con la Casa di Lancaster. ¦ The quee
 Strade asciutte ¦ Dry roads ¦ Caminos secos
 Vento contrario ¦ Headwind ¦ Viento en contra
 Fiera della lana ¦ Wool fair ¦ Feria de la lana
-Ogni casata riceve 2 denaro. ¦ Every house receives 2 money. ¦ Cada casa recibe 2 de dinero.
+Ogni casata riceve 2 monete. ¦ Every house receives 2 coins. ¦ Cada casa recibe 2 monedas.
 Banditi nel bosco ¦ Outlaws in the woods ¦ Bandidos en el bosque
 Ballate nelle taverne ¦ Ballads in the taverns ¦ Baladas en las tabernas
 La casata più provata riceve 2 medaglie. ¦ The most strained house receives 2 medals. ¦ La casa más desgastada recibe 2 medallas.
@@ -87,7 +87,7 @@ in mano ai Percy ¦ in Percy hands ¦ en manos de los Percy
 # Doti
 Frecce di Towton: +2 dadi quando attacca con almeno 3 reparti di arcieri. ¦ Arrows of Towton: +2 dice when it attacks with at least 3 longbow companies. ¦ Flechas de Towton: +2 dados cuando ataca con al menos 3 compañías de arqueros.
 Uomini delle valli: +2 dadi quando difende con almeno 4 reparti di fanti. ¦ Men of the dales: +2 dice when it defends with at least 4 billmen companies. ¦ Hombres de los valles: +2 dados cuando defiende con al menos 4 compañías de alabarderos.
-Rendite del ducato: 1 denaro e 1 provvista in più a ogni round. ¦ Duchy rents: 1 extra money and 1 extra supply every round. ¦ Rentas del ducado: 1 de dinero y 1 de provisiones más en cada ronda.
+Rendite del ducato: 1 moneta e 1 provvista in più a ogni round. ¦ Duchy rents: 1 extra coin and 1 extra supply every round. ¦ Rentas del ducado: 1 moneda y 1 de provisiones más en cada ronda.
 Montagne del Galles: +2 dadi quando difendono Gwynedd, Powys o Pembroke. ¦ Mountains of Wales: +2 dice when they defend Gwynedd, Powys or Pembroke. ¦ Montañas de Gales: +2 dados cuando defienden Gwynedd, Powys o Pembroke.
 Cavalieri di frontiera: +2 dadi quando attaccano con almeno 2 squadroni di cavalleggeri. ¦ Border riders: +2 dice when they attack with at least 2 light horse squadrons. ¦ Jinetes de la frontera: +2 dados cuando atacan con al menos 2 escuadrones de jinetes ligeros.
 # Obiettivi segreti
@@ -106,7 +106,7 @@ Tre soli all’alba ¦ Three suns at dawn ¦ Tres soles al amanecer
 +4 dadi quando combatti nell’Herefordshire, nello Shropshire o nel Powys. ¦ +4 dice when you fight in Herefordshire, Shropshire or Powys. ¦ +4 dados cuando combates en Herefordshire, en Shropshire o en Powys.
 Neve in faccia al nemico ¦ Snow in the enemy’s face ¦ Nieve en la cara del enemigo
 Londra apre le porte ¦ London opens its gates ¦ Londres abre las puertas
-Ricevi subito 4 denaro e 1 provvista. Serve Londra in mano alla Casa di York. ¦ Receive 4 money and 1 supply at once. Requires London in the hands of the House of York. ¦ Recibe enseguida 4 de dinero y 1 de provisiones. Hace falta Londres en manos de la Casa de York.
+Ricevi subito 4 monete e 1 provvista. Serve Londra in mano alla Casa di York. ¦ Receive 4 coins and 1 supply at once. Requires London in the hands of the House of York. ¦ Recibe enseguida 4 monedas y 1 de provisiones. Hace falta Londres en manos de la Casa de York.
 Mercanti con la spada ¦ Merchants with swords ¦ Mercaderes con espada
 2 reparti di mercenari arrivano subito nel Kent, nel Suffolk o nello Yorkshire. ¦ 2 mercenary companies arrive at once in Kent, Suffolk or Yorkshire. ¦ 2 compañías de mercenarios llegan enseguida a Kent, a Suffolk o a Yorkshire.
 I corsari di Calais ¦ The privateers of Calais ¦ Los corsarios de Calais
@@ -120,7 +120,7 @@ Amici nella nebbia ¦ Friends in the fog ¦ Amigos en la niebla
 Il Consiglio del Nord ¦ The Council of the North ¦ El Consejo del Norte
 1 reparto di fanti nasce subito in ognuno dei tuoi 2 territori più esposti. ¦ 1 billmen company appears at once in each of your 2 most exposed territories. ¦ 1 compañía de alabarderos nace enseguida en cada uno de tus 2 territorios más expuestos.
 Le terre del ribelle ¦ The rebel’s lands ¦ Las tierras del rebelde
-Un nemico a tua scelta perde fino a 2 denaro e 2 ferro. ¦ An enemy of your choice loses up to 2 money and 2 iron. ¦ Un enemigo a tu elección pierde hasta 2 de dinero y 2 de hierro.
+Un nemico a tua scelta perde fino a 2 monete e 2 ferro. ¦ An enemy of your choice loses up to 2 coins and 2 iron. ¦ Un enemigo a tu elección pierde hasta 2 monedas y 2 de hierro.
 Leggi scritte in inglese ¦ Laws written in English ¦ Leyes escritas en inglés
 Cannoni verso il confine ¦ Cannons to the border ¦ Cañones hacia la frontera
 +4 dadi quando attacchi il Northumberland, Durham o il Lothian. ¦ +4 dice when you attack Northumberland, Durham or Lothian. ¦ +4 dados cuando atacas Northumberland, Durham o Lothian.
@@ -146,7 +146,7 @@ Uomini di Harlech ¦ Men of Harlech ¦ Hombres de Harlech
 +3 dadi quando difendi con meno unità di terra del nemico. ¦ +3 dice when you defend with fewer land units than the enemy. ¦ +3 dados cuando defiendes con menos unidades de tierra que el enemigo.
 La galleria di Tenby ¦ The tunnel at Tenby ¦ El túnel de Tenby
 Quattordici anni in Bretagna ¦ Fourteen years in Brittany ¦ Catorce años en Bretaña
-Ricevi subito 3 denaro, 1 ferro e 1 provvista. ¦ Receive 3 money, 1 iron and 1 supply at once. ¦ Recibe enseguida 3 de dinero, 1 de hierro y 1 de provisiones.
+Ricevi subito 3 monete, 1 ferro e 1 provvista. ¦ Receive 3 coins, 1 iron and 1 supply at once. ¦ Recibe enseguida 3 monedas, 1 de hierro y 1 de provisiones.
 Stagno di Cornovaglia ¦ Cornish tin ¦ Estaño de Cornualles
 Ricevi subito 4 ferro. Serve la Cornovaglia in mano alla Casa di Lancaster. ¦ Receive 4 iron at once. Requires Cornwall in the hands of the House of Lancaster. ¦ Recibe enseguida 4 de hierro. Hace falta Cornualles en manos de la Casa de Lancaster.
 # Carte: Percy
@@ -159,7 +159,7 @@ Le mura di Bamburgh ¦ The walls of Bamburgh ¦ Las murallas de Bamburgh
 Razzia di confine ¦ Border raid ¦ Correría en la frontera
 Un territorio nemico confinante con il tuo perde 1 reparto di fanti. Deve averne almeno 2. ¦ An enemy territory next to yours loses 1 billmen company. It must have at least 2. ¦ Un territorio enemigo vecino al tuyo pierde 1 compañía de alabarderos. Debe tener al menos 2.
 Lana e carbone ¦ Wool and coal ¦ Lana y carbón
-Ricevi subito 4 provviste e 1 denaro. ¦ Receive 4 supplies and 1 money at once. ¦ Recibe enseguida 4 de provisiones y 1 de dinero.
+Ricevi subito 4 provviste e 1 moneta. ¦ Receive 4 supplies and 1 coin at once. ¦ Recibe enseguida 4 de provisiones y 1 moneda.
 Fermi sulla collina ¦ Standing on the hill ¦ Firmes en la colina
 # Comandanti: York
 Edoardo di York ¦ Edward of York ¦ Eduardo de York
@@ -232,3 +232,6 @@ Mio padre avrebbe tenuto. Terremo anche noi. ¦ My father would have held. So wi
 La luna cresce, e non cala più. ¦ The moon is waxing, and will wane no more. ¦ La luna crece, y ya no mengua.
 La neve ci è venuta in faccia. ¦ The snow blew in our faces. ¦ La nieve nos dio en la cara.
 Ho visto la tua lancia dalla parte sbagliata della collina. ¦ I saw your lance on the wrong side of the hill. ¦ He visto tu lanza en el lado equivocado de la colina.
+Chi ha re Enrico riceve risorse e dadi in più. Se lo tiene a lungo può vincere la guerra. ¦ Whoever has King Henry gets extra resources and dice. Keep him long enough and you can win the war. ¦ Quien tiene al rey Enrique recibe más recursos y dados. Si lo conserva mucho tiempo puede ganar la guerra.
+Dal round 2 manda rinforzi a chi non ha il re. ¦ From round 2 he sends reinforcements to whoever does not have the king. ¦ Desde la ronda 2 envía refuerzos a quien no tiene al rey.
+Tre nobili neutrali si uniscono a chi vince una grande battaglia vicino a loro. ¦ Three neutral nobles join whoever wins a big battle near them. ¦ Tres nobles neutrales se unen a quien gana una gran batalla cerca de ellos.

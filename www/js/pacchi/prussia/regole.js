@@ -8,6 +8,9 @@ export default ({R,NAT,ORDER,E,rg,uq,lontano})=>{
  // una catena di territori amici, senza battaglie, fino a una capitale dello schieramento
  const collegato=(g,i)=>{const s=lato(g,i),ok=j=>!R[j].sea&&lato(g,j)===s&&!E.embattled(g,j);if(!s||!ok(i))return false;const v=new Set([i]),q=[i];for(const x of q){if(ORDER.some(n=>NAT[n].s===s&&NAT[n].cap===x))return true;for(const j of R[x].adj)if(!v.has(j)&&ok(j)){v.add(j);q.push(j)}}return false};
  const perse=g=>CITTA.filter(i=>lato(g,i)==='AX').length;
+ // la strada di Parigi: prima la cintura, poi la città; il sud aspetta che Parigi cada
+ const CINTURA=vicini('fppar'),STRADA=['fpstr','fpvos','fpnan','fpver','fpsed','fpcha','fpsoi','fplan'],SUD=['fpbes','fpdig','fplio','fpnev','fpbou'];
+ const aperta=g=>g.cfg.victory!=='sera'&&lato(g,'fppar')==='AL',mira=g=>assedio(g,'fppar')?['fppar']:CINTURA.filter(i=>lato(g,i)==='AL');
  return{
   inizio:()=>({}),
   ordini:(g,n)=>g.round===1&&NAT[n].s==='AL'?RITARDO:0,
@@ -20,11 +23,12 @@ export default ({R,NAT,ORDER,E,rg,uq,lontano})=>{
   bonus(g,b,give){if(b.sea||!FORTI.includes(b.reg)||!b.att)return;give(E.foe(b.att),MURA,'fortezza')},
   chiuso:assedio,assedio,resa,
   // IA
-  pregio:(g,i)=>(NODI.includes(i)?4:0)+(FORTI.some(f=>lato(g,f)!==lato(g,i)&&R[f].adj.includes(i))||FORTI.some(f=>R[f].adj.includes(i)&&stretta(g,f)>=ANELLO-1)?3:0)+(g.cfg.victory==='cap'&&META[E.foe(lato(g,i)||'AX')].includes(i)?10:lato(g,i)==='AL'&&(R[i].adj.includes('fppar')||R[i].adj.includes('fporl'))?5:0),
+  pregio:(g,i)=>(NODI.includes(i)?4:0)+(FORTI.some(f=>lato(g,f)!==lato(g,i)&&R[f].adj.includes(i))||FORTI.some(f=>R[f].adj.includes(i)&&stretta(g,f)>=ANELLO-1)?3:0)+(g.cfg.victory==='cap'&&META[E.foe(lato(g,i)||'AX')].includes(i)?10:lato(g,i)==='AL'&&(R[i].adj.includes('fppar')||R[i].adj.includes('fporl'))?5:0)+(aperta(g)&&lato(g,i)==='AL'?STRADA.includes(i)?9:CINTURA.includes(i)?6:i==='fppar'&&assedio(g,i)?14:SUD.includes(i)?-5:0:0),
   peso:(g,n,i)=>FORTI.includes(i)&&lato(g,i)!==NAT[n].s?7:0,
   presidio:(n,i)=>META[E.foe(NAT[n].s)].includes(i)?.5:0,
-  verso(g,n,i){const s=NAT[n].s,m=META[s].filter(j=>lato(g,j)!==s);return m.length?Math.max(0,6-lontano(m,i))*(g.cfg.victory==='cap'?2:1):0},
-  foga:(g,n,i)=>FORTI.includes(i)&&assedio(g,i)&&lato(g,i)!==NAT[n].s&&g.round>5?.8:1,
+  guarnigione:(g,n,i)=>aperta(g)&&NAT[n].s==='AL'?{fpcha:8,fppar:8,fporl:3}[i]||0:0,
+  verso(g,n,i){if(aperta(g)){if(NAT[n].s==='AX')return Math.max(0,7-lontano(mira(g),i))*6;if(i==='fpmet'&&truppe(g,i,'AL')>16)return -400}const s=NAT[n].s,m=META[s].filter(j=>lato(g,j)!==s);return m.length?Math.max(0,6-lontano(m,i))*(g.cfg.victory==='cap'?2:1):0},
+  foga:(g,n,i)=>aperta(g)&&NAT[n].s==='AX'&&lato(g,i)==='AL'&&(i==='fppar'?assedio(g,i):STRADA.includes(i)||CINTURA.includes(i)||SUD.includes(i))?(SUD.includes(i)?1.7:.75):FORTI.includes(i)&&assedio(g,i)&&lato(g,i)!==NAT[n].s&&g.round>5?.8:1,
   // schermo
   note(g,i){const o=[];
    if(FORTI.includes(i)){const k=stretta(g,i);o.push(['Fortezza',assedio(g,i)?'assediata. Chi la difende lancia 4 dadi in più, ma non rende nulla, non riceve truppe nuove e perde 2 unità a ogni round.':`chi la difende lancia 4 dadi in più. ${k===1?'1 territorio vicino è nemico':k+' territori vicini sono nemici'}: con 3 comincia l’assedio.`])}

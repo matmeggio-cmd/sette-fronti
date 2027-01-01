@@ -56,7 +56,7 @@ const ray=Array.from({length:12},(_,k)=>{const a=k*Math.PI/6,b=a+Math.PI/12,q=(z
 export const arnesi={p,l,o,star,bust,rib,cap,ray};
 // altri: ritratti già pronti per il menu delle epoche (js/anteprime.js), finché la loro guerra non è caricata
 export const busto=(n,altri)=>`<svg viewBox="0 0 100 100">${F[n]||altri?.[n]||''}</svg>`;
-export const portrait=n=>`<rect width="100" height="100" fill="${NAT[n]?.c||{NIM:'#3f6f9c',KAM:'#b0643a',HRD:'#2f6a96',SCH:'#5c646b',JEL:'#2f5f8f',SMD:'#55743f',KUB:'#a8473a'}[n]||'#a8803f'}"/>${n==='KUB'?'':p(ray,'#fff3')}${p('M0 0H100V100H0Z','#0000001c')}<g stroke="#17201f" stroke-width="0">${F[n]||''}</g>`;
+export const portrait=n=>`<rect width="100" height="100" fill="${NAT[n]?.c||{NIM:'#3f6f9c',KAM:'#b0643a',HRD:'#2f6a96',HOR:'#8a6a34',MOD:'#66707f',SCH:'#5c646b',JEL:'#2f5f8f',SMD:'#55743f',KUB:'#a8473a'}[n]||'#a8803f'}"/>${n==='KUB'?'':p(ray,'#fff3')}${p('M0 0H100V100H0Z','#0000001c')}<g stroke="#17201f" stroke-width="0">${F[n]||''}</g>`;
 const simboli=L=>{if(!globalThis.document||!L.length)return;const d=document.createElement('div');d.innerHTML=`<svg width="0" height="0" style="position:absolute" aria-hidden="true">${L.map(n=>`<symbol id="fc-${n}" viewBox="0 0 100 100">${portrait(n)}</symbol>`).join('')}</svg>`;document.body.prepend(d.firstChild)};
 simboli(Object.keys(F));quando((_,q)=>{if(!q.chi)return;Object.assign(WHO,q.chi);const r=q.ritratti(attrezzi);Object.assign(F,r);simboli(Object.keys(r))});
 export const face=(n,c='')=>F[n]?`<svg class="face ${c}" viewBox="14 5 72 72" aria-hidden="true"><use href="#fc-${n}" width="100" height="100"/></svg>`:'';

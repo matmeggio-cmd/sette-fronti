@@ -14,7 +14,7 @@ try{await p.goto(U);await p.waitForSelector('[data-a=gioca]');await vedi('menu',
   await c('new');await p.waitForFunction(()=>SF.g?.round===1&&document.querySelector('#full').hidden);await p.waitForTimeout(1500);await vedi('partita',['#map','#sheet']);
   await p.locator('#bmenu').click();await vedi('situazione',['#full']);
   await p.goto(U);await p.waitForSelector('[data-a=opzioni]');await p.waitForTimeout(500);await c('opzioni');await vedi('impostazioni',['#full']);
-  for(const h of['','#ardenne','#gallipoli','#midway','#kippur','#jutland','#iwojima']){await p.goto('about:blank');await p.goto(U+'tattica.html'+h);await p.waitForSelector('[data-a="lato:R"]');await vedi('scelta'+h.slice(1),['#s','#m']);await c('lato:R');await p.waitForFunction(()=>BT.g&&!BT.occ);await vedi('battaglia'+h.slice(1),['#m','#p'])}
+  for(const h of['','#ardenne','#gallipoli','#midway','#kippur','#arnhem','#jutland','#iwojima']){await p.goto('about:blank');await p.goto(U+'tattica.html'+h);await p.waitForSelector('[data-a="lato:R"]');await vedi('scelta'+h.slice(1),['#s','#m']);await c('lato:R');await p.waitForFunction(()=>BT.g&&!BT.occ);await vedi('battaglia'+h.slice(1),['#m','#p'])}
   // in Safari normale non cambia nulla
   const y=await b.newContext({...devices['iPhone 11'],locale:'it-IT',serviceWorkers:'block'}),q=await y.newPage();await q.goto(U);await q.waitForSelector('#full:not([hidden])');if(await q.evaluate(()=>document.documentElement.style.getPropertyValue('--g')||document.documentElement.style.backgroundColor))err.push('la pagina normale è cambiata');
 }catch(e){err.push(e.message.slice(0,300))}

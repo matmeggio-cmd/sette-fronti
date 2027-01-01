@@ -20,7 +20,7 @@ export default ({R,IDS,NAT,ORDER,E,na,rg})=>{
   round(g){if(g.round===ALFREDO)E.log(g,'Alfredo fortifica i borghi: da questo round i burh vicini si aiutano a vicenda.')},
   bonus(g,b,give){if(b.sea||b.att!=='AX')return;const k=rete(g,b.reg);if(k)give('AL',k,'burh vicini')},
   fine(g){for(const f of K){const n=paga(g,f);if(!n||!foce(g,f)||!g.nat[n].alive||g.nat[n].oil<SOGLIA)continue;const m=FIUMI[f][1],v=ORDER.filter(x=>NAT[x].s==='AX').sort((a,b)=>lunghe(E.units(g,m,b))-lunghe(E.units(g,m,a)))[0];
-    g.nat[n].oil-=PREZZO;g.nat[v].oil+=PREZZO;(g.sp.tre=g.sp.tre||{})[f]=g.round+1;g.sp.dan=(g.sp.dan||0)+1;E.log(g,`Danegeld: ${na(n)} ${NAT[n].a==='i'||NAT[n].a==='gli'?'pagano':'paga'} ${PREZZO} denaro ${na(v,'a')}. Nel prossimo round nessuna nave risale ${FIUMI[f][0]}.`,FIUMI[f][2][0])}return null},
+    g.nat[n].oil-=PREZZO;g.nat[v].oil+=PREZZO;(g.sp.tre=g.sp.tre||{})[f]=g.round+1;g.sp.dan=(g.sp.dan||0)+1;E.log(g,`Danegeld: ${na(n)} ${NAT[n].a==='i'||NAT[n].a==='gli'?'pagano':'paga'} ${PREZZO} monete ${na(v,'a')}. Nel prossimo round nessuna nave risale ${FIUMI[f][0]}.`,FIUMI[f][2][0])}return null},
   largaGalleria:CIURMA,
   gallerie(g,n,i){if(NAT[n].s!=='AX')return[];const o=new Set();for(const f of K)if(aperto(g,f)&&(R[i].adj.includes(FIUMI[f][1])||corso(g,f).includes(i)&&!palizzata(g,i)))for(const j of corso(g,f))if(j!==i)o.add(j);return[...o]},
   // IA
@@ -39,5 +39,5 @@ export default ({R,IDS,NAT,ORDER,E,na,rg})=>{
    if(BURH.includes(i)&&lato(g,i)==='AL'){const k=rete(g,i);o.push(['Burh',g.round<ALFREDO?'dal round 4 chi difende lancia 1 dado in più per ogni burh vicino con truppe, fino a 3.':k?`chi difende lancia ${k===1?'1 dado':k+' dadi'} in più grazie ai burh vicini.`:'nessun burh vicino può mandare aiuto.'])}return o},
   stato(g){const A=K.filter(f=>aperto(g,f)),T=K.filter(f=>tregua(g,f)),B=BURH.filter(i=>lato(g,i)==='AL').length;return[
    ['Fiumi aperti',A.length?`${A.map(f=>FIUMI[f][0]).join(', ')}.`:'nessuno: ogni foce è chiusa ai Vichinghi.'],
-   ['Danegeld',T.length?`tregua in questo round lungo ${T.map(f=>FIUMI[f][0]).join(', ')}.`:'nessuna tregua. Paga chi chiude il round con almeno 6 denaro e una foce in mano ai Vichinghi.'],
+   ['Danegeld',T.length?`tregua in questo round lungo ${T.map(f=>FIUMI[f][0]).join(', ')}.`:'nessuna tregua. Paga chi chiude il round con almeno 6 monete e una foce in mano ai Vichinghi.'],
    ['Burh di Alfredo',g.round<ALFREDO?'dal round 4.':`${B} su ${BURH.length} in mano ai Regni.`]]}}};

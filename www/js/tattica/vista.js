@@ -1,8 +1,8 @@
 // Ciò che si muove sulla mappa di Berlino. Il fondo sta in citta.js; confini, nebbia e crateri si ridisegnano solo quando cambiano
-import {cornice} from '../cornice.js';import {B,G,PUNTI,TORRI,su,TIPI,FIUMI,LUOGHI} from './scena.js';import {LATO} from './esagoni.js';import {fondo as citta,rng,liscia,ROVINE} from './citta.js';import {monti,pronto} from './monti.js';import {coste,FLOTTA,pronto as pronta} from './coste.js';import {oceano} from './oceano.js';import {deserto,pronto as pronta3} from './deserto.js';import {marenord,campoMine} from './marenord.js';import {nave16,riq16} from './navi16.js';import {paint,shapes,box,tuta} from '../units.js';import {MIMETICHE} from '../premi/aspetti.js';import {CAPI} from './capi.js';import {N} from './lingua.js';
+import {cornice} from '../cornice.js';import {B,G,PUNTI,TORRI,su,TIPI,FIUMI,LUOGHI} from './scena.js';import {LATO} from './esagoni.js';import {fondo as citta,rng,liscia,ROVINE} from './citta.js';import {monti,pronto} from './monti.js';import {coste,FLOTTA,pronto as pronta} from './coste.js';import {oceano} from './oceano.js';import {deserto,pronto as pronta3} from './deserto.js';import {marenord,campoMine} from './marenord.js';import {nave16,riq16} from './navi16.js';import {olanda,vivo as olandese,lancio,salta} from './olanda.js';import {paint,shapes,box,tuta} from '../units.js';import {MIMETICHE} from '../premi/aspetti.js';import {CAPI} from './capi.js';import {N} from './lingua.js';
 import {vulcano,anima,bocca,drappo,CASAMATTA,FLOTTA as FLOTTA2} from './cenere.js';
 const esa=(c,i,z=0)=>{c.beginPath();for(let k=0;k<6;k++){const [x,y]=G.ang(i,k);c.lineTo(G.X[i]+(x-G.X[i])*(1-z),G.Y[i]+(y-G.Y[i])*(1-z))}c.closePath()};
-const FIG={fan:'inf',fuc:'inf',ass:'sce',par:'sce',vol:'inf2',car:'arm',esp:'mec',art:'art',por:'cv',cor:'bb',inc:'cr',cac:'dd',som:'ss',tra:'tra',mis:'raz',aer:'ftr',sqd:'ftr',gen:'inf'},ZC=B.ZC;
+const FIG={fan:'inf',fuc:'inf',ass:'sce',par:'sce',vol:'inf2',car:'arm',esp:'mec',art:'art',por:'cv',cor:'bb',inc:'cr',cac:'dd',som:'ss',tra:'tra',mis:'raz',aer:'ftr',sqd:'ftr',gen:'inf',ali:'inf2',pon:'mec',fla:'art'},ZC=B.ZC;
 const bar=(a,b,c,d,w)=>{const l=Math.hypot(c-a,d-b)||1,x=-(d-b)/l*w/2,y=(c-a)/l*w/2;return`M${a+x} ${b+y}L${c+x} ${d+y}L${c-x} ${d-y}L${a-x} ${b-y}Z`},tondo=(x,y,r)=>`M${x-r} ${y}a${r} ${r} 0 1 0 ${2*r} 0a${r} ${r} 0 1 0 ${-2*r} 0Z`;
 const RAZZI=[...[0,1,2,3].map(k=>[bar(-44,-24-k*7,30,-50-k*7,2.6),k%2?'#5d6242':'#7d8358']),...[0,1,2].map(k=>[bar(-38,-30-k*7,34,-55-k*7,4),'#8f2a20']),[bar(-20,-16,-12,-40,3),'#33382a'],['M-46-16H20V-9H-46Z','#4a4f35'],['M20-32H34L42-20V-9H20Z','#7d8358'],['M20-32H28V-9H20Z','#94996d'],['M24-29H32L37-20H24Z','#cfe0e0'],...[-34,-18,30].flatMap(x=>[[tondo(x,-7,7),'#1d211a'],[tondo(x,-7,3),'#8a8d78']])];
 // il lanciarazzi è disegnato qui: prende le tinte della mimetica al posto dei verdi
@@ -14,7 +14,7 @@ export const disegno=(t,s)=>{const [x,y,w,h]=riquadro(t);return`<svg class="fi" 
 
 // grigio navale: tiene chiari e scuri del disegno e ne spegne il colore
 const grigio=(f,t)=>{const p=q=>[1,3,5].map(i=>parseInt(q.slice(i,i+2),16)),[r,g,b]=p(f),v=(r*.3+g*.59+b*.11)/165,T=p(t);if(r>150&&g<70)return f;return'#'+[r,g,b].map((x,i)=>Math.round(Math.min(255,x*.22+T[i]*v*.78)).toString(16).padStart(2,'0')).join('')};
-const fondo=B.vulcano?vulcano:B.neve?monti:B.costa?coste:B.flotta?marenord:B.oceano?oceano:B.deserto?deserto:citta;
+const fondo=B.vulcano?vulcano:B.neve?monti:B.costa?coste:B.flotta?marenord:B.oceano?oceano:B.deserto?deserto:B.olanda?olanda:citta;
 const D0='#13211f',TAU=Math.PI*2,calmo=()=>Vista.ferma||matchMedia('(prefers-reduced-motion:reduce)').matches,mix=(a,b,k)=>a+(b-a)*k;
 // sbuffi e bagliori: sfumature pronte, da copiare
 const tondoS=(...st)=>{const e=document.createElement('canvas');e.width=e.height=64;const c=e.getContext('2d'),g=c.createRadialGradient(32,32,0,32,32,32);st.forEach(([k,f])=>g.addColorStop(k,f));c.fillStyle=g;c.fillRect(0,0,64,64);return e};
@@ -50,7 +50,7 @@ export class Vista{
     // portaerei e base: una squadriglia parte, picchia sul bersaglio e vira
     if(t==='por'||t==='aer'){const an=Math.atan2(v-y,u-x),D=this.g?.u.find(q=>q.id===id)?.s==='D',f=D?'#5f7f9c':'#9a9a78';return this.fa(Math.min(1700,700+l*1.1),(c,k)=>{for(let j=0;j<5;j++){const o=(j-2),q=k*1.35-Math.abs(o)*.05;if(q<=0||q>1.3)continue;const X=x+(u-x)*q-ey*o*30,Y=y+(v-y)*q+ex*o*30-54+(q>.8&&q<1.05?18:0);c.globalAlpha=q>1?Math.max(0,1-(q-1)*3.4):Math.min(1,q*6);this.velivolo(c,X,Y,an,f,.44);if(q>.74&&q<.98){const w=(q-.74)/.24;c.globalAlpha=1;c.fillStyle='#1c1f1a';c.beginPath();c.ellipse(mix(X,u+o*9,w),mix(Y+6,v,w*w),4,2.4,an,0,TAU);c.fill()}}c.globalAlpha=1;for(let j=0;j<6;j++){const w=(k*4+j*.17)%1;if(k<.45||k>.9)continue;mette(c,SCU,u+Math.sin(j*9)*70,v-60+Math.cos(j*5)*34,6+w*11,.7*(1-w))}})}
     if(t==='som')return this.fa(1000,(c,k)=>{for(let j=0;j<3;j++){const q=Math.min(1,k*1.1-j*.06);if(q<=0)continue;const o=(j-1)*14;c.strokeStyle='#eafcff';for(let m=0;m<9;m++){const w=q-m*.035;if(w<0)break;c.globalAlpha=.7*(1-m/9);c.fillStyle='#eafcff';c.beginPath();c.arc(mix(x,u,w)-ey*o*(1-w),mix(y,v,w)+ex*o*(1-w)+10,3.2,0,TAU);c.fill()}}c.globalAlpha=1});
-    if(t==='cor'||t==='inc'||t==='cac'||t==='tra')t='art';
+    if(t==='fla')t='car';if(t==='cor'||t==='inc'||t==='cac'||t==='tra')t='art';
     // lanciafiamme: un getto che si allarga e fumo nero
     if(t==='gen')return this.fa(950,(c,k)=>{for(let j=0;j<22;j++){const q=k*1.9-j*.04;if(q<=0||q>1.05)continue;const s=Math.sin(j*5.3)*16*q;mette(c,FUO,mix(bx,u,q)-ey*s,mix(by,v,q)+ex*s-Math.sin(q*Math.PI)*16,7+q*24,1-Math.max(0,k-.6)*2.4)}for(let j=0;j<6;j++){const q=(k-.3-j*.06)/.6;if(q>0&&q<1)mette(c,SCU,u+Math.sin(j*4)*22,v-q*60,12+q*22,.75*(1-q))}});
     if(t==='car')return this.fa(430,(c,k)=>{vampa(c,k*1.4,26);const q=k*2.2;if(q<1){c.strokeStyle='#ffe9a0';c.lineWidth=5;c.lineCap='round';c.beginPath();c.moveTo(mix(bx,u,q),mix(by,v,q));c.lineTo(mix(bx,u,Math.max(0,q-.22)),mix(by,v,Math.max(0,q-.22)));c.stroke()}});
@@ -82,6 +82,10 @@ export class Vista{
   sbarca(i){const x=G.X[i],y=G.Y[i],a=[x+300,y+215];return this.fa(1100,(c,k)=>{const q=1-(1-k)**2,X=mix(a[0],x+30,q),Y=mix(a[1],y+22,q);for(let j=1;j<7;j++)mette(c,NUB,X+j*13,Y+j*9+4,5+j*3,.5*(1-j/7));c.save();c.translate(X,Y);c.rotate(Math.atan2(-215,-300));c.globalAlpha=Math.min(1,k*6);c.strokeStyle='#161a12';c.lineWidth=2;c.fillStyle='#4c5a38';c.beginPath();c.moveTo(-32,-15);c.lineTo(20,-15);c.lineTo(33,-7);c.lineTo(33,7);c.lineTo(20,15);c.lineTo(-32,15);c.closePath();c.fill();c.stroke();c.fillStyle='#23291a';c.fillRect(-24,-8,40,16);c.fillStyle='#93a06c';for(let n=0;n<4;n++)for(const o of[-4,4]){c.beginPath();c.arc(-18+n*9.6,o,3.1,0,TAU);c.fill()}c.restore()})}
   // sotto terra: polvere all'ingresso, una lanterna che corre, polvere all'uscita
   galleria(a,b){const x=G.X[a]-25,y=G.Y[a]-28,u=G.X[b]-25,v=G.Y[b]-28;return this.fa(1250,(c,k)=>{const q=Math.max(0,Math.min(1,(k-.12)/.68));c.strokeStyle='#120c09a0';c.lineWidth=13;c.setLineDash([2,17]);c.beginPath();c.moveTo(x,y);c.lineTo(mix(x,u,q),mix(y,v,q));c.stroke();c.setLineDash([]);if(q<1)mette(c,FUO,mix(x,u,q),mix(y,v,q),17);for(const [X,Y,w] of[[x,y,k/.45],[u,v,(k-.66)/.34]])if(w>0&&w<1)for(let j=0;j<6;j++)mette(c,CHI,X+Math.cos(j)*30*w,Y+Math.sin(j*1.7)*16*w-16*w,9+w*20,.8*(1-w))})}
+  // lancio dal cielo: v dove si voleva, i dove si è scesi, d dadi della contraerea
+  lancio(t,v,i,d){return lancio(this,t,v,i,d,this.bum)}
+  salta(p,ok){if(ok)this.trema(11);return salta(this,p,ok,this.bum)}
+  get bum(){return(k,...a)=>mette(this.c,{SCU,CHI,FUO}[k],...a)}
   // ---------- disegno ----------
   piano(c){const z=this.z*this.d;c.setTransform(z,0,0,z,(this.w/2-this.x*this.z+(this.tx||0))*this.d,(this.h/2-this.y*this.z+(this.ty||0))*this.d)}
   // strato lento: mappa, colori, crateri, nebbia, fronte, caselle evidenziate
@@ -116,7 +120,7 @@ export class Vista{
     // correnti sull'acqua
     c.lineCap='round';c.save();ACQ.forEach((q,k)=>{for(const [o,dash,v,f,w] of[[-4,[16,46],90,'#e8fbfa8c',1.800],[3,[9,63],60,'#ffffff70',1.500],[1,[30,80],130,'#1f4c5a55',2.500]]){c.save();c.translate(0,k?o*.55:o);c.setLineDash(dash);c.lineDashOffset=-l/v;c.strokeStyle=f;c.lineWidth=w;c.stroke(q);c.restore()}});c.restore();
     if(B.vulcano)anima(c,l,g);
-    this.incendi(c,l);
+    if(B.olanda)olandese(c,g,l);this.incendi(c,l);
     // nuvole e la loro ombra: stanno sotto i reparti, che restano leggibili
     const fu=g?.me==='fumo';if(B.flotta&&g)this.foschia(c,l,g.me,vivo);else for(const n of NUVOLE){const X=((n.x+l/1000*n.v)%1.500-.25)*G.W,Y=n.y*G.H;for(const [a,b,r] of n.b){if(vivo||fu)mette(c,OMB,X+a+70,Y+b+90,r*1.200,.075);mette(c,fu?B.neve?NUB:SCU:NUB,X+a,Y+b,r*(fu?1.500:1.100),fu?B.neve?.15:.2:.075)}}
     if(g){if(this.fronte){c.lineWidth=3.400;c.strokeStyle='#ff5a36';c.setLineDash([11,9]);c.lineDashOffset=-l/70;c.stroke(this.fronte);c.setLineDash([])}this.vivi(c,g,l)}

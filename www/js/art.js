@@ -34,7 +34,9 @@ NATO.tra='M1 12H23L20 19H4ZM6 12V7H10V12M14 12V9H20V12';NATO.cf=NATO.ftr;const n
 // icona di un'unità nel teatro in uso
 export const vesti=t=>{const v=veste(t);return ART[v]?v:t};
 export const style={nato:false};
-export const svg=(t,c='currentColor')=>style.nato?`<svg class="u" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="${NATO[t]}"/></svg>`:`<svg class="u" viewBox="0 0 24 24" fill="${c}" fill-rule="evenodd" aria-hidden="true"><path d="${ART[vesti(t)]}"/></svg>`;
+// L: nazioni a cui appartiene. Se hanno tutte la stessa figura propria si vede quella, altrimenti quella comune
+const sua=(t,L)=>{const F=new Set(L.map(n=>NAT[n]?.fig?.[t])),f=[...F][0];return F.size===1&&ART[f]?f:vesti(t)};
+export const svg=(t,c='currentColor',L=[])=>style.nato?`<svg class="u" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="${NATO[t]}"/></svg>`:`<svg class="u" viewBox="0 0 24 24" fill="${c}" fill-rule="evenodd" aria-hidden="true"><path d="${ART[sua(t,L)]}"/></svg>`;
 // Coccarde: strati [forma, colore] su griglia 24×24
 const O=(r,x=12,y=12)=>w(x,y,r);
 const star=(R,r,n=5,a0=-Math.PI/2)=>'M'+Array.from({length:n*2},(_,i)=>{const q=i%2?r:R,a=a0+i*Math.PI/n;return(12+q*Math.cos(a)).toFixed(2)+' '+(12+q*Math.sin(a)).toFixed(2)}).join('L')+'Z';

@@ -3,7 +3,7 @@
 // Stratega: a ogni mossa guarda tutti i reparti insieme e comincia dall'attacco che apre la strada agli altri
 export function pensatore(E){const {GALLERIE,CHIAVI,G,T,CIELO,listino,porte,compra,TERRA,TIPI,PUNTI,altro,di,su,nemici,vede,raggio,rifornite,puo,conto,stima,torri,puoVolare,arriva,dadiAerei,muovi,attacca,avanza,incursione,chiudi,CAMBIO,FRONTE,cambio,cambia,PIANI:PROPRI}=E;
 const SD=.95,TD=.5;
-const PRE={mis:1.5,art:1.25,raz:1.2,car:1.25,ass:1.15,par:1.15,fan:1,fuc:1,esp:.8,vol:.65};
+const PRE={mis:1.5,art:1.25,raz:1.2,car:1.25,ass:1.15,par:1.15,fan:1,fuc:1,esp:.8,vol:.65,ali:1.15,pon:.9,fla:1.1};
 Object.assign(PRE,{gen:1.3,bun:1});
 // quanto conviene un attacco: danni attesi, contro perdite attese; di più se il nemico può cadere o cedere un punto
 function vale(g,u,e,da,R,D,sp){const c=conto(g,u,e,da,R,D),q=stima(c),p=PUNTI.find(p=>p.i===e.x),cade=q.e>=e.f*.85?1:0,cede=q.e>=3&&q.e>q.a&&T[e.x]!=='forte'?1:0;

@@ -11,7 +11,7 @@ export default {
  nel:'npnap npven nptir npode',
  schieramenti:{Francia:'la',Coalizione:'la'},
  doti:{
-  ZFR:[v('Carica di cavalleria: +2 dadi quando attacca con almeno 2 cavallerie pesanti.','atk',{u:'arm',m:2,d:2}),v('Tributi dei vinti: 1 denaro, 1 ferro e 1 provvista in più a ogni round.','res',{v:[1,1,1]})],
+  ZFR:[v('Carica di cavalleria: +2 dadi quando attacca con almeno 2 cavallerie pesanti.','atk',{u:'arm',m:2,d:2}),v('Tributi dei vinti: 1 moneta, 1 ferro e 1 provvista in più a ogni round.','res',{v:[1,1,1]})],
   ZUK:[v('Padroni del mare: +2 dadi nelle battaglie navali.','sea',{d:2})],
   ZAU:[v('Tiratori di montagna: +2 dadi quando difende il Tirolo-Salisburgo o l’Illiria.','def',{r:['nptir','npill'],d:2})],
   ZRU:[v('Baionette e pazienza: +2 dadi quando difende con almeno 4 fanterie.','def',{u:'inf',m:4,d:2})],

@@ -3,7 +3,7 @@ Alessandro Magno ¦ Alexander the Great ¦ Alejandro Magno
 334 a.C.: un re di poco più di vent’anni passa in Asia con un piccolo esercito. Davanti ha l’impero più grande del mondo. ¦ 334 BC: a king barely past twenty crosses into Asia with a small army. Before him lies the largest empire in the world. ¦ 334 a. C.: un rey de poco más de veinte años pasa a Asia con un ejército pequeño. Ante él está el imperio más grande del mundo.
 Macedonia: una capitale tra Menfi, Babilonia, Susa e Persepoli. Persia: Pella, oppure Atene e Mitilene insieme. ¦ Macedon: one capital among Memphis, Babylon, Susa and Persepolis. Persia: Pella, or Athens and Mytilene together. ¦ Macedonia: una capital entre Menfis, Babilonia, Susa y Persépolis. Persia: Pela, o bien Atenas y Mitilene juntas.
 Il re in persona: Alessandro cavalca dove la cavalleria pesante macedone è più numerosa, con almeno 2 squadroni. Nella sua battaglia lancia 3 dadi in più. Se la perde è ferito: per tutto il round dopo non combatte, e la Macedonia riceve 2 punti di stress. ¦ The king in person: Alexander rides where the Macedonian heavy cavalry is most numerous, with at least 2 squadrons. In his battle he rolls 3 extra dice. If he loses it he is wounded: he does not fight for the whole of the next round, and Macedon gets 2 stress points. ¦ El rey en persona: Alejandro cabalga donde la caballería pesada macedonia es más numerosa, con al menos 2 escuadrones. En su batalla lanza 3 dados más. Si la pierde, queda herido: no combate en toda la ronda siguiente, y Macedonia recibe 2 puntos de estrés.
-Le capitali del Gran Re: chi strappa al nemico Pella, Sardi, Menfi, Babilonia, Susa, Persepoli o Battra apre il suo tesoro, 6 denaro una volta sola. E se la tiene, al round dopo si arrendono i territori nemici confinanti con meno di 2 unità. ¦ The Great King’s capitals: whoever takes Pella, Sardis, Memphis, Babylon, Susa, Persepolis or Bactra from the enemy opens its treasury, 6 silver, once only. And if they hold it, next round the bordering enemy territories with fewer than 2 units surrender. ¦ Las capitales del Gran Rey: quien arrebata al enemigo Pela, Sardes, Menfis, Babilonia, Susa, Persépolis o Bactra abre su tesoro, 6 de dinero una sola vez. Y si la conserva, en la ronda siguiente se rinden los territorios enemigos vecinos con menos de 2 unidades.
+Le capitali del Gran Re: chi strappa al nemico Pella, Sardi, Menfi, Babilonia, Susa, Persepoli o Battra apre il suo tesoro, 6 monete una volta sola. E se la tiene, al round dopo si arrendono i territori nemici confinanti con meno di 2 unità. ¦ The Great King’s capitals: whoever takes Pella, Sardis, Memphis, Babylon, Susa, Persepolis or Bactra from the enemy opens its treasury, 6 coins, once only. And if they hold it, next round the bordering enemy territories with fewer than 2 units surrender. ¦ Las capitales del Gran Rey: quien arrebata al enemigo Pela, Sardes, Menfis, Babilonia, Susa, Persépolis o Bactra abre su tesoro, 6 monedas una sola vez. Y si la conserva, en la ronda siguiente se rinden los territorios enemigos vecinos con menos de 2 unidades.
 Vincere il mare da terra: la flotta persiana vive dei porti di Alicarnasso, Cipro e Tiro. Per ogni porto perduto lancia 1 dado in meno nelle battaglie del Mediterraneo. Se li perde tutti e tre, a ogni round 2 sue navi tornano a casa. ¦ Beating the sea from the land: the Persian fleet lives off the ports of Halicarnassus, Cyprus and Tyre. For each port lost it rolls 1 die fewer in Mediterranean battles. If it loses all three, 2 of its ships go home every round. ¦ Vencer al mar desde tierra: la flota persa vive de los puertos de Halicarnaso, Chipre y Tiro. Por cada puerto perdido lanza 1 dado menos en las batallas del Mediterráneo. Si pierde los tres, en cada ronda 2 de sus naves vuelven a casa.
 Zecche del re ¦ Royal mints ¦ Cecas del rey
 Elefanti e carri ¦ Elephants and chariots ¦ Elefantes y carros
@@ -15,14 +15,14 @@ Resa dopo la caduta {0@}: {1} [entra|entrano] {2@} senza battaglia. ¦ Surrender
 La flotta persiana non ha più porti: {0#} navi tornano a casa. ¦ The Persian fleet has no ports left: {0} ships go home. ¦ La flota persa ya no tiene puertos: {0} naves vuelven a casa.
 La flotta persiana non ha più porti: 1 nave torna a casa. ¦ The Persian fleet has no ports left: 1 ship goes home. ¦ La flota persa ya no tiene puertos: 1 nave vuelve a casa.
 Alessandro è ferito {0@}: per un round non combatte, +2 stress per {1}. ¦ Alexander is wounded {0:in}: he does not fight for a round, +2 stress for {1}. ¦ Alejandro cae herido {0:in}: no combate durante una ronda, +2 de estrés para {1}.
-{0} [apre|aprono] il tesoro {1@}: 6 denaro. ¦ The treasury of {1} is opened: 6 silver for {0}. ¦ Se abre el tesoro {1:de}: 6 de dinero para {0}.
+{0} [apre|aprono] il tesoro {1@}: 6 monete. ¦ The treasury of {1} is opened: 6 coins for {0}. ¦ Se abre el tesoro {1:de}: 6 monedas para {0}.
 Alessandro è qui ¦ Alexander is here ¦ Alejandro está aquí
 guida la cavalleria pesante: nella sua battaglia lancia 3 dadi in più. Se perde, è ferito. ¦ he leads the heavy cavalry: in his battle he rolls 3 extra dice. If he loses, he is wounded. ¦ guía la caballería pesada: en su batalla lanza 3 dados más. Si pierde, queda herido.
 Pronti ad arrendersi ¦ Ready to surrender ¦ A punto de rendirse
 al prossimo round passa {0@}. Per tenerlo servono almeno 2 unità. ¦ next round it goes over to {0}. Holding it takes at least 2 units. ¦ en la próxima ronda se pasa {0:a}. Para conservarlo hacen falta al menos 2 unidades.
 Capitale del regno ¦ Royal capital ¦ Capital del reino
 il tesoro è già vuoto. Se cade, al round dopo si arrendono i territori vicini con meno di 2 unità. ¦ the treasury is already empty. If it falls, next round the neighbouring territories with fewer than 2 units surrender. ¦ el tesoro ya está vacío. Si cae, en la ronda siguiente se rinden los territorios vecinos con menos de 2 unidades.
-nel tesoro ci sono 6 denaro. Se cade, al round dopo si arrendono i territori vicini con meno di 2 unità. ¦ there are 6 silver in the treasury. If it falls, next round the neighbouring territories with fewer than 2 units surrender. ¦ en el tesoro hay 6 de dinero. Si cae, en la ronda siguiente se rinden los territorios vecinos con menos de 2 unidades.
+nel tesoro ci sono 6 monete. Se cade, al round dopo si arrendono i territori vicini con meno di 2 unità. ¦ there are 6 coins in the treasury. If it falls, next round the neighbouring territories with fewer than 2 units surrender. ¦ en el tesoro hay 6 monedas. Si cae, en la ronda siguiente se rinden los territorios vecinos con menos de 2 unidades.
 Porto della flotta persiana ¦ Port of the Persian fleet ¦ Puerto de la flota persa
 se cade, la flotta persiana lancia 1 dado in meno nel Mediterraneo. ¦ if it falls, the Persian fleet rolls 1 die fewer in the Mediterranean. ¦ si cae, la flota persa lanza 1 dado menos en el Mediterráneo.
 perduto: la flotta persiana lancia 1 dado in meno nel Mediterraneo. ¦ lost: the Persian fleet rolls 1 die fewer in the Mediterranean. ¦ perdido: la flota persa lanza 1 dado menos en el Mediterráneo.
@@ -54,7 +54,7 @@ Bandiera indiana su {0} ¦ Indian flag over {0:n} ¦ Bandera india {0:in}
 {0} in mano indiana ¦ {0} in Indian hands ¦ {0}, en manos indias
 in mano indiana ¦ in Indian hands ¦ en manos indias
 # Doti e obiettivi
-Miniere del Pangeo: 1 denaro in più a round. ¦ Pangaion mines: 1 extra silver per round. ¦ Minas del Pangeo: 1 de dinero más por ronda.
+Miniere del Pangeo: 1 moneta in più a round. ¦ Pangaion mines: 1 extra coin per round. ¦ Minas del Pangeo: 1 moneda más por ronda.
 Cavalieri tessali: +2 dadi quando attacca con almeno 2 squadroni di cavalleria leggera. ¦ Thessalian horsemen: +2 dice when attacking with at least 2 light cavalry squadrons. ¦ Jinetes tesalios: +2 dados cuando ataca con al menos 2 escuadrones de caballería ligera.
 cavalieri tessali ¦ Thessalian horsemen ¦ jinetes tesalios
 Cavalleria delle satrapie: +2 dadi quando difende con almeno 2 squadroni di cavalleria leggera. ¦ Horsemen of the satrapies: +2 dice when defending with at least 2 light cavalry squadrons. ¦ Jinetes de las satrapías: +2 dados cuando defiende con al menos 2 escuadrones de caballería ligera.
@@ -87,7 +87,7 @@ Il cuneo dei Compagni ¦ The wedge of the Companions ¦ La cuña de los Compañe
 L’ala di Parmenione ¦ Parmenion’s wing ¦ El ala de Parmenión
 +3 dadi quando difendi con almeno 2 squadroni di cavalleria. ¦ +3 dice when you defend with at least 2 cavalry squadrons. ¦ +3 dados cuando defiendes con al menos 2 escuadrones de caballería.
 Il tesoro di Damasco ¦ The treasure of Damascus ¦ El tesoro de Damasco
-Ricevi subito 4 denaro. Serve la Siria in mano al tuo schieramento; altrimenti ne ricevi 2. ¦ You get 4 silver at once. Your side must hold Syria; otherwise you get 2. ¦ Recibes enseguida 4 de dinero. Tu bando debe tener Siria; si no, recibes 2.
+Ricevi subito 4 monete. Serve la Siria in mano al tuo schieramento; altrimenti ne ricevi 2. ¦ You get 4 coins at once. Your side must hold Syria; otherwise you get 2. ¦ Recibes enseguida 4 monedas. Tu bando debe tener Siria; si no, recibes 2.
 Trecento armature ad Atena ¦ Three hundred suits of armour for Athena ¦ Trescientas armaduras para Atenea
 Le macchine di Diade ¦ The engines of Diades ¦ Las máquinas de Díades
 2 catapulte arrivano subito in un tuo territorio. ¦ 2 catapults arrive at once in one of your territories. ¦ 2 catapultas llegan enseguida a un territorio tuyo.
@@ -130,7 +130,7 @@ La freccia dei Malli ¦ The arrow of the Malli ¦ La flecha de los Malios
 Alessandro è ferito: in questo round non combatte. ¦ Alexander is wounded: he does not fight this round. ¦ Alejandro está herido: en esta ronda no combate.
 Una freccia ferisce Alessandro: in questo round non combatte. ¦ An arrow wounds Alexander: he does not fight this round. ¦ Una flecha hiere a Alejandro: en esta ronda no combate.
 Riso, cotone e avorio ¦ Rice, cotton and ivory ¦ Arroz, algodón y marfil
-Ricevi subito 2 denaro, 1 ferro e 3 provviste. ¦ You get 2 silver, 1 iron and 3 supplies at once. ¦ Recibes enseguida 2 de dinero, 1 de hierro y 3 suministros.
+Ricevi subito 2 monete, 1 ferro e 3 provviste. ¦ You get 2 coins, 1 iron and 3 supplies at once. ¦ Recibes enseguida 2 monedas, 1 de hierro y 3 suministros.
 # Comandanti
 Alessandro III ¦ Alexander III ¦ Alejandro III
 Re di Macedonia ¦ King of Macedon ¦ Rey de Macedonia
@@ -202,3 +202,7 @@ Le piogge torneranno. Anche noi. ¦ The rains will return. So shall we. ¦ Las l
 Da questa riva nessuno passa senza chiedere. ¦ No one crosses from this bank without asking. ¦ Por esta orilla nadie pasa sin preguntar.
 Trattami da re. Il resto è già in quella parola. ¦ Treat me as a king. The rest is already in that word. ¦ Trátame como a un rey. Lo demás ya está en esa palabra.
 Un re non ha bisogno di mentire. Tu di che cosa sei re? ¦ A king has no need to lie. What are you king of? ¦ Un rey no necesita mentir. ¿Tú de qué eres rey?
+Il re in persona ¦ The king himself ¦ El rey en persona
+Dove combatte Alessandro la Macedonia lancia 3 dadi in più. Se perde, resta ferito per un round. ¦ Where Alexander fights, Macedonia rolls 3 extra dice. If he loses, he is wounded for a round. ¦ Donde combate Alejandro, Macedonia lanza 3 dados más. Si pierde, queda herido una ronda.
+7 grandi città nascondono un tesoro per chi le strappa al nemico. ¦ 7 great cities hide a treasure for whoever takes them from the enemy. ¦ 7 grandes ciudades esconden un tesoro para quien se las quite al enemigo.
+Ogni porto tolto ai Persiani indebolisce la loro flotta. ¦ Every port taken from the Persians weakens their fleet. ¦ Cada puerto que pierden los persas debilita su flota.

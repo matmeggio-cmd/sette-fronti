@@ -52,16 +52,16 @@ export default {
     "grupos"
    ],
    "art": [
-    "lanzador",
-    "lanzadores"
+    "tirador",
+    "tiradores"
    ],
    "mec": [
     "cuadrilla veloz",
     "cuadrillas veloces"
    ],
    "arm": [
-    "peso pesado",
-    "pesos pesados"
+    "coloso",
+    "colosos"
    ],
    "htk": [
     "bruto",
@@ -80,12 +80,12 @@ export default {
     "barricadas"
    ],
    "ftr": [
-    "bandada",
-    "bandadas"
+    "escuadrilla",
+    "escuadrillas"
    ],
    "cf": [
-    "bandada embarcada",
-    "bandadas embarcadas"
+    "escuadrilla embarcada",
+    "escuadrillas embarcadas"
    ],
    "tac": [
     "helicóptero pesado",
@@ -131,7 +131,7 @@ export default {
   "+2 dadi quando difende con meno unità del nemico": "+2 dados cuando defiende con menos unidades que el enemigo",
   "Grande Brusio: Bivio Rosso, Mercati Generali e Diga del Lago. Rete dei Vivi: Bivio Rosso, Stazione Grande e Segheria.": "Gran Zumbido: el Cruce Rojo, el Gran Mercado y la Presa del Lago. Red de los Vivos: el Cruce Rojo, la Gran Estación y el Aserradero.",
   "Chi cade si rialza: ogni 3 unità di terra perse dai vivi in una battaglia, 1 gruppo si rialza con gli infetti rimasti, fino a 2 per battaglia. Se invece i vivi eliminano lì tutti gli infetti, almeno 3 unità, e tengono un laboratorio, 1 gruppo guarisce e passa con loro.": "Quien cae se levanta: por cada 3 unidades de tierra que pierden los vivos en una batalla, 1 grupo se levanta con los infectados que quedan, hasta 2 por batalla. Si en cambio los vivos eliminan allí a todos los infectados, al menos 3 unidades, y conservan un laboratorio, 1 grupo se cura y se une a ellos.",
-  "Il rumore: se i vivi combattono con almeno 3 unità rumorose, cioè lanciatori, pesi massimi, stormi o elicotteri, il territorio rimbomba. Nel round dopo gli infetti ci arrivano anche da 2 territori di distanza, fino a 4 unità per ordine, e lì attaccano con 2 dadi in più. Se i vivi attaccano senza unità rumorose vanno in punta di piedi: 2 dadi in più.": "El ruido: si los vivos combaten con al menos 3 unidades ruidosas, es decir, lanzadores, pesos pesados, bandadas o helicópteros, el territorio retumba. En la ronda siguiente los infectados llegan allí incluso desde 2 territorios de distancia, hasta 4 unidades por orden, y atacan con 2 dados más. Si los vivos atacan sin unidades ruidosas van de puntillas: 2 dados más.",
+  "Il rumore: se i vivi combattono con almeno 3 unità rumorose, cioè tiratori, colossi, squadre volanti o elicotteri, il territorio rimbomba. Nel round dopo gli infetti ci arrivano anche da 2 territori di distanza, fino a 4 unità per ordine, e lì attaccano con 2 dadi in più. Se i vivi attaccano senza unità rumorose vanno in punta di piedi: 2 dadi in più.": "El ruido: si los vivos combaten con al menos 3 unidades ruidosas, es decir, tiradores, colosos, escuadrillas o helicópteros, el territorio retumba. En la ronda siguiente los infectados llegan allí incluso desde 2 territorios de distancia, hasta 4 unidades por orden, y atacan con 2 dados más. Si los vivos atacan sin unidades ruidosas van de puntillas: 2 dados más.",
   "La cura: a inizio round ogni laboratorio tranquillo in mano ai vivi mette da parte 1 provetta, fino a 2. In mano agli infetti ne perde 1. Con 2 provette in tutti e 3 i laboratori, dal round 6, la Rete dei Vivi vince. I laboratori sono Ospedale Grande, Serra Sperimentale e Acquario.": "La cura: al inicio de cada ronda, cada laboratorio tranquilo en manos de los vivos guarda 1 probeta, hasta 2. En manos de los infectados pierde 1. Con 2 probetas en los 3 laboratorios, desde la ronda 6, la Red de los Vivos gana. Los laboratorios son el Gran Hospital, el Invernadero Experimental y el Acuario.",
   "attirati dal rumore": "atraídos por el ruido",
   "in punta di piedi": "de puntillas",
@@ -144,15 +144,15 @@ export default {
   "per ora l’isola è silenziosa.": "por ahora la isla está en silencio.",
   "la cura è pronta in tutti e 3 i laboratori": "la cura está lista en los 3 laboratorios",
   "L’isola cammina in pantofole: per questo round il rumore non conta.": "La isla camina en zapatillas: en esta ronda el ruido no cuenta.",
-  "Lanciatori": "Lanzadores",
+  "Tiratori": "Tiradores",
   "Staffette": "Cuadrillas veloces",
-  "Pesi massimi": "Pesos pesados",
+  "Colossi": "Colosos",
   "Bruti": "Brutos",
   "Nuotatori": "Nadadores",
   "Squadre di elisoccorso": "Equipos de helirrescate",
   "Barricate": "Barricadas",
-  "Stormi": "Bandadas",
-  "Stormi imbarcati": "Bandadas embarcadas",
+  "Squadre volanti": "Escuadrillas",
+  "Squadre volanti imbarcate": "Escuadrillas embarcadas",
   "Elicotteri pesanti": "Helicópteros pesados",
   "Aerocisterne": "Aviones cisterna",
   "Mercantili armati": "Mercantes armados",
@@ -160,6 +160,7 @@ export default {
   "Navi piattaforma": "Barcos plataforma",
   "Rompighiaccio": "Rompehielos",
   "rumorosi: attirano gli infetti": "ruidosos: atraen a los infectados",
+  "rumorose: attirano gli infetti": "ruidosas: atraen a los infectados",
   "veloci e a buon prezzo": "rápidas y baratas",
   "ognuno porta 2 gruppi, oppure 1 gruppo e 1 mezzo pesante": "cada uno lleva 2 grupos, o 1 grupo y 1 vehículo pesado",
   "Silenzio strano": "Un silencio extraño",
@@ -171,18 +172,18 @@ export default {
   "Una canzone alla radio": "Una canción en la radio",
   "Scatolette scadute": "Latas caducadas",
   "Motori truccati": "Motores trucados",
-  "+1 dado agli stormi": "+1 dado a las bandadas",
+  "+1 dado alle squadre volanti": "+1 dado a las escuadrillas",
   "Mira paziente": "Puntería paciente",
-  "+1 dado ai lanciatori": "+1 dado a los lanzadores",
+  "+1 dado ai tiratori": "+1 dado a los tiradores",
   "Fari da ricerca": "Focos de búsqueda",
   "+1 dado agli elicotteri pesanti": "+1 dado a los helicópteros pesados",
   "Paraurti rinforzati": "Parachoques reforzados",
-  "+1 dado ai pesi massimi e ai bruti": "+1 dado a los pesos pesados y a los brutos",
+  "+1 dado ai colossi e ai bruti": "+1 dado a los colosos y a los brutos",
   "Pompe di riserva": "Bombas de reserva",
   "+2 benzina a round": "+2 de gasolina por ronda",
   "Tutti in coda: nei round pari, 1 gruppo gratuito a Lumera Centro.": "Todos a la cola: en las rondas pares, 1 grupo gratis en Lumera Centro.",
   "Corsa nel sottobosco: +2 dadi quando attacca con almeno 2 staffette.": "Carrera por la maleza: +2 dados cuando ataca con al menos 2 cuadrillas veloces.",
-  "Nastro giallo: +2 dadi quando difende con almeno 2 lanciatori.": "Cinta amarilla: +2 dados cuando defiende con al menos 2 lanzadores.",
+  "Nastro giallo: +2 dadi quando difende con almeno 2 tiratori.": "Cinta amarilla: +2 dados cuando defiende con al menos 2 tiradores.",
   "Porte sprangate: +2 dadi quando difende un territorio delle Comunità.": "Puertas atrancadas: +2 dados cuando defiende un territorio de las Comunidades.",
   "La fila si allunga: Mercati Generali": "La cola se alarga: el Gran Mercado",
   "Una gita al mare: Acquario e Cala Pescatori": "Una excursión al mar: el Acuario y la Cala de los Pescadores",
@@ -235,9 +236,9 @@ export default {
   "Il guardaparco è cresciuto": "El guardabosques ha crecido",
   "1 bruto arriva subito a Selvabruna, nella Segheria o nel Campeggio dei Pini.": "1 bruto llega enseguida a Selvaparda, al Aserradero o al Camping de los Pinos.",
   "Lucciole sbagliate": "Luciérnagas equivocadas",
-  "Scegli un territorio nemico entro 2 regioni da un tuo stormo: chi lo difende lancia 2 dadi in meno, per questo round.": "Elige un territorio enemigo a 2 regiones como máximo de una bandada tuya: quien lo defiende lanza 2 dados menos en esta ronda.",
+  "Scegli un territorio nemico entro 2 regioni da una tua squadra volante: chi lo difende lancia 2 dadi in meno, per questo round.": "Elige un territorio enemigo a 2 regiones como máximo de una escuadrilla tuya: quien lo defiende lanza 2 dados menos en esta ronda.",
   "Pioggia di pigne": "Lluvia de piñas",
-  "+3 dadi quando difendi un territorio con almeno 1 lanciatore.": "+3 dados cuando defiendes un territorio con al menos 1 lanzador.",
+  "+3 dadi quando difendi un territorio con almeno 1 tiratore.": "+3 dados cuando defiendes un territorio con al menos 1 tirador.",
   "Mezz’ora di letargo": "Media hora de hibernación",
   "Elio Sarti": "Elio Sarti",
   "Capitano del Soccorso": "Capitán del Rescate",
@@ -282,7 +283,7 @@ export default {
   "Tutti in pantofole": "Todos en zapatillas",
   "In questo round gli infetti non hanno dadi in più dove il rumore rimbomba, e il rumore che fai non li attira.": "En esta ronda los infectados no tienen dados extra donde el ruido retumba, y el ruido que haces no los atrae.",
   "Trattori in prima fila": "Tractores en primera fila",
-  "+3 dadi quando attacchi con almeno 1 peso massimo.": "+3 dados cuando atacas con al menos 1 peso pesado.",
+  "+3 dadi quando attacchi con almeno 1 colosso.": "+3 dados cuando atacas con al menos 1 coloso.",
   "Il cane di guardia": "El perro guardián",
   "1 gruppo nasce subito in ognuno dei tuoi 2 territori più esposti.": "1 grupo aparece enseguida en cada uno de tus 2 territorios más expuestos.",
   "Il passaparola": "El boca a boca",
@@ -290,10 +291,13 @@ export default {
   "in mano al Branco": "en manos de la Manada",
   "in mano al Soccorso": "en manos del Rescate",
   "in mano alle Comunità": "en manos de las Comunidades",
+  "Quando i vivi perdono molte unità, alcune si rialzano con gli infetti.": "Cuando los vivos pierden muchas unidades, algunas se levantan con los infectados.",
+  "Le armi rumorose attirano gli infetti. Se i vivi attaccano in silenzio lanciano 2 dadi in più.": "Las armas ruidosas atraen a los infectados. Si los vivos atacan en silencio lanzan 2 dados más.",
+  "I vivi vincono se riempiono di provette i 3 laboratori, dal round 6.": "Los vivos ganan si llenan de probetas los 3 laboratorios, desde la ronda 6.",
   "Bivio Rosso, Mercati Generali e Diga del Lago. Rete dei Vivi: Bivio Rosso, Stazione Grande e Segheria.": "el Cruce Rojo, el Gran Mercado y la Presa del Lago. Red de los Vivos: el Cruce Rojo, la Gran Estación y el Aserradero.",
   "Chi cade si rialza": "Quien cae se levanta",
   "ogni 3 unità di terra perse dai vivi in una battaglia, 1 gruppo si rialza con gli infetti rimasti, fino a 2 per battaglia. Se invece i vivi eliminano lì tutti gli infetti, almeno 3 unità, e tengono un laboratorio, 1 gruppo guarisce e passa con loro.": "por cada 3 unidades de tierra que pierden los vivos en una batalla, 1 grupo se levanta con los infectados que quedan, hasta 2 por batalla. Si en cambio los vivos eliminan allí a todos los infectados, al menos 3 unidades, y conservan un laboratorio, 1 grupo se cura y se une a ellos.",
-  "se i vivi combattono con almeno 3 unità rumorose, cioè lanciatori, pesi massimi, stormi o elicotteri, il territorio rimbomba. Nel round dopo gli infetti ci arrivano anche da 2 territori di distanza, fino a 4 unità per ordine, e lì attaccano con 2 dadi in più. Se i vivi attaccano senza unità rumorose vanno in punta di piedi: 2 dadi in più.": "si los vivos combaten con al menos 3 unidades ruidosas, es decir, lanzadores, pesos pesados, bandadas o helicópteros, el territorio retumba. En la ronda siguiente los infectados llegan allí incluso desde 2 territorios de distancia, hasta 4 unidades por orden, y atacan con 2 dados más. Si los vivos atacan sin unidades ruidosas van de puntillas: 2 dados más.",
+  "se i vivi combattono con almeno 3 unità rumorose, cioè tiratori, colossi, squadre volanti o elicotteri, il territorio rimbomba. Nel round dopo gli infetti ci arrivano anche da 2 territori di distanza, fino a 4 unità per ordine, e lì attaccano con 2 dadi in più. Se i vivi attaccano senza unità rumorose vanno in punta di piedi: 2 dadi in più.": "si los vivos combaten con al menos 3 unidades ruidosas, es decir, tiradores, colosos, escuadrillas o helicópteros, el territorio retumba. En la ronda siguiente los infectados llegan allí incluso desde 2 territorios de distancia, hasta 4 unidades por orden, y atacan con 2 dados más. Si los vivos atacan sin unidades ruidosas van de puntillas: 2 dados más.",
   "a inizio round ogni laboratorio tranquillo in mano ai vivi mette da parte 1 provetta, fino a 2. In mano agli infetti ne perde 1. Con 2 provette in tutti e 3 i laboratori, dal round 6, la Rete dei Vivi vince. I laboratori sono Ospedale Grande, Serra Sperimentale e Acquario.": "al inicio de cada ronda, cada laboratorio tranquilo en manos de los vivos guarda 1 probeta, hasta 2. En manos de los infectados pierde 1. Con 2 probetas en los 3 laboratorios, desde la ronda 6, la Red de los Vivos gana. Los laboratorios son el Gran Hospital, el Invernadero Experimental y el Acuario.",
   "provette da parte": "probetas guardadas",
   "Tutti in coda": "Todos a la cola",
@@ -301,7 +305,7 @@ export default {
   "Corsa nel sottobosco": "Carrera por la maleza",
   "+2 dadi quando attacca con almeno 2 staffette.": "+2 dados cuando ataca con al menos 2 cuadrillas veloces.",
   "Nastro giallo": "Cinta amarilla",
-  "+2 dadi quando difende con almeno 2 lanciatori.": "+2 dados cuando defiende con al menos 2 lanzadores.",
+  "+2 dadi quando difende con almeno 2 tiratori.": "+2 dados cuando defiende con al menos 2 tiradores.",
   "Porte sprangate": "Puertas atrancadas",
   "+2 dadi quando difende un territorio delle Comunità.": "+2 dados cuando defiende un territorio de las Comunidades.",
   "Un tetto per tutti": "Un techo para todos",

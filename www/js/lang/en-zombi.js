@@ -52,16 +52,16 @@ export default {
     "groups"
    ],
    "art": [
-    "thrower",
-    "throwers"
+    "shooter",
+    "shooters"
    ],
    "mec": [
     "runner crew",
     "runner crews"
    ],
    "arm": [
-    "heavyweight",
-    "heavyweights"
+    "behemoth",
+    "behemoths"
    ],
    "htk": [
     "brute",
@@ -80,12 +80,12 @@ export default {
     "barricades"
    ],
    "ftr": [
-    "flock",
-    "flocks"
+    "flying squad",
+    "flying squads"
    ],
    "cf": [
-    "carried flock",
-    "carried flocks"
+    "carried flying squad",
+    "carried flying squads"
    ],
    "tac": [
     "heavy helicopter",
@@ -131,7 +131,7 @@ export default {
   "+2 dadi quando difende con meno unità del nemico": "+2 dice when defending with fewer units than the enemy",
   "Grande Brusio: Bivio Rosso, Mercati Generali e Diga del Lago. Rete dei Vivi: Bivio Rosso, Stazione Grande e Segheria.": "Great Hum: Red Junction, the Wholesale Market and the Lake Dam. Network of the Living: Red Junction, the Great Station and the Sawmill.",
   "Chi cade si rialza: ogni 3 unità di terra perse dai vivi in una battaglia, 1 gruppo si rialza con gli infetti rimasti, fino a 2 per battaglia. Se invece i vivi eliminano lì tutti gli infetti, almeno 3 unità, e tengono un laboratorio, 1 gruppo guarisce e passa con loro.": "The fallen get up: for every 3 land units the living lose in a battle, 1 group gets up on the side of the infected still there, up to 2 per battle. If instead the living clear out all the infected there, at least 3 units, and hold a laboratory, 1 group recovers and joins them.",
-  "Il rumore: se i vivi combattono con almeno 3 unità rumorose, cioè lanciatori, pesi massimi, stormi o elicotteri, il territorio rimbomba. Nel round dopo gli infetti ci arrivano anche da 2 territori di distanza, fino a 4 unità per ordine, e lì attaccano con 2 dadi in più. Se i vivi attaccano senza unità rumorose vanno in punta di piedi: 2 dadi in più.": "Noise: if the living fight with at least 3 noisy units, meaning throwers, heavyweights, flocks or helicopters, the territory echoes. Next round the infected can reach it even from 2 territories away, up to 4 units per order, and attack there with 2 extra dice. If the living attack without noisy units they go on tiptoe: 2 extra dice.",
+  "Il rumore: se i vivi combattono con almeno 3 unità rumorose, cioè tiratori, colossi, squadre volanti o elicotteri, il territorio rimbomba. Nel round dopo gli infetti ci arrivano anche da 2 territori di distanza, fino a 4 unità per ordine, e lì attaccano con 2 dadi in più. Se i vivi attaccano senza unità rumorose vanno in punta di piedi: 2 dadi in più.": "Noise: if the living fight with at least 3 noisy units, meaning shooters, behemoths, flying squads or helicopters, the territory echoes. Next round the infected can reach it even from 2 territories away, up to 4 units per order, and attack there with 2 extra dice. If the living attack without noisy units they go on tiptoe: 2 extra dice.",
   "La cura: a inizio round ogni laboratorio tranquillo in mano ai vivi mette da parte 1 provetta, fino a 2. In mano agli infetti ne perde 1. Con 2 provette in tutti e 3 i laboratori, dal round 6, la Rete dei Vivi vince. I laboratori sono Ospedale Grande, Serra Sperimentale e Acquario.": "The cure: at the start of each round every quiet laboratory held by the living stores 1 vial, up to 2. Held by the infected, it loses 1. With 2 vials in all 3 laboratories, from round 6, the Network of the Living wins. The laboratories are the Great Hospital, the Test Greenhouse and the Aquarium.",
   "attirati dal rumore": "drawn by the noise",
   "in punta di piedi": "on tiptoe",
@@ -144,15 +144,15 @@ export default {
   "per ora l’isola è silenziosa.": "the island is quiet for now.",
   "la cura è pronta in tutti e 3 i laboratori": "the cure is ready in all 3 laboratories",
   "L’isola cammina in pantofole: per questo round il rumore non conta.": "The island walks in slippers: noise doesn’t count this round.",
-  "Lanciatori": "Throwers",
+  "Tiratori": "Shooters",
   "Staffette": "Runner crews",
-  "Pesi massimi": "Heavyweights",
+  "Colossi": "Behemoths",
   "Bruti": "Brutes",
   "Nuotatori": "Swimmers",
   "Squadre di elisoccorso": "Heli-rescue teams",
   "Barricate": "Barricades",
-  "Stormi": "Flocks",
-  "Stormi imbarcati": "Carried flocks",
+  "Squadre volanti": "Flying squads",
+  "Squadre volanti imbarcate": "Carried flying squads",
   "Elicotteri pesanti": "Heavy helicopters",
   "Aerocisterne": "Tanker planes",
   "Mercantili armati": "Armed freighters",
@@ -160,6 +160,7 @@ export default {
   "Navi piattaforma": "Platform ships",
   "Rompighiaccio": "Icebreakers",
   "rumorosi: attirano gli infetti": "noisy: they draw the infected",
+  "rumorose: attirano gli infetti": "noisy: they draw the infected",
   "veloci e a buon prezzo": "fast and cheap",
   "ognuno porta 2 gruppi, oppure 1 gruppo e 1 mezzo pesante": "each carries 2 groups, or 1 group and 1 heavy vehicle",
   "Silenzio strano": "A strange silence",
@@ -171,18 +172,18 @@ export default {
   "Una canzone alla radio": "A song on the radio",
   "Scatolette scadute": "Out-of-date tins",
   "Motori truccati": "Souped-up engines",
-  "+1 dado agli stormi": "+1 die for flocks",
+  "+1 dado alle squadre volanti": "+1 die for flying squads",
   "Mira paziente": "Patient aim",
-  "+1 dado ai lanciatori": "+1 die for throwers",
+  "+1 dado ai tiratori": "+1 die for shooters",
   "Fari da ricerca": "Searchlights",
   "+1 dado agli elicotteri pesanti": "+1 die for heavy helicopters",
   "Paraurti rinforzati": "Reinforced bumpers",
-  "+1 dado ai pesi massimi e ai bruti": "+1 die for heavyweights and brutes",
+  "+1 dado ai colossi e ai bruti": "+1 die for behemoths and brutes",
   "Pompe di riserva": "Spare pumps",
   "+2 benzina a round": "+2 fuel per round",
   "Tutti in coda: nei round pari, 1 gruppo gratuito a Lumera Centro.": "Everyone in line: on even rounds, 1 free group in Lumera Centre.",
   "Corsa nel sottobosco: +2 dadi quando attacca con almeno 2 staffette.": "Race through the undergrowth: +2 dice when attacking with at least 2 runner crews.",
-  "Nastro giallo: +2 dadi quando difende con almeno 2 lanciatori.": "Yellow tape: +2 dice when defending with at least 2 throwers.",
+  "Nastro giallo: +2 dadi quando difende con almeno 2 tiratori.": "Yellow tape: +2 dice when defending with at least 2 shooters.",
   "Porte sprangate: +2 dadi quando difende un territorio delle Comunità.": "Bolted doors: +2 dice when defending a territory of the Communities.",
   "La fila si allunga: Mercati Generali": "The queue gets longer: the Wholesale Market",
   "Una gita al mare: Acquario e Cala Pescatori": "A day at the seaside: the Aquarium and Fishers’ Cove",
@@ -235,9 +236,9 @@ export default {
   "Il guardaparco è cresciuto": "The ranger has grown",
   "1 bruto arriva subito a Selvabruna, nella Segheria o nel Campeggio dei Pini.": "1 brute arrives at once in Brownwood, at the Sawmill or at Pinewood Campsite.",
   "Lucciole sbagliate": "The wrong fireflies",
-  "Scegli un territorio nemico entro 2 regioni da un tuo stormo: chi lo difende lancia 2 dadi in meno, per questo round.": "Choose an enemy territory within 2 regions of one of your flocks: its defenders roll 2 fewer dice this round.",
+  "Scegli un territorio nemico entro 2 regioni da una tua squadra volante: chi lo difende lancia 2 dadi in meno, per questo round.": "Choose an enemy territory within 2 regions of one of your flying squads: its defenders roll 2 fewer dice this round.",
   "Pioggia di pigne": "A rain of pine cones",
-  "+3 dadi quando difendi un territorio con almeno 1 lanciatore.": "+3 dice when you defend a territory with at least 1 thrower.",
+  "+3 dadi quando difendi un territorio con almeno 1 tiratore.": "+3 dice when you defend a territory with at least 1 shooter.",
   "Mezz’ora di letargo": "Half an hour of hibernation",
   "Elio Sarti": "Elio Sarti",
   "Capitano del Soccorso": "Captain of the Rescue",
@@ -282,7 +283,7 @@ export default {
   "Tutti in pantofole": "Everyone in slippers",
   "In questo round gli infetti non hanno dadi in più dove il rumore rimbomba, e il rumore che fai non li attira.": "This round the infected get no extra dice where noise echoes, and the noise you make doesn’t draw them.",
   "Trattori in prima fila": "Tractors in the front row",
-  "+3 dadi quando attacchi con almeno 1 peso massimo.": "+3 dice when you attack with at least 1 heavyweight.",
+  "+3 dadi quando attacchi con almeno 1 colosso.": "+3 dice when you attack with at least 1 behemoth.",
   "Il cane di guardia": "The guard dog",
   "1 gruppo nasce subito in ognuno dei tuoi 2 territori più esposti.": "1 group appears at once in each of your 2 most exposed territories.",
   "Il passaparola": "Word of mouth",
@@ -290,10 +291,13 @@ export default {
   "in mano al Branco": "in the Pack’s hands",
   "in mano al Soccorso": "in Rescue hands",
   "in mano alle Comunità": "in the Communities’ hands",
+  "Quando i vivi perdono molte unità, alcune si rialzano con gli infetti.": "When the living lose many units, some get up again on the side of the infected.",
+  "Le armi rumorose attirano gli infetti. Se i vivi attaccano in silenzio lanciano 2 dadi in più.": "Noisy weapons attract the infected. If the living attack quietly they roll 2 extra dice.",
+  "I vivi vincono se riempiono di provette i 3 laboratori, dal round 6.": "The living win if they fill all 3 laboratories with vials, from round 6.",
   "Bivio Rosso, Mercati Generali e Diga del Lago. Rete dei Vivi: Bivio Rosso, Stazione Grande e Segheria.": "Red Junction, the Wholesale Market and the Lake Dam. Network of the Living: Red Junction, the Great Station and the Sawmill.",
   "Chi cade si rialza": "The fallen get up",
   "ogni 3 unità di terra perse dai vivi in una battaglia, 1 gruppo si rialza con gli infetti rimasti, fino a 2 per battaglia. Se invece i vivi eliminano lì tutti gli infetti, almeno 3 unità, e tengono un laboratorio, 1 gruppo guarisce e passa con loro.": "for every 3 land units the living lose in a battle, 1 group gets up on the side of the infected still there, up to 2 per battle. If instead the living clear out all the infected there, at least 3 units, and hold a laboratory, 1 group recovers and joins them.",
-  "se i vivi combattono con almeno 3 unità rumorose, cioè lanciatori, pesi massimi, stormi o elicotteri, il territorio rimbomba. Nel round dopo gli infetti ci arrivano anche da 2 territori di distanza, fino a 4 unità per ordine, e lì attaccano con 2 dadi in più. Se i vivi attaccano senza unità rumorose vanno in punta di piedi: 2 dadi in più.": "if the living fight with at least 3 noisy units, meaning throwers, heavyweights, flocks or helicopters, the territory echoes. Next round the infected can reach it even from 2 territories away, up to 4 units per order, and attack there with 2 extra dice. If the living attack without noisy units they go on tiptoe: 2 extra dice.",
+  "se i vivi combattono con almeno 3 unità rumorose, cioè tiratori, colossi, squadre volanti o elicotteri, il territorio rimbomba. Nel round dopo gli infetti ci arrivano anche da 2 territori di distanza, fino a 4 unità per ordine, e lì attaccano con 2 dadi in più. Se i vivi attaccano senza unità rumorose vanno in punta di piedi: 2 dadi in più.": "if the living fight with at least 3 noisy units, meaning shooters, behemoths, flying squads or helicopters, the territory echoes. Next round the infected can reach it even from 2 territories away, up to 4 units per order, and attack there with 2 extra dice. If the living attack without noisy units they go on tiptoe: 2 extra dice.",
   "a inizio round ogni laboratorio tranquillo in mano ai vivi mette da parte 1 provetta, fino a 2. In mano agli infetti ne perde 1. Con 2 provette in tutti e 3 i laboratori, dal round 6, la Rete dei Vivi vince. I laboratori sono Ospedale Grande, Serra Sperimentale e Acquario.": "at the start of each round every quiet laboratory held by the living stores 1 vial, up to 2. Held by the infected, it loses 1. With 2 vials in all 3 laboratories, from round 6, the Network of the Living wins. The laboratories are the Great Hospital, the Test Greenhouse and the Aquarium.",
   "provette da parte": "vials stored",
   "Tutti in coda": "Everyone in line",
@@ -301,7 +305,7 @@ export default {
   "Corsa nel sottobosco": "Race through the undergrowth",
   "+2 dadi quando attacca con almeno 2 staffette.": "+2 dice when attacking with at least 2 runner crews.",
   "Nastro giallo": "Yellow tape",
-  "+2 dadi quando difende con almeno 2 lanciatori.": "+2 dice when defending with at least 2 throwers.",
+  "+2 dadi quando difende con almeno 2 tiratori.": "+2 dice when defending with at least 2 shooters.",
   "Porte sprangate": "Bolted doors",
   "+2 dadi quando difende un territorio delle Comunità.": "+2 dice when defending a territory of the Communities.",
   "Un tetto per tutti": "A roof for everyone",
