@@ -2407,6 +2407,8 @@ s:{
  "Il Mississippi non è più chiuso: la Confederazione è di nuovo unita.": "El Misisipi ya no está cerrado: la Confederación vuelve a estar unida.",
  "Forti di New Orleans": "Fuertes de Nueva Orleans",
  "Batterie di Memphis": "Baterías de Memphis",
+ "forti in attacco e in difesa": "fuertes en ataque y en defensa",
+ "rare e lente, ma quasi inarrestabili": "raras y lentas, pero casi imparables",
  "Accampamenti tranquilli": "Campamentos tranquilos",
  "Uragano sulla costa": "Huracán en la costa",
  "Binari divelti nella notte": "Vías arrancadas de noche",

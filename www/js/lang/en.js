@@ -2407,6 +2407,8 @@ s:{
  "Il Mississippi non è più chiuso: la Confederazione è di nuovo unita.": "The Mississippi is no longer closed: the Confederacy is whole again.",
  "Forti di New Orleans": "New Orleans forts",
  "Batterie di Memphis": "Memphis batteries",
+ "forti in attacco e in difesa": "strong in attack and in defence",
+ "rare e lente, ma quasi inarrestabili": "rare and slow, but almost unstoppable",
  "Accampamenti tranquilli": "Quiet camps",
  "Uragano sulla costa": "Hurricane on the coast",
  "Binari divelti nella notte": "Tracks torn up at night",
