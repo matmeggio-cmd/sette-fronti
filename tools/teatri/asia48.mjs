@@ -1,18 +1,17 @@
 // Cina e Sud-est asiatico, 1948. Proiezione conica conforme; province odierne (Natural Earth), spezzate lungo i fronti dell’autunno 1948.
 import fs from 'node:fs';import {gunzipSync} from 'node:zlib';import CL from 'clipper-lib';
-export const id='asia48',W=1470,H=1860,FINI=1,MIN=45;
+export const id='asia48',W=1472,H=1952,FINI=1,MIN=45;
 const rad=Math.PI/180,a=12*rad,b=42*rad,n=Math.log(Math.cos(a)/Math.cos(b))/Math.log(Math.tan(Math.PI/4+b/2)/Math.tan(Math.PI/4+a/2)),F=Math.cos(a)*Math.tan(Math.PI/4+a/2)**n/n,rho=l=>F/Math.tan(Math.PI/4+l*rad/2)**n,L0=111,K=2130,Y0=rho(49.6);
-const base=(o,l)=>{const r=rho(l),t=n*(o-L0)*rad;return[K*r*Math.sin(t)+730,K*(r*Math.cos(t)-Y0)+20]};
+const base=(o,l)=>{const r=rho(l),t=n*(o-L0)*rad;return[K*r*Math.sin(t)+730,K*(r*Math.cos(t)-Y0)+110]};
 // due lenti leggere: la pianura del Nord e il delta del Fiume Rosso sono piccoli e ci si combatte sempre
 const LENTI=[[116.3,37,300,.42],[105.9,20.3,150,.34],[102.6,3.9,120,.25]].map(([o,l,r,k])=>[...base(o,l),r,k]);
 export const proj=(o,l)=>{let [x,y]=base(o,l),X=x,Y=y;for(const [cx,cy,r,k] of LENTI){const dx=x-cx,dy=y-cy,q=k*Math.exp(-2*(dx*dx+dy*dy)/r/r);X+=dx*q;Y+=dy*q}return[X,Y]};
 const PF=JSON.parse(gunzipSync(fs.readFileSync(new URL('./province-fini.json.gz',import.meta.url))));
 const Z=1e5,I=r=>{const o=[];for(let i=0;i<r.length;i+=2)o.push({X:Math.round(r[i]*Z),Y:Math.round(r[i+1]*Z)});return o},O=p=>p.flatMap(q=>[+(q.X/Z).toFixed(3),+(q.Y/Z).toFixed(3)]);
 const op=(t,A,B)=>{const c=new CL.Clipper();c.AddPaths(A,CL.PolyType.ptSubject,true);c.AddPaths(B,CL.PolyType.ptClip,true);const s=new CL.Paths();c.Execute(t,s,CL.PolyFillType.pftEvenOdd,CL.PolyFillType.pftNonZero);return s},meno=(A,B)=>op(CL.ClipType.ctDifference,A,B),tra=(A,B)=>op(CL.ClipType.ctIntersection,A,B);
-const ovale=(x,y,rx,ry)=>Array.from({length:28},(_,k)=>[x+rx*Math.cos(k*Math.PI/14),y+ry*Math.sin(k*Math.PI/14)]).flat();
 // ogni provincia: parti [nome, poligono in gradi]; quello che resta prende il nome della provincia
 const PARTI={
- 'Inner Mongol':[['nord',[114,46.6,119.5,46.4,127,46.2,127,54,114,54]],['est',[114.6,41,114.1,43,114.9,45,114.6,48,127.5,48,127.5,41]],['alxa',[96,36,106.6,36,106.9,39.6,106.2,43.5,96,43.5]]],
+ 'Inner Mongol':[['nord',[114,47.3,118.5,47.3,119.8,46.5,127,46.2,127,54,114,54]],['est',[114.6,41,114.1,43,114.9,45,114.6,48,127.5,48,127.5,41]],['alxa',[96,36,106.6,36,106.9,39.6,106.2,43.5,96,43.5]]],
  Jilin:[['changchun',[123.7,44.1,124.2,43.55,125.0,43.25,126.0,43.35,126.65,43.9,126.6,44.6,126.0,45.0,125,45.1,124.1,44.75]]],
  Liaoning:[['ovest',[118,38,121.95,38.5,121.85,41.2,122.3,42,122.6,43,122,44,118,44]]],
  Hebei:[['nordest',[116.7,40.55,118.2,40.35,119.1,40.35,120.3,40.6,120.3,43,115.9,43,116,41.4]],['nordovest',[113,39.3,114.6,39.65,115.4,40.1,115.95,40.6,116.05,43,113,43]],['nord',[114.4,39.9,115.2,38.95,116.2,38.75,117.2,38.5,118.3,38.4,120.5,39,120.5,43,114.4,43]]],
@@ -25,11 +24,11 @@ const PARTI={
  Anhui:[['nord',[114.5,33.05,116.5,32.75,118,32.95,118.8,33.2,118.8,35,114.5,35]],['dabie',[115,33.1,116.6,32.75,117.05,31.9,116.7,31.1,116.4,30.45,115,29.9]]],
  Hubei:[['dabie',[114.35,32.3,114.5,31.35,114.95,30.85,115.55,30.45,116,29.95,116.6,30,116.6,32.3]]],
  Henan:[['dabie',[113.9,31,113.9,32.35,114.6,32.65,115.6,32.6,116.5,33,116.5,31]]],
- Guangdong:[['hongkong',ovale(114.25,22.52,1,.68)]]};
+ Guangdong:[['hongkong',[113.35,22.15,113.5,22.6,113.75,22.85,113.7,23.1,114.05,23.05,114.35,23.25,114.6,23.05,114.95,23.05,115,22.75,115.2,22.55,115.1,22,114,21.7]]]};
 // i tagli seguono una linea mossa, non dritta
 let sm=5;const rn=()=>{sm=(sm*16807)%2147483647;return sm/2147483647-.5},mossa=(r,k=4,f=.3)=>{let L=[];for(let i=0;i<r.length;i+=2)L.push([r[i],r[i+1]]);for(let q=0;q<k;q++)L=L.flatMap((p,i)=>{const b=L[(i+1)%L.length],dx=b[0]-p[0],dy=b[1]-p[1];if(Math.hypot(dx,dy)<.12)return[p];const w=rn()*f;return[p,[(p[0]+b[0])/2-dy*w,(p[1]+b[1])/2+dx*w*.7]]});return L.flat()};
 const pezzi=(nome,A)=>{const p=A.filter(q=>Math.abs(CL.Clipper.Area(q))>Z*Z*.0008);if(!p.length)return null;const f=p.filter(q=>CL.Clipper.Orientation(q)),h=p.filter(q=>!CL.Clipper.Orientation(q));return[nome,f.map(q=>[O(q),...h.filter(x=>CL.Clipper.PointInPolygon(x[0],q)).map(O)])]};
-export const PV={China:PF.China.flatMap(([nome,P])=>{if(!PARTI[nome])return[[nome,P]];let A=P.flat().map(I);const o=[];for(const [k,q] of PARTI[nome]){const c=[I(k==='hongkong'?q:mossa(q))];o.push(pezzi(nome+' '+k,tra(A,c)));A=meno(A,c)}o.push(pezzi(nome,A));return o.filter(Boolean)}).concat(PF['Hong Kong S.A.R.'].map(([k,P])=>['HK '+k,P]))};
+export const PV={China:PF.China.flatMap(([nome,P])=>{if(!PARTI[nome])return[[nome,P]];let A=P.flat().map(I);const o=[];for(const [k,q] of PARTI[nome]){const c=[I(mossa(q))];o.push(pezzi(nome+' '+k,tra(A,c)));A=meno(A,c)}o.push(pezzi(nome,A));return o.filter(Boolean)}).concat(PF['Hong Kong S.A.R.'].map(([k,P])=>['HK '+k,P]))};
 // fuori dal gioco: la Cina dei deserti e degli altopiani
 const VUOTI=/^(Xinjiang|Xizang|Qinghai|Inner Mongol alxa|Gansu ovest|Sichuan ovest)$/;PV.Altopiani=PV.China.filter(p=>VUOTI.test(p[0]));PV.China=PV.China.filter(p=>!VUOTI.test(p[0]));
 PV.Borneo=PF.Malaysia.filter(p=>/Sabah|Sarawak|Labuan/.test(p[0]));PV.Malaya=PF.Malaysia.filter(p=>!/Sabah|Sarawak|Labuan/.test(p[0]));
@@ -90,7 +89,7 @@ export const FIUMI=[
  [3,[[119,37.7],[117.2,36.8],[115.6,35.6],[113.8,34.9],[111.2,34.8],[110.3,34.7],[110.5,36.5],[110.9,38.6],[111.3,39.9],[109.5,40.5],[107,40.5],[106.5,39],[105.6,37.6],[103.9,36.1],[102.6,35.8]]],
  [2.2,[[113.4,22.8],[112.6,23.1],[111.3,23.5],[109.6,23],[107.4,22.9]]],
  [2.6,[[106.6,9.9],[105.2,11.3],[105,12],[106,13.6],[105.7,15.1],[104.8,16.6],[104.3,17.6],[102.5,17.9],[101.8,19.5],[100.3,20.3],[100.9,22],[99.4,25.3],[98.8,27.6]]],
- [2.2,[[106.5,20.3],[105.8,21.1],[104.3,22.3],[103,23.4]]],
+ [2.2,[[106.5,20.25],[106.2,20.7],[105.8,21.1],[105.2,21.3],[104.9,21.8],[104.2,22.1],[103.9,22.6],[103.2,22.9],[102.7,23.5]]],
  [2.4,[[95.2,16],[95.3,18.6],[94.7,20.5],[96,22],[96.1,24],[97.3,25.6]]],
  [1.8,[[100.5,13.6],[100.3,15.3],[99.9,17.2],[99.2,18.8]]],
  [2.4,[[132.2,47.6],[130.3,46.6],[128,45.9],[125.6,45.5],[124.6,45.3]]],
