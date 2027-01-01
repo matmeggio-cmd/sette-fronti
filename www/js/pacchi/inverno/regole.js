@@ -2,7 +2,7 @@
 export default ({R,IDS,NAT,ORDER,U,E,rg,uq,Up,lontano})=>{
  const LINEA=['wfsum','wfmuo','wftai'],MURO=4,CANNONI=3,FORESTA=['wfsal','wftol','wfilo','wflie','wfkuh','wfsuo','wfsla'],TESTA=5,LARGA=8,CODA=2,GELO=4,POSTI=4,SCOPERTI=2;
  const PISTE=[['wfter','wfvii'],['wfsum','wfkot'],['wfrau','wfkak'],['wfsal','wfsor']],NOMI={wfter:'Terijoki',wfvii:'Viipuri',wfsum:'Summa',wfkot:'Kotka',wfrau:'Rautu',wfkak:'Käkisalmi',wfsal:'Salmi',wfsor:'Sortavala'};
- const META={AX:['wfvii','wfhel','wfoul'],AL:['wfpek','wfmur']};
+ const META={AX:['wfvii','wfkak','wfsor'],AL:['wfpek','wfmur']};
  const lato=(g,i)=>g.reg[i].own==='NEU'?null:NAT[g.reg[i].own].s,muro=(g,i)=>LINEA.includes(i)?g.sp.lin?.[i]??MURO:0;
  const truppe=(g,i,s)=>ORDER.reduce((k,n)=>k+(NAT[n].s===s?E.cnt(E.units(g,i,n),'L'):0),0);
  const testa=g=>g.sp.str===g.round?LARGA:TESTA,coda=(g,i)=>FORESTA.includes(i)?Math.max(0,truppe(g,i,'AX')-testa(g)):0;
@@ -26,7 +26,7 @@ export default ({R,IDS,NAT,ORDER,U,E,rg,uq,Up,lontano})=>{
   // IA
   pregio:(g,i)=>(LINEA.includes(i)?4:0)+(FORESTA.includes(i)&&lato(g,i)==='AL'?2:0)+(g.cfg.victory==='cap'&&META[E.foe(lato(g,i)||'AX')].includes(i)?10:0),
   peso(g,n,i){const s=NAT[n].s;if(s==='AX')return muro(g,i)*1.4;const k=coda(g,i);return k?-k*2.4-3:0},
-  presidio:(n,i)=>NAT[n].s==='AL'&&(LINEA.includes(i)||i==='wfvii')?.5:['wfhel','wfoul'].includes(i)?.4:0,
+  presidio:(n,i)=>NAT[n].s==='AL'&&(LINEA.includes(i)||i==='wfvii')?.5:['wfhel','wfkak','wfsor'].includes(i)?.3:0,
   verso(g,n,i){const s=NAT[n].s,m=META[s].filter(j=>lato(g,j)!==s);return s==='AX'&&m.length?Math.max(0,7-lontano(m,i))*(g.cfg.victory==='cap'?1.5:1):0},
   foga:(g,n,i)=>NAT[n].s==='AX'&&LINEA.includes(i)?.85:1,
   // schermo
