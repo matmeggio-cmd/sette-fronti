@@ -85,7 +85,7 @@ body:has(#dlg:not([hidden])) #toast{z-index:6}#link button{flex:none}#link{posit
 .tvl{flex:1;min-height:0;overflow:hidden;color:#c6d9dc}.tvl div{padding:.2vw 0;border-top:1px solid #ffffff18;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #tvb{position:fixed;z-index:3;left:50%;width:58%;top:.8vw;transform:translateX(-50%);background:var(--paper);border-radius:1vw;padding:1.2vw 2vw;font-size:1.4vw;box-shadow:0 1vw 4vw #0009}#tvb[hidden]{display:none}#tvb h1{font-size:4vw}#tvb h2{font-size:3vw}#tvb p{margin:.3vw 0}#tvb .hit{min-height:0}#tvb .die{width:3vw;height:3vw;font-size:1.5vw}#tvb .dice{min-height:3.8vw;padding:.4vw 0}#tvb .bt{margin-top:.5vw}#tvb .sd h3{font-size:1.9vw}#tvb .sd{padding:.7vw}#tvb .sd .ln{padding:.1vw 0}#tvb .sd small,#tvb .ln small{font-size:1.1vw}#tvb .ln b{font-size:1.5vw}#tvb .u{width:2vw;height:2vw}#tvb .flag{width:1.4vw;height:1.4vw}
 #tvi{position:fixed;left:.6vw;bottom:13.6vw;width:23vw;height:17vw;border-radius:.6vw;box-shadow:0 0 0 .2vw #f3f5f1,0 .4vw 1.6vw #0008}
-#tv li span{white-space:nowrap}#tv .flag{flex:none}
+#tv li span{white-space:nowrap;min-width:0;overflow:hidden;text-overflow:ellipsis}#tv li small{flex:none}#tv .flag{flex:none}
 .casa{background:#28545f;border:1.5px solid #4d828d;border-radius:8px;padding:12px;margin:0 0 14px;display:grid;gap:6px;justify-items:start}.casa button{background:#1d4550;border-color:#4d828d;color:#fff}
 
 /* strati animati, mappa in piccolo, viste */
