@@ -16,7 +16,7 @@ export default {
   ss:V('Navi fantasma','nave fantasma','navi fantasma','','fantasma'),dd:V('Corvette stellari','corvetta stellare','corvette stellari','impediscono alle navi fantasma di nascondersi','corvettas'),
   cr:V('Incrociatori stellari','incrociatore stellare','incrociatori stellari','','incrociatores'),cv:V('Navi portacaccia','nave portacaccia','navi portacaccia','','portacaccia'),bb:V('Corazzate stellari','corazzata stellare','corazzate stellari','','corazzatas')},
  base:{spaziale:'inf',alieno:'inf',plasma:'art',drone:'mec',antigrav:'arm',mech:'htk',capsula:'par',scudo:'bun',stellare:'ftr',stellarebis:'tac',orbitale:'bmb',navetta:'tra',fantasma:'ss',corvettas:'dd',incrociatores:'cr',portacaccia:'cv',corazzatas:'bb',
-  infetto:'inf',corridore:'mec',bruto:'htk',sputatore:'art',mostro:'arm',stormo:'ftr',superstite:'inf',barricata:'bun',furgone:'mec'},
+  infetto:'inf',corridore:'mec',bruto:'htk',sputatore:'art',mostro:'arm',stormo:'ftr',superstite:'inf',barricata:'bun',furgone:'mec',trattore:'arm'},
  lessico:{it:{petrolio:'plasma',ferrovia:'navetta',ferrovie:'navette'},en:{oil:'plasma',railway:'shuttle',railways:'shuttles',railroad:'shuttle',railroads:'shuttles'},es:{'petróleo':'plasma',ferrocarril:'enlace',ferrocarriles:'enlaces'}},
  epoche:{futuro:{n:'Futuro',y:'Domani e oltre',d:'Pianeti in guerra e città assediate.',c:'#1f6f7a'}},
  ...disegni};
