@@ -5,7 +5,7 @@ export default {
   FNA:['Gundo Barbarame','Mastro delle porte','Ha scavato metà delle gallerie sotto i monti. L’altra metà, dice, gliel’hanno rubata.'],
   FUO:['Aldemaro di Altamarea','Re navigatore','Era un pescatore prima di essere un re. Conosce ogni scoglio del golfo e ogni debito della corona.'],
   FOR:['Urzag Dentelungo','Capo dei capi','Ha unito dodici tribù promettendo a tutte la stessa città. Ora gli serve quella città.'],
-  FOM:['Vasmoro il Pallido','Signore della cenere','Fu un re, e non ha mai accettato di smettere. Cerca il drago antico da più di mille anni.']},
+  FOM:['Vasmoro il Pallido','Re senza tomba','Fu un re, e non ha mai accettato di smettere. Cerca il drago antico da più di mille anni.']},
  carattere:({T,D,N,k,R,U})=>({
   FEL:k('Passo silenzioso','+2 dadi quando attacca con non più di 4 unità','Colpisce con pochi e poi sparisce fra gli alberi.',[1.06,1],.05,x=>T(x)&&x.mio.length<5,'Il bosco vi ha già visti. Voi no.',['Le foglie si sono richiuse.','Un altro sentiero è di nuovo nostro.'],['Gli alberi ricordano. Torneremo.','Raccogliete le frecce, si riparte.'],'Stanotte si può cantare di nuovo.','Il bosco ricrescerà. Noi, forse.','Anche un ramo storto fa ombra. Il tuo, no.'),
   FNA:k('Muro di scudi','+2 dadi quando difende con almeno 4 unità','Tiene le porte e conta i colpi.',[1.12,1.08],.04,x=>D(x)&&x.mio.length>3,'La porta è chiusa. Potete bussare con la testa.',['Buona pietra. Ora è nostra.','Mettetelo sul conto.'],['Chiudete la galleria dietro di voi!','Una porta si rifà. Un fratello no.'],'Aprite le botti, e poi le porte.','Abbiamo scavato troppo poco, e troppo tardi.','Un nano questo lo scrive nella pietra.'),

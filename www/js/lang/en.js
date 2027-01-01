@@ -515,7 +515,7 @@ s:{
  "Capo dei capi": "Chief of chiefs",
  "Ha unito dodici tribù promettendo a tutte la stessa città. Ora gli serve quella città.": "He united twelve tribes by promising them all the same city. Now he needs that city.",
  "Vasmoro il Pallido": "Vasmoro the Pale",
- "Signore della cenere": "Lord of ash",
+ "Re senza tomba": "King without a grave",
  "Fu un re, e non ha mai accettato di smettere. Cerca il drago antico da più di mille anni.": "He was once a king, and never agreed to stop. He has sought the ancient dragon for more than a thousand years.",
  "Passo silenzioso": "Silent step",
  "+2 dadi quando attacca con non più di 4 unità": "+2 dice when attacking with no more than 4 units",

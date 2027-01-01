@@ -515,7 +515,7 @@ s:{
  "Capo dei capi": "Jefe de jefes",
  "Ha unito dodici tribù promettendo a tutte la stessa città. Ora gli serve quella città.": "Unió doce tribus prometiendo a todas la misma ciudad. Ahora necesita esa ciudad.",
  "Vasmoro il Pallido": "Vasmoro el Pálido",
- "Signore della cenere": "Señor de la ceniza",
+ "Re senza tomba": "Rey sin tumba",
  "Fu un re, e non ha mai accettato di smettere. Cerca il drago antico da più di mille anni.": "Fue rey, y nunca aceptó dejar de serlo. Busca al dragón antiguo desde hace más de mil años.",
  "Passo silenzioso": "Paso silencioso",
  "+2 dadi quando attacca con non più di 4 unità": "+2 dados cuando ataca con 4 unidades como máximo",
