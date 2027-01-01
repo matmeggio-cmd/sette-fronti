@@ -1,7 +1,7 @@
 # Vichinghi, 865
 Vichinghi ¦ Vikings ¦ Vikingos
 Anno 865. La Grande Armata sbarca in Inghilterra. Le navi lunghe risalgono i fiumi, e i re devono scegliere: combattere o pagare. ¦ The year 865. The Great Army lands in England. Longships row up the rivers, and kings must choose: fight or pay. ¦ Año 865. El Gran Ejército desembarca en Inglaterra. Las naves largas remontan los ríos, y los reyes deben elegir: luchar o pagar.
-Popoli del Nord: York e Londra. Regni d’Occidente: Thetford, Hedeby e Jelling. ¦ Northern Peoples: York and London. Western Kingdoms: Thetford, Hedeby and Jelling. ¦ Pueblos del Norte: York y Londres. Reinos de Occidente: Thetford, Hedeby y Jelling.
+Popoli del Nord: York (Deira) e Londra. Regni d’Occidente: Thetford (Anglia orientale), Hedeby e Jelling (Jutland). ¦ Northern Peoples: York (Deira) and London. Western Kingdoms: Thetford (East Anglia), Hedeby and Jelling (Jutland). ¦ Pueblos del Norte: York (Deira) y Londres. Reinos de Occidente: Thetford (Anglia Oriental), Hedeby y Jelling (Jutlandia).
 # Vittoria con un numero di città diverso per schieramento
 Su {0#} città chiave, a fine round ne servono {1#} ({2}) o {3#} ({4}) per vincere. ¦ Of {0} key cities, {1} ({2}) or {3} ({4}) are needed at the end of a round to win. ¦ De {0} ciudades clave, al final de la ronda hacen falta {1} ({2}) o {3} ({4}) para ganar.
 # Unità
