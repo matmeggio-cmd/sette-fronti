@@ -13,7 +13,7 @@ const sole_=(t='#8fa85c',s='#a9bd72')=>cielo('#9fcfd4','#cfe3c8','#ecdfae')+o(13
 const casa=(x,y,k,c='#e9d9b6',t='#b3542f')=>a(x,y,k,p('M-16 0V-18H16V0Z',c)+p('M6 0V-18H16V0Z','#0000001c')+p('M-20-17L0-32L20-17Z',t)+p('M0-32L20-17H6Z','#0000002a')+p('M-4 0V-11H4V0Z','#6b4a33')+p('M-13-14H-7V-8H-13ZM8-14H13V-8H8Z','#5d97b8'));
 const lucciola=(x,y,r=2)=>o(x,y,r*2.8,'#ffe57a33')+o(x,y,r*1.700,'#ffe57a66')+o(x,y,r,'#fff3b0');
 const fungo=(x,y,k,c='#d3623a')=>a(x,y,k,p('M-2.500 0L-2-9H2L2.500 0Z','#efe2c6')+p('M-9-8Q-8-18 0-18Q8-18 9-8Q0-5-9-8Z',c)+o(-3,-13,1.500,'#fbe9cf')+o(3,-11,1.300,'#fbe9cf'));
-const croce=(x,y,r,f='#d8432f',b='#fff')=>o(x,y,r*1.700,b)+p(`M${x-r*.35} ${y-r}h${r*.7}v${r*.65}h${r*.65}v${r*.7}h-${r*.65}v${r*.65}h-${r*.7}v-${r*.65}h-${r*.65}v-${r*.7}h${r*.65}Z`,f);
+const croce=(x,y,r,f='#fff',b='#2f9a5f')=>o(x,y,r*1.700,b)+p(`M${x-r*.35} ${y-r}h${r*.7}v${r*.65}h${r*.65}v${r*.7}h-${r*.65}v${r*.65}h-${r*.7}v-${r*.65}h-${r*.65}v-${r*.7}h${r*.65}Z`,f);
 const bolla=(x,y,w,h,s,d=1)=>p(`M${x-w/2+4} ${y-h/2}H${x+w/2-4}q4 0 4 4V${y+h/2-4}q0 4-4 4H${x+d*6}L${x-d*3} ${y+h/2+8}L${x-d*2} ${y+h/2}H${x-w/2+4}q-4 0-4-4V${y-h/2+4}q0-4 4-4Z`,'#fffaf0')+s;
 const nota=(x,y,k,c)=>a(x,y,k,o(0,0,3.200,c)+ln('M3 0V-14Q8-12 9-7',c,2));
 const arco=(x,y,r,c,w=2.400)=>[1,1.600,2.200].map(k=>ln(`M${x+r*k*.6} ${y-r*k*.8}A${r*k} ${r*k} 0 0 1 ${x+r*k*.6} ${y+r*k*.8}`,c,w)).join('');
