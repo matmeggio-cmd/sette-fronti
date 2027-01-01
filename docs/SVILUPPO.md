@@ -566,6 +566,24 @@ Guerra a pacchetto `pianeti` (`www/js/pacchi/pianeti/`, era `futuro`, anno 2300)
 - Partita in una sera: 700 partite per tipo di dado, Patto al 50% dopo la correzione.
 - Prove: `test/regole-pianeti.test.mjs`.
 
+## Futuro: L'isola del Brusio
+
+Guerra a pacchetto `zombi` (`www/js/pacchi/zombi/`, era `futuro`, anno 2040): un'invasione di zombi sull'isola inventata di Tramonda. 37 territori (due isolette e l'isola dell'Acquario comprese), 5 mari, 4 nazioni, 24 carte. Grande Brusio (`AX`: Folla, Branco) contro Rete dei Vivi (`AL`: Soccorso, Comunità); Serra Sperimentale e Bivio Rosso sono neutrali. Tono da film per ragazzi: gli infetti si fermano e si curano, niente sangue.
+
+- Mappa: `tools/teatri/zombi.mjs` e `zombi-terreno.json`, disegnata da zero con `terreno.py`. L'isola dell'Acquario è unita da due ponti ai Mercati Generali e al Luna Park (`LINKS`). I simboli nuovi (palazzi, ruota, ponte, diga, ospedale, serra e altri) stanno in `www/js/simboli.js` e valgono per ogni mappa.
+- Chi cade si rialza (`dopo`): ogni 3 unità di terra perse dai vivi, barricate escluse, 1 gruppo passa agli infetti rimasti, al massimo 2 per battaglia. Se i vivi eliminano lì almeno 3 infetti e tengono un laboratorio, 1 gruppo guarisce. Con 1 gruppo ogni 2 perdite gli infetti vincevano oltre il 90% delle partite.
+- Il rumore (`g.sp.eco[territorio]=round`): con almeno 3 unità rumorose dei vivi (`art`, `arm`, `htk`, `ftr`, `tac`) il territorio rimbomba nel round dopo. Gli infetti ci arrivano da 2 territori, fino a 4 unità (`gallerie`, `largaGalleria`), con 2 dadi in più. I vivi che attaccano senza unità rumorose hanno 2 dadi in più. La carta «Tutti in pantofole» lo spegne per un round (`g.sp.zitti`).
+- La cura (`g.sp.prov`, `fine`): Ospedale Grande, Serra Sperimentale e Acquario mettono da parte 1 provetta a round, massimo 2, e ne perdono 1 in mano agli infetti. Con 6 provette, dal round 6, vincono i vivi.
+- IA: `pregio` dà valore ai laboratori; gli infetti li cercano finché non sono pieni o se possono svuotarli.
+- In campo, 200 partite tra IA: 29-43 battaglie a partita, 9-13 gruppi rialzati, 6-7 guariti, circa 9 territori che rimbombano.
+- Unità: i nomi (gruppi, lanciatori, staffette, pesi massimi…) valgono per vivi e infetti; le figure cambiano con `fig`. Le Comunità hanno il trattore (`trattore` in `ere/futuro-infetti.js`).
+- Vittoria: 10 città chiave su 13; oppure Bivio Rosso, Mercati Generali e Diga del Lago (Brusio), Bivio Rosso, Stazione Grande e Segheria (Rete); oppure la cura; al più 10 round.
+- Equilibrio IA contro IA, vittorie del Brusio su 200 partite per caso, con 0, 2, 2b, 4 e tutte le regole: dadi con i numeri 53, 55, 50, 56, 47% (città) e 53, 57, 49, 57, 50% (capitali); dadi colorati 49, 52, 51, 47, 54% e 51, 53, 52, 48, 53%. Su altri 200 semi tutti i casi stanno tra 46 e 56%. Nessuna partita senza vincitore; durata media 6,1-6,5 round con i numeri, 7,8-8,1 con i colori.
+- Vittorie con la cura, stessi casi: 8, 8, 8, 6, 15% e 10, 10, 12, 7, 15%; dadi colorati 13, 14, 13, 12, 14% e 14, 15, 12, 12, 14%.
+- È una guerra sensibile: con i dadi colorati e 4 regole, un gruppo in più nella Torbiera porta il Brusio dal 44 al 72%. I rinforzi di `bid` vanno cambiati uno alla volta e rimisurati.
+- Partita in una sera: 700 partite per tipo di dado, base -1 e -5. Finisce prima del round 6, quindi senza cura.
+- Prove: `test/regole-zombi.test.mjs`.
+
 ## Guerra delle due rose: 1455
 
 Guerra a pacchetto (`www/js/pacchi/rose/`, id `rose`, era `medio`, epoca `medioevo`): 37 territori (36 contee e terre vicine più il Lothian scozzese) e 8 mari, 5 casate, 30 carte. Casa di Lancaster (Lancaster, Tudor, Percy) contro Casa di York (York, Gloucester). È pensata più corta delle altre: 8 round al massimo. La mappa nasce da `tools/teatri/rose.mjs` con `FINI=1`, da province vere, con una lente sul Sud-Est; il Richmondshire è staccato dallo Yorkshire e Calais dal Pas-de-Calais. Lancaster è lo schieramento `AX` e York `AL`: così i colori dei pannelli (rosso e blu) seguono le casate.
