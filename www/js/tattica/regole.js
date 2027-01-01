@@ -91,15 +91,15 @@ const CIELI=new Set(B.DALCIELO||[]),capo=(g,u,p)=>[p.a,p.b].some(i=>i===u.x||G.d
 // dove si può scendere: terreno aperto e libero; gli alianti non si posano nei polder
 const zone=(g,t)=>!g.vo||g.me!=='sereno'?[]:T.map((_,i)=>i).filter(i=>TERRA[T[i]].la&&!(t==='ali'&&TERRA[T[i]].pa)&&!su(g,i)&&!PUNTI.some(p=>p.i===i));
 // dadi della contraerea (1-3 toglie 1) e probabilità su 6 di finire nella casella accanto
-const rischio=(g,t,i)=>({d:di(g,altro(g.q)).reduce((a,e)=>a+(e.t==='fla'&&G.dist(e.x,i)<=2?2:G.dist(e.x,i)===1?1:0),0),v:t==='ali'||T[i]==='brughiera'?0:3});
+const rischio=(g,t,i,N=di(g,altro(g.q)))=>({d:N.reduce((a,e)=>a+(e.t==='fla'&&G.dist(e.x,i)<=2?2:G.dist(e.x,i)===1?1:0),0),v:t==='ali'||T[i]==='brughiera'?0:3});
 function atterra(g,t,i){const r=rischio(g,t,i);let x=i;if(r.v&&d6(g)<=r.v){const V=G.V[i].filter(j=>j>=0&&!su(g,j)&&!PUNTI.some(p=>p.i===j));if(V.length)x=V[Math.floor(caso(g)*V.length)]}const p=[...Array(r.d)].filter(()=>d6(g)<=3).length+(TERRA[T[x]].la?0:1);return{v:i,x,p}}
 // i tedeschi fanno saltare un ponte da uno dei due capi: più difficile se sull'altra riva c'è già un nemico. Le cariche si provano una volta sola (g.br)
 const minabili=(g,u)=>!PO||u.s!=='D'||g.q!=='D'||g.fine||u.at||u.f<=0?[]:PO.filter(p=>p.m&&(p.a===u.x||p.b===u.x)&&!g.rp.includes(p.k)&&!g.br.includes(p.k)),soglia=(g,u,p)=>su(g,oltre(p,u.x))?.s==='R'?B.MINA[1]:B.MINA[0];
-function brilla(g,id,k){const u=g.u.find(e=>e.id===id),p=u&&minabili(g,u).find(p=>p.k===k);if(!p)return null;const s=soglia(g,u,p),d=d6(g),ok=d>=s;u.at=1;g.br.push(k);if(ok)g.rp.push(k);g.log.push({t:g.t,s:'D',k:'mina',n:p.n,ok});return{d,s,ok,p,n:u.n}}
+function brilla(g,id,k){const u=g.u.find(e=>e.id===id),p=u&&minabili(g,u).find(p=>p.k===k);if(!p)return null;const s=soglia(g,u,p),d=d6(g),ok=d>=s;u.at=1;g.br.push(k);if(ok)g.rp.push(k);g.log.push({t:g.t,s:'D',k:'mina',n:p.n,p:k,ok});return{d,s,ok,p,n:u.n}}
 // i genieri lavorano un turno intero dalla riva, o da dietro se la riva è tenuta da un reparto amico: il ponte è pronto all'inizio del turno dopo, se sono ancora al loro posto
 const gettabili=(g,u)=>!PO||u.t!=='gen'||u.s!==g.q||g.fine||u.at||u.f<=0?[]:PO.filter(p=>g.rp.includes(p.k)&&capo(g,u,p)&&!di(g,u.s).some(e=>e!==u&&e.ba===p.k));
 function getta(g,id,k){const u=g.u.find(e=>e.id===id),p=u&&gettabili(g,u).find(p=>p.k===k);if(!p)return null;u.mo=u.at=1;u.ba=k;return p}
-const finisci=(g,ev)=>{for(const u of di(g,'R')){if(u.ba&&g.rp.includes(u.ba)&&capo(g,u,PO.find(p=>p.k===u.ba))){g.rp=g.rp.filter(k=>k!==u.ba);ev.push({k:'bailey',s:'R',i:u.x,p:PO.find(p=>p.k===u.ba)})}delete u.ba}};
+const finisci=(g,ev)=>{for(const u of di(g,'R')){if(u.ba&&g.rp.includes(u.ba)&&capo(g,u,PO.find(p=>p.k===u.ba))){g.rp=g.rp.filter(k=>k!==u.ba);g.log.push({t:g.t,s:'R',k:'bailey',p:u.ba});ev.push({k:'bailey',s:'R',i:u.x,p:PO.find(p=>p.k===u.ba)})}delete u.ba}};
 // ---------- fine turno ----------
 const tenuti=(g,s)=>PUNTI.filter(p=>g.own[p.i]===s);
 const valore=(g,s)=>tenuti(g,s).reduce((a,p)=>a+p.v,0);
@@ -118,7 +118,7 @@ const incassa=g=>{if(g.t>1||g.q==='D')g.ri[g.q]=Math.min(RISERVE[g.q].max,g.ri[g
 // dove possono arrivare: caselle libere, collegate ai rifornimenti e lontane dai nemici
 const porte=(g,s=g.q,F=rifornite(g,s),t='')=>{if(typeof F==='string'){t=F;F=rete(g,s)}if(s==='R'&&CIELI.has(t))return zone(g,t);if(RISERVE[s].porte)return RISERVE[s].porte(g,E_);const N=di(g,altro(s));return RISERVE[s].dove(g,E_).filter(i=>g.own[i]===s&&F.has(i)&&!su(g,i)&&!N.some(e=>G.dist(e.x,i)<2))};
 const listino=s=>Object.entries(RISERVE[s].tipi).map(([t,[c,f,n]])=>({t,c,f,n}));
-const compra=(g,t,i)=>{const s=g.q,v=RISERVE[s].tipi[t];if(!v||g.fine||g.ri[s]<v[0]||!(PO?porte(g,s,t):porte(g)).includes(i))return null;g.ri[s]-=v[0];const la=s==='R'&&CIELI.has(t)?atterra(g,t,i):null;if(la){i=la.x;la.p=Math.min(la.p,v[1]-2);g.vo--}const u=nuovo(g,[s,t,i,v[1],0,la&&B.nome?.(g,t,i)||`${++g['n'+s]}ª riserva: ${v[2]}`]);if(la){u.f-=la.p;g.persi[s]+=la.p;u.sc=B.SCORTE;u.la=la}u.mo=1;u.at=la?0:1;u.ar=g.t;g.u.push(u);prendi(g,i,s);return u};
+const compra=(g,t,i)=>{const s=g.q,v=RISERVE[s].tipi[t];if(!v||g.fine||g.ri[s]<v[0]||!(PO?porte(g,s,t):porte(g)).includes(i))return null;g.ri[s]-=v[0];const la=s==='R'&&CIELI.has(t)?atterra(g,t,i):null;if(la){i=la.x;la.p=Math.min(la.p,v[1]-2);g.vo--}const u=nuovo(g,[s,t,i,v[1],0,la&&B.nome?.(g,t,i)||`${++g['n'+s]}ª riserva: ${v[2]}`]);if(la){u.f-=la.p;g.persi[s]+=la.p;u.sc=B.SCORTE;u.la=la;g.log.push({t:g.t,s,k:'lancio',z:i,a:t==='ali'?1:0})}u.mo=1;u.at=la?0:1;u.ar=g.t;g.u.push(u);prendi(g,i,s);return u};
 // le partite salvate prima delle riserve
 const adatta=g=>{g.ri??={R:0,D:0};g.nR??=0;g.nD??=0;g.mc??=0;g.vi??=[];return g};
 // una partita letta da un file deve avere solo cose che esistono
