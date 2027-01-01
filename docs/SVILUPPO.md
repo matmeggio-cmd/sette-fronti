@@ -490,6 +490,7 @@ Pacchetto `www/js/pacchi/samurai/` (id `samurai`, era `medio`, epoca `medioevo`)
 - Vittoria: 11 città chiave su 16, oppure Kiyosu ed Edo (Ovest), Sawayama e Osaka (Est); dopo 10 round vince chi ha guadagnato più valore strategico.
 - Equilibrio vittorie dell'Ovest su 200 partite per caso, con 0, 2 (eventi e comandanti), 2 (tecnologie e unità), 4 e tutte le regole: dadi con i numeri 52, 54, 50, 55, 50% (città) e 51, 53, 49, 55, 50% (capitali); dadi colorati 49, 54, 55, 47, 53% e 49, 54, 55, 46, 53%. Nessuna partita senza vincitore. Con le capitali quasi tutte le partite arrivano al round 10. Con i comandanti accesi l'Ovest gioca meglio: per questo in `bid` i rinforzi vanno all'Est.
 - Partita in una sera: base 0 (carte e comandanti +2, tecnologie −2) e −4 (unità e comandanti +2, carte −1). Con 0, 2, 2b, 4 e tutte le regole l’Ovest vince il 49, 53, 52, 53, 51% e il 46, 46, 54, 44, 52% di 200 partite; prima due casi erano al 68 e al 65%.
+- Partita in una sera: base 0 (carte e comandanti +2, tecnologie −2) e −4 (unità e comandanti +2, carte −1). Con 0, 2, 2b, 4 e tutte le regole l’Ovest vince il 49, 53, 52, 53, 51% e il 46, 46, 54, 44, 52% di 200 partite; prima due casi erano al 68 e al 65%.
 - Prove: `test/regole-samurai.test.mjs`.
 
 ## Vichinghi: 865
