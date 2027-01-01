@@ -1,10 +1,10 @@
 // Agio: colori distinguibili senza distinguere le tinte, testo più grande, vibrazione. Scelte di ogni dispositivo, non della partita.
-import {NAT,R,IDS} from './data.js';import {TEATRI} from './teatri.js';import {SCEN,alCambio,attuale} from './modes.js';import {native} from './net.js';
+import {NAT,R,IDS} from './data.js';import {TEATRI} from './teatri.js';import {SCEN,alCambio,attuale} from './modes.js';import {native} from './net.js';import {PACCHI} from './pacchi.js';
 export const agio={cb:false,tx:1,vib:true,scos:true},TX=[1,1.18,1.36];
 // ---------- colori: uno schieramento caldo e uno freddo; dentro lo schieramento cambia la luminosità ----------
 const ORI={};for(const n in NAT)ORI[n]=NAT[n].c;
-export const CALDI=['#c9541c','#ecb92f','#7a3212'],FREDDI=['#2d74b5','#86c1e6','#27406f','#bfdde2'];
-export function colori(){for(const k in TEATRI){const A=SCEN[attuale],S=(A?.th||'ww')===k?A:Object.values(SCEN).find(s=>(s.th||'ww')===k),q={AX:0,AL:0};for(const n of new Set([...S.nat,...TEATRI[k].ord])){const s=S.sides[n]||NAT[n].s;NAT[n].c=agio.cb?(s==='AX'?CALDI:FREDDI)[q[s]++]||ORI[n]:ORI[n]}}
+export const CALDI=['#c9541c','#ecb92f','#7a3212'],FREDDI=['#2d74b5','#86c1e6','#27406f','#bfdde2'];export const QUARTO='#5fa8a8'; // nelle guerre a pacchetto il quarto freddo non deve somigliare al bianco dei neutrali
+export function colori(){for(const k in TEATRI){const A=SCEN[attuale],S=(A?.th||'ww')===k?A:Object.values(SCEN).find(s=>(s.th||'ww')===k),q={AX:0,AL:0};for(const n of new Set([...S.nat,...TEATRI[k].ord])){const s=S.sides[n]||NAT[n].s;ORI[n]??=NAT[n].c;const C=s==='AX'?CALDI:PACCHI[k]?[...FREDDI.slice(0,3),QUARTO]:FREDDI;NAT[n].c=agio.cb?C[q[s]++]||ORI[n]:ORI[n]}}
   if(globalThis.document)for(const n in ORI)document.querySelector(`#fc-${n} rect`)?.setAttribute('fill',NAT[n].c)}
 alCambio.push(()=>{if(agio.cb)colori()});
 export const setCb=v=>{v=!!v;if(v===agio.cb)return;agio.cb=v;colori();if(globalThis.document)document.documentElement.classList.toggle('cb',v)};

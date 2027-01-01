@@ -4,7 +4,7 @@ import {noteDi,statoDi,oltremare,chiuso} from '../www/js/regole.js';
 const nuova=(o={})=>E.newGame({human:[],scen:'secessione',combat:'d6',victory:'vc',seed:5,...o}),vuota=g=>{for(const i in g.reg)g.reg[i].u={};return g};
 const pronta=round=>{const g=nuova();if(round)g.round=round;E.phaseEconomy(g);E.turnOrder(g);E.launchCarriers(g);return vuota(g)},note=(g,i)=>E.createBattle(g,i).notes.join(' '),combatti=(g,i)=>{for(const _ of E.runBattle(g,E.createBattle(g,i)));};
 const PORTI=['cwnor','cwwil','cwcha','cwsav','cwmob','cwnol','cwgal'],OVEST=['cwark','cwshr','cwgal','cwtex','cwokl','cwmow'];
-test('blocco navale: 1 denaro e 1 ferro per porto aperto, solo alla Confederazione',()=>{
+test('blocco navale: 1 moneta e 1 ferro per porto aperto, solo alla Confederazione',()=>{
  const g=vuota(nuova()),somma=()=>['TVI','TTE'].reduce((s,n)=>s+oltremare(g,n)[0],0);assert.equal(somma(),7);assert.deepEqual(oltremare(g,'TVI'),[4,4,0]);assert.deepEqual(oltremare(g,'TTE'),[3,3,0]);assert.equal(oltremare(g,'TPO'),null);assert.equal(oltremare(g,'TOV'),null);
  E.add(g,'cwsca','TPO','dd',1);assert.equal(somma(),5,'una nave davanti a Charleston chiude anche Savannah');E.add(g,'cwsca','TVI','cr',1);assert.equal(somma(),7,'il mare conteso non è bloccato');
  E.add(g,'cwsge','TPO','tra',3);assert.equal(somma(),7,'i vaporetti non bloccano');g.reg.cwnol.own='TOV';assert.equal(somma(),6);for(const i of PORTI)g.reg[i].own='TPO';assert.equal(somma(),0)});

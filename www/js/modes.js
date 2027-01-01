@@ -117,7 +117,7 @@ export const has=(g,m)=>!!g.cfg.mods?.[m];
 export const inPlay=(g,i)=>{if(g.reg&&!(i in g.reg))return false;const p=SCEN[g.cfg.scen]?.play;return !p||p.includes(i)};
 // le epoche del menu: ogni scenario sta in una sola, in ordine di data. v: due comandanti rivali, m: mappa di sfondo
 const EP={
-  gg:{n:'Grande Guerra',y:'1914–1918',d:'Trincee, gas e cavalleria.',c:'#7a5a3a',v:['WGE','WFR'],m:'1914',s:['1914','caporetto'],t:['gallipoli','jutland']},
+  gg:{n:'Grande Guerra',y:'1914–1920',d:'Trincee, gas e cavalleria.',c:'#7a5a3a',v:['WGE','WFR'],m:'1914',s:['1914','caporetto'],t:['gallipoli','jutland']},
   ww:{n:'Seconda guerra mondiale',y:'1939–1945',d:'Dalla Polonia alle isole del Pacifico.',c:'#9c3226',v:['GER','UK'],m:'1942',s:['1939','east','1942','pac','alamein','stalingrado','1943','sicilia','normandia'],t:['midway','arnhem','ardenne','iwojima','berlino']},
   gf:{n:'Guerra fredda',y:'1946–1982',d:'Corea, Cuba, Vietnam, Falkland. E l’allarme atomico.',c:'#2c6b8a',v:['CSU','CUS'],m:'fredda',s:['1946','corea','fredda','viet','falkland'],t:['kippur']}};
 // le guerre dei pacchi entrano nella loro epoca in ordine di data (campo data); le epoche nuove appaiono quando hanno almeno una guerra

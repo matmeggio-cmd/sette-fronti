@@ -204,3 +204,6 @@ in mano antibolscevica ¦ in anti-Bolshevik hands ¦ en manos antibolcheviques
 Bandiera polacca su {0} ¦ Polish flag over {0:n} ¦ Bandera polaca {0:in}
 {0} in mano polacca ¦ {0} in Polish hands ¦ {0}, en manos polacas
 in mano polacca ¦ in Polish hands ¦ en manos polacas
+Un treno amico vicino, sulla stessa linea, dà 1 dado in più in battaglia. ¦ A friendly train nearby, on the same line, gives 1 extra die in battle. ¦ Un tren amigo cercano, en la misma línea, da 1 dado más en la batalla.
+Dal round 2 una campagna lasciata senza truppe può ribellarsi. Basta 1 unità per evitarlo. ¦ From round 2 countryside left without troops may revolt. 1 unit is enough to prevent it. ¦ Desde la ronda 2 un campo sin tropas puede sublevarse. Basta 1 unidad para evitarlo.
+Tra Rossi e Bianchi, chi vince arruola una parte dei soldati sconfitti. ¦ Between Reds and Whites, the winner enlists some of the beaten soldiers. ¦ Entre Rojos y Blancos, quien gana recluta a parte de los soldados vencidos.

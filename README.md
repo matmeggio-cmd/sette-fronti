@@ -24,18 +24,29 @@ Nessuno aspetta il turno degli altri: si pianifica nello stesso momento, di nasc
 
 - **Ordini segreti.** I piani di tutti si svelano insieme. Indovinare le mosse altrui conta quanto fare bene le proprie.
 - **Patti e tradimenti.** Proponi una tregua segreta al nemico. Rispettala e guadagni una medaglia. Tradisci, e lo leggeranno tutti sul giornale.
-- **Carte nazionali.** Ogni nazione ha un mazzo segreto: 319 carte in tutto, da giocare coperte insieme agli ordini.
+- **Carte nazionali.** Ogni nazione ha un mazzo segreto: 739 carte in tutto, da giocare coperte insieme agli ordini.
 - **Comandanti con un carattere.** Ognuno ha un'abilità, un modo di combattere e qualcosa da dire.
 - **Trofei a fine partita.** Premiano come hai giocato e come hai trattato gli altri.
-- **Medaglie ed equipaggiamento.** 30 medaglie e 22 trofei aprono dadi, mimetiche, cornici e titoli. Cambiano solo l'aspetto, mai le regole.
+- **Medaglie ed equipaggiamento.** 47 medaglie e 22 trofei aprono dadi, mimetiche, cornici e titoli. Cambiano solo l'aspetto, mai le regole.
 
-## Venti scenari
+## 39 scenari
 
 | Scenario | Di che si tratta |
 |---|---|
+| **Atene contro Sparta 431 a.C.** | Atene ha le navi e l’argento delle isole, Sparta ha i soldati migliori: vince chi impara a combattere la guerra dell’altra |
+| **Alessandro Magno 334 a.C.** | Un piccolo esercito passa in Asia e sfida l’impero più grande del mondo, capitale dopo capitale |
+| **Roma contro Cartagine 218 a.C.** | Annibale è sulle Alpi con gli elefanti, e in mezzo c’è un solo mare |
+| **Vichinghi 865** | Navi lunghe che risalgono i fiumi e regni che pagano per avere pace |
+| **Guerra delle due rose 1455** | Due rami della stessa famiglia, una corona e un re che passa di mano in mano |
+| **Giappone dei samurai 1600** | Due eserciti si contendono il Giappone, e qualche signore non ha ancora scelto da che parte stare |
+| **Napoleone 1805** | Un uomo contro quattro potenze, da Lisbona a Mosca |
+| **Guerra civile americana 1861** | Treni, fiumi e porti bloccati: in gioco c’è la fine della schiavitù |
+| **Guerra franco-prussiana 1870** | I treni tedeschi corrono verso il Reno, e Parigi si prepara all’assedio |
 | **Grande Guerra 1914** | Trincee, gas e cavalleria, dal Belgio al Caucaso |
 | **Caporetto e il Piave 1917** | Una sola battaglia, in 44 zone: sfonda e corri, o ritirati e tieni il fiume |
+| **Guerra civile russa 1919** | Rossi, Bianchi e popoli che vogliono uno Stato, lungo le ferrovie |
 | **Settembre 1939** | La Polonia è sola. URSS e Stati Uniti non sono ancora in guerra |
+| **Guerra d’inverno 1939** | La Finlandia resiste nella neve contro un esercito molto più grande |
 | **Primavera 1942** | La guerra al culmine, in tutto il mondo |
 | **Stalingrado 1942** | Una sola battaglia, in 40 zone: chiudi la sacca, o tieni aperta la strada dei rifornimenti |
 | **Inizio 1943** | La svolta: si combatte dentro Stalingrado |
@@ -50,13 +61,18 @@ Nessuno aspetta il turno degli altri: si pianifica nello stesso momento, di nasc
 | **Arnhem 1944** | Battaglia tattica a esagoni: paracadutisti e alianti da lanciare dove si vuole, ponti che saltano e una strada sola fino al Reno |
 | **Iwo Jima 1945** | Battaglia tattica a esagoni: un’isola di cenere nera, gallerie da cui il nemico riappare e ingressi da chiudere uno per uno. Riserve scelte da chi gioca. Per un giocatore, contro il computer |
 | **Ardenne 1944** | Battaglia tattica a esagoni: neve, nebbia e una corsa verso la Mosa. Riserve scelte da chi gioca. Per un giocatore, contro il computer |
+| **Arnhem 1944** | Battaglia tattica a esagoni: paracadutisti e alianti da lanciare dove si vuole, ponti che saltano e una strada sola fino al Reno |
 | **Berlino 1945** | Battaglia tattica a esagoni: dieci giorni, casa per casa, un reparto alla volta. Per un giocatore, contro il computer |
 | **Guerra fredda 1946** | Storia alternativa: e se la pace non reggesse? |
+| **Asia 1948** | La Cina decide la sua guerra civile, e più a sud gli imperi europei trovano chi non li vuole più |
 | **Corea 1950** | Resisti a Busan, sbarca a Inchon |
 | **Guerra fredda 1962** | I missili sono a Cuba. Vinci senza far scattare l'allarme atomico |
 | **Vietnam 1965** | Giungla, elicotteri e un sentiero che nessuno riesce a chiudere |
 | **Falkland/Malvine 1982** | Una sola battaglia, in 31 zone: una flotta che viene da lontano, i jet sulla costa, le isole da riprendere |
 | **El Alamein 1942** | Una sola battaglia, in 34 zone: poco petrolio, campi minati e una sola porta fra il mare e la depressione di Qattara |
+| **I mondi del Faro** | Fantascienza: nove mondi attorno a una stella morta, e qualcuno che vuole spegnerla |
+| **L’isola del Brusio** | Zombi: i vivi cercano una cura, gli infetti seguono ogni rumore |
+| **Terre di Aurenda** | Fantasy: elfi, nani e uomini contro orchi e ombre. In mezzo dorme un drago |
 
 C'è anche la **sfida del giorno**: una battaglia breve, la stessa per tutti, con tre stelle da conquistare.
 

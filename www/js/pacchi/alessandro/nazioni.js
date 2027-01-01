@@ -14,7 +14,7 @@ export default {
  nel:'aeprp aeida aemal aecat',
  schieramenti:{Macedonia:'la',Persia:'la'},
  doti:{
-  XMA:[v('Miniere del Pangeo: 1 denaro in più a round.','res',{v:[1,0,0]})],
+  XMA:[v('Miniere del Pangeo: 1 moneta in più a round.','res',{v:[1,0,0]})],
   XGR:[v('Cavalieri tessali: +2 dadi quando attacca con almeno 2 squadroni di cavalleria leggera.','atk',{u:'mec',m:2,d:2})],
   XPE:[v('Cavalleria delle satrapie: +2 dadi quando difende con almeno 2 squadroni di cavalleria leggera.','def',{u:'mec',m:2,d:2})],
   XSA:[v('Rematori fenici: +2 dadi nelle battaglie navali.','sea',{d:2})],

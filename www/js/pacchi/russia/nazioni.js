@@ -5,7 +5,7 @@ export default {
   LMO:{n:'Armata Rossa',a:'l’',c:'#b03a33',th:9,cap:'rvmos',el:'budenov',ag:'rossa',no:'',mx:{inf:7,art:2.6,mec:1.3,arm:1,htk:1.1,ftr:.3,bun:.3,mar:.2,dd:.1}},
   LPI:{n:'Guardie di Pietrogrado',a:'le',c:'#d9845f',th:9,cap:'rvpie',el:'budenov',ag:'rossa',no:'',mx:{inf:7,art:2.4,mec:1.1,arm:.8,htk:.9,ftr:.3,bun:.4,mar:.8,dd:.3,ss:.1}},
   LDE:{n:'Armate del Sud',a:'le',c:'#4a6c9e',th:9,max:6,cap:'rvkub',el:'cap',ag:'antibolscevica',no:'',mx:{inf:5.5,art:2.4,mec:2.2,arm:1,htk:.9,ftr:.4,bun:.4,mar:.1,dd:.2,cr:.1}},
-  LKO:{n:'Armata di Siberia',a:'l’',c:'#5d8f6d',th:9,max:6,cap:'rvoms',el:'papacha',ag:'antibolscevica',no:'',mx:{inf:7,art:2.4,mec:1.5,arm:.6,htk:1,ftr:.2,bun:.5,mar:.1,dd:.1}},
+  LKO:{n:'Armata di Siberia',a:'l’',c:'#24908c',th:9,max:6,cap:'rvoms',el:'papacha',ag:'antibolscevica',no:'',mx:{inf:7,art:2.4,mec:1.5,arm:.6,htk:1,ftr:.2,bun:.5,mar:.1,dd:.1}},
   LPO:{n:'Polonia',a:'la',c:'#c9a552',th:9,max:5,cap:'rvvar',el:'rogat',ag:'polacca',no:'mar',fig:{mec:'lanciere'},mx:{inf:6.5,art:2.6,mec:1.8,arm:.7,htk:.7,ftr:.5,bun:.5}}},
  // chi manca non vuole l’articolo: Mosca, Kiev, Omsk…
  arti:{la:'rvcri rvcau rvtom',il:'rvdon','l’':'rvest'},

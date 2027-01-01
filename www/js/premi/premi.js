@@ -4,7 +4,7 @@ import {NAT} from '../data.js';import {SCEN,TATTICHE,EPOCHE} from '../modes.js';
 const LV={easy:1,norm:2,hard:3},METE=['vc','cap','eco','lim','sera'],ha=(o,k)=>Object.hasOwn(o,k),n_=o=>Object.keys(o||{}).length,S_=r=>Object.values(r||{});
 const int=(x,max)=>Number.isInteger(x)&&x>0?Math.min(x,max):0,og=x=>x&&typeof x==='object'&&!Array.isArray(x)?x:{};
 // si accettano chiavi dalla forma giusta anche se qui non si conoscono (le situazioni della sfida, per esempio): scartarle cancellerebbe progressi
-const chiave=k=>/^\w{1,16}$/.test(k)&&!k.startsWith('__'),mappa=(x,ok,max)=>{const o={};let n=0;for(const k in og(x))if(ha(x,k)&&ok(k)&&int(x[k],max)&&n++<80)o[k]=int(x[k],max);return o};
+const chiave=k=>/^\w{1,16}$/.test(k)&&!k.startsWith('__'),mappa=(x,ok,max)=>{const o={};let n=0;for(const k in og(x))if(ha(x,k)&&ok(k)&&int(x[k],max)&&n++<240)o[k]=int(x[k],max);return o};
 export const vuota=()=>({g:0,p:0,v:0,w:{},n:{},s:{},m:{},l:{},b:{},x:{},o:{},d:{},sd:{},k:{na:0,ae:0,di:0,mp:0},am:0,sq:0,sc:0,lr:0,u:[]});
 const BAND=['tut','hard','fast','parola','doppio','rivincita','insieme'];
 // l: livello migliore vinto (1–3) · b: parti con cui si è vinto (1 AX, 2 AL, 3 tutte e due) · x: perse · o: obiettivi · d: dadi · sd: situazioni della sfida · k: navi, aerei, difese, vittorie con meno perdite
@@ -35,10 +35,10 @@ export const TROFEI={
   sponde:['Le due sponde','Vinci la stessa battaglia da una parte e poi dall’altra.',['cornice','ottone'],c=>[Math.max(0,...S_(c.b).map(x=>x===3?2:1)),2]],
   dadi:['Numeri e colori','Vinci una partita con i dadi numerati e una con quelli colorati.',['dadi','bachelite'],c=>[n_(c.d),2]],
   strade:['Tre strade','Vinci con tre obiettivi diversi, scelti in «Nuova partita».',['sfondo','tenda'],c=>[n_(c.o),3]],
-  epoche:['Tre epoche','Vinci una battaglia in ogni epoca del menu.',['sfondo','ottone'],c=>[S_(EPOCHE).filter(e=>EP(e).some(k=>c.w[k])).length,n_(EPOCHE)]],
+  epoche:['Tre epoche','Vinci una battaglia in tre epoche diverse del menu.',['sfondo','ottone'],c=>[S_(EPOCHE).filter(e=>EP(e).some(k=>c.w[k])).length,3]],
   atlante:['Giro d’orizzonte','Vinci su 6 mappe diverse, a esagoni o no.',['cornice','alloro'],c=>[fra(c,OGNI()),6]],
   deserto:['Dal deserto all’isola','Vinci a El Alamein e in Sicilia.',['mimetica','deserto'],c=>[fra(c,['alamein','sicilia']),2]],
-  trincee:['Fango e filo spinato','Vinci tre battaglie della Grande Guerra.',['dadi','pietra'],c=>[fra(c,['1914','caporetto','gallipoli','jutland']),3]],
+  trincee:['Fango e filo spinato','Vinci tre battaglie della Grande Guerra.',['dadi','pietra'],c=>[fra(c,EP(EPOCHE.gg)),3]],
   est:['Dal Volga alla Sprea','Vinci Fronte orientale, Stalingrado e Berlino.',['mimetica','inverno'],c=>[fra(c,['east','stalingrado','berlino']),3]],
   blocchi:['Oltre la cortina','Vinci 3 battaglie dell’epoca Guerra fredda.',['dadi','acciaio'],c=>[fra(c,EP(EPOCHE.gf)),3]],
   misura:['Senza sprechi','Vinci 4 partite in cui la tua parte perde meno del nemico.',['dadi','avorio'],c=>[c.k.mp,4]],
@@ -54,11 +54,14 @@ export const TROFEI={
   linea:['Linea rossa','Vinci la guerra fredda del 1962 con l’allarme atomico a 4 o 5.',['titolo','filo'],c=>[c.lr,1],{se:1}]};
 export const vinti=c=>Object.keys(TROFEI).filter(k=>{const[a,b]=TROFEI[k][3](c);return a>=b});
 // ---------- metalli: 0 non vinta, 1 bronzo, 2 argento, 3 oro ----------
-export const SC={giungla:'viet',parallelo:'corea',trincea:'1914',disgelo:'fredda',spiaggia:'normandia',vulcano:'sicilia',sabbia:'alamein',isole:'falkland',argine:'caporetto',tenaglia:'stalingrado',macerie:'berlino',nebbia:'ardenne',alture:'gallipoli',ponte:'midway',duefronti:'kippur',corridoio:'arnhem',fila:'jutland',sottoterra:'iwojima'};
-const mondi=()=>Object.keys(SCEN).filter(k=>!SCEN[k].sfida),SOGLIE={vittoria:[c=>c.v,()=>[1,10,25],'vittorie'],mondo:[c=>fra(c,mondi()),()=>[6,12,mondi().length],'scenari'],maestro:[c=>Math.max(liv(c,3),c.hard?1:0),()=>[1,3,6],'battaglie'],tre:[(c,r)=>S_(r).filter(x=>x.st===3).length,()=>[1,5,15],'sfide'],veterano:[(c,r)=>S_(r).filter(x=>x.st).length,()=>[15,30,60],'sfide'],
+export const SC={giungla:'viet',parallelo:'corea',trincea:'1914',disgelo:'fredda',spiaggia:'normandia',vulcano:'sicilia',sabbia:'alamein',isole:'falkland',argine:'caporetto',tenaglia:'stalingrado',macerie:'berlino',nebbia:'ardenne',alture:'gallipoli',ponte:'midway',duefronti:'kippur',corridoio:'arnhem',fila:'jutland',sottoterra:'iwojima',
+  elmo:'grecia',nodo:'alessandro',elefante:'roma',drakkar:'vichinghi',rosa:'rose',torii:'samurai',bicorno:'napoleone',casa:'secessione',pallone:'prussia',blindato:'russia',sci:'inverno',pagoda:'asia48',drago:'fantasy',provetta:'zombi',pianeta:'pianeti'};
+const mondi=()=>Object.keys(SCEN).filter(k=>!SCEN[k].sfida),SOGLIE={vittoria:[c=>c.v,()=>[1,10,25],'vittorie'],mondo:[c=>fra(c,mondi()),()=>[6,12,16],'scenari'],maestro:[c=>Math.max(liv(c,3),c.hard?1:0),()=>[1,3,6],'battaglie'],tre:[(c,r)=>S_(r).filter(x=>x.st===3).length,()=>[1,5,15],'sfide'],veterano:[(c,r)=>S_(r).filter(x=>x.st).length,()=>[15,30,60],'sfide'],
   sette:[c=>Object.keys(c.n).filter(n=>ha(NAT,n)).length,()=>[7,15,25],'nazioni']};
 export const UNICHE=['battesimo','fronti','lampo','parola','doppio','rivincita','compagnia','settimana'];
 export function metallo(id,c,r={},base=()=>false){let t=0;if(SC[id])t=c.w[SC[id]]?c.l[SC[id]]||1:0;else if(id==='sette')t=base()?1+SOGLIE.sette[1]().slice(1).filter(x=>SOGLIE.sette[0](c)>=x).length:0;else if(SOGLIE[id])t=SOGLIE[id][1]().filter(x=>SOGLIE[id][0](c,r)>=x).length;else t=base()?1:0;return Math.max(t,c.m[id]||0)}
+// ripiani della bacheca: le imprese, poi le guerre di ogni epoca nell’ordine del menu
+export const RIPIANI=()=>{const d=k=>Object.entries(EPOCHE).find(([,e])=>EP(e).includes(SC[k]))?.[0],o=Object.fromEntries([['imprese',[]],...Object.keys(EPOCHE).map(e=>[e,[]])]);return[o,k=>o[d(k)||'imprese'].push(k),k=>k==='imprese'?'Imprese':EPOCHE[k].n]};
 // che cosa manca al metallo dopo: {l:livello} oppure [fatto, serve, che cosa]
 export function manca(id,c,r,t){if(t>2||t<1||UNICHE.includes(id))return null;if(SC[id])return{l:t+1};const[f,s,u]=SOGLIE[id];return[f(c,r),s()[t],u]}
 // ---------- equipaggiamento ----------

@@ -204,3 +204,6 @@ in mano nazionalista ¦ in Nationalist hands ¦ en manos nacionalistas
 Bandiera degli insorti su {0} ¦ Insurgent flag over {0:n} ¦ Bandera de los insurgentes {0:in}
 {0} in mano ai Viet Minh e insorti ¦ {0} in insurgent hands ¦ {0}, en manos de los insurgentes
 in mano ai Viet Minh e insorti ¦ in insurgent hands ¦ en manos de los insurgentes
+Una città nazionalista tagliata fuori cambia parte dopo un round, se nessun aereo la rifornisce. ¦ A cut-off Nationalist city changes sides after a round, unless an aircraft supplies it. ¦ Una ciudad nacionalista aislada cambia de bando tras una ronda, si ningún avión la abastece.
+Dove non si combatte, le difese dei rivoluzionari crescono a ogni round. ¦ Where there is no fighting, the revolutionaries’ defenses grow every round. ¦ Donde no se combate, las defensas de los revolucionarios crecen cada ronda.
+La Cina nazionalista perde metà delle sue risorse a ogni round: meglio spenderle subito. ¦ Nationalist China loses half of its resources every round: better spend them at once. ¦ La China nacionalista pierde la mitad de sus recursos cada ronda: mejor gastarlos enseguida.

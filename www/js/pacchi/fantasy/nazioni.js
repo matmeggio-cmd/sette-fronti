@@ -3,7 +3,7 @@ const v=(t,k,o={})=>({t,k,...o});
 export default {
  naz:{
   FEL:{n:'Elfi',a:'gli',c:'#5c9a5a',th:7,cap:'fyfog',el:'cap',ag:'elfica',no:'arm htk bmb tac ss mar',mx:{inf:5,art:2,mec:1.8,ftr:1.2,bun:.4,dd:.2},fig:{inf:'elfo',mec:'cervo'}},
-  FNA:{n:'Nani',a:'i',c:'#c08a3e',th:9,cap:'fymar',el:'cap',ag:'nanica',no:'mec ftr bmb tac ss dd cr mar',asciutta:1,mx:{inf:5,art:3,arm:2,htk:.6,bun:.5},fig:{inf:'nano',art:'cannonenano',htk:'golem'}},
+  FNA:{n:'Nani',a:'i',c:'#c08a3e',th:9,cap:'fymar',el:'cap',ag:'nanica',no:'mec ftr bmb tac ss dd cr mar',asciutta:1,mx:{inf:5,art:3,arm:2,htk:.6,bun:.5},fig:{inf:'nano',art:'balistanano',htk:'golem'}},
   FUO:{n:'Uomini',a:'gli',c:'#5a88bd',th:7,cap:'fyalt',el:'cap',ag:'degli uomini',no:'arm htk bmb tac ss',mx:{inf:5,art:2.4,mec:2,ftr:1.4,mar:.6,cr:.4,dd:.5}},
   FOR:{n:'Orchi',a:'gli',c:'#b4583a',th:8,cap:'fykar',el:'cap',ag:'orchesca',no:'ftr bmb ss bun',mx:{inf:6,art:1.6,arm:1.8,mec:1.8,htk:.6,tac:.5,mar:.3,dd:.2},fig:{inf:'orco',mar:'orco',mec:'lupo'}},
   FOM:{n:'Ombre',a:'le',c:'#77589a',th:9,cap:'fytsp',el:'cap',ag:'delle Ombre',no:'mec arm ftr mar dd',mx:{inf:6,art:2.4,htk:.5,tac:1,bmb:.7,bun:.4,ss:.3,cr:.2},fig:{inf:'scheletro'}}},

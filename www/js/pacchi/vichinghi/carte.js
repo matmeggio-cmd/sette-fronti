@@ -3,7 +3,7 @@ export default K=>{const {C,P,E,R,num,terra,mine,amico,qui,att,dif,mar,con,pochi
 P('BDA',{
  vkarmata:{t:'La Grande Armata',d:'+3 dadi quando attacchi con almeno 4 schiere di guerrieri.',...att(3,con(4,'inf'))},
  vkcavall:{t:'I cavalli degli Angli',d:'2 drappelli a cavallo arrivano subito in Anglia orientale o in Deira.',...rin(['vkeas','vkyor'],'mec',2)},
- vkmonast:{t:'Le campane tacciono',d:'Un nemico a tua scelta perde fino a 3 denaro e 1 provvista.',...taglio([3,0,1])},
+ vkmonast:{t:'Le campane tacciono',d:'Un nemico a tua scelta perde fino a 3 monete e 1 provvista.',...taglio([3,0,1])},
  vkcampoi:{t:'Campo d’inverno',d:'+4 dadi quando difendi con almeno 1 palizzata, oppure in Mercia, in Deira o in Anglia orientale.',...dif(4,x=>con(1,'bun')(x)||qui(['vkmer','vkyor','vkeas'])(x))},
  vkcorvi:{t:'Lo stendardo del corvo',d:'Un nemico a tua scelta riceve 2 punti di stress.',...fiacca(2)},
  vkfamigl:{t:'Donne, aratri e semi',d:'1 schiera di guerrieri nasce subito in ognuno dei tuoi 2 territori più esposti.',do:esposti}});
@@ -11,7 +11,7 @@ P('BNO',{
  vkpietra:{t:'Pietra di sole',d:'+4 dadi nelle battaglie navali.',...mar(4)},
  vkalba:{t:'Sbarco all’alba',d:'+3 dadi quando attacchi un territorio con non più di 4 tue unità di terra.',...att(3,pochi)},
  vkisole:{t:'Fratelli delle isole',d:'3 schiere di guerrieri arrivano subito a Dublino, nelle Orcadi o nelle Ebridi.',...rin(['vkdub','vkork','vkebr'],'inf',3)},
- vkmercat:{t:'Il mercato di Dublino',d:'Ricevi subito 3 denaro e 1 ferro. Serve Dublino in mano ai Popoli del Nord.',ia:'strada',se:(g,n)=>amico(g,n,'vkdub'),do:(g,n)=>dai(g,n,[3,1,0])},
+ vkmercat:{t:'Il mercato di Dublino',d:'Ricevi subito 3 monete e 1 ferro. Serve Dublino in mano ai Popoli del Nord.',ia:'strada',se:(g,n)=>amico(g,n,'vkdub'),do:(g,n)=>dai(g,n,[3,1,0])},
  vkfiordo:{t:'Cantiere nel fiordo',d:'2 navi lunghe arrivano subito nel Mare di Norvegia o nel Mare d’Irlanda, se non ci sono navi nemiche.',ia:'dono',mete:(g,n)=>['vkmno','vkmir'].filter(i=>!E.foes(g,i,n,'N')),do:(g,n,i)=>arriva(g,i,n,'dd',2)},
  vkscaldo:{t:'Lo scaldo canta',d:'Ricevi subito 2 medaglie.',...medaglie}});
 P('BWE',{
@@ -19,7 +19,7 @@ P('BWE',{
  vkfocacc:{t:'Le focacce bruciate',d:'Perdi subito fino a 4 punti di stress.',...calma(4)},
  vkfyrd:{t:'Metà in casa, metà in campo',d:'Scegli un tuo territorio: se viene attaccato, prima della battaglia accorrono fino a 3 tue unità di terra dai territori vicini.',...cifra},
  vkremi:{t:'Sessanta remi',d:'1 nave drago arriva subito nella Manica o nel Mare Celtico, se non ci sono navi nemiche.',ia:'dono',mete:(g,n)=>['vkmma','vkmce'].filter(i=>!E.foes(g,i,n,'N')),do:(g,n,i)=>arriva(g,i,n,'cr',1)},
- vkcandel:{t:'Candele e pergamene',d:'Ricevi subito 2 denaro, 1 ferro e 2 provviste.',...dono([2,1,2])},
+ vkcandel:{t:'Candele e pergamene',d:'Ricevi subito 2 monete, 1 ferro e 2 provviste.',...dono([2,1,2])},
  vkbattes:{t:'Il battesimo del nemico',d:'+3 dadi quando attacchi l’Anglia orientale, Londra o la Mercia.',...att(3,qui(['vkeas','vklon','vkmer']))}});
 P('BAN',{
  vkfortez:{t:'Una fortezza in un’estate',d:'1 palizzata nasce subito in un tuo territorio.',...rin(null,'bun',1)},
