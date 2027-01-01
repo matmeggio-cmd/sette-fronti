@@ -202,3 +202,6 @@ in mano austriaca ¦ in Austrian hands ¦ en manos austriacas
 Bandiera prussiana su {0} ¦ Prussian flag over {0:n} ¦ Bandera prusiana {0:in}
 {0} in mano prussiana ¦ {0} in Prussian hands ¦ {0}, en manos prusianas
 in mano prussiana ¦ in Prussian hands ¦ en manos prusianas
+A ogni round la Guardia francese dà 3 dadi in più nella sua prima battaglia. ¦ Every round the French Guard gives 3 extra dice in its first battle. ¦ Cada ronda la Guardia francesa da 3 dados más en su primera batalla.
+Il Regno Unito guadagna da ogni porto aperto al suo commercio. ¦ The United Kingdom earns from every port open to its trade. ¦ El Reino Unido gana con cada puerto abierto a su comercio.
+Dal round 3 Spagna e Portogallo insorgono dove la Francia lascia meno di 3 unità. ¦ From round 3 Spain and Portugal rise up where France leaves fewer than 3 units. ¦ Desde la ronda 3 España y Portugal se sublevan donde Francia deja menos de 3 unidades.

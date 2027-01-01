@@ -200,3 +200,6 @@ in mano al Soccorso ¦ in Rescue hands ¦ en manos del Rescate
 Bandiera delle Comunità su {0} ¦ Community flag over {0:n} ¦ Bandera de las Comunidades {0:in}
 {0} in mano alle Comunità ¦ {0} in the Communities’ hands ¦ {0}, en manos de las Comunidades
 in mano alle Comunità ¦ in the Communities’ hands ¦ en manos de las Comunidades
+Quando i vivi perdono molte unità, alcune si rialzano con gli infetti. ¦ When the living lose many units, some get up again on the side of the infected. ¦ Cuando los vivos pierden muchas unidades, algunas se levantan con los infectados.
+Le armi rumorose attirano gli infetti. Se i vivi attaccano in silenzio lanciano 2 dadi in più. ¦ Noisy weapons attract the infected. If the living attack quietly they roll 2 extra dice. ¦ Las armas ruidosas atraen a los infectados. Si los vivos atacan en silencio lanzan 2 dados más.
+I vivi vincono se riempiono di provette i 3 laboratori, dal round 6. ¦ The living win if they fill all 3 laboratories with vials, from round 6. ¦ Los vivos ganan si llenan de probetas los 3 laboratorios, desde la ronda 6.

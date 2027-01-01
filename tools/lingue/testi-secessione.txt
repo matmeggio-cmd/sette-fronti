@@ -173,3 +173,7 @@ Bandiera dell’Unione su {0} ¦ Union flag over {0:n} ¦ Bandera de la Unión {
 in mano alle Armate dell’Ovest ¦ in the Western Armies’ hands ¦ en manos de los Ejércitos del Oeste
 {0} in mano all’Armata del Potomac ¦ {0} in the Army of the Potomac’s hands ¦ {0}, en manos del Ejército del Potomac
 in mano all’Armata del Potomac ¦ in the Army of the Potomac’s hands ¦ en manos del Ejército del Potomac
+I porti del Sud danno risorse a chi li tiene, finché una nave dell’Unione non li chiude. ¦ Southern ports give resources to whoever holds them, until a Union ship closes them. ¦ Los puertos del Sur dan recursos a quien los tiene, hasta que un barco de la Unión los cierra.
+Chi ha navi da guerra sul fiume lancia 2 dadi in più sulle sue rive. ¦ Whoever has warships on the river rolls 2 extra dice on its banks. ¦ Quien tiene barcos de guerra en el río lanza 2 dados más en sus orillas.
+Il Kentucky ¦ Kentucky ¦ Kentucky
+È neutrale. Chi lo invade ne spinge l’altra metà dalla parte del nemico. ¦ It is neutral. Whoever invades it pushes the other half to the enemy’s side. ¦ Es neutral. Quien lo invade empuja a la otra mitad al lado del enemigo.

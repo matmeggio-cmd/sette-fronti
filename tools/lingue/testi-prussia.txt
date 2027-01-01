@@ -155,3 +155,9 @@ Carbone per la flotta ¦ Coal for the fleet ¦ Carbón para la flota
 Bandiera bavarese {0} ¦ Bavarian flag over {0:n} ¦ Bandera bávara {0:in}
 {0} in mano bavarese ¦ {0} in Bavarian hands ¦ {0}, en manos bávaras
 in mano bavarese ¦ in Bavarian hands ¦ en manos bávaras
+Le fortezze ¦ The fortresses ¦ Las fortalezas
+Parigi, Metz e Belfort si difendono con 4 dadi in più, ma si possono prendere per fame. ¦ Paris, Metz and Belfort defend with 4 extra dice, but they can be starved out. ¦ París, Metz y Belfort se defienden con 4 dados más, pero se pueden rendir por hambre.
+I nodi ferroviari ¦ The railway junctions ¦ Los nudos ferroviarios
+Sono 6. Nei round pari ognuno porta 1 fanteria a chi lo controlla. ¦ There are 6. In even rounds each one brings 1 infantry to whoever controls it. ¦ Son 6. En las rondas pares cada uno da 1 infantería a quien lo controla.
+La Repubblica ¦ The Republic ¦ La República
+Se cade l’Impero la Francia non si arrende: arrivano altre fanterie. ¦ If the Empire falls, France does not surrender: more infantry arrives. ¦ Si cae el Imperio, Francia no se rinde: llegan más infanterías.

@@ -224,3 +224,6 @@ in mano nanica ¦ in Dwarven hands ¦ en manos enanas
 Bandiera orchesca su {0} ¦ Orc flag over {0:n} ¦ Bandera orca {0:in}
 {0} in mano orchesca ¦ {0} in Orc hands ¦ {0}, en manos orcas
 in mano orchesca ¦ in Orc hands ¦ en manos orcas
+Dal round 4, chi tiene il Monte Sopito ha il drago dalla sua parte. ¦ From round 4, whoever holds Mount Slumber has the dragon on their side. ¦ Desde la ronda 4, quien tiene el Monte Dormido tiene al dragón de su lado.
+Nel bosco fitto chi difende per il Patto dell’Alba lancia 3 dadi in più. ¦ In the deep woods, defenders of the Dawn Pact roll 3 extra dice. ¦ En el bosque espeso, quien defiende por el Pacto del Alba lanza 3 dados más.
+I nani passano sottoterra da una miniera all’altra. ¦ The dwarves travel underground from one mine to another. ¦ Los enanos pasan bajo tierra de una mina a otra.

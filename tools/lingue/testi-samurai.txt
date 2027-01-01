@@ -214,3 +214,6 @@ in mano ai Tokugawa ¦ in Tokugawa hands ¦ en manos de los Tokugawa
 Bandiera dei Toyotomi su {0} ¦ Toyotomi flag over {0:n} ¦ Bandera de los Toyotomi {0:in}
 {0} in mano ai Toyotomi ¦ {0} in Toyotomi hands ¦ {0}, en manos de los Toyotomi
 in mano ai Toyotomi ¦ in Toyotomi hands ¦ en manos de los Toyotomi
+Chi ha meno onore può perdere un clan, che passa al nemico. L’onore si vince nei grandi castelli. ¦ Whoever has less honor may lose a clan to the enemy. Honor is won at the great castles. ¦ Quien tiene menos honor puede perder un clan, que se pasa al enemigo. El honor se gana en los grandes castillos.
+In 10 province chi difende lancia dadi in più, ma dopo due assalti le mura cedono. ¦ In 10 provinces defenders roll extra dice, but after two assaults the walls give way. ¦ En 10 provincias quien defiende lanza más dados, pero tras dos asaltos las murallas ceden.
+Tra Edo e Kyoto le truppe avanzano di 2 tappe con un ordine solo. ¦ Between Edo and Kyoto troops advance 2 stages with a single order. ¦ Entre Edo y Kioto las tropas avanzan 2 etapas con una sola orden.

@@ -223,3 +223,5 @@ in mano gallica ¦ in Gallic hands ¦ en manos galas
 Bandiera romana su {0} ¦ Roman flag over {0:n} ¦ Bandera romana {0:in}
 {0} in mano romana ¦ {0} in Roman hands ¦ {0}, en manos romanas
 in mano romana ¦ in Roman hands ¦ en manos romanas
+Chi resta lassù perde uomini nella neve. Chi attacca scendendo lancia 3 dadi in più. ¦ Whoever stays up there loses men in the snow. Whoever attacks downhill rolls 3 extra dice. ¦ Quien se queda allí arriba pierde hombres en la nieve. Quien ataca bajando lanza 3 dados más.
+Se Roma perde troppe battaglie in Italia, una città del sud passa ad Annibale. ¦ If Rome loses too many battles in Italy, a southern city goes over to Hannibal. ¦ Si Roma pierde demasiadas batallas en Italia, una ciudad del sur se pasa a Aníbal.
