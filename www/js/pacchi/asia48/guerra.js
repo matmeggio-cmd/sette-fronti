@@ -21,4 +21,4 @@ export default {
    MNA:[['Il Nord resiste: Pechino e Taiyuan',g=>g.round>5&&all(g,'AL',['asbei','astai'])],['Ritorno a Yan’an',g=>held(g,'AL','asyan')]],
    MFR:[['La strada mandarina: Hanoi, Nghe An e Annam',g=>all(g,'AL',['ashan','asngh','asann'])],['Il santuario violato: Viet Bac',g=>held(g,'AL','asvib')]],
    MUK:[['La foresta è sicura: Pahang',g=>held(g,'AL','aspah')],['Il porto franco: Hong Kong e Canton',g=>g.round>5&&all(g,'AL',['ashkg','ascan'])]]}}),
- sera:{d6:[0,{}],dcol:[0,{}]}};
+ sera:{d6:[17,{}],dcol:[18,{cmd:4}]}};
