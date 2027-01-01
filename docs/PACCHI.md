@@ -15,7 +15,7 @@ Le regole, i costi, i dadi e le guerre esistenti non cambiano mai. Un pacchetto 
 | `arti`, `nel` | articolo di ogni territorio di terra (`{la:'aaaaa bbbbb',…}`) e territori per cui si dice «nel/nella» invece di «in». `arti:{in:'…'}`: regioni senza articolo per cui si dice «in» e non «a» (in Satsuma) | `ARTI`, `NEL` |
 | `schieramenti` | articolo dei nomi dei due schieramenti, `{Lega:'la'}`, se nuovi | `PARTI` in `data.js` |
 | `vesti` | cambi ai nomi delle unità dell'era, `[nome, singolare, plurale, suggerimento, figura]` | `VESTI` |
-| `teatro` | `{n,ord,no:[unità che non esistono],dal,inv,ev,tech,col,terra,senzaStrade}` | `TEATRI` |
+| `teatro` | `{n,ord,no:[unità che non esistono],dal,inv,ev,tech,col,terra,senzaStrade}`; facoltativo `neve:1`, ogni battaglia di terra nei territori freddi si combatte sulla neve | `TEATRI` |
 | `doti` | doti delle nazioni | `DOTI` |
 | `insegne` | insegna di ogni nazione, dati o `({O,star,ROUND})=>({…})`, quadrato di 24 unità con centro in 12,12 (`O(r)` è già centrato) | `ROUND` in `art.js` |
 | `scen(H)` | restituisce `{scen, obj}`: voce di `SCEN` (con `d,t,nat,sides,names,peace,vc,max,goal,tempo,bid,focus,zoom,own,cap,capT,inc,sp,set`, e `du` 0–4 per la durata) e obiettivi segreti per nazione | `guerre.js` |
