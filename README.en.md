@@ -28,7 +28,7 @@ Nobody waits for anyone else's turn. Everyone plans at the same moment, in secre
 - **Commanders with character.** Each has an ability, a way of fighting and something to say.
 - **End-of-game trophies.** They reward how you played and how you treated the others.
 
-## Nineteen scenarios
+## Twenty scenarios
 
 | Scenario | What it is about |
 |---|---|
@@ -44,6 +44,7 @@ Nobody waits for anyone else's turn. Everyone plans at the same moment, in secre
 | **Sicily 1943** | A single battle, in 42 zones: land in the south, go around Mount Etna and reach Messina before the enemy crosses the strait |
 | **Normandy 1944** | A single battle, in 35 zones: land, link up the beaches, break out through the hedgerows |
 | **Gallipoli 1915** | Tactical battle on hexes: a landing on narrow beaches, well-defended heights and ships offshore, with reserves you choose. For one player, against the computer |
+| **Jutland 1916** | Tactical battle on hexes, all at sea: lines of battleships in the haze, then the night, torpedoes and the minefields on the way home. You choose the reserves. For one player, against the computer |
 | **Midway 1942** | Tactical battle on hexes, all at sea: carriers, scout planes and fleets hidden in the clouds, with reserves you choose. For one player, against the computer |
 | **Yom Kippur 1973** | Tactical battle on hexes: Sinai and the Golan attacked together, one reserve to move between the two fronts, and missiles that keep aircraft away. Invented commanders. For one player, against the computer |
 | **Ardennes 1944** | Tactical battle on hexes: snow, fog and a race to the Meuse, with reserves you choose. For one player, against the computer |
