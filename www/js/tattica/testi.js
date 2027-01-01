@@ -809,4 +809,5 @@ Schmidt: carri e fanti insieme ¦ Schmidt: tanks and infantry ¦ Schmidt: tanque
 Kuribayashi: fuoco sulle spiagge ¦ Kuribayashi: fire on the beaches ¦ Kuribayashi: fuego sobre las playas
 OCEANO PACIFICO ¦ PACIFIC OCEAN ¦ OCÉANO PACÍFICO
 1 km ¦ 1 km ¦ 1 km
+Le spiagge che tieni sono piene: sposta prima i reparti verso l’interno, poi fai sbarcare i rinforzi. ¦ The beaches you hold are full: move your units inland first, then land the reinforcements. ¦ Las playas que controlas están llenas: mueve antes las unidades hacia el interior y luego desembarca los refuerzos.
 `;
