@@ -20,4 +20,4 @@ export default {
    VBR:[['Il bosco avanza: Diga del Lago o Area di Sosta',g=>some(g,'AX',['zbdig','zbsos'])],['Niente medicine amare: Serra Sperimentale e Ospedale Grande',g=>all(g,'AX',['zbser','zbosp'])]],
    VSO:[['Sentieri sicuri: Campeggio dei Pini o Torbiera',g=>some(g,'AL',['zbcam','zbtor'])],['Due laboratori al lavoro: Ospedale Grande e Serra Sperimentale',g=>all(g,'AL',['zbosp','zbser'])]],
    VCO:[['Un tetto per tutti: Borgo Ginestra, Scuola Media, Mercati Generali e Area di Sosta',g=>all(g,'AL',['zbgin','zbscu','zbmer','zbsos'])],['Giostre di nuovo accese: Luna Park',g=>held(g,'AL','zbfie')]]}}),
- sera:{d6:[0,{}],dcol:[0,{}]}};
+ sera:{d6:[-1,{ev:2,cmd:4}],dcol:[-3,{adv:5,crt:-4,ev:2,cmd:3}]}};
