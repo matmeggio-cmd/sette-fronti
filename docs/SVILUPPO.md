@@ -447,6 +447,21 @@ Pacchetto `www/js/pacchi/alessandro/` (id `alessandro`, era `antica`, epoca `ant
 - Partita in una sera: 700 partite per tipo di dadi, base 20 e 21, nessuna correzione; la puntata per «tutte le regole» lì non vale. A controllo, 100 partite per caso: la Macedonia vince il 46 e il 46% (dadi con i numeri, senza regole e con tutte), il 53 e il 52% (colorati).
 - Prove: `test/regole-alessandro.test.mjs`.
 
+## Atene contro Sparta: la Grecia del 431 a.C.
+
+Pacchetto `www/js/pacchi/grecia/` (id `grecia`, era `antica`, epoca `antichita`): 42 territori, 11 mari, 5 nazioni, 30 carte. Lega del Peloponneso (Sparta, Corinto, Tebe) contro Lega di Delo (Atene, alleati delle isole). La mappa (`tools/teatri/grecia.mjs`, `FINI=1`) va dalla Sicilia orientale alla Propontide; la Sicilia è avvicinata nell'angolo in basso a sinistra. Epidamno è `isl:2`. Neutrali: Argo, Etolia, Epiro, Macedonia, Melo e le tre terre del Gran Re (Dascilio, Sardi, Caria).
+
+- Lunghe Mura (`fuoriTiro`): la Lega del Peloponneso non può attaccare Atene. All'inizio di ogni round si guarda il Golfo Saronico: se ci sono navi nemiche, e non meno di quelle della Lega di Delo, `g.sp.ass` vale 1 e per quel round la città si può attaccare.
+- Strada del grano: `GRANO` (Bisanzio, Ellesponto) e `ROTTA` (Propontide, Mare di Tracia, Egeo, Golfo Saronico). Se un anello è rotto Atene riceve 2 stress, altrimenti 3 provviste. `rotto(g)` dice dove.
+- Oro del Gran Re: dal round 3 chi ha meno navi da guerra riceve 3 denaro e 1 trireme (`CANTIERI`: dove approda). Chi conquista una terra persiana lo perde per sempre (`g.sp.off`).
+- IA: `rotta` manda le flotte nel Golfo Saronico e sulla via del grano, `foga` spinge su Atene solo sotto assedio, `presidio` tiene Atene e gli Stretti, `preda` lascia Melo alla Lega di Delo.
+- Quante volte scattano, 40 partite tra IA (dadi con i numeri, città, nessuna regola): assedi 16, round di fame 37 contro 359 di pane, oro 277 volte al Peloponneso e 14 ad Atene.
+- Vittoria: 12 città chiave il Peloponneso, 16 la Lega di Delo; dopo 10 round conta chi ha guadagnato di più. Con «capitali»: Atene, oppure due tra Bisanzio, Anfipoli, Corcira e Lesbo; Sparta, oppure due tra Corinto, Tebe, Siracusa e Megara.
+- Equilibrio tra IA, vittorie del Peloponneso su 200 partite per caso, con 0, 2, 2b, 4 e tutte le regole: dadi con i numeri 55, 46, 48, 52, 56% (città) e 56, 48, 54, 52, 46% (capitali); dadi colorati 47, 44, 49, 57, 46% e 45, 48, 55, 54, 50%. Nessuna partita senza vincitore, durata media 8,8–9,8 round. I cinque casi più lontani dal 50%, rifatti con 600 partite: tra 45 e 56%. Attenzione: poche fanterie in Eubea o in Attica spostano il risultato di 20 punti; per ritoccare usare la Tessaglia.
+- Partita in una sera: 700 partite per tipo di dadi, base −6 e −4. A controllo il Peloponneso vince il 50% (dadi con i numeri) e il 49% (colorati) senza regole, 100 partite; il 52 e il 47% con tutte, 200 partite.
+- Figure nuove dell'era, utili anche ad altre guerre antiche: `spartano`, `peltasta`, `trirpes`. In `fondali.js` il monumento `monte` ha il portale solo nella scena `giappone`.
+- Prove: `test/regole-grecia.test.mjs`.
+
 ## Giappone dei samurai: 1600
 
 Pacchetto `www/js/pacchi/samurai/` (id `samurai`, era `medio`, epoca `medioevo`): 40 province e 11 mari, 5 clan, 30 carte. Esercito dell'Ovest (Toyotomi, Mori, Shimazu) contro Esercito dell'Est (Tokugawa, Date). La mappa nasce da `tools/teatri/samurai.mjs` con `FINI=1`: la proiezione segue l'arco del Giappone e lo raddrizza, e una lente allarga la zona fra Omi e Owari. Le province sono semplificate: Ueda è staccata da Shinano, Kaga comprende Noto ed Etchu, Mino comprende Hida.

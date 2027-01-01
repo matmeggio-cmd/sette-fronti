@@ -26,9 +26,9 @@ export const strade=()=>stile()?.strada==='carro';
 // lancia, spada, mazza, zanne: si va addosso. freccia, dardo, pietra, acido: volano in parabola. moschetto, archibugio, mitraglia, cannone, bombarda: polvere da sparo.
 // magia, fuoco, raggio, plasma. '' : arma moderna, come nelle altre guerre
 const L=(a,s)=>Object.fromEntries(s.split(' ').map(k=>[k,a]));
-export const ARMI={...L('lancia','oplita legionario falangita cavleg cavpes carrofal elefante picchiere cavmed cavaliere cavcor sassone cavnor ashigaru ulano cavfan cervo'),
+export const ARMI={...L('lancia','oplita spartano legionario falangita cavleg cavpes carrofal elefante picchiere cavmed cavaliere cavcor sassone cavnor ashigaru ulano cavfan cervo'),
   ...L('spada','gallo armigero ariete vichingo huscarl cavjap samurai guardiajp ussaro cavkepi corazziere umano nano orco scheletro'),
-  ...L('freccia','persiano marinaio mura oneraria trireme arcolungo arciere castello palizzata cocca galea drakkar snekkja knarr kobaya elfo barcone'),...L('dardo','balista veliero'),
+  ...L('freccia','persiano marinaio peltasta mura oneraria trireme trirpes arcolungo arciere castello palizzata cocca galea drakkar snekkja knarr kobaya elfo barcone'),...L('dardo','balista veliero'),
   ...L('pietra','catapulta quinquereme ammiraglia trabucco'),...L('archibugio','archibugiere castellojp sekibune'),...L('bombarda','bombarda cannonejp caravella atakebune cannonenano'),
   ...L('moschetto','fuciliere giubba bianco pavlov moschettiere kepi prussiano bavaro guardia'),...L('mitraglia','mitragliera'),...L('cannone','cannone cannone6 krupp batteria ridotta brigantino fregata vascello treponti piroscafo monitor corazzata6 vaporetto'),
   ...L('mazza','troll golem bruto'),...L('zanne','lupo cinghiale grifone serpente infetto corridore mostro stormo'),...L('magia','torre galeone'),...L('fuoco','drago viverna'),
