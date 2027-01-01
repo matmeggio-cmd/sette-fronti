@@ -517,7 +517,7 @@ Guerra a pacchetto (`www/js/pacchi/napoleone/`, id `napoleone`, era ed epoca `im
 - IA: `preda` per i neutrali, `peso` contro la Guardia e verso le rivolte, `presidio` in Spagna. Nelle partite di prova l'imperatore perde 0,6–0,9 volte a partita; Londra, San Pietroburgo e Mosca cadono di rado.
 - Vittoria: 20 città chiave la Francia, 30 la Coalizione; oppure Vienna e Berlino contro Alsazia-Renania e Lombardia-Piemonte. Dopo 10 round la Francia vince con almeno 13 città.
 - Equilibrio IA contro IA, vittorie della Francia su 200 partite per caso, con 0, 2, 2b, 4 e tutte le regole: dadi con i numeri 55, 55, 55, 55, 53% (città) e 54, 51, 55, 53, 49% (capitali); dadi colorati 50, 50, 54, 54, 46% e 48, 50, 51, 53, 45%. Nessuna partita senza vincitore; durata media 7,7–9,7 round.
-- Partita in una sera: 700 partite per tipo di dadi, base 18 e 6.
+- Partita in una sera: base 18 e 3 (obiettivi e tecnologie +2, carte −2, comandanti −4). Con 0, 2, 2b, 4 e tutte le regole la Francia vince il 45, 49, 49, 46, 49% (dadi con i numeri) e il 51, 50, 51, 51, 51% (colorati) di 200 partite; prima, con i colorati, tra il 40 e il 61%.
 - Figure proprie: `giubba`, `bianco`, `pavlov`, `moschettiere`, in `imperi-figure.js`, a disposizione delle altre guerre dell'era.
 - Prove: `test/regole-napoleone.test.mjs`.
 
