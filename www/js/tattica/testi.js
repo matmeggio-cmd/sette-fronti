@@ -710,6 +710,7 @@ LAGO DI TIBERIADE ¦ SEA OF GALILEE ¦ MAR DE GALILEA
 CANALE DI SUEZ ¦ SUEZ CANAL ¦ CANAL DE SUEZ
 GOLFO DI SUEZ ¦ GULF OF SUEZ ¦ GOLFO DE SUEZ
 STRADA DELLA RISERVA · 400 KM ¦ RESERVE ROAD · 400 KM ¦ CARRETERA DE LA RESERVA · 400 KM
+Cominciamo. Tocca la nave con l’anello giallo. ¦ Let’s begin. Tap the ship with the yellow ring. ¦ Empecemos. Toca el barco con el anillo amarillo.
 {0}: posato ¦ {0}: laid ¦ {0}: colocado
 {0} urta una mina: −{1} ¦ {0} hits a mine: −{1} ¦ {0} choca con una mina: −{1}
 {0}: passa fra le mine senza danni ¦ {0}: passes through the mines unharmed ¦ {0}: pasa entre las minas sin daños
